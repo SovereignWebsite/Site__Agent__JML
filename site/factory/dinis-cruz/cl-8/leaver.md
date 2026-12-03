@@ -13,7 +13,7 @@ The order matters: everything the agent can do is done **before** the archive, b
 | 3 | Retire the key **before** the archive (Dinis, ~13:08 UTC 3 Dec: "as part of the archive those sessions keys need to also be retired in the respective repos"): set `"status": "retired"`, `"retired": "<date>"`, `"retired_reason"` in `site/keys/<name>.json` in the home and in any board keys.json; list the SovereignWebsite__IaC team/keys.json entry for the agent whose IaC ABP covers that file (needs Dinis's merge) | `keys-retired` |
 | 4 | Say which scheduled wakes exist; the maestro disables them (an agent may not change a scheduled task) | `schedules-off` |
 | 5 | Write the run report where the ABP asks (`abp/runs/<role>/`), or `n/a` with why | `run-report` |
-| 5b | Set your own title to `⚫ <role marker> <name>` (archiving) | `title-archived` |
+| 5b | Set your own title to `⚫ ⏸️ <role marker> <name>` (archiving, stopped; titles v2) | `title-archived` |
 | 6 | `bash jml.sh R A S P leaver facts.json`; commit `jml-leaver.json` and `jml-leaver.txt`; send the link to the maestro | all |
 
 ## The maestro (in its own session)

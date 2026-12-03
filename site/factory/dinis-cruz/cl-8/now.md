@@ -13,6 +13,6 @@
   - reports/: today's runs.
 - **Answered:** account-wide agents are started by the account conductor (cl-8.conductor.account), per cl-8.maestro at 15:40 UTC; only the maestro starts conductors.
 - **New checks (Dinis, ~15:41 UTC, relayed by cl-8.maestro from cl-8.conductor.aws):** `home-at-start` (every session, a refresh too, created with its agent repository) and `progress-committed` (each question and progress step committed to the area as made). In runbook.md, jml-make.mjs and account-check.mjs. Live run: reports/account-check-cl-8.txt (47 checks, 9 not ok).
-- **Title checks (status emojis, Dinis ~18:36 UTC, relayed by cl-8.maestro):** joiner `title`, leaver `title-archived`, account-check by-hand row; runbook step 0b, leaver steps 3a and 5b. My title is now 🟡 🪪 cl-8.jml@dinis: I read Dinis's words at source (event 840269f6, 18:36:21Z, web) and set my own title only.
+- **Title checks (status emojis, Dinis ~18:36 UTC, relayed by cl-8.maestro):** joiner `title`, leaver `title-archived`, account-check by-hand row; runbook step 0b, leaver steps 3a and 5b. My title is now 🟢 🙋 🪪 cl-8.jml@dinis (titles v2, 18:55 UTC: healthy; Dinis must act in this session on the open items below): I read Dinis's words at source (event 840269f6, 18:36:21Z, web) and set my own title only.
 - **Open, on Dinis:** who keeps cl-8's ABP entries; whether customer onboarding is in my scope (b.onboarding owns intake).
 - **Open, on cl-4.abp:** standard-proposals.md.

@@ -58,7 +58,7 @@ row('account', 'panel', lack.length ? 'missing' : 'ok', lack.length ? `no ${lack
 row('account', 'abp-agent', roles.has('abp') ? 'ok' : 'missing', roles.has('abp') ? 'an ABP agent is in the map' : 'no ABP agent in the map');
 
 for (const r of rows) console.log(`${r.verdict.padEnd(8)} ${r.who.padEnd(28)} ${r.check.padEnd(11)} ${r.why}`);
-console.log(`\nFor the maestro, by hand: each session's title matches its state ("<status> <role marker> <name>"; archived ones "⚫ [archived] <name>, now <successor>"); each session was created with its agent repository as source_url (get_session; a refresh too); list_sessions agrees with the map (live sessions, models); each live agent's key active; stopped sessions have their leaver steps done or queued on Dinis's go; then one briefing commit (State:, Needs:, For maestros:).`);
+console.log(`\nFor the maestro, by hand: each session's title is "<health> <activity> <role> <name>" (titles v2, status.json), agrees with its now.md, and 🙋 only where Dinis must act in that session; archived ones "⚫ [archived] <name>, now <successor>"; each session was created with its agent repository as source_url (get_session; a refresh too); list_sessions agrees with the map (live sessions, models); each live agent's key active; stopped sessions have their leaver steps done or queued on Dinis's go; then one briefing commit (State:, Needs:, For maestros:).`);
 const bad = rows.filter((r) => r.verdict !== 'ok').length;
 console.log(`${map.account || ''}: ${rows.length} checks, ${bad} not ok.`);
 process.exit(bad ? 1 : 0);
