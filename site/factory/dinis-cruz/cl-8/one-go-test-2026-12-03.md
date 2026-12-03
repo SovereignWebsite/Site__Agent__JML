@@ -28,3 +28,7 @@ Session: session_015gaHdbWfJ2e3YLUoTYnbHz, created 15:44:57 UTC by cl-8.conducto
    - start a separate agent for the work repository, created with it as source.
 2. **Detached HEAD in the source clone.** Add `git checkout -B dev origin/dev` as runbook step 0 for a session created with a source.
 3. **The key file name must match the trailer.** It renamed its key to site/keys/cl-8.aws.iam-3.json. Signer checks look up site/keys/<id before the @>.json, here cl-8.aws.iam.json, which it marked retired (f.maestro's learning 6). **Confirmed** in Site__Agent__AWS .github/ci/signers.mjs (lines 42, 44 and 88 on dev): `keyFile = site/keys/${agent.split('@')[0]}.json`, a retired key is not live, and a key-only commit must add site/keys/<name>.json for the trailer's agent. So 6d17f8c, 40f30a3 and 14d8873 do not match a live key, and the deploy will refuse them ("Not deployed"). Advice: keep site/keys/<name>.json as the live key. The successor's first commit replaces it, with the old key's record kept by fingerprint (b learning 53), not by a new file name. This needs one rule in the runbook and in setup-signing.sh.
+
+## Update, 15:49 UTC
+
+cl-8.aws.iam session 3 confirmed it from its Actions runs: every push since 40f30a3 failed Signers and Pages. It put the fix as question 1 for Dinis in its now.md (ccd5632) and stopped pushing until he picks one. That's the right stop: it didn't route round the check.
