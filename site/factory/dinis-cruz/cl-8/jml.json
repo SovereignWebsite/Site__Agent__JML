@@ -5,7 +5,7 @@
   "account": "cl-8",
   "cell": "",
   "session": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
-  "at": "2026-12-03T18:37Z",
+  "at": "2026-12-03T18:39Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -13,13 +13,15 @@
       "group": "identity",
       "id": "title",
       "label": "Session title shows status, role marker and name",
-      "status": "partial",
+      "status": "done",
       "proof": "session",
       "evidence": {
-        "tool": "get_session",
-        "result": "title \"cl-8.jml@dinis\" (no status emoji)"
+        "tool": "set_session_title / get_session",
+        "result": "title \"🟡 🪪 cl-8.jml@dinis\" (needs Dinis)",
+        "quote": "yes, use the status emojis in every session title",
+        "source": "Dinis Cruz, web, cl-8.maestro's session, event 840269f6-bce0-4824-baae-10811cdacd88, 2026-12-03T18:36:21Z, read at source by me"
       },
-      "note": "not set by me: my start prompt says never change a session; the rule reached me relayed (cl-8.maestro, 18:37 UTC); asked Dinis"
+      "note": ""
     },
     {
       "group": "identity",
@@ -68,8 +70,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "8fdf3c8",
-        "cmd": "git verify-commit 8fdf3c8 (allowed signers: site/keys/cl-8.jml.json alone)",
+        "commit": "c8b6f33",
+        "cmd": "git verify-commit c8b6f33 (allowed signers: site/keys/cl-8.jml.json alone)",
         "out": "Good signature, sha256:c7f33ca8b5304574"
       },
       "note": ""
@@ -142,7 +144,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/site__agent__jml@8fdf3c8",
+            "repo": "SovereignWebsite/site__agent__jml@c8b6f33",
             "path": "site/policy/abp.json",
             "sha256": "0e4e2fd5434a9570"
           }
@@ -171,7 +173,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/site__agent__jml@8fdf3c8",
+            "repo": "SovereignWebsite/site__agent__jml@c8b6f33",
             "path": "CLAUDE.md",
             "sha256": "e1b8959adcb66b84"
           }
@@ -227,7 +229,7 @@
       "evidence": {
         "url": "https://github.com/SovereignWebsite/site__agent__jml/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
         "cmd": "git log -1 --format=%cI -- site/factory/dinis-cruz/cl-8",
-        "out": "2026-12-03T15:49:30+00:00"
+        "out": "2026-12-03T18:38:05+00:00"
       },
       "note": ""
     },

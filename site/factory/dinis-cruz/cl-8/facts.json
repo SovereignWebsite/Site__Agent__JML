@@ -83,11 +83,12 @@
     "note": "started the old way (before the rule); a successor session starts with Site__Agent__JML as source_url"
   },
   "title": {
-    "status": "partial",
+    "status": "done",
     "evidence": {
-      "tool": "get_session",
-      "result": "title \"cl-8.jml@dinis\" (no status emoji)"
-    },
-    "note": "not set by me: my start prompt says never change a session; the rule reached me relayed (cl-8.maestro, 18:37 UTC); asked Dinis"
+      "tool": "set_session_title / get_session",
+      "result": "title \"\ud83d\udfe1 \ud83e\udeaa cl-8.jml@dinis\" (needs Dinis)",
+      "quote": "yes, use the status emojis in every session title",
+      "source": "Dinis Cruz, web, cl-8.maestro's session, event 840269f6-bce0-4824-baae-10811cdacd88, 2026-12-03T18:36:21Z, read at source by me"
+    }
   }
 }

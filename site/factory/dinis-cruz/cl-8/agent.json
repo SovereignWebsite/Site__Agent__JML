@@ -32,12 +32,8 @@
       "what": "a 'governance' group and a missing-check rule in agent.jml/1 (standard-proposals.md)",
       "who": "cl-4.abp@dinis",
       "since": "2026-12-03T15:38Z"
-    },
-    {
-      "what": "set my own title to the status-emoji format: my start prompt says never change a session, and the rule reached me relayed",
-      "who": "Dinis",
-      "since": "2026-12-03T18:37Z"
     }
   ],
-  "updated": "2026-12-03T18:37Z"
+  "updated": "2026-12-03T18:39Z",
+  "title": "\ud83d\udfe1 \ud83e\udeaa cl-8.jml@dinis"
 }
