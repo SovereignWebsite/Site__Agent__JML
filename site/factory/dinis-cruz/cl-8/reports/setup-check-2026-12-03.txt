@@ -1,0 +1,43 @@
+
+cl-8.maestro@dinis  (cell: none (maestro))
+  home push SovereignWebsite/Site__Agent__Maestro            exists  template ABP: one unnamed "keeper" role, no agent named  key published
+  need read SovereignWebsite/Site__Agent__Maestro__Claude__4 exists  not named (read: fine if public)
+  NOT READY:
+    - SovereignWebsite/Site__Agent__Maestro: Dinis names cl-8.maestro@dinis a keeper (or the ABP gains an agents list) (owner's yes: Dinis)
+    - push attach in the new session: start it with source_url = the home, and Dinis's word in that session for the rest (a brief alone is refused)
+
+cl-8.factory@dinis  (cell: none (account-wide))
+  home push SovereignWebsite/Site__Agent__Factory            exists  template ABP: one unnamed "keeper" role, no agent named  no key yet (joiner step 4)
+  need push SovereignWebsite/SovereignWebsite__IaC           exists  names the agent
+  NOT READY:
+    - SovereignWebsite/Site__Agent__Factory: Dinis names cl-8.factory@dinis a keeper (or the ABP gains an agents list) (owner's yes: Dinis)
+    - push attach in the new session: start it with source_url = the home, and Dinis's word in that session for the rest (a brief alone is refused)
+
+cl-8.decisions@dinis  (cell: Decisions (serves all cells on cl-8))
+  home push SovereignWebsite/Site__Agent__Decisions          exists  template ABP: one unnamed "keeper" role, no agent named  key published
+  NOT READY:
+    - SovereignWebsite/Site__Agent__Decisions: Dinis names cl-8.decisions@dinis a keeper (or the ABP gains an agents list) (owner's yes: Dinis)
+    - push attach in the new session: start it with source_url = the home, and Dinis's word in that session for the rest (a brief alone is refused)
+
+cl-8.jml@dinis  (cell: none (account-wide))
+  home push SovereignWebsite/Site__Agent__JML                MISSING  -
+  need read SovereignWebsite/Site__Agent__ABP                exists  not named (read: fine if public)
+  need read SovereignWebsite/Site__Agent__Maestro            exists  not named (read: fine if public)
+  NOT READY:
+    - SovereignWebsite/Site__Agent__JML: request it (a factory files the IaC request; Dinis merges)
+    - push attach in the new session: start it with source_url = the home, and Dinis's word in that session for the rest (a brief alone is refused)
+
+cl-8.conductor.aws@dinis  (cell: AWS)
+  home push SovereignWebsite/Site__Agent__Conductor          exists  template ABP: one unnamed "keeper" role, no agent named  key published
+  need push SovereignWebsite/Site__Agent__AWS                exists  template ABP: one unnamed "keeper" role, no agent named
+  need push SovereignWebsite/Site__Platform__AWS             exists  agent list does NOT include it
+  need push SovereignWebsite/Site__Platform__AWS__Roles      exists  template ABP: one unnamed "keeper" role, no agent named
+  need read SovereignWebsite/AgileCell__Video__AWS-Debrief-01 exists  not named (read: fine if public)
+  need push SovereignWebsite/AgileCell__Platform__AWS        MISSING  -
+  NOT READY:
+    - SovereignWebsite/Site__Agent__Conductor: Dinis names cl-8.conductor.aws@dinis a keeper (or the ABP gains an agents list) (owner's yes: Dinis)
+    - SovereignWebsite/Site__Agent__AWS: Dinis names cl-8.conductor.aws@dinis a keeper (or the ABP gains an agents list) (owner's yes: Dinis)
+    - SovereignWebsite/Site__Platform__AWS: an ABP agents entry for cl-8.conductor.aws@dinis (owner's yes: Dinis)
+    - SovereignWebsite/Site__Platform__AWS__Roles: Dinis names cl-8.conductor.aws@dinis a keeper (or the ABP gains an agents list) (owner's yes: Dinis)
+    - SovereignWebsite/AgileCell__Platform__AWS: request it (a factory files the IaC request; Dinis merges)
+    - push attach in the new session: start it with source_url = the home, and Dinis's word in that session for the rest (a brief alone is refused)

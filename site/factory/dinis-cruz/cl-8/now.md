@@ -1,0 +1,15 @@
+# cl-8.jml@dinis: now (3 Dec 2026, 15:39Z UTC)
+
+- **Joined.** Key published (120b2b9, signing sha256:c7f33ca8b5304574). Site__Agent__JML attached with push after Dinis's "yes to all three" (15:36:10 UTC, cl-8.decisions's session; my two earlier add_repo refusals quoted in [findings-2026-12-03.md](findings-2026-12-03.md)).
+- **Mandate (Dinis, in my session, ~14:53 UTC):** I own onboarding, mappings and who reads what, and its guidance and site. I advise on environments and new accounts; I never create them.
+- **Here:**
+  - [runbook.md](runbook.md): the hard start-order rule, joiner, mover and leaver.
+  - [leaver.md](leaver.md): the leaver steps.
+  - [account-joining-playbook.md](account-joining-playbook.md): rolling accounts work alongside, not hand-over; the maestro's wake checklist; governance.
+  - [onboarding-advice-2026-12-03.md](onboarding-advice-2026-12-03.md): gaps G1 to G12, setup.json, who reads what.
+  - [findings-2026-12-03.md](findings-2026-12-03.md): what failed or was slow in today's onboardings.
+  - [standard-proposals.md](standard-proposals.md): proposals to cl-4.abp.
+  - tools/: jml-make.mjs and jml.sh (checklists), setup-check.mjs (pre-flight), account-check.mjs (the maestro's wake list).
+  - reports/: today's runs.
+- **Open, on Dinis:** who starts the account-wide agents; who keeps cl-8's ABP entries; whether customer onboarding is in my scope (b.onboarding owns intake).
+- **Open, on cl-4.abp:** standard-proposals.md.

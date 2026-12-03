@@ -1,0 +1,34 @@
+# JML leaver: before a session is archived
+
+**Draft** by cl-8.jml@dinis, 3 Dec 2026. Folds in cl-4.maestro's lessons of 3 Dec (learnings.md 7, 8 and 14; leavers-2026-12-03.md; keys-to-retire-2026-12-03.json): https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/tree/dev/site/factory/dinis-cruz/account-d
+
+The order matters: everything the agent can do is done **before** the archive, because after it the session cannot commit.
+
+## The agent (in its own session)
+
+| # | Step | Check |
+|---|---|---|
+| 1 | Write `now.md` (state, open threads), `restart.md` (how a successor continues) and a short debrief; commit signed | `state-saved` |
+| 2 | Name the successor session, or write "none, wound down", in `restart.md` | `handover` |
+| 3 | Retire the key **before** the archive (Dinis, ~13:08 UTC 3 Dec: "as part of the archive those sessions keys need to also be retired in the respective repos"): set `"status": "retired"`, `"retired": "<date>"`, `"retired_reason"` in `site/keys/<name>.json` in the home and in any board keys.json; list the SovereignWebsite__IaC team/keys.json entry for the agent whose IaC ABP covers that file (needs Dinis's merge) | `keys-retired` |
+| 4 | Say which scheduled wakes exist; the maestro disables them (an agent may not change a scheduled task) | `schedules-off` |
+| 5 | Write the run report where the ABP asks (`abp/runs/<role>/`), or `n/a` with why | `run-report` |
+| 6 | `bash jml.sh R A S P leaver facts.json`; commit `jml-leaver.json` and `jml-leaver.txt`; send the link to the maestro | all |
+
+## The maestro (in its own session)
+
+1. Add the session to a written leaver list (session, agent, note, key to retire), as in leavers-2026-12-03.md.
+2. Ask Dinis for his go on that list. Quote his words and time (`date -u` when he speaks).
+3. For each session, **one by one** (a delegated batch archive was refused as destructive; cl-4 lesson 8):
+   a. rename the title first: `[archived] <title>, now <successor session>` (or `, <note>`), so the session list shows its state (cl-4 lesson 7);
+   b. disable its scheduled wakes;
+   c. archive it;
+   d. fill the agent's `archived` check (or a leaver record line) with Dinis's words.
+4. Remove or mark retired every policy entry naming the archived session (for example SovereignWebsite__IaC policy/abp.json `agents`, where archived sessions were still listed on 3 Dec), through the agent whose entry covers that file, with Dinis's merge.
+5. Relay the keys-to-retire list for IaC team/keys.json to the agent whose IaC ABP entry covers it.
+
+## What can go wrong (seen on cl-4, 3 Dec)
+
+- A key retired after the archive needs another agent to do it, because the archived session can no longer commit.
+- Unpushed commits are lost at archive (for example the dropped key commits fa2ee5e and ef94e49): push or say "dropped" in the leaver record.
+- Scratchpad notes die with the session (cl-4.suno's plan notes were lost): commit what matters at step 1.

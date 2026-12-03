@@ -1,0 +1,77 @@
+{
+  "name": {
+    "status": "done",
+    "proof": "public",
+    "evidence": {
+      "commit": "120b2b9",
+      "cmd": "git log -1 --format=%(trailers:key=Agent) 120b2b9",
+      "out": "Agent: cl-8.jml@dinis",
+      "tool": "get_session",
+      "result": "title cl-8.jml@dinis"
+    }
+  },
+  "mandate": {
+    "status": "done",
+    "evidence": {
+      "quote": "I need you to focus 100% on this sort of onboarding of clients, of mappings, and who reads what ... you should own all of that workflow, and you should provide as an advisor ... Not that you will create, but you will advise.",
+      "source": "Dinis Cruz, in this session, ~14:53 UTC 3 Dec 2026 (started by cl-8.maestro at his word ~14:42 UTC)"
+    }
+  },
+  "repos": {
+    "status": "done",
+    "proof": "public",
+    "evidence": {
+      "url": "https://github.com/SovereignWebsite/Site__Agent__JML",
+      "commit": "120b2b9",
+      "cmd": "git branch -r --contains 120b2b9",
+      "out": "origin/dev",
+      "quote": "read by clone: Site__Agent__ABP, Site__Agent__Maestro, SovereignWebsite__IaC, Site__Agent__Decisions"
+    },
+    "note": "push attach refused twice ('[Unauthorized Access]'), then attached after Dinis's 'yes to all three' (15:36:10Z, cl-8.decisions's session)"
+  },
+  "connectors": {
+    "status": "partial",
+    "evidence": {
+      "tool": "session tool list",
+      "result": "Claude Docs connector attached; not used; not granted"
+    },
+    "note": "attached and unused"
+  },
+  "secrets": {
+    "status": "done",
+    "evidence": {
+      "tool": "setup-signing.sh",
+      "result": "signing key in ~/.sw-secret (mode 600), names only, never printed"
+    }
+  },
+  "vaults": {
+    "status": "n/a",
+    "evidence": {
+      "tool": "start prompt and setup.json",
+      "result": "no vault"
+    }
+  },
+  "schedules": {
+    "status": "n/a",
+    "evidence": {
+      "tool": "agent.json wake",
+      "result": "none; woken by messages"
+    }
+  },
+  "sessions": {
+    "status": "n/a",
+    "evidence": {
+      "quote": "Never ... start, stop, archive or change a session or scheduled task",
+      "source": "start prompt; role.md"
+    }
+  },
+  "grant": {
+    "status": "partial",
+    "proof": "public",
+    "evidence": {
+      "url": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/CLAUDE.md",
+      "quote": "Its first keeper is cl-8.jml@dinis."
+    },
+    "note": "CLAUDE.md (seed) names me first keeper; site/policy/abp.json has one unnamed keeper role and names no agent (gap G2)"
+  }
+}
