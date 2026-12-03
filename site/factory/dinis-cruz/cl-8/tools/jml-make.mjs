@@ -44,6 +44,7 @@ const mine = (git('log', '--reverse', '--format=%h %(trailers:key=Agent,valueonl
 const last = mine[mine.length - 1], first = mine[0];
 
 // identity
+missing('identity', 'title', 'Session title shows status, role marker and name', 'session only (get_session title): 🟣 at start, then the state; rule: Site__Agent__Maestro cl-8/guidance/2026-12-03-status-emojis-in-titles.md');
 if (last) add('identity', 'name', 'Name as signed', 'done', 'public', { commit: last, cmd: `git log -1 --format=%(trailers:key=Agent) ${last}`, out: `Agent: ${agent}` }, 'session title: add from get_session in --session-facts');
 else missing('identity', 'name', 'Name as signed', `no commit with "Agent: ${agent}" in this clone`);
 const aj = readJson(`${area}/agent.json`);
@@ -118,6 +119,7 @@ if (event === 'leaver') {
   add('leaver', 'keys-retired', 'Key marked retired', key && key.status !== 'active' ? 'done' : 'missing', 'public', key ? { url: blob(keyPath), quote: `status ${key.status}` } : {}, key?.status === 'active' ? `set "status": "retired" in ${keyPath} (and team/keys.json via the IaC keeper) before the archive` : '');
   missing('leaver', 'schedules-off', 'Wakes disabled', 'n/a if none');
   missing('leaver', 'run-report', 'Run report', 'abp/runs/<role>/');
+  missing('leaver', 'title-archived', 'Title is ⚫ [archived] <name>, now <successor> before the archive', 'set by the agent (⚫) and the starter (rename) before archive');
   missing('leaver', 'archived', 'Archived by the maestro with Dinis\'s word', 'written by the maestro after the archive');
 }
 

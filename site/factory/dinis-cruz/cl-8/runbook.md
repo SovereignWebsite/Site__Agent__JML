@@ -24,6 +24,7 @@ Proven on cl-8, 3 Dec: the one agent started this way needed nothing from Dinis;
 | Step | Command | Proves |
 |---|---|---|
 | 0. Session created with a source | `git checkout -B dev origin/dev` (the source clone can start on a detached HEAD; one-go test, 3 Dec) | |
+| 0b. Title | `set_session_title` on your own session: `🟣 <role marker> <name>` now, then your state at each change (🟡 needs Dinis, 🔴 stuck, 🟠 waiting on an agent, 🔵 working, 🟢 healthy, ⚪ paused, ⚫ archiving). Rule: [status emojis in titles](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/guidance/2026-12-03-status-emojis-in-titles.md) (Dinis, ~18:36 UTC 3 Dec) | `title` |
 | 1. Attach and clone | `add_repo` owner/repo access push, then the clone command it returns | `repos` (quote any refusal word for word, then stop and tell your starter) |
 | 2. Read the rules | `cat R/CLAUDE.md R/START.md R/site/policy/abp.json` | `claude-md`, `abp`, `grant`, `hold` |
 | 3. Signing tools | `command -v ssh-keygen \|\| apt-get install -y openssh-client` | `signing-verified` can run |
