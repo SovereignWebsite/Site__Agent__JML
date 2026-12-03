@@ -28,13 +28,13 @@ Evidence it works: on cl-8, the one agent started this way (cl-8.conductor.aws, 
 | Order | Agent | Started by | Why this order |
 |---|---|---|---|
 | 1 | maestro | Dinis, directly | Its session holds his own words, so no refusal (cl-8.maestro set up in 6 minutes). It writes accounts.json, sessions.json and the setup map |
-| 2 | factory | open: Dinis to say who (see note), with Site__Agent__Factory as source_url | Every later missing repository and IaC entry goes through it. Its IaC entry is a Dinis gate: ask in step A3, not after |
-| 3 | decisions, then its panel (security, strategy, accountant, counsel when needed) and an ABP agent | open: Dinis to say who (see note), each with its own agent repository as source_url | Routine asks (an agent in an existing role, narrowing access) go to the panel, not to Dinis |
-| 4 | JML (if the account has one; otherwise the core account's) | open: Dinis to say who (see note) | Runs setup-check before each later start, checks each joiner |
+| 2 | factory | the account conductor (cl-8: cl-8.conductor.account), with Site__Agent__Factory as source_url | Every later missing repository and IaC entry goes through it. Its IaC entry is a Dinis gate: ask in step A3, not after |
+| 3 | decisions, then its panel (security, strategy, accountant, counsel when needed) and an ABP agent | the account conductor, each with its own agent repository as source_url | Routine asks (an agent in an existing role, narrowing access) go to the panel, not to Dinis |
+| 4 | JML (if the account has one; otherwise the core account's) | the account conductor | Runs setup-check before each later start, checks each joiner |
 | 5 | conductors, one per cell | maestro | Each conductor starts its cell's sessions (cl-4 lesson 15) |
 | 6 | cell agents | their conductor | Only after setup-check says READY for them |
 
-**Note on who starts whom (Dinis, ~14:58 UTC 3 Dec, relayed by cl-8.maestro):** the maestro starts only conductors, and conductors start the sessions in their cells (cl-4 lesson 15). Who starts the account-wide agents (factory, decisions and its panel, ABP, JML) is open: cl-8.maestro has asked Dinis (its questions.md 13). Until he answers, those starts wait on his word; relayed words do not start sessions.
+**Who starts whom:** only the maestro starts conductors (Dinis, ~14:58 UTC 3 Dec, relayed). Account-wide agents (factory, decisions and its panel, ABP, JML) are started by the account's own conductor; on cl-8 that is cl-8.conductor.account (session_015gaHdbahPggyFfBF7gmLWZ), which cl-8.maestro started at Dinis's word (cl-8.maestro, 15:40 UTC). Cell agents are started by their cell's conductor. Relayed words do not start sessions.
 
 Each joiner's first commit body is its brief, following cl-8 commits.md: `Joined:` (agent, session, repositories, key signing fingerprint), `State:`, `Needs:`, `For maestros:`. Every maestro then sees the new account in git log.
 

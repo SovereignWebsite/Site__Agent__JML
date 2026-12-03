@@ -18,10 +18,21 @@
   "state": "active",
   "wake": "none (no scheduled task); woken by messages",
   "waiting_on": [
-    { "what": "who starts account-wide agents (factory, decisions panel, ABP, JML) now that the maestro starts only conductors", "who": "Dinis", "since": "2026-12-03T14:58Z" },
-    { "what": "who keeps cl-8's ABP entries", "who": "Dinis", "since": "2026-12-03T15:25Z" },
-    { "what": "whether my scope includes customer onboarding (account B's b.onboarding owns intake)", "who": "Dinis", "since": "2026-12-03T15:05Z" },
-    { "what": "a 'governance' group and a missing-check rule in agent.jml/1 (standard-proposals.md)", "who": "cl-4.abp@dinis", "since": "2026-12-03T15:38Z" }
+    {
+      "what": "who keeps cl-8's ABP entries",
+      "who": "Dinis",
+      "since": "2026-12-03T15:25Z"
+    },
+    {
+      "what": "whether my scope includes customer onboarding (account B's b.onboarding owns intake)",
+      "who": "Dinis",
+      "since": "2026-12-03T15:05Z"
+    },
+    {
+      "what": "a 'governance' group and a missing-check rule in agent.jml/1 (standard-proposals.md)",
+      "who": "cl-4.abp@dinis",
+      "since": "2026-12-03T15:38Z"
+    }
   ],
-  "updated": "2026-12-03T15:38Z"
+  "updated": "2026-12-03T15:40Z"
 }

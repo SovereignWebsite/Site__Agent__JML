@@ -11,5 +11,6 @@
   - [standard-proposals.md](standard-proposals.md): proposals to cl-4.abp.
   - tools/: jml-make.mjs and jml.sh (checklists), setup-check.mjs (pre-flight), account-check.mjs (the maestro's wake list).
   - reports/: today's runs.
-- **Open, on Dinis:** who starts the account-wide agents; who keeps cl-8's ABP entries; whether customer onboarding is in my scope (b.onboarding owns intake).
+- **Answered:** account-wide agents are started by the account conductor (cl-8.conductor.account), per cl-8.maestro at 15:40 UTC; only the maestro starts conductors.
+- **Open, on Dinis:** who keeps cl-8's ABP entries; whether customer onboarding is in my scope (b.onboarding owns intake).
 - **Open, on cl-4.abp:** standard-proposals.md.
