@@ -23,10 +23,11 @@ Proven on cl-8, 3 Dec: the one agent started this way needed nothing from Dinis;
 
 | Step | Command | Proves |
 |---|---|---|
+| 0. Session created with a source | `git checkout -B dev origin/dev` (the source clone can start on a detached HEAD; one-go test, 3 Dec) | |
 | 1. Attach and clone | `add_repo` owner/repo access push, then the clone command it returns | `repos` (quote any refusal word for word, then stop and tell your starter) |
 | 2. Read the rules | `cat R/CLAUDE.md R/START.md R/site/policy/abp.json` | `claude-md`, `abp`, `grant`, `hold` |
 | 3. Signing tools | `command -v ssh-keygen \|\| apt-get install -y openssh-client` | `signing-verified` can run |
-| 4. Key | `cd R && bash tools/setup-signing.sh A S` | `key-published` |
+| 4. Key | `cd R && bash tools/setup-signing.sh A S`. Keep the file name site/keys/<name>.json: a successor replaces it, never renames it (signer checks look it up by name) | `key-published` |
 | 5. First commit: the key only (in EACH repository with push in setup.json, unless it pins signers) | `git add -f site/keys/<name>.json && git commit -m "<name>: publish my key (first commit)" --trailer "Agent: A" --trailer "Claude-Session: S" && git push -u origin dev` | `name`, `signing-verified` |
 | 6. Area | write `P/agent.json` (with `session`, `reports_to`), `now.md`, `role.md` (who instructs; what I do; what I never do), `restart.md`; add yourself to `site/factory/index.json` | `area`, `session`, `reports-to`, `role`, `instructs` |
 | 7. Session facts | write `facts.json`: `mandate` (quote, source), `connectors`, `secrets` (names only), `vaults`, `schedules`, `sessions`, other repositories and refusals | the 5 to 7 checks only the session can see |
