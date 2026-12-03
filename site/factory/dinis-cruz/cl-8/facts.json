@@ -73,5 +73,13 @@
       "quote": "Its first keeper is cl-8.jml@dinis."
     },
     "note": "CLAUDE.md (seed) names me first keeper; site/policy/abp.json has one unnamed keeper role and names no agent (gap G2)"
+  },
+  "home-at-start": {
+    "status": "partial",
+    "evidence": {
+      "tool": "get_session (this session)",
+      "result": "created by cl-8.maestro from a brief with no repository; Site__Agent__JML attached later, 15:37 UTC, after two refusals"
+    },
+    "note": "started the old way (before the rule); a successor session starts with Site__Agent__JML as source_url"
   }
 }

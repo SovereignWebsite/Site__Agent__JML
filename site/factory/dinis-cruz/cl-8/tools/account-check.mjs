@@ -16,6 +16,14 @@ const raw = async (repo, path) => { try { const r = await fetch(`https://raw.git
 const exists = (repo) => { try { execFileSync('git', ['ls-remote', '--heads', `https://github.com/${repo}.git`], { stdio: 'ignore', timeout: 20000 }); return true; } catch { return false; } };
 const rows = []; const row = (who, check, verdict, why) => rows.push({ who, check, verdict, why });
 const tmp = mkdtempSync(join(tmpdir(), 'acct-'));
+const fetched = {};
+const gitDir = (repo) => {
+  if (repo in fetched) return fetched[repo];
+  const d = join(tmp, repo.replace('/', '__'));
+  try { execFileSync('git', ['init', '-q', d]); execFileSync('git', ['-C', d, 'fetch', '-q', '--depth', '50', '--filter=blob:none', `https://github.com/${repo}.git`, 'dev'], { stdio: 'ignore', timeout: 120000 }); fetched[repo] = d; }
+  catch { fetched[repo] = null; }
+  return fetched[repo];
+};
 
 for (const e of map.agents || []) {
   const home = e.agent_repo.repo, area = e.agent_repo.area.replace(/\/$/, ''), a = e.agent;
@@ -25,6 +33,13 @@ for (const e of map.agents || []) {
   row(a, 'repos', missing.length ? 'failed' : 'ok', missing.length ? `missing: ${missing.join(', ')}` : `${1 + (e.needs || []).length} repositories exist (run setup-check.mjs for policy)`);
   const setup = await raw(home, `${area}/setup.json`);
   row(a, 'setup.json', setup ? 'ok' : 'missing', setup ? `${area}/setup.json` : `no ${area}/setup.json in ${home}`);
+  // progress committed (Dinis ~15:41 UTC 3 Dec): age of the last commit to the agent's area, from a light git fetch
+  // (no file contents: --filter=blob:none, last 50 commits), one per home repository
+  const dir = gitDir(home);
+  const when = dir ? (() => { try { return execFileSync('git', ['-C', dir, 'log', '-1', '--format=%cI %h', 'FETCH_HEAD', '--', area], { encoding: 'utf8' }).trim(); } catch { return ''; } })() : '';
+  if (!dir) row(a, 'progress', 'unknown', `could not fetch ${home}`);
+  else if (!when) row(a, 'progress', 'missing', `no commit to ${area} in the last 50 on dev`);
+  else { const [iso, h] = when.split(' '), age = (Date.now() - Date.parse(iso)) / 3.6e6; row(a, 'progress', age < 4 ? 'ok' : 'stale', `last commit to the area ${age.toFixed(1)} h ago (${h})`); }
   const jml = await raw(home, `${area}/jml.json`);
   if (!jml) { row(a, 'jml', 'missing', `no ${area}/jml.json in ${home}`); continue; }
   let j; try { j = JSON.parse(jml); } catch { row(a, 'jml', 'failed', 'jml.json is not JSON'); continue; }
@@ -43,7 +58,7 @@ row('account', 'panel', lack.length ? 'missing' : 'ok', lack.length ? `no ${lack
 row('account', 'abp-agent', roles.has('abp') ? 'ok' : 'missing', roles.has('abp') ? 'an ABP agent is in the map' : 'no ABP agent in the map');
 
 for (const r of rows) console.log(`${r.verdict.padEnd(8)} ${r.who.padEnd(28)} ${r.check.padEnd(11)} ${r.why}`);
-console.log(`\nFor the maestro, by hand: list_sessions agrees with the map (live sessions, models); each live agent's key active; stopped sessions have their leaver steps done or queued on Dinis's go; then one briefing commit (State:, Needs:, For maestros:).`);
+console.log(`\nFor the maestro, by hand: each session was created with its agent repository as source_url (get_session; a refresh too); list_sessions agrees with the map (live sessions, models); each live agent's key active; stopped sessions have their leaver steps done or queued on Dinis's go; then one briefing commit (State:, Needs:, For maestros:).`);
 const bad = rows.filter((r) => r.verdict !== 'ok').length;
 console.log(`${map.account || ''}: ${rows.length} checks, ${bad} not ok.`);
 process.exit(bad ? 1 : 0);

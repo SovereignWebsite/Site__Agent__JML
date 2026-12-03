@@ -98,6 +98,15 @@ const pushed = last && git('branch', '-r', '--contains', last);
 add('repositories', 'repos', 'Repositories and access', pushed ? 'done' : 'partial', 'public',
   { url: `https://github.com/${slug}`, cmd: `git branch -r --contains ${last || 'HEAD'}`, out: pushed || 'not on a remote branch' }, `${slug}: ${pushed ? 'push (shown by a pushed commit)' : 'read (clone)'}; add other repositories and refusals in --session-facts`);
 
+// sync through GitHub (Dinis, ~15:41 UTC 3 Dec, in cl-8.conductor.aws's session, relayed): the session starts with its
+// agent repository, and every question and progress step is committed to the area as it is made.
+missing('repositories', 'home-at-start', 'Session created with its agent repository attached', 'session only: get_session sources, in --session-facts (a refresh too; refused repositories are attached later)');
+const areaLog = git('log', '-1', '--format=%cI', '--', area);
+const ageH = areaLog ? (Date.now() - Date.parse(areaLog)) / 3.6e6 : null;
+const hasNow = existsSync(join(repo, area, 'now.md'));
+add('repositories', 'progress-committed', 'Questions and progress committed to my area as made', hasNow && ageH !== null && ageH < 4 ? 'done' : hasNow ? 'partial' : 'missing', 'public',
+  hasNow ? { url: blob(`${area}/now.md`), cmd: `git log -1 --format=%cI -- ${area}`, out: areaLog || 'no commit' } : {}, ageH !== null && ageH >= 4 ? `last commit to the area ${ageH.toFixed(1)} h ago` : '');
+
 // access: only the session can see these
 for (const [id, label] of [['connectors', 'Connectors'], ['secrets', 'Secrets held'], ['vaults', 'Vaults'], ['schedules', 'Scheduled wakes'], ['sessions', 'May start or archive sessions']])
   missing('access', id, label, 'session only: fill in --session-facts');

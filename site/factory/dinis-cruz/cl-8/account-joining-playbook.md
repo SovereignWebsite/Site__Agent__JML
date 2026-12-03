@@ -86,12 +86,13 @@ Dinis, ~15:24 UTC 3 Dec, in cl-8.conductor.aws's session (relayed): "this checkl
 So onboarding isn't a one-off. While the account is active, at each wake, the maestro runs (reads only, then fixes or asks):
 
 1. `test -e HOLD.md` (stop if present).
-2. `node setup-check.mjs setup-map.json`: every agent's repositories exist and admit it. New NOT READY lines go to Dinis as one list.
-3. setup-map.json agrees with each agent's own setup.json, and with list_sessions (live sessions, models).
-4. Each live agent's jml.json is current: `verify.mjs --repo` reports 0 failed, and its key is still active.
-5. Governance (section F): `panel` and `abp-agent` are in place.
-6. Stopped sessions: the leaver steps are done, or queued on Dinis's go (keys and policy entries retired).
-7. One commit whose body briefs the other maestros (`State:`, `Needs:`, `For maestros:`).
+2. Each live session was created with its agent repository as source_url (get_session), a refresh too; and each agent's area had a commit in the last few hours (account-check.mjs `progress`).
+3. `node setup-check.mjs setup-map.json`: every agent's repositories exist and admit it. New NOT READY lines go to Dinis as one list.
+4. setup-map.json agrees with each agent's own setup.json, and with list_sessions (live sessions, models).
+5. Each live agent's jml.json is current: `verify.mjs --repo` reports 0 failed, and its key is still active.
+6. Governance (section F): `panel` and `abp-agent` are in place.
+7. Stopped sessions: the leaver steps are done, or queued on Dinis's go (keys and policy entries retired).
+8. One commit whose body briefs the other maestros (`State:`, `Needs:`, `For maestros:`).
 
 When paused, the maestro does nothing but check HOLD.md at its next wake.
 

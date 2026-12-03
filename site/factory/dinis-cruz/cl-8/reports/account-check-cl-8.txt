@@ -1,29 +1,50 @@
 ok       cl-8.maestro@dinis           hold        no HOLD.md
-ok       cl-8.maestro@dinis           repos       2 repositories exist (run setup-check.mjs for policy)
-missing  cl-8.maestro@dinis           setup.json  no site/factory/dinis-cruz/cl-8/setup.json in SovereignWebsite/Site__Agent__Maestro
+ok       cl-8.maestro@dinis           repos       3 repositories exist (run setup-check.mjs for policy)
+ok       cl-8.maestro@dinis           setup.json  site/factory/dinis-cruz/cl-8/setup.json
+ok       cl-8.maestro@dinis           progress    last commit to the area 0.0 h ago (1ce4300)
 ok       cl-8.maestro@dinis           jml         mover 2026-12-03T14:49Z: cl-8.maestro@dinis (mover): 19 checks; 14 done, 0 re-verified here, 0 failed.
 ok       cl-8.factory@dinis           hold        no HOLD.md
 ok       cl-8.factory@dinis           repos       2 repositories exist (run setup-check.mjs for policy)
 missing  cl-8.factory@dinis           setup.json  no site/factory/dinis-cruz/cl-8/setup.json in SovereignWebsite/Site__Agent__Factory
+missing  cl-8.factory@dinis           progress    no commit to site/factory/dinis-cruz/cl-8 in the last 50 on dev
 missing  cl-8.factory@dinis           jml         no site/factory/dinis-cruz/cl-8/jml.json in SovereignWebsite/Site__Agent__Factory
 ok       cl-8.decisions@dinis         hold        no HOLD.md
 ok       cl-8.decisions@dinis         repos       2 repositories exist (run setup-check.mjs for policy)
 ok       cl-8.decisions@dinis         setup.json  site/factory/dinis-cruz/cl-8/setup.json
+ok       cl-8.decisions@dinis         progress    last commit to the area 0.1 h ago (b47950a)
 ok       cl-8.decisions@dinis         jml         joiner 2026-12-03T15:00Z: cl-8.decisions@dinis (joiner): 21 checks; 13 done, 0 re-verified here, 0 failed.
 ok       cl-8.jml@dinis               hold        no HOLD.md
-ok       cl-8.jml@dinis               repos       4 repositories exist (run setup-check.mjs for policy)
-missing  cl-8.jml@dinis               setup.json  no site/factory/dinis-cruz/cl-8/setup.json in SovereignWebsite/Site__Agent__JML
-missing  cl-8.jml@dinis               jml         no site/factory/dinis-cruz/cl-8/jml.json in SovereignWebsite/Site__Agent__JML
+ok       cl-8.jml@dinis               repos       5 repositories exist (run setup-check.mjs for policy)
+ok       cl-8.jml@dinis               setup.json  site/factory/dinis-cruz/cl-8/setup.json
+ok       cl-8.jml@dinis               progress    last commit to the area 0.1 h ago (1feb652)
+ok       cl-8.jml@dinis               jml         joiner 2026-12-03T15:39Z: cl-8.jml@dinis (joiner): 19 checks; 14 done, 0 re-verified here, 0 failed.
 ok       cl-8.conductor.aws@dinis     hold        no HOLD.md
 failed   cl-8.conductor.aws@dinis     repos       missing: SovereignWebsite/AgileCell__Platform__AWS
 ok       cl-8.conductor.aws@dinis     setup.json  site/factory/dinis-cruz/cl-8/aws/setup.json
+ok       cl-8.conductor.aws@dinis     progress    last commit to the area 0.0 h ago (f7c606c)
 ok       cl-8.conductor.aws@dinis     jml         joiner 2026-12-03T14:54Z: cl-8.conductor.aws@dinis (joiner): 19 checks; 13 done, 0 re-verified here, 0 failed.
 ok       cl-8.aws.lambda@dinis        hold        no HOLD.md
 failed   cl-8.aws.lambda@dinis        repos       missing: SovereignWebsite/AgileCell__Platform__AWS
 ok       cl-8.aws.lambda@dinis        setup.json  site/factory/dinis-cruz/cl-8/lambda/setup.json
+ok       cl-8.aws.lambda@dinis        progress    last commit to the area 0.0 h ago (89ff898)
 ok       cl-8.aws.lambda@dinis        jml         joiner 2026-12-03T15:05Z: cl-8.aws.lambda@dinis (joiner): 19 checks; 14 done, 0 re-verified here, 0 failed.
+ok       cl-8.aws.iam@dinis           hold        no HOLD.md
+failed   cl-8.aws.iam@dinis           repos       missing: SovereignWebsite/AgileCell__Platform__AWS
+ok       cl-8.aws.iam@dinis           setup.json  site/factory/dinis-cruz/cl-8/iam/setup.json
+ok       cl-8.aws.iam@dinis           progress    last commit to the area 0.1 h ago (121b21a)
+ok       cl-8.aws.iam@dinis           jml         joiner 2026-12-03T15:50Z: cl-8.aws.iam@dinis (joiner): 19 checks; 13 done, 0 re-verified here, 0 failed.
+ok       cl-8.aws.security@dinis      hold        no HOLD.md
+failed   cl-8.aws.security@dinis      repos       missing: SovereignWebsite/AgileCell__Platform__AWS
+ok       cl-8.aws.security@dinis      setup.json  site/factory/dinis-cruz/cl-8/security/setup.json
+ok       cl-8.aws.security@dinis      progress    last commit to the area 0.0 h ago (7b6aa33)
+ok       cl-8.aws.security@dinis      jml         joiner 2026-12-03T15:30Z: cl-8.aws.security@dinis (joiner): 19 checks; 14 done, 0 re-verified here, 0 failed.
+ok       cl-8.conductor.account@dinis hold        no HOLD.md
+ok       cl-8.conductor.account@dinis repos       3 repositories exist (run setup-check.mjs for policy)
+ok       cl-8.conductor.account@dinis setup.json  site/factory/dinis-cruz/cl-8/account/setup.json
+ok       cl-8.conductor.account@dinis progress    last commit to the area 0.1 h ago (cecc247)
+ok       cl-8.conductor.account@dinis jml         joiner 2026-12-03T15:35Z: cl-8.conductor.account@dinis (joiner): 19 checks; 14 done, 0 re-verified here, 0 failed.
 missing  account                      panel       no security, strategy, accountant in the map (counsel when personal data or terms are touched)
 missing  account                      abp-agent   no ABP agent in the map
 
-For the maestro, by hand: list_sessions agrees with the map (live sessions, models); each live agent's key active; stopped sessions have their leaver steps done or queued on Dinis's go; then one briefing commit (State:, Needs:, For maestros:).
-cl-8 (core account: no __Claude__8 repositories): 26 checks, 9 not ok.
+For the maestro, by hand: each session was created with its agent repository as source_url (get_session; a refresh too); list_sessions agrees with the map (live sessions, models); each live agent's key active; stopped sessions have their leaver steps done or queued on Dinis's go; then one briefing commit (State:, Needs:, For maestros:).
+cl-8 (core account: no __Claude__8 repositories): 47 checks, 9 not ok.

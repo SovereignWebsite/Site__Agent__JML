@@ -6,7 +6,9 @@ Throughout: `A` is your name (e.g. `cl-8.jml@dinis`), `S` your session URL, `R` 
 
 ## The hard rule
 
-> **No session is created until its agent repository exists and its policy admits the agent. The session is created with that repository attached (`source_url`). Everything else is attached in that session, on Dinis's word there.** Never start a session to find out.
+> **No session is created until its agent repository exists and its policy admits the agent. The session is created with that repository attached (`source_url`). Everything else is attached in that session, on Dinis's word there.** This holds for a refresh too: the new session starts with its agent repository; a repository that was refused is attached later, never the other way round. Never start a session to find out.
+
+> **Sync through GitHub.** Every question to Dinis and every progress step is committed to your area (now.md, agent.json `waiting_on`) as it is made, with a briefing commit body, so every agent can synchronise (Dinis, ~15:41 UTC 3 Dec, relayed: "It's super critical that agents now synchronize through GitHub"). Without your agent repository from the start, what you do is lost by design.
 
 Proven on cl-8, 3 Dec: the one agent started this way needed nothing from Dinis; three started from a brief alone each needed him by hand (second story, 2026-12-03__onboarding-still-breaks.md). For a whole account joining or being maxed out: [account-joining-playbook.md](account-joining-playbook.md).
 
@@ -29,7 +31,7 @@ Proven on cl-8, 3 Dec: the one agent started this way needed nothing from Dinis;
 | 6. Area | write `P/agent.json` (with `session`, `reports_to`), `now.md`, `role.md` (who instructs; what I do; what I never do), `restart.md`; add yourself to `site/factory/index.json` | `area`, `session`, `reports-to`, `role`, `instructs` |
 | 7. Session facts | write `facts.json`: `mandate` (quote, source), `connectors`, `secrets` (names only), `vaults`, `schedules`, `sessions`, other repositories and refusals | the 5 to 7 checks only the session can see |
 | 8. Checklist | `bash jml.sh R A S P joiner facts.json` | writes `P/jml.json` and `P/jml.txt`; runs `verify.mjs --repo` |
-| 9. Commit and report | `bash tools/check.sh`, commit area and jml files signed with both trailers, push dev; send your starter the area link, both key fingerprints and `jml.txt` | |
+| 9. Commit and report (and from now on, each question and progress step as it happens: `progress-committed`) | `bash tools/check.sh`, commit area and jml files signed with both trailers, push dev; send your starter the area link, both key fingerprints and `jml.txt` | |
 
 Commit messages are briefs (Dinis, ~14:55 UTC 3 Dec: maestros stay in sync through them). Every joiner commit body has the lines `Dinis said:` (if acting on his word), `Joined:` (agent, session, repositories, key signing fingerprint), `State:`, `Needs:` and `For maestros:`, then the two trailers. Leave out a line with nothing to say. Convention: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/commits.md
 

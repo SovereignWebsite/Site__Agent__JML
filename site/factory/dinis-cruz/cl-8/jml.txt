@@ -1,6 +1,6 @@
 +==============================================================================+
 | AGENT JML  JOINER  cl-8.jml@dinis                                            |
-| account cl-8   at 2026-12-03T15:39Z                                          |
+| account cl-8   at 2026-12-03T15:43Z                                          |
 | https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs                      |
 +==============================================================================+
 | IDENTITY      [##########] 5/5                                               |
@@ -23,8 +23,11 @@
 |   [x] claude-md                CLAUDE.md read                                |
 |   [x] hold                     No HOLD.md                                    |
 +------------------------------------------------------------------------------+
-| REPOSITORIES  [##########] 1/1                                               |
+| REPOSITORIES  [#######...] 2/3                                               |
 |   [x] repos                    Repositories and access                       |
+|   [~] home-at-start     (self) Session created with its agent repository att |
+|         > started the old way (before the rule); a successor session starts  |
+|   [x] progress-committed        Questions and progress committed to my area  |
 +------------------------------------------------------------------------------+
 | ACCESS        [########..] 4/5                                               |
 |   [~] connectors        (self) Connectors                                    |
@@ -34,6 +37,6 @@
 |   [-] schedules         (self) Scheduled wakes                               |
 |   [-] sessions          (self) May start or archive sessions                 |
 +------------------------------------------------------------------------------+
-| done 14  partial 2  missing 0  n/a 3   of 19                                 |
+| done 15  partial 3  missing 0  n/a 3   of 21                                 |
 | [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
 +==============================================================================+
