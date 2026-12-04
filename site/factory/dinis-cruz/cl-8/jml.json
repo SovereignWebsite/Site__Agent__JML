@@ -5,7 +5,7 @@
   "account": "cl-8",
   "cell": "",
   "session": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
-  "at": "2026-12-03T18:57Z",
+  "at": "2026-12-04T02:01Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -17,7 +17,7 @@
       "proof": "session",
       "evidence": {
         "tool": "set_session_title / get_session",
-        "result": "title \"🟡 🙋 🪪 cl-8.jml@dinis\" (titles v3: needs Dinis in this session)",
+        "result": "title \"🟡 🙋 📬 🪪 cl-8.jml@dinis\" (titles v4: needs Dinis here; answers he has not seen)",
         "quote": "yes, use the status emojis in every session title",
         "source": "Dinis Cruz, web, cl-8.maestro's session, event 840269f6-bce0-4824-baae-10811cdacd88, 2026-12-03T18:36:21Z, read at source by me"
       },
@@ -70,8 +70,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "faaf37d",
-        "cmd": "git verify-commit faaf37d (allowed signers: site/keys/cl-8.jml.json alone)",
+        "commit": "4551dc9",
+        "cmd": "git verify-commit 4551dc9 (allowed signers: site/keys/cl-8.jml.json alone)",
         "out": "Good signature, sha256:c7f33ca8b5304574"
       },
       "note": ""
@@ -144,7 +144,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/site__agent__jml@faaf37d",
+            "repo": "SovereignWebsite/site__agent__jml@4551dc9",
             "path": "site/policy/abp.json",
             "sha256": "0e4e2fd5434a9570"
           }
@@ -173,7 +173,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/site__agent__jml@faaf37d",
+            "repo": "SovereignWebsite/site__agent__jml@4551dc9",
             "path": "CLAUDE.md",
             "sha256": "e1b8959adcb66b84"
           }
@@ -224,14 +224,14 @@
       "group": "repositories",
       "id": "progress-committed",
       "label": "Questions and progress committed to my area as made",
-      "status": "done",
+      "status": "partial",
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/site__agent__jml/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
         "cmd": "git log -1 --format=%cI -- site/factory/dinis-cruz/cl-8",
-        "out": "2026-12-03T18:54:44+00:00"
+        "out": "2026-12-03T18:57:52+00:00"
       },
-      "note": ""
+      "note": "last commit to the area 7.1 h ago"
     },
     {
       "group": "access",
