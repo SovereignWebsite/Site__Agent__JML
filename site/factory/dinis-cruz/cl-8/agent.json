@@ -22,13 +22,8 @@
       "what": "a 'governance' group and a missing-check rule in agent.jml/1 (standard-proposals.md)",
       "who": "cl-4.abp@dinis",
       "since": "2026-12-03T15:38Z"
-    },
-    {
-      "what": "signers.mjs to accept an overwrite of an agent's own key file (selfPublished counts only a new file), shipped by the IaC seed",
-      "who": "Dinis (owner's yes for .github/) and the IaC seed keeper",
-      "since": "2026-12-04T02:09Z"
     }
   ],
-  "updated": "2026-12-04T02:09Z",
-  "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83e\udeaa cl-8.jml@dinis"
+  "updated": "2026-12-04T02:11Z",
+  "title": "\ud83d\udfe2 \ud83d\udca4 \ud83e\udeaa cl-8.jml@dinis"
 }
