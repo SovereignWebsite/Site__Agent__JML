@@ -122,7 +122,7 @@ if (event === 'leaver') {
   add('leaver', 'keys-retired', 'Key marked retired', key && key.status !== 'active' ? 'done' : 'missing', 'public', key ? { url: blob(keyPath), quote: `status ${key.status}` } : {}, key?.status === 'active' ? `set "status": "retired" in ${keyPath} (and team/keys.json via the IaC keeper) before the archive` : '');
   missing('leaver', 'schedules-off', 'Wakes disabled', 'n/a if none');
   missing('leaver', 'run-report', 'Run report', 'abp/runs/<role>/');
-  missing('leaver', 'title-archived', 'Title is ⚫ [archived] <name>, now <successor> before the archive', 'set by the agent (⚫) and the starter (rename) before archive');
+  missing('leaver', 'title-archived', 'Title is ⚫ [archived] <name>, now <successor\'s full session link>, and the last message ends with that link, before the archive', 'set by the agent (⚫, last message) and the starter (rename) before archive; Dinis 14:25Z 4 Dec');
   missing('leaver', 'archived', 'Archived by the maestro with Dinis\'s word', 'written by the maestro after the archive');
 }
 

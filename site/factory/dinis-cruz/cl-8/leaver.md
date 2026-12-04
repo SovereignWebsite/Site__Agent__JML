@@ -13,7 +13,7 @@ The order matters: everything the agent can do is done **before** the archive, b
 | 3 | Retire the key **before** the archive. With a successor, its key replacement by design (record 2026-12-04__key-replacement-by-design) retires yours, kept in history; no key deletions. Without one, set `retired` (Dinis, ~13:08 UTC 3 Dec: "as part of the archive those sessions keys need to also be retired in the respective repos"): set `"status": "retired"`, `"retired": "<date>"`, `"retired_reason"` in `site/keys/<name>.json` in the home and in any board keys.json; list the SovereignWebsite__IaC team/keys.json entry for the agent whose IaC ABP covers that file (needs Dinis's merge) | `keys-retired` |
 | 4 | Say which scheduled wakes exist; the maestro disables them (an agent may not change a scheduled task) | `schedules-off` |
 | 5 | Write the run report where the ABP asks (`abp/runs/<role>/`), or `n/a` with why | `run-report` |
-| 5b | Set your own title to `⚫ ⏸️ <role marker> <name>` (archiving, stopped; titles v4). Before that, make sure any unseen answer to a question Dinis asked you (📬) is in now.md for the successor or the maestro | `title-archived` |
+| 5b | Set your own title to `⚫ ⏸️ <role marker> <name>` (archiving, stopped; titles v4); with a successor, end it with the successor's full session link, `⚫ ⏸️ <role marker> <name> (gen N), now https://claude.ai/code/session_...`, and end your last message in the session with that same link (Dinis, 14:25:18Z 4 Dec, cl-8.factory's session, read at source: "when refreshing a session please always include at the end of the session archived the link to the new one"). Before that, make sure any unseen answer to a question Dinis asked you (📬) is in now.md for the successor or the maestro | `title-archived` |
 | 6 | `bash jml.sh R A S P leaver facts.json`; commit `jml-leaver.json` and `jml-leaver.txt`; send the link to the maestro | all |
 
 ## The maestro (in its own session)
@@ -21,7 +21,7 @@ The order matters: everything the agent can do is done **before** the archive, b
 1. Add the session to a written leaver list (session, agent, note, key to retire), as in leavers-2026-12-03.md.
 2. Ask Dinis for his go on that list. Quote his words and time (`date -u` when he speaks).
 3. For each session, **one by one** (a delegated batch archive was refused as destructive; cl-4 lesson 8):
-   a. rename the title first: `⚫ [archived] <name>, now <successor session>` (or `, <note>`; status emojis rule, Dinis ~18:36 UTC 3 Dec), so the session list shows its state (cl-4 lesson 7);
+   a. rename the title first: `⚫ [archived] <name>, now <successor session>`, the successor as its full link (https://claude.ai/code/session_...), never a bare id; check that the session's last message ends with the same link (Dinis, 14:25:18Z 4 Dec, cl-8.factory's session, read at source: "when refreshing a session please always include at the end of the session archived the link to the new one") (or `, <note>`; status emojis rule, Dinis ~18:36 UTC 3 Dec), so the session list shows its state (cl-4 lesson 7);
    b. disable its scheduled wakes;
    c. archive it;
    d. fill the agent's `archived` check (or a leaver record line) with Dinis's words.
