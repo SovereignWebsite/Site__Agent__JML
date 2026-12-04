@@ -86,7 +86,7 @@
     "status": "done",
     "evidence": {
       "tool": "set_session_title / get_session",
-      "result": "title \"\ud83d\udfe2 \ud83d\udca4 \ud83e\udeaa cl-8.jml@dinis\"",
+      "result": "title \"\ud83d\udfe2 \u23f3 \ud83e\udeaa cl-8.jml@dinis\"",
       "quote": "yes, use the status emojis in every session title",
       "source": "Dinis Cruz, web, cl-8.maestro's session, event 840269f6-bce0-4824-baae-10811cdacd88, 2026-12-03T18:36:21Z, read at source by me"
     }
