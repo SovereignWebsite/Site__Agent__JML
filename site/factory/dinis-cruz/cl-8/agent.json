@@ -24,7 +24,7 @@
       "since": "2026-12-03T15:38Z"
     }
   ],
-  "updated": "2026-12-04T04:38Z",
+  "updated": "2026-12-04T05:32Z",
   "title": "🟢 ▶️ 🪪 cl-8.jml@dinis (gen 2)",
   "generation": 2,
   "generations": [
@@ -41,5 +41,5 @@
       "started": "2026-12-04T04:15Z"
     }
   ],
-  "parent": "cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q, started 04:32Z by cl-8.maestro); gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) retiring"
+  "parent": "cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP, started 05:28Z by cl-8.maestro), replacing gen 3 (session_015gaHde9KEfvqqTuoLKHH9q)"
 }
