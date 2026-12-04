@@ -5,10 +5,22 @@
   "account": "cl-8",
   "cell": "",
   "session": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
-  "at": "2026-12-04T02:09Z",
+  "at": "2026-12-04T03:06Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
+    {
+      "group": "identity",
+      "id": "context",
+      "label": "Context under 250k tokens (else ♻️ and handover; recycled by 300k)",
+      "status": "missing",
+      "proof": "session",
+      "evidence": {
+        "tool": "get_session",
+        "result": "external_metadata.context_usage.used_tokens 523788 of 1000000"
+      },
+      "note": "over 300k: ♻️, handover in restart.md, successor requested"
+    },
     {
       "group": "identity",
       "id": "title",
@@ -17,7 +29,7 @@
       "proof": "session",
       "evidence": {
         "tool": "set_session_title / get_session",
-        "result": "title \"🟢 ▶️ 🪪 cl-8.jml@dinis\"",
+        "result": "title \"🟢 ▶️ ♻️ 🪪 cl-8.jml@dinis\"",
         "quote": "yes, use the status emojis in every session title",
         "source": "Dinis Cruz, web, cl-8.maestro's session, event 840269f6-bce0-4824-baae-10811cdacd88, 2026-12-03T18:36:21Z, read at source by me"
       },
@@ -82,8 +94,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "bd6f3ad",
-        "cmd": "git verify-commit bd6f3ad (allowed signers: site/keys/cl-8.jml.json alone)",
+        "commit": "6be277e",
+        "cmd": "git verify-commit 6be277e (allowed signers: site/keys/cl-8.jml.json alone)",
         "out": "Good signature, sha256:c7f33ca8b5304574"
       },
       "note": ""
@@ -156,7 +168,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/site__agent__jml@bd6f3ad",
+            "repo": "SovereignWebsite/site__agent__jml@6be277e",
             "path": "site/policy/abp.json",
             "sha256": "0e4e2fd5434a9570"
           }
@@ -185,7 +197,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/site__agent__jml@bd6f3ad",
+            "repo": "SovereignWebsite/site__agent__jml@6be277e",
             "path": "CLAUDE.md",
             "sha256": "e1b8959adcb66b84"
           }
@@ -241,7 +253,7 @@
       "evidence": {
         "url": "https://github.com/SovereignWebsite/site__agent__jml/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
         "cmd": "git log -1 --format=%cI -- site/factory/dinis-cruz/cl-8",
-        "out": "2026-12-04T02:09:37+00:00"
+        "out": "2026-12-04T03:06:20+00:00"
       },
       "note": ""
     },

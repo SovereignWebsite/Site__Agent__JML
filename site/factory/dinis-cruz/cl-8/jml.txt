@@ -1,11 +1,13 @@
 **JML joiner: cl-8.jml@dinis**
 
-cl-8, 2026-12-04T02:09Z
+cl-8, 2026-12-04T03:06Z
 
-17 of 23 done, 3 partial, 0 missing, 3 n/a.
+17 of 24 done, 3 partial, 1 missing, 3 n/a.
 
-**Identity** 7/7
+**Identity** 7/8
 
+- ❌ context (self-attested)
+  - over 300k: ♻️, handover in restart.md, successor requested
 - ✅ title (self-attested)
 - ✅ name
 - ✅ session
