@@ -7,7 +7,7 @@
       "cmd": "git log -1 --format=%(trailers:key=Agent) 120b2b9",
       "out": "Agent: cl-8.jml@dinis",
       "tool": "get_session",
-      "result": "title cl-8.jml@dinis (gen 2)"
+      "result": "title cl-8.jml@dinis (gen 3)"
     }
   },
   "mandate": {
@@ -41,7 +41,7 @@
     "status": "done",
     "evidence": {
       "tool": "setup-signing.sh",
-      "result": "signing key in ~/.sw-secret (mode 600), made 2026-12-04T04:15Z in session_015gaHdefQEeaKzryW71D7VL, names only, never printed"
+      "result": "signing key in ~/.sw-secret (mode 600), made 2026-12-04T13:08Z in session_015gaHddqpXd9CNMXEwaYn6v, names only, never printed"
     }
   },
   "vaults": {
@@ -78,24 +78,24 @@
     "status": "done",
     "evidence": {
       "tool": "get_session (this session)",
-      "result": "session_015gaHdefQEeaKzryW71D7VL created by cl-8.conductor.account (session_015gaHdaH8gcxwjxGyHyP14L) with source SovereignWebsite/Site__Agent__JML at dev"
+      "result": "session_015gaHddqpXd9CNMXEwaYn6v created by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) with source SovereignWebsite/Site__Agent__JML at dev"
     }
   },
   "title": {
     "status": "done",
     "evidence": {
       "tool": "get_session",
-      "result": "title \"🟢 ⏳ ♻️ 🪪 cl-8.jml@dinis (gen 2)\"",
+      "result": "title \"🟢 ▶️ 🪪 cl-8.jml@dinis (gen 3)\"",
       "quote": "yes, use the status emojis in every session title",
       "source": "Dinis Cruz, web, cl-8.maestro's session, event 840269f6-bce0-4824-baae-10811cdacd88, 2026-12-03T18:36:21Z"
     }
   },
   "context": {
-    "status": "missing",
+    "status": "done",
     "evidence": {
       "tool": "get_session",
-      "result": "external_metadata.context_usage.used_tokens 259678 of 1000000 (13:04Z)"
+      "result": "external_metadata.context_usage.used_tokens under 250000 of 1000000 (gen 3, 13:10Z)"
     },
-    "note": "past 250k: ♻️, handover in restart.md, successor requested"
+    "note": "gen 3 started fresh; ♻️ at 250k"
   }
 }

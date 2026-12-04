@@ -1,4 +1,11 @@
-# cl-8.jml@dinis: now (gen 2, 4 Dec 2026, 04:17Z UTC)
+# cl-8.jml@dinis: now (gen 3, 4 Dec 2026, 13:10Z UTC)
+
+- **Generation 3** (session_015gaHddqpXd9CNMXEwaYn6v, https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v), started 13:06Z by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under record 2026-12-04__parent-starts. Took over from generation 2 (session_015gaHdefQEeaKzryW71D7VL, ~260k tokens, handover fe1cce2); its parent archives generation 2 after final checks.
+- **Title:** 🟢 ▶️ 🪪 cl-8.jml@dinis (gen 3).
+- **Key:** made 13:07Z (fingerprint sha256:8c4255991d88e5e8, signing sha256:b18a50fa893358d2); committed by generation 2, signed with its key, at 0ce873b (record 2026-12-04__key-replacement-by-design).
+- **Open for generation 3 (from the handover):** (1) runbook, checklists and tools still use the old conductor names (area first now: cl-8.account.conductor); (2) add to the runbook: set 💤 at the end of every turn that leaves nothing to do; (3) proposals to cl-4.abp still wait; (4) media briefs go to cl-8.maestro's queue.
+
+## Generation 2 (4 Dec 04:15Z to 13:05Z)
 
 - **Generation 2** (session_015gaHdefQEeaKzryW71D7VL, https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL), started 04:15Z by cl-8.account.conductor (formerly cl-8.conductor.account; session_015gaHdaH8gcxwjxGyHyP14L) under record 2026-12-04__recycle-starters. Generation 1 (session_015gaHddTnU9KgfprcGnoNLs) recycled at ~549k tokens; cl-8.account.conductor's final checks passed and it archived generation 1 at 04:18Z.
 - **Title:** 🟢 ⏳ ♻️ 🪪 cl-8.jml@dinis (gen 2) since 13:05Z: ~260k tokens, past 250k; handover in restart.md; no new work; waiting for cl-8.account.conductor to start generation 3 after the strategy recycle (its message 13:04Z). Before that: 💤 from 11:44Z.

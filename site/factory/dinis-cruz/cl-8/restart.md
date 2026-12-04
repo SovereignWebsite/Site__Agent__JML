@@ -4,6 +4,8 @@
 
 Generation 3: where the steps below name session_015gaHddTnU9KgfprcGnoNLs (generation 1), read session_015gaHdefQEeaKzryW71D7VL (generation 2): send your public key file there, and generation 2 commits it signed with its key. Your parent is the account conductor that starts you (names area first: cl-8.account.conductor).
 
+**Generation 3 took over at 13:10Z** (session_015gaHddqpXd9CNMXEwaYn6v, started by cl-8.account.conductor gen 5, session_015gaHdc2LVRxQFYUF97v8ap; key at 0ce873b, committed by generation 2). Generation 4: read session_015gaHddqpXd9CNMXEwaYn6v wherever the steps below name an earlier generation's session, and send your public key file there.
+
 ## For my successor, in order
 1. Your start prompt opens with: attach SovereignWebsite/Site__Agent__JML with push (your home, created as the session source). Everything else you read with `git clone --depth 1` and no attach: Site__Agent__Maestro, Site__Agent__Decisions, Site__Agent__ABP, SovereignWebsite__IaC.
 2. Title first: `🟣 ▶️ 🪪 cl-8.jml@dinis (gen N)`, N your generation number. Every change goes in the title in the same turn (runbook step 0b).
