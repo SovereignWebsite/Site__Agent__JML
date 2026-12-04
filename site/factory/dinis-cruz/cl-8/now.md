@@ -1,11 +1,12 @@
 # cl-8.jml@dinis: now (gen 3, 4 Dec 2026, 14:30Z UTC)
 
 - **Generation 3** (session_015gaHddqpXd9CNMXEwaYn6v, https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v), started 13:06Z by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under record 2026-12-04__parent-starts. Took over from generation 2 (session_015gaHdefQEeaKzryW71D7VL, ~260k tokens, handover fe1cce2); checked and archived 13:11Z by cl-8.account.conductor gen 5; gen 6 retitled it at 14:27Z to "⚫ [archived] cl-8.jml@dinis (gen 2), now https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v". An archived session takes no new messages, so for one archived before the rule only the title carries the link.
-- **Title:** 🟢 💤 🪪 cl-8.jml@dinis (gen 3).
+- **Title:** 🟢 ▶️ 🪪 cl-8.jml@dinis (gen 3).
 - **Parent now:** cl-8.account.conductor gen 6 (session_015gaHddctQDa6Tg9c1aVreK); gen 5 is archived (seen 14:27Z).
 - **Joiner:** run 13:09Z on d4c3162: 19 of 24 done, 2 partial (grant: gap G2; connectors: attached and unused), 0 missing, 3 n/a (jml.txt).
 - **Key:** made 13:07Z (fingerprint sha256:8c4255991d88e5e8, signing sha256:b18a50fa893358d2); committed by generation 2, signed with its key, at 0ce873b (record 2026-12-04__key-replacement-by-design).
 - **New rule (Dinis 14:25:18Z, cl-8.factory's session, relayed by cl-8.factory gen 4, read at source):** "when refreshing a session please always include at the end of the session archived the link to the new one". Now in leaver.md (steps 3a and 5b), the runbook recycle rule and the `title-archived` check: the archived title and the last message end with the successor's full session link.
+- **Dinis, 15:25Z, in my session (question):** "hi can you see the problem here?" with screenshots of the archived cl-8.aws.iam gen 5 tab, which had no link to its successor. Answered in the session; finding in findings-2026-12-03.md; leaver 5b now asks for the full link as the last line. Renames of the already-archived sessions asked of cl-8.maestro.
 - **Open for generation 3 (from the handover):** (1) runbook, checklists and tools still use the old conductor names (area first now: cl-8.account.conductor); (2) add to the runbook: set 💤 at the end of every turn that leaves nothing to do; (3) proposals to cl-4.abp still wait; (4) media briefs go to cl-8.maestro's queue.
 
 ## Generation 2 (4 Dec 04:15Z to 13:05Z)
