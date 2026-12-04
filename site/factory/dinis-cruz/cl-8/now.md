@@ -1,7 +1,8 @@
 # cl-8.jml@dinis: now (gen 2, 4 Dec 2026, 04:17Z UTC)
 
-- **Generation 2** (session_015gaHdefQEeaKzryW71D7VL, https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL), started 04:15Z by cl-8.conductor.account (session_015gaHdaH8gcxwjxGyHyP14L) under record 2026-12-04__recycle-starters. Generation 1 (session_015gaHddTnU9KgfprcGnoNLs) recycled at ~549k tokens; cl-8.conductor.account does its final checks and archives it.
-- **Title:** 🟣 ▶️ 🪪 cl-8.jml@dinis (gen 2). Context at start: 0 of 1,000,000.
+- **Generation 2** (session_015gaHdefQEeaKzryW71D7VL, https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL), started 04:15Z by cl-8.account.conductor (formerly cl-8.conductor.account; session_015gaHdaH8gcxwjxGyHyP14L) under record 2026-12-04__recycle-starters. Generation 1 (session_015gaHddTnU9KgfprcGnoNLs) recycled at ~549k tokens; cl-8.account.conductor's final checks passed and it archived generation 1 at 04:18Z.
+- **Title:** 🟢 ▶️ 🪪 cl-8.jml@dinis (gen 2) since 04:19Z (joiner done). Context at start: 0 of 1,000,000.
+- **New rules (Dinis ~04:15 UTC in cl-8.maestro's session, read at source in Site__Agent__Maestro CLAUDE.md 834d746):** conductors are named area first (cl-8.account.conductor, cl-8.aws.conductor) in titles, messages and new records, while folder paths and key files stay; and any image or video I need goes as a brief to cl-8.maestro's media queue (site/factory/dinis-cruz/cl-8/media/requests.json). The runbook and checklists still use the old names; to update in the next runbook pass.
 - **Key:** made 04:15Z (signing sha256:30349dfc7e02ed72); committed by generation 1, signed with its key, at 8c0413f (record 2026-12-04__key-replacement-by-design); byte-identical to the file I made (sha256 746cd54c...).
 - **Joiner:** 19 of 24 done, 2 partial (grant: gap G2; connectors: attached and unused), 0 missing, 3 n/a (run 04:17Z on 6b4b64f; jml.txt).
 

@@ -15,7 +15,7 @@
       "commit": "8c0413f (committed by gen 1, record 2026-12-04__key-replacement-by-design)"
     }
   },
-  "state": "active (gen 2): taking over from gen 1",
+  "state": "active (gen 2)",
   "wake": "none (no scheduled task); woken by messages",
   "waiting_on": [
     {
@@ -24,15 +24,15 @@
       "since": "2026-12-03T15:38Z"
     }
   ],
-  "updated": "2026-12-04T04:17Z",
-  "title": "🟣 ▶️ 🪪 cl-8.jml@dinis (gen 2)",
+  "updated": "2026-12-04T04:19Z",
+  "title": "🟢 ▶️ 🪪 cl-8.jml@dinis (gen 2)",
   "generation": 2,
   "generations": [
     {
       "gen": 1,
       "session": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
       "started_by": "cl-8.maestro@dinis",
-      "state": "recycled at ~549k tokens; archived by cl-8.conductor.account after final checks"
+      "state": "recycled at ~549k tokens; archived 04:18Z by cl-8.account.conductor after final checks"
     },
     {
       "gen": 2,
