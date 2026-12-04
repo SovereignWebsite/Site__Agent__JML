@@ -1,15 +1,16 @@
 **JML joiner: cl-8.jml@dinis**
 
-cl-8, 2026-12-04T02:08Z
+cl-8, 2026-12-04T02:09Z
 
-16 of 22 done, 3 partial, 0 missing, 3 n/a.
+17 of 23 done, 3 partial, 0 missing, 3 n/a.
 
-**Identity** 6/6
+**Identity** 7/7
 
 - ✅ title (self-attested)
 - ✅ name
 - ✅ session
 - ✅ key-published
+- ✅ still-live
 - ✅ signing-verified
 - ✅ area
 
