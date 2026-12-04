@@ -16,7 +16,7 @@ Proven on cl-8, 3 Dec: the one agent started this way needed nothing from Dinis;
 
 1. Run `node setup-check.mjs setup-map.json --agent A`. It checks each repository exists, its ABP admits the agent, and whether the key is published. Anything not READY goes to Dinis as one list before the session exists. A brief that points at a repository whose policy does not admit the agent stops the joiner at step 1 (cl-8.jml, 3 Dec).
 2. Start the session from the maestro's or conductor's own session (attaches started elsewhere are refused; cl-4 lesson 5), and give it a session title equal to its name.
-3. The start prompt names: the agent, who it reports to, the home and area path, the words that started it (quoted, with time and session), and what it may never do.
+3. The start prompt OPENS with the repositories to attach, each with its access, and says the agent is authorised to attach them: that is its first step (Dinis, ~02:08 UTC 4 Dec). It then names: the agent, who it reports to, the home and area path, the words that started it (quoted, with time and session), and what it may never do.
 4. Write the agent's public brief (`briefs/<name>.md`, made from its setup map entry) and run `node setup-check.mjs setup-map.json --agent A`. Create the session only when everything but the last step (attach, on Dinis's word in the new session) is READY.
 
 ## Joiner (first work of every session), about 8 minutes
@@ -28,7 +28,7 @@ Proven on cl-8, 3 Dec: the one agent started this way needed nothing from Dinis;
 | 1. Attach and clone | `add_repo` owner/repo access push, then the clone command it returns | `repos` (quote any refusal word for word, then stop and tell your starter) |
 | 2. Read the rules | `cat R/CLAUDE.md R/START.md R/site/policy/abp.json` | `claude-md`, `abp`, `grant`, `hold` |
 | 3. Signing tools | `command -v ssh-keygen \|\| apt-get install -y openssh-client` | `signing-verified` can run |
-| 4. Key | `cd R && bash tools/setup-signing.sh A S`. Keep the file name site/keys/<name>.json: a successor replaces it, never renames it (signer checks look it up by name) | `key-published` |
+| 4. Key | `cd R && bash tools/setup-signing.sh A S`. A new session OVERWRITES site/keys/<name>.json: one live key per identity per account, past keys in git history, never a second file (Dinis, ~02:08 UTC 4 Dec). Until signers.mjs accepts an overwrite, the key commit needs "Owner override: <Dinis's words>, <where>" (dinis-answers-2026-12-04.md) | `key-published` |
 | 5. First commit: the key only (in EACH repository with push in setup.json, unless it pins signers) | `git add -f site/keys/<name>.json && git commit -m "<name>: publish my key (first commit)" --trailer "Agent: A" --trailer "Claude-Session: S" && git push -u origin dev` | `name`, `signing-verified` |
 | 6. Area | write `P/agent.json` (with `session`, `reports_to`), `now.md`, `role.md` (who instructs; what I do; what I never do), `restart.md`; add yourself to `site/factory/index.json` | `area`, `session`, `reports-to`, `role`, `instructs` |
 | 7. Session facts | write `facts.json`: `mandate` (quote, source), `connectors`, `secrets` (names only), `vaults`, `schedules`, `sessions`, other repositories and refusals | the 5 to 7 checks only the session can see |
@@ -36,6 +36,8 @@ Proven on cl-8, 3 Dec: the one agent started this way needed nothing from Dinis;
 | 9. Commit and report (and from now on, each question and progress step as it happens: `progress-committed`) | `bash tools/check.sh`, commit area and jml files signed with both trailers, push dev; send your starter the area link, both key fingerprints and `jml.txt` | |
 
 Commit messages are briefs (Dinis, ~14:55 UTC 3 Dec: maestros stay in sync through them). Every joiner commit body has the lines `Dinis said:` (if acting on his word), `Joined:` (agent, session, repositories, key signing fingerprint), `State:`, `Needs:` and `For maestros:`, then the two trailers. Leave out a line with nothing to say. Convention: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/commits.md
+
+**Am I archived?** At every wake, read site/keys/<name>.json on dev. If its `session` isn't yours, a newer session holds your identity: stop, push nothing, and say so to your maestro (check `still-live`).
 
 Rules all the way through: never print, commit or read a private key or token; `git add -f` if the seeded `.gitignore` hides `site/` (cl-8.maestro, lesson 1); dev only, never main; a refusal is quoted, never routed round.
 

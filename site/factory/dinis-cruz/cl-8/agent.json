@@ -4,7 +4,7 @@
   "session": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
   "home": "SovereignWebsite/Site__Agent__JML",
   "area": "site/factory/dinis-cruz/cl-8/",
-  "role": "owns the onboarding workflow (JML, setup mappings, who reads what) and its guidance and site; advises on environment and account setup, never creates them (Dinis, in this session, ~14:53 UTC 3 Dec 2026)",
+  "role": "owns onboarding (JML, setup mappings, who reads what) and its guidance and site; with the ABP agent manages cl-8's policy entries; advises on environment and account setup, never creates them (Dinis, 3 and 4 Dec)",
   "reports_to": "cl-8.maestro@dinis",
   "started_by": "cl-8.maestro@dinis, at Dinis Cruz's word in its session, ~14:42 UTC 3 Dec 2026",
   "keys": {
@@ -19,21 +19,16 @@
   "wake": "none (no scheduled task); woken by messages",
   "waiting_on": [
     {
-      "what": "who keeps cl-8's ABP entries",
-      "who": "Dinis",
-      "since": "2026-12-03T15:25Z"
-    },
-    {
-      "what": "whether my scope includes customer onboarding (account B's b.onboarding owns intake)",
-      "who": "Dinis",
-      "since": "2026-12-03T15:05Z"
-    },
-    {
       "what": "a 'governance' group and a missing-check rule in agent.jml/1 (standard-proposals.md)",
       "who": "cl-4.abp@dinis",
       "since": "2026-12-03T15:38Z"
+    },
+    {
+      "what": "signers.mjs to accept an overwrite of an agent's own key file (selfPublished counts only a new file), shipped by the IaC seed",
+      "who": "Dinis (owner's yes for .github/) and the IaC seed keeper",
+      "since": "2026-12-04T02:09Z"
     }
   ],
-  "updated": "2026-12-04T02:06Z",
-  "title": "\ud83d\udfe1 \ud83d\ude4b \ud83e\udeaa cl-8.jml@dinis"
+  "updated": "2026-12-04T02:09Z",
+  "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83e\udeaa cl-8.jml@dinis"
 }

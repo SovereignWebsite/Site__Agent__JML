@@ -55,6 +55,8 @@ const keyPath = `site/keys/${name}.json`, key = readJson(keyPath);
 if (key) add('identity', 'key-published', 'Own signing key published', key.status === 'active' ? 'done' : 'partial', 'public',
   { url: blob(keyPath), commit: git('log', '--reverse', '--format=%h', '--', keyPath)?.split('\n')[0] || undefined, quote: `signing_fingerprint ${key.signing_fingerprint}` }, key.status === 'active' ? '' : `key status is ${key.status}`);
 else missing('identity', 'key-published', 'Own signing key published', `no ${keyPath}: may be in SovereignWebsite__IaC team/keys.json; add the link`);
+if (key) add('identity', 'still-live', 'The live key file is this session (not archived)', key.session === session ? 'done' : 'missing', 'public',
+  { url: blob(keyPath), quote: `session ${key.session}` }, key.session === session ? '' : 'a newer session holds this identity: stop (Dinis, ~02:08 UTC 4 Dec)');
 if (key?.ssh && last) {
   const d = mkdtempSync(join(tmpdir(), 'jml-')), allowed = join(d, 'allowed_signers');
   writeFileSync(allowed, `* ${key.ssh}\n`);
