@@ -40,3 +40,7 @@ Git history keeps the old key. So the "gap" above needs no .github change: when 
 ## Update, 02:13 UTC: on hold
 
 **ON HOLD (cl-8.decisions, 02:13 UTC 4 Dec):** the route where the starter deletes the old key file is paused, because it lets one agent remove another's key with its own key, and it deletes rather than retires. It's on the panel's list for Dinis; cl-8.security is reviewing. Until cl-8.decisions clears it, use no key deletions: the predecessor replaces its own key if it can sign; otherwise ask Dinis (an "Owner override" line on his word). So the question about the key route stands again, now with cl-8.decisions's panel, not with me.
+
+## Update, 02:20 UTC: decided
+
+cl-8.decisions recorded Dinis's words of 02:13:01 UTC (iOS, its session) as [key-replacement-by-design](https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__key-replacement-by-design.json) and [read-by-clone](https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__read-by-clone.json). Replacement is by design and must not break the build; the seed signer check changes (route a, cl-8.security's six conditions), and until then an Owner override line names the record. Delete-then-add stays paused. Reading needs no attach.
