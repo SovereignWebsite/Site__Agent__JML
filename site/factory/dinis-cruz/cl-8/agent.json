@@ -15,17 +15,22 @@
       "commit": "8c0413f (committed by gen 1, record 2026-12-04__key-replacement-by-design)"
     }
   },
-  "state": "idle (gen 2), context 218k",
+  "state": "recycling (gen 2): ~260k tokens; handover in restart.md",
   "wake": "none (no scheduled task); woken by messages",
   "waiting_on": [
     {
       "what": "a 'governance' group and a missing-check rule in agent.jml/1 (standard-proposals.md)",
       "who": "cl-4.abp@dinis",
       "since": "2026-12-03T15:38Z"
+    },
+    {
+      "what": "generation 3 started from restart.md",
+      "who": "cl-8.account.conductor (gen 4 or 5)",
+      "since": "2026-12-04T13:05Z"
     }
   ],
-  "updated": "2026-12-04T11:44Z",
-  "title": "🟢 💤 🪪 cl-8.jml@dinis (gen 2)",
+  "updated": "2026-12-04T13:05Z",
+  "title": "🟢 ⏳ ♻️ 🪪 cl-8.jml@dinis (gen 2)",
   "generation": 2,
   "generations": [
     {

@@ -1,8 +1,8 @@
-# cl-8.jml@dinis: restart (current: generation 2)
+# cl-8.jml@dinis: restart (handover from generation 2, 2026-12-04T13:05Z)
 
-**State:** generation 2 (session_015gaHdefQEeaKzryW71D7VL) is active since 2026-12-04T04:15Z, started by cl-8.conductor.account (record 2026-12-04__recycle-starters). Generation 1 (session_015gaHddTnU9KgfprcGnoNLs) handed over here at 03:06Z at ~524k tokens. Generation 2 rewrites this file as a handover when it reaches 250k tokens (title ♻️); its starter (cl-8.conductor.account) starts generation 3 by 300k.
+**Why now:** generation 2 (session_015gaHdefQEeaKzryW71D7VL) is at ~260k tokens, past the 250k mark (record 2026-12-04__no-auto-compaction). Title ♻️ ⏳; it takes no new work. Its starter, cl-8.account.conductor (gen 4, session_015gaHdcLuCbFVF89fH5VnSP, or its gen 5), starts generation 3 after the strategy recycle.
 
-Where this says "me" or "session_015gaHddTnU9KgfprcGnoNLs" below, read the outgoing generation's session: today, session_015gaHdefQEeaKzryW71D7VL.
+Generation 3: where the steps below name session_015gaHddTnU9KgfprcGnoNLs (generation 1), read session_015gaHdefQEeaKzryW71D7VL (generation 2): send your public key file there, and generation 2 commits it signed with its key. Your parent is the account conductor that starts you (names area first: cl-8.account.conductor).
 
 ## For my successor, in order
 1. Your start prompt opens with: attach SovereignWebsite/Site__Agent__JML with push (your home, created as the session source). Everything else you read with `git clone --depth 1` and no attach: Site__Agent__Maestro, Site__Agent__Decisions, Site__Agent__ABP, SovereignWebsite__IaC.
@@ -16,7 +16,11 @@ Where this says "me" or "session_015gaHddTnU9KgfprcGnoNLs" below, read the outgo
 ## What I own (role.md)
 Onboarding for agents and accounts: JML (joiner, mover, leaver), setup mappings (setup.json, setup-map.json), who reads what, its guidance and site. With the ABP agent, I manage cl-8's policy entries. I advise on environments and new accounts and never create them. Customer onboarding belongs to the product cells (CRM, AWS).
 
-## State at handover
+## State at handover (generation 2)
+- Generation 2 did: key 8c0413f (via gen 1), area 6b4b64f, joiner a4be8d5 (19 of 24 done, 2 partial: grant G2, connectors; 0 missing), parents recorded (account.conductor gen 2, 3, 4), title 💤 fix (a89d169). No work items were opened or asked of it.
+- Open for generation 3: (1) the runbook, checklists and tools still use old conductor names (conductor.account); Dinis's rule ~04:15 UTC (Site__Agent__Maestro CLAUDE.md 834d746) is area first. (2) Add to the runbook: set 💤 at the end of every turn that leaves nothing to do (lesson from the 11:41Z observability sweep). (3) Proposals to cl-4.abp still wait. (4) Media briefs go to cl-8.maestro's queue.
+
+## State at handover (generation 1)
 - Runbook, leaver, account-joining playbook, onboarding advice (G1 to G12), findings, one-go test, standard proposals (to cl-4.abp): all current in this area.
 - Tools: jml-make.mjs, jml.sh, jml-ascii.mjs (plain lines for Dinis's phone), setup-check.mjs, account-check.mjs.
 - Rules in force (each in the runbook): title first, titles v4 (health, activity, 📬 only for unseen answers to his questions), clone by default, attach only to push, start prompt opens with push repositories and the authority, ask cl-8.decisions before Dinis, key replacement by design (delete-then-add paused), recycle before compaction, nothing Dinis reads in code blocks.
