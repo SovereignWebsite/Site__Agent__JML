@@ -1,10 +1,10 @@
 **JML joiner: cl-8.jml@dinis**
 
-cl-8, 2026-12-04T13:09Z
+cl-8, 2026-12-04T21:50Z
 
-19 of 24 done, 2 partial, 0 missing, 3 n/a.
+19 of 25 done, 3 partial, 0 missing, 3 n/a.
 
-**Identity** 8/8
+**Identity** 9/9
 
 - ✅ context (self-attested)
 - ✅ title (self-attested)
@@ -12,6 +12,7 @@ cl-8, 2026-12-04T13:09Z
 - ✅ session
 - ✅ key-published
 - ✅ still-live
+- ✅ team-key
 - ✅ signing-verified
 - ✅ area
 
@@ -30,11 +31,12 @@ cl-8, 2026-12-04T13:09Z
 - ✅ claude-md
 - ✅ hold
 
-**Repositories** 3/3
+**Repositories** 2/3
 
 - ✅ repos
 - ✅ home-at-start (self-attested)
-- ✅ progress-committed
+- 🟠 progress-committed
+  - last commit to the area 6.4 h ago
 
 **Access** 4/5
 

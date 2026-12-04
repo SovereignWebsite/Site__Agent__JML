@@ -5,7 +5,7 @@
   "account": "cl-8",
   "cell": "",
   "session": "https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v",
-  "at": "2026-12-04T13:09Z",
+  "at": "2026-12-04T21:50Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -89,13 +89,25 @@
     },
     {
       "group": "identity",
+      "id": "team-key",
+      "label": "Team key list (IaC team/keys.json) agrees with this key",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/SovereignWebsite__IaC/blob/dev/team/keys.json",
+        "quote": "no active entry for cl-8.jml@dinis: the site key counts"
+      },
+      "note": ""
+    },
+    {
+      "group": "identity",
       "id": "signing-verified",
       "label": "My commits verify against my key",
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "d4c3162",
-        "cmd": "git verify-commit d4c3162 (allowed signers: site/keys/cl-8.jml.json alone)",
+        "commit": "5dbc5bb",
+        "cmd": "git verify-commit 5dbc5bb (allowed signers: site/keys/cl-8.jml.json alone)",
         "out": "Good signature, sha256:b18a50fa893358d2"
       },
       "note": ""
@@ -168,7 +180,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/Site__Agent__JML@d4c3162",
+            "repo": "SovereignWebsite/Site__Agent__JML@5dbc5bb",
             "path": "site/policy/abp.json",
             "sha256": "0e4e2fd5434a9570"
           }
@@ -197,7 +209,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/Site__Agent__JML@d4c3162",
+            "repo": "SovereignWebsite/Site__Agent__JML@5dbc5bb",
             "path": "CLAUDE.md",
             "sha256": "e1b8959adcb66b84"
           }
@@ -248,14 +260,14 @@
       "group": "repositories",
       "id": "progress-committed",
       "label": "Questions and progress committed to my area as made",
-      "status": "done",
+      "status": "partial",
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
         "cmd": "git log -1 --format=%cI -- site/factory/dinis-cruz/cl-8",
-        "out": "2026-12-04T13:08:22+00:00"
+        "out": "2026-12-04T15:29:15+00:00"
       },
-      "note": ""
+      "note": "last commit to the area 6.4 h ago"
     },
     {
       "group": "access",

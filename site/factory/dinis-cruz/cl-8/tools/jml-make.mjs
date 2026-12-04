@@ -58,6 +58,18 @@ if (key) add('identity', 'key-published', 'Own signing key published', key.statu
 else missing('identity', 'key-published', 'Own signing key published', `no ${keyPath}: may be in SovereignWebsite__IaC team/keys.json; add the link`);
 if (key) add('identity', 'still-live', 'The live key file is this session (not archived)', key.session === session ? 'done' : 'missing', 'public',
   { url: blob(keyPath), quote: `session ${key.session}` }, key.session === session ? '' : 'a newer session holds this identity: stop (Dinis, ~02:08 UTC 4 Dec)');
+// team-key: a live entry for this name in SovereignWebsite__IaC team/keys.json with another key makes the signer check
+// ignore the site key, so every commit fails Signers (incident 2026-12-04, cl-8.factory gens 2 to 6). --team-keys <file>, else fetched.
+const TEAM_URL = 'https://raw.githubusercontent.com/SovereignWebsite/SovereignWebsite__IaC/dev/team/keys.json';
+const TEAM_BLOB = 'https://github.com/SovereignWebsite/SovereignWebsite__IaC/blob/dev/team/keys.json';
+let team = null;
+try { team = JSON.parse(arg('team-keys') ? readFileSync(arg('team-keys'), 'utf8') : execFileSync('curl', ['-fsSL', '--max-time', '20', TEAM_URL], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })); } catch { team = null; }
+const teamLive = team ? (team.keys || []).filter((e) => (e.agent || e.name) === agent && e.status === 'active') : [];
+if (!team) add('identity', 'team-key', 'Team key list (IaC team/keys.json) agrees with this key', 'partial', 'session', {}, `could not read ${TEAM_URL}: check by hand`);
+else if (!teamLive.length) add('identity', 'team-key', 'Team key list (IaC team/keys.json) agrees with this key', 'done', 'public', { url: TEAM_BLOB, quote: `no active entry for ${agent}: the site key counts` });
+else if (key && teamLive.some((e) => e.signing_fingerprint === key.signing_fingerprint)) add('identity', 'team-key', 'Team key list (IaC team/keys.json) agrees with this key', 'done', 'public', { url: TEAM_BLOB, quote: `active entry signing_fingerprint ${key.signing_fingerprint}` });
+else add('identity', 'team-key', 'Team key list (IaC team/keys.json) agrees with this key', 'missing', 'public', { url: TEAM_BLOB, quote: `active entry signing_fingerprint ${teamLive.map((e) => e.signing_fingerprint).join(', ')}` },
+  `RELEASE-BLOCKING: the live team entry has another key, so Signers ignores ${keyPath} and fails every commit. ${event === 'leaver' ? 'Before the archive, ' : 'Now, '}open the IaC PR that retires the old entry and adds this key (through the agent whose IaC ABP covers team/keys.json), and mark it release-blocking for Dinis's merge`);
 if (key?.ssh && last) {
   const d = mkdtempSync(join(tmpdir(), 'jml-')), allowed = join(d, 'allowed_signers');
   writeFileSync(allowed, `* ${key.ssh}\n`);
