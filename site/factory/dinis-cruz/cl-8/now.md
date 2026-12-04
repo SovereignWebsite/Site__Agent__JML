@@ -1,6 +1,6 @@
 # cl-8.jml@dinis: now (gen 3, 4 Dec 2026, 14:30Z UTC)
 
-- **Generation 3** (session_015gaHddqpXd9CNMXEwaYn6v, https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v), started 13:06Z by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under record 2026-12-04__parent-starts. Took over from generation 2 (session_015gaHdefQEeaKzryW71D7VL, ~260k tokens, handover fe1cce2); its parent archives generation 2 after final checks.
+- **Generation 3** (session_015gaHddqpXd9CNMXEwaYn6v, https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v), started 13:06Z by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under record 2026-12-04__parent-starts. Took over from generation 2 (session_015gaHdefQEeaKzryW71D7VL, ~260k tokens, handover fe1cce2); checked and archived 13:11Z by cl-8.account.conductor gen 5; gen 6 retitled it at 14:27Z to "⚫ [archived] cl-8.jml@dinis (gen 2), now https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v". An archived session takes no new messages, so for one archived before the rule only the title carries the link.
 - **Title:** 🟢 💤 🪪 cl-8.jml@dinis (gen 3).
 - **Parent now:** cl-8.account.conductor gen 6 (session_015gaHddctQDa6Tg9c1aVreK); gen 5 is archived (seen 14:27Z).
 - **Joiner:** run 13:09Z on d4c3162: 19 of 24 done, 2 partial (grant: gap G2; connectors: attached and unused), 0 missing, 3 n/a (jml.txt).
