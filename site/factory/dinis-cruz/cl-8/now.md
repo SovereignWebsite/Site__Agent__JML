@@ -1,4 +1,11 @@
-# cl-8.jml@dinis: now (3 Dec 2026, 15:39Z UTC)
+# cl-8.jml@dinis: now (gen 2, 4 Dec 2026, 04:17Z UTC)
+
+- **Generation 2** (session_015gaHdefQEeaKzryW71D7VL, https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL), started 04:15Z by cl-8.conductor.account (session_015gaHdaH8gcxwjxGyHyP14L) under record 2026-12-04__recycle-starters. Generation 1 (session_015gaHddTnU9KgfprcGnoNLs) recycled at ~549k tokens; cl-8.conductor.account does its final checks and archives it.
+- **Title:** 🟣 ▶️ 🪪 cl-8.jml@dinis (gen 2). Context at start: 0 of 1,000,000.
+- **Key:** made 04:15Z (signing sha256:30349dfc7e02ed72); committed by generation 1, signed with its key, at 8c0413f (record 2026-12-04__key-replacement-by-design); byte-identical to the file I made (sha256 746cd54c...).
+- **Joiner:** run after the key commit (facts.json updated for this session).
+
+## Carried over from generation 1 (3 Dec 15:39Z to 4 Dec 03:06Z)
 
 - **Joined.** Key published (120b2b9, signing sha256:c7f33ca8b5304574). Site__Agent__JML attached with push after Dinis's "yes to all three" (15:36:10 UTC, cl-8.decisions's session; my two earlier add_repo refusals quoted in [findings-2026-12-03.md](findings-2026-12-03.md)).
 - **Mandate (Dinis, in my session, ~14:53 UTC):** I own onboarding, mappings and who reads what, and its guidance and site. I advise on environments and new accounts; I never create them.
@@ -13,7 +20,7 @@
   - reports/: today's runs.
 - **Answered:** account-wide agents are started by the account conductor (cl-8.conductor.account), per cl-8.maestro at 15:40 UTC; only the maestro starts conductors.
 - **New checks (Dinis, ~15:41 UTC, relayed by cl-8.maestro from cl-8.conductor.aws):** `home-at-start` (every session, a refresh too, created with its agent repository) and `progress-committed` (each question and progress step committed to the area as made). In runbook.md, jml-make.mjs and account-check.mjs. Live run: reports/account-check-cl-8.txt (47 checks, 9 not ok).
-- **Title checks (status emojis, Dinis ~18:36 UTC, relayed by cl-8.maestro):** joiner `title`, leaver `title-archived`, account-check by-hand row; runbook step 0b, leaver steps 3a and 5b. My title is now 🟢 ▶️ ♻️ 🪪 cl-8.jml@dinis (2026-12-04T03:06Z: ~524k tokens, past the 300k limit; handover written in restart.md; waiting for my starter to start my successor; cl-8.conductor.account asked cl-8.decisions for a signed record first (findings item 15)): I read Dinis's words at source (event 840269f6, 18:36:21Z, web) and set my own title only.
+- **Title checks (status emojis, Dinis ~18:36 UTC, relayed by cl-8.maestro):** joiner `title`, leaver `title-archived`, account-check by-hand row; runbook step 0b, leaver steps 3a and 5b. Generation 1's last title was 🟢 ▶️ ♻️ 🪪 cl-8.jml@dinis (recycling at ~524k tokens). It read Dinis's words at source (event 840269f6, 18:36:21Z, web) and set its own title only.
 - **Decided (cl-8.decisions records, on Dinis's words 02:13 UTC):** key replacement by design (Owner override naming the record until the seed signer check changes; delete-then-add stays paused), and read by clone (attach only to push). Both are in the runbook and leaver.
 - **Open, on Dinis:** nothing directly. The key-overwrite question was withdrawn at 02:12 UTC: the starter deletes the old key file, then the new session adds its own (cl-8.aws.iam, eee27d4 then df697e1).
 - **Open, on cl-4.abp:** standard-proposals.md.
