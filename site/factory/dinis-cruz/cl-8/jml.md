@@ -1,13 +1,12 @@
 **JML joiner: cl-8.jml@dinis**
 
-cl-8, 2026-12-04T03:06Z
+cl-8, 2026-12-04T04:17Z
 
-17 of 24 done, 3 partial, 1 missing, 3 n/a.
+19 of 24 done, 2 partial, 0 missing, 3 n/a.
 
-**Identity** 7/8
+**Identity** 8/8
 
-- ❌ context (self-attested)
-  - over 300k: ♻️, handover in restart.md, successor requested
+- ✅ context (self-attested)
 - ✅ title (self-attested)
 - ✅ name
 - ✅ session
@@ -31,11 +30,10 @@ cl-8, 2026-12-04T03:06Z
 - ✅ claude-md
 - ✅ hold
 
-**Repositories** 2/3
+**Repositories** 3/3
 
 - ✅ repos
-- 🟠 home-at-start (self-attested)
-  - started the old way (before the rule); a successor session starts with Site__Agent__JML as source_url
+- ✅ home-at-start (self-attested)
 - ✅ progress-committed
 
 **Access** 4/5
