@@ -39,6 +39,8 @@ Commit messages are briefs (Dinis, ~14:55 UTC 3 Dec: maestros stay in sync throu
 
 **Am I archived?** At every wake, read site/keys/<name>.json on dev. If its `session` isn't yours, a newer session holds your identity: stop, push nothing, and say so to your maestro (check `still-live`).
 
+**Recycle before compaction** (record [2026-12-04__no-auto-compaction](https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__no-auto-compaction.json), Dinis ~03:04 UTC 4 Dec: "we should be recycling the sessions before that kicks in ... compacting means that we don't control the compactation, so we lose a lot of stuff"). At the start of every turn, read your own context use (get_session: external_metadata.context_usage.used_tokens). At 250k: put ♻️ in your title, write your handover (restart.md, now.md, a briefing commit) and tell your maestro. By 300k you are recycled: your starter starts a successor from restart.md; you, the outgoing session, commit its key into site/keys/<name>.json signed with your key; you are archived once the successor confirms. A session never reaches automatic compaction (check `context`).
+
 **Ask cl-8.decisions before Dinis.** Never put a question to Dinis before cl-8.decisions has tried it. If it does reach him, say that cl-8.decisions couldn't solve it and give its session link (Dinis, 02:56:31Z 4 Dec, cl-8.maestro's session, relayed; Site__Agent__Maestro a37b0c6).
 
 Rules all the way through: never print, commit or read a private key or token; `git add -f` if the seeded `.gitignore` hides `site/` (cl-8.maestro, lesson 1); dev only, never main; a refusal is quoted, never routed round.
