@@ -44,7 +44,7 @@ const mine = (git('log', '--reverse', '--format=%h %(trailers:key=Agent,valueonl
 const last = mine[mine.length - 1], first = mine[0];
 
 // identity
-missing('identity', 'title', 'Session title shows status, role marker and name', 'session only (get_session title): "<health> <activity> <role> <name>" (titles v4: Site__Agent__Maestro cl-8/status/status.json; 🙋 only with 🟡 or 🔴; 📬 while an answer to Dinis is unseen); 🟣 at start, then the state, and now.md agrees');
+missing('identity', 'title', 'Session title shows status, role marker and name', 'session only (get_session title): "<health> <activity> <role> <name>" (titles v4: Site__Agent__Maestro cl-8/status/status.json; 🙋 only with 🟡 or 🔴; 📬 only for an unseen answer to a question Dinis asked in this session); 🟣 at start, then the state, and now.md agrees');
 if (last) add('identity', 'name', 'Name as signed', 'done', 'public', { commit: last, cmd: `git log -1 --format=%(trailers:key=Agent) ${last}`, out: `Agent: ${agent}` }, 'session title: add from get_session in --session-facts');
 else missing('identity', 'name', 'Name as signed', `no commit with "Agent: ${agent}" in this clone`);
 const aj = readJson(`${area}/agent.json`);
