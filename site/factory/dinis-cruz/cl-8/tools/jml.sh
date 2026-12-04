@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # One command for an agent's JML checklist: make it, check it, draw it. Reads only, writes jml(.json|.txt) in the area.
 # Mover: set JML_CHANGE="<from> to <to>". Usage: bash jml.sh <clone> <agent> <session-url> <area> [joiner|mover|leaver|on-request] [session-facts.json]
-# Needs: node, git, ssh-keygen (apt-get install -y openssh-client). verify.mjs and jml-ascii.mjs are found beside this
+# Needs: node, git, ssh-keygen (apt-get install -y openssh-client). verify.mjs and jml-ascii.mjs (30 wide, for a phone) are found beside this
 # script, or fetched read-only from their homes into a temporary folder.
 set -euo pipefail
 REPO="$1"; AGENT="$2"; SESSION="$3"; AREA="${4%/}"; EVENT="${5:-joiner}"; FACTS="${6:-}"

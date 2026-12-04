@@ -1,43 +1,62 @@
-+==============================================================================+
-| AGENT JML  JOINER  cl-8.jml@dinis                                            |
-| account cl-8   at 2026-12-04T02:06Z                                          |
-| https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs                      |
-+==============================================================================+
-| IDENTITY      [##########] 6/6                                               |
-|   [x] title             (self) Session title shows status, role marker and n |
-|   [x] name                     Name as signed                                |
-|   [x] session                  Session                                       |
-|   [x] key-published            Own signing key published                     |
-|   [x] signing-verified         My commits verify against my key              |
-|   [x] area                     Area files and index entry                    |
-+------------------------------------------------------------------------------+
-| MANDATE       [##########] 4/4                                               |
-|   [x] instructs                Who instructs                                 |
-|   [x] mandate           (self) The words that started me                     |
-|   [x] reports-to               Who I report to                               |
-|   [x] role                     Role, does and never                          |
-+------------------------------------------------------------------------------+
-| POLICY        [########..] 3/4                                               |
-|   [x] abp                      ABP in force                                  |
-|   [~] grant                    My role in the ABP                            |
-|         > CLAUDE.md (seed) names me first keeper; site/policy/abp.json has o |
-|   [x] claude-md                CLAUDE.md read                                |
-|   [x] hold                     No HOLD.md                                    |
-+------------------------------------------------------------------------------+
-| REPOSITORIES  [#######...] 2/3                                               |
-|   [x] repos                    Repositories and access                       |
-|   [~] home-at-start     (self) Session created with its agent repository att |
-|         > started the old way (before the rule); a successor session starts  |
-|   [x] progress-committed        Questions and progress committed to my area  |
-+------------------------------------------------------------------------------+
-| ACCESS        [########..] 4/5                                               |
-|   [~] connectors        (self) Connectors                                    |
-|         > attached and unused                                                |
-|   [x] secrets           (self) Secrets held                                  |
-|   [-] vaults            (self) Vaults                                        |
-|   [-] schedules         (self) Scheduled wakes                               |
-|   [-] sessions          (self) May start or archive sessions                 |
-+------------------------------------------------------------------------------+
-| done 16  partial 3  missing 0  n/a 3   of 22                                 |
-| [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
-+==============================================================================+
++============================+
+| JML JOINER                 |
+| cl-8.jml@dinis             |
+| cl-8 2026-12-04T02:07Z     |
++============================+
+| IDENTITY 6/6               |
+| ########################## |
+| [x] title (self)           |
+| [x] name                   |
+| [x] session                |
+| [x] key-published          |
+| [x] signing-verified       |
+| [x] area                   |
++----------------------------+
+| MANDATE 4/4                |
+| ########################## |
+| [x] instructs              |
+| [x] mandate (self)         |
+| [x] reports-to             |
+| [x] role                   |
++----------------------------+
+| POLICY 3/4                 |
+| ####################...... |
+| [x] abp                    |
+| [~] grant                  |
+|   > CLAUDE.md (seed) names |
+|   > me first keeper;       |
+|   > site/policy/abp.json   |
+|   > has one unnamed keeper |
+|   > role and names no      |
+|   > agent (gap G2)         |
+| [x] claude-md              |
+| [x] hold                   |
++----------------------------+
+| REPOSITORIES 2/3           |
+| #################......... |
+| [x] repos                  |
+| [~] home-at-start (self)   |
+|   > started the old way    |
+|   > (before the rule); a   |
+|   > successor session      |
+|   > starts with            |
+|   > Site__Agent__JML as    |
+|   > source_url             |
+| [x] progress-committed     |
++----------------------------+
+| ACCESS 4/5                 |
+| #####################..... |
+| [~] connectors (self)      |
+|   > attached and unused    |
+| [x] secrets (self)         |
+| [-] vaults (self)          |
+| [-] schedules (self)       |
+| [-] sessions (self)        |
++----------------------------+
+| done 16 of 22              |
+| partial 3, missing 0, n/a  |
+| 3                          |
+| [x] done [~] partial       |
+| [ ] missing [-] n/a        |
+| (self) self-attested       |
++============================+

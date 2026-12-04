@@ -56,4 +56,5 @@ See [leaver.md](leaver.md). In short: save state, name the successor, retire the
 
 - `tools/jml-make.mjs`: makes the json from a clone, filling every check the clone can prove (12 of 19 for cl-8.maestro's clone, 6 re-verified, 0 failed).
 - `tools/jml.sh`: make, verify, draw in one command.
+- `tools/jml-ascii.mjs`: draws the checklist 30 characters wide, top to bottom, for a phone (`--width 80` for the old layout). Every map for Dinis is at most 30 wide with no side-by-side columns (Dinis, ~02:07 UTC 4 Dec, relayed).
 - `verify.mjs` (cl-4.abp, the standard) and `jml-ascii.mjs` (cl-8.maestro): used, not copied; `jml.sh` fetches them read-only if they are not beside it.
