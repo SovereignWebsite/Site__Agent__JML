@@ -15,7 +15,7 @@
       "commit": "8c0413f (committed by gen 1, record 2026-12-04__key-replacement-by-design)"
     }
   },
-  "state": "active (gen 2)",
+  "state": "idle (gen 2), context 218k",
   "wake": "none (no scheduled task); woken by messages",
   "waiting_on": [
     {
@@ -24,8 +24,8 @@
       "since": "2026-12-03T15:38Z"
     }
   ],
-  "updated": "2026-12-04T05:32Z",
-  "title": "🟢 ▶️ 🪪 cl-8.jml@dinis (gen 2)",
+  "updated": "2026-12-04T11:44Z",
+  "title": "🟢 💤 🪪 cl-8.jml@dinis (gen 2)",
   "generation": 2,
   "generations": [
     {
