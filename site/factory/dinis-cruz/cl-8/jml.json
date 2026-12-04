@@ -4,8 +4,8 @@
   "agent": "cl-8.jml@dinis",
   "account": "cl-8",
   "cell": "",
-  "session": "https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL",
-  "at": "2026-12-04T04:17Z",
+  "session": "https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v",
+  "at": "2026-12-04T13:09Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -17,9 +17,9 @@
       "proof": "session",
       "evidence": {
         "tool": "get_session",
-        "result": "external_metadata.context_usage.used_tokens 0 of 1000000 at start (2026-12-04T04:15Z)"
+        "result": "external_metadata.context_usage.used_tokens under 250000 of 1000000 (gen 3, 13:10Z)"
       },
-      "note": "under 250k; recycle rule: ♻️ at 250k, recycled by 300k (record 2026-12-04__no-auto-compaction)"
+      "note": "gen 3 started fresh; ♻️ at 250k"
     },
     {
       "group": "identity",
@@ -29,7 +29,7 @@
       "proof": "session",
       "evidence": {
         "tool": "get_session",
-        "result": "title \"🟣 ▶️ 🪪 cl-8.jml@dinis (gen 2)\"",
+        "result": "title \"🟢 ▶️ 🪪 cl-8.jml@dinis (gen 3)\"",
         "quote": "yes, use the status emojis in every session title",
         "source": "Dinis Cruz, web, cl-8.maestro's session, event 840269f6-bce0-4824-baae-10811cdacd88, 2026-12-03T18:36:21Z"
       },
@@ -46,7 +46,7 @@
         "cmd": "git log -1 --format=%(trailers:key=Agent) 120b2b9",
         "out": "Agent: cl-8.jml@dinis",
         "tool": "get_session",
-        "result": "title cl-8.jml@dinis (gen 2)"
+        "result": "title cl-8.jml@dinis (gen 3)"
       },
       "note": ""
     },
@@ -58,7 +58,7 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
-        "quote": "https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL"
+        "quote": "https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v"
       },
       "note": ""
     },
@@ -71,7 +71,7 @@
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/keys/cl-8.jml.json",
         "commit": "120b2b9",
-        "quote": "signing_fingerprint sha256:30349dfc7e02ed72"
+        "quote": "signing_fingerprint sha256:b18a50fa893358d2"
       },
       "note": ""
     },
@@ -83,7 +83,7 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/keys/cl-8.jml.json",
-        "quote": "session https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL"
+        "quote": "session https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v"
       },
       "note": ""
     },
@@ -94,9 +94,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "6b4b64f",
-        "cmd": "git verify-commit 6b4b64f (allowed signers: site/keys/cl-8.jml.json alone)",
-        "out": "Good signature, sha256:30349dfc7e02ed72"
+        "commit": "d4c3162",
+        "cmd": "git verify-commit d4c3162 (allowed signers: site/keys/cl-8.jml.json alone)",
+        "out": "Good signature, sha256:b18a50fa893358d2"
       },
       "note": ""
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/Site__Agent__JML@6b4b64f",
+            "repo": "SovereignWebsite/Site__Agent__JML@d4c3162",
             "path": "site/policy/abp.json",
             "sha256": "0e4e2fd5434a9570"
           }
@@ -197,7 +197,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/Site__Agent__JML@6b4b64f",
+            "repo": "SovereignWebsite/Site__Agent__JML@d4c3162",
             "path": "CLAUDE.md",
             "sha256": "e1b8959adcb66b84"
           }
@@ -240,7 +240,7 @@
       "proof": "session",
       "evidence": {
         "tool": "get_session (this session)",
-        "result": "session_015gaHdefQEeaKzryW71D7VL created by cl-8.conductor.account (session_015gaHdaH8gcxwjxGyHyP14L) with source SovereignWebsite/Site__Agent__JML at dev"
+        "result": "session_015gaHddqpXd9CNMXEwaYn6v created by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) with source SovereignWebsite/Site__Agent__JML at dev"
       },
       "note": ""
     },
@@ -253,7 +253,7 @@
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
         "cmd": "git log -1 --format=%cI -- site/factory/dinis-cruz/cl-8",
-        "out": "2026-12-04T04:17:29+00:00"
+        "out": "2026-12-04T13:08:22+00:00"
       },
       "note": ""
     },
@@ -277,7 +277,7 @@
       "proof": "session",
       "evidence": {
         "tool": "setup-signing.sh",
-        "result": "signing key in ~/.sw-secret (mode 600), made 2026-12-04T04:15Z in session_015gaHdefQEeaKzryW71D7VL, names only, never printed"
+        "result": "signing key in ~/.sw-secret (mode 600), made 2026-12-04T13:08Z in session_015gaHddqpXd9CNMXEwaYn6v, names only, never printed"
       },
       "note": ""
     },
