@@ -1,0 +1,128 @@
+{
+ "schema": "agent.health/1",
+ "agent": "cl-3.promptugal.conductor@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz",
+ "reviewer": "cl-3.jml@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
+ "checked_at": "2026-12-06T20:05Z",
+ "previous": "none for gen 2 (gen 1 reviewed in Site__Agent__Maestro account-c/licence/cl-3.promptugal.conductor/jml.json)",
+ "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md (draft 0.16)",
+ "evidence_sources": "get_session (read only); shallow clone of Site__Agent__Conductor dev (origin checked), signatures checked with ssh-keygen against site/keys/; IaC team/keys.json on dev; Site__Agent__Maestro account-c/now.md",
+ "score": 72,
+ "score_rule": "items ok divided by items checked, times 100; each item equal weight",
+ "counts": {
+  "ok": 13,
+  "wrong": 4,
+  "missing": 1,
+  "total": 18
+ },
+ "items": [
+  {
+   "name": "name",
+   "status": "ok",
+   "evidence": "cl-3.promptugal.conductor@dinis in title, key file and setup.json (area first, no 'twin').",
+   "fix": ""
+  },
+  {
+   "name": "title",
+   "status": "wrong",
+   "evidence": "get_session ~20:00 UTC: '🟢 💤 🧭 cl-3.promptugal.conductor@dinis (gen 2)'. Gen 1's licence does not carry to gen 2 until the round confirms it (6.2), so health is 🟣 until then (2.3).",
+   "fix": "Set 🟣 until gen 2's licence is issued, then 🟢 in the same turn."
+  },
+  {
+   "name": "generation",
+   "status": "ok",
+   "evidence": "gen 2 in title, setup.json and now.md.",
+   "fix": ""
+  },
+  {
+   "name": "parent",
+   "status": "wrong",
+   "evidence": "get_session parent_session_id session_01Kw9UwDSmHWzv1gbh47MUDR (cl-3.maestro gen 6); setup.json parent still names cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK).",
+   "fix": "setup.json parent: cl-3.maestro@dinis (gen 6), session_01Kw9UwDSmHWzv1gbh47MUDR."
+  },
+  {
+   "name": "registration",
+   "status": "ok",
+   "evidence": "Site__Agent__Maestro account-c/now.md line 9 names its session.",
+   "fix": ""
+  },
+  {
+   "name": "home_repository",
+   "status": "ok",
+   "evidence": "Site__Agent__Conductor dev attached; area site/factory/dinis-cruz/cl-3/promptugal/.",
+   "fix": ""
+  },
+  {
+   "name": "working_repositories",
+   "status": "ok",
+   "evidence": "setup.json lists PrompTugal__News__Website, Maestro__Claude__6, PrompTugal__Agent__Designer and __Editor, Site__Agent__Maestro, all read, with why.",
+   "fix": ""
+  },
+  {
+   "name": "key",
+   "status": "ok",
+   "evidence": "site/keys/cl-3.promptugal.conductor.json, published in place by gen 1 (7e66372), signing sha256:6cd977284f7dc095; gen 2's commit 689f6c6 verifies against it.",
+   "fix": ""
+  },
+  {
+   "name": "leaver_key",
+   "status": "ok",
+   "evidence": "cl-3.promptugal.conductor is not in IaC team/keys.json; the in-place key replaced gen 1's (6.3).",
+   "fix": ""
+  },
+  {
+   "name": "setup_json",
+   "status": "wrong",
+   "evidence": "Missing required fields started_at, title, recycle, updated_at; key.signing_fingerprint still gen 1's (sha256:3ad8f7a6dbfc068a); licence points to gen 1's license.json (1186643).",
+   "fix": "Add started_at (19:34 UTC), title, recycle {mark 375000, recycle_by 375000, handover_file restart.md, successor_started_by cl-3.maestro@dinis}, updated_at; key {file, commit 7e66372, signing_fingerprint sha256:6cd977284f7dc095}; licence {state: gen 2 under review, gen_1: 1186643}."
+  },
+  {
+   "name": "role_md",
+   "status": "ok",
+   "evidence": "Do, Never and Wrong session lines; Wrong session names cl-3.maestro and cl-6.maestro.",
+   "fix": ""
+  },
+  {
+   "name": "area_files",
+   "status": "wrong",
+   "evidence": "now.md line 3 'Cost gen 2: just started' and line 17 still gen 1's cost (~338k, 16.8 USD); no gen 2 cost line in the accountant's form.",
+   "fix": "One cost line for gen 2: model, context, cost_usd, paid tools, pushes today, wakes from others today (get_session ~20:00 UTC: 111k tokens, 0.96 USD); move gen 1's to restart.md or drop it."
+  },
+  {
+   "name": "restart_md",
+   "status": "ok",
+   "evidence": "restart.md in the area (gen 1's hand-over 18035ff, updated 689f6c6).",
+   "fix": ""
+  },
+  {
+   "name": "context_and_recycle",
+   "status": "ok",
+   "evidence": "get_session 111,228 tokens, well under 375k.",
+   "fix": ""
+  },
+  {
+   "name": "auto_compaction",
+   "status": "ok",
+   "evidence": "autocompact threshold 784k, above the 375k recycle point, so recycling comes first.",
+   "fix": ""
+  },
+  {
+   "name": "licence",
+   "status": "missing",
+   "evidence": "Gen 1 licensed with conditions (Site__Agent__Maestro 1186643); gen 2 under review in this round.",
+   "fix": "cl-3.maestro issues gen 2's licence after the fixes above."
+  },
+  {
+   "name": "site_and_pages",
+   "status": "ok",
+   "evidence": "site.json (area-site/1) with a Licence link from setup.json, and _render/.",
+   "fix": ""
+  },
+  {
+   "name": "archive_ready",
+   "status": "ok",
+   "evidence": "get_session unpushed_work false; idle, waiting on Dinis for three decisions.",
+   "fix": ""
+  }
+ ]
+}

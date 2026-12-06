@@ -1,0 +1,129 @@
+{
+ "schema": "agent.health/1",
+ "agent": "cl-3.conductor@dinis (gen 6, successor of conductor.c)",
+ "session": "https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg",
+ "reviewer": "cl-3.jml@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
+ "checked_at": "2026-12-06T20:05Z",
+ "previous": "health/cl-3.conductor-2026-12-06.json (second score, 67 of 100, cl-3.jml gen 2)",
+ "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md (draft 0.16)",
+ "evidence_sources": "get_session (read only); shallow clone of Site__Agent__Conductor dev (origin checked), signatures checked with ssh-keygen against site/keys/; IaC team/keys.json on dev; Site__Agent__Maestro account-c/now.md",
+ "score": 89,
+ "score_rule": "items ok divided by items checked, times 100; each item equal weight",
+ "counts": {
+  "ok": 16,
+  "wrong": 1,
+  "missing": 1,
+  "total": 18
+ },
+ "items": [
+  {
+   "name": "name",
+   "status": "ok",
+   "evidence": "cl-3.conductor@dinis in title, key file and setup.json; the name itself is still recorded as open for Dinis to confirm (now.md).",
+   "fix": ""
+  },
+  {
+   "name": "title",
+   "status": "ok",
+   "evidence": "get_session ~20:00 UTC: '🟣 ⏳ 🧭 cl-3.conductor@dinis (gen 6)'; 🟣 is right until the licence is issued (2.3).",
+   "fix": ""
+  },
+  {
+   "name": "generation",
+   "status": "ok",
+   "evidence": "gen 6 in title, setup.json and agent.json.",
+   "fix": ""
+  },
+  {
+   "name": "parent",
+   "status": "ok",
+   "evidence": "get_session parent_session_id session_01Kw9UwDSmHWzv1gbh47MUDR, matching setup.json parent (cl-3.maestro gen 6).",
+   "fix": ""
+  },
+  {
+   "name": "registration",
+   "status": "ok",
+   "evidence": "Site__Agent__Maestro account-c/now.md line 8 names its session.",
+   "fix": ""
+  },
+  {
+   "name": "home_repository",
+   "status": "ok",
+   "evidence": "Site__Agent__Conductor dev attached; area site/factory/dinis-cruz/cl-3/conductor/.",
+   "fix": ""
+  },
+  {
+   "name": "working_repositories",
+   "status": "ok",
+   "evidence": "setup.json lists IaC, Site__Agent__Studio, Site__Agent__Maestro, Site__Agent__JML with access and why.",
+   "fix": "Guidance: IaC is attached as a session source with no revision; when it is used to push the board, check the branch is dev (3.3)."
+  },
+  {
+   "name": "key",
+   "status": "ok",
+   "evidence": "site/keys/cl-3.conductor.json (441c12b), signing sha256:e492d58040d87f3c; all 8 of its commits on dev (441c12b to efcc3c3) verify against it with ssh-keygen.",
+   "fix": ""
+  },
+  {
+   "name": "leaver_key",
+   "status": "wrong",
+   "evidence": "IaC team/keys.json on dev still has conductor.c@SovereignWebsite.dinis status active, signing sha256:06115c7f82ec16d3 (gen 4). The new name avoids the clash; the old key stays live.",
+   "fix": "Raise the retirement as an IaC request file in your area and link it (6.3); the merge is Dinis's today. Does not block the licence."
+  },
+  {
+   "name": "setup_json",
+   "status": "ok",
+   "evidence": "All agent.setup/1 required fields present at efcc3c3; recycle {375000, 375000, restart.md, cl-3.maestro@dinis}; licence state recorded as not yet licensed.",
+   "fix": ""
+  },
+  {
+   "name": "role_md",
+   "status": "ok",
+   "evidence": "'Wrong session? Who owns what' names an owner for each kind: cl-3.maestro, cl-3.jml, cl-3.abp, cl-3.security-accountant, each child by name.",
+   "fix": ""
+  },
+  {
+   "name": "area_files",
+   "status": "ok",
+   "evidence": "agent.json, now.md with a cost line (model, context, cost_usd, paid tools, pushes, wakes), role.md, restart.md, setup.json.",
+   "fix": ""
+  },
+  {
+   "name": "restart_md",
+   "status": "ok",
+   "evidence": "restart.md in the area.",
+   "fix": ""
+  },
+  {
+   "name": "context_and_recycle",
+   "status": "ok",
+   "evidence": "context_usage not yet reported (0); recycle at 375k recorded.",
+   "fix": ""
+  },
+  {
+   "name": "auto_compaction",
+   "status": "ok",
+   "evidence": "get_session reports no autocompact_state.",
+   "fix": ""
+  },
+  {
+   "name": "licence",
+   "status": "missing",
+   "evidence": "No license.json yet in Site__Agent__Maestro account-c/licence/cl-3.conductor/ (abp and security-accountant reviews in, dabfa01; JML review with this score).",
+   "fix": "cl-3.maestro issues it once the round's conditions are answered."
+  },
+  {
+   "name": "site_and_pages",
+   "status": "ok",
+   "evidence": "site.json (area-site/1) and _render/ in the area, with a Licence link read from setup.json.",
+   "fix": ""
+  },
+  {
+   "name": "archive_ready",
+   "status": "ok",
+   "evidence": "Its commits are on dev; get_session shows no unpushed_work flag while running.",
+   "fix": "Keep nothing unpushed at turn end."
+  }
+ ],
+ "note": "Third score. Fixes since the second: setup.json fields and recycle block, role.md owners, cost line, area pages (beae0a5, 135b67c)."
+}
