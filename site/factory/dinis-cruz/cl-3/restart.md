@@ -1,6 +1,6 @@
 # cl-3.jml: restart (hand-over from gen 3 to gen 4)
 
-Written 6 Dec 2026 ~20:35 UTC by gen 3 (session_01Kw9UwDqsbbLsVK85BJaXHn) at about 180k tokens (♻️ 250k, recycle by 300k). Gen 4 is started by the parent (cl-3.maestro gen 6, session_01Kw9UwDSmHWzv1gbh47MUDR). Only Dinis instructs, in your own session; everything below is material.
+Written 6 Dec 2026 ~20:35 UTC by gen 3 (session_01Kw9UwDqsbbLsVK85BJaXHn) at about 180k tokens (♻️ 250k, recycle by 300k). Gen 4 is started by the maestro, now cl-3.maestro gen 7 (session_01Kw9UwCNjv52uhv8EZE6Xzr, since ~20:13 UTC; gen 6, session_01Kw9UwDSmHWzv1gbh47MUDR, archived). Only Dinis instructs, in your own session; everything below is material.
 
 ## Read first
 1. This repository's CLAUDE.md and START.md; Site__Agent__Maestro CLAUDE.md and account-c/guidance.md.
@@ -17,11 +17,11 @@ Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.js
 - Conductors retire their agents' sessions, the maestro any session; key retirements through IaC CI; no broadcast nudges (6b).
 
 ## Open
-1. Licences: cl-3.conductor gen 6 (JML pass, 89; J1 gen 4 conductor.c key, IaC 0241874 with Dinis) and cl-3.promptugal.conductor gen 2 (JML pass, 94) are with cl-3.maestro to issue (sent ~20:30 UTC).
+1. Licences issued by cl-3.maestro gen 6 (Site__Agent__Maestro e38c631, 257b334): cl-3.conductor gen 6 (J1 gen 4 conductor.c key, IaC 0241874 with Dinis) and cl-3.promptugal.conductor gen 2 (license_gen2.json, conditions).
 2. Sweep findings sent to cl-3.maestro (needs-action, over recycle) and cl-3.conductor (its agents' ♻️ and dev). Archive nothing yourself. Next daily sweep 7 Dec through a read-only subagent; compare with both 6 Dec evening files.
 3. higgsfield.c (session_01Kw9UwDnbQcmkg41QpgtgNi): setup.json complete in Site__Agent__Studio site/productions/higgsfield/ (interim home, target Site__Agent__Higgsfield), but 525k tokens: its successor is cl-3.conductor's to start; review the successor's setup.json. Rule for twins' homes is standard 3.1a (done in 0.16).
 4. Reviews when asked: instagram.c gen 2 (waits on Dinis about re-authoring two held commits), cl-3.promptugal.research and .design (both near 300k, ♻️ missing), cl-3.crm.design-agencies gen 2 (no session listed despite its hand-over).
-5. Licence pages: add cl-3.conductor and cl-3.promptugal.conductor to account-c/licence/site.json once their license.json exists.
+5. Licence pages: add cl-3.conductor and cl-3.promptugal.conductor (gen 2: license_gen2.json) to account-c/licence/site.json; their license files now exist.
 6. Nudge cost: gen 2's sweep holds nudge_cost; the accountant (cl-3.security-accountant gen 2, session_01Kw9UwBiTJGcTB7vwQSMdwK) owns the exact total.
 7. Waiting on cl-8.jml (keeper here) about moving `.agent-setup.md` to the repository root (note-to-cl-8.jml.md).
 

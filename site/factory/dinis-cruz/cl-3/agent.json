@@ -21,10 +21,16 @@
    "since": "2026-12-06T12:45Z"
   }
  ],
- "updated": "2026-12-06T20:35Z",
+ "updated": "2026-12-06T20:15Z",
  "previous_generation": {
   "generation": 2,
   "session": "https://claude.ai/code/session_01Kw9UwEXKfLotk4CkFt7UBn",
   "handover": "restart.md (5891389)"
+ },
+ "maestro_now": {
+  "agent": "cl-3.maestro@dinis (gen 7)",
+  "session": "https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr",
+  "since": "2026-12-06T20:13Z",
+  "note": "gen 6 (my parent) archived"
  }
 }
