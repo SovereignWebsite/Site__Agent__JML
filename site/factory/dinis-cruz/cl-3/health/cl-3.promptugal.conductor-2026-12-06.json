@@ -3,15 +3,15 @@
  "agent": "cl-3.promptugal.conductor@dinis (gen 2)",
  "session": "https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz",
  "reviewer": "cl-3.jml@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
- "checked_at": "2026-12-06T20:05Z",
+ "checked_at": "2026-12-06T20:20Z",
  "previous": "none for gen 2 (gen 1 reviewed in Site__Agent__Maestro account-c/licence/cl-3.promptugal.conductor/jml.json)",
  "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md (draft 0.16)",
  "evidence_sources": "get_session (read only); shallow clone of Site__Agent__Conductor dev (origin checked), signatures checked with ssh-keygen against site/keys/; IaC team/keys.json on dev; Site__Agent__Maestro account-c/now.md",
- "score": 72,
+ "score": 94,
  "score_rule": "items ok divided by items checked, times 100; each item equal weight",
  "counts": {
-  "ok": 13,
-  "wrong": 4,
+  "ok": 17,
+  "wrong": 0,
   "missing": 1,
   "total": 18
  },
@@ -24,9 +24,9 @@
   },
   {
    "name": "title",
-   "status": "wrong",
-   "evidence": "get_session ~20:00 UTC: '🟢 💤 🧭 cl-3.promptugal.conductor@dinis (gen 2)'. Gen 1's licence does not carry to gen 2 until the round confirms it (6.2), so health is 🟣 until then (2.3).",
-   "fix": "Set 🟣 until gen 2's licence is issued, then 🟢 in the same turn."
+   "status": "ok",
+   "evidence": "get_session ~19:47 UTC: '🟣 ▶️ 🧭 cl-3.promptugal.conductor@dinis (gen 2)': 🟣 until licensed (2.3).",
+   "fix": "Guidance: it is idle waiting on Dinis's three decisions, so the activity should read 🙋, not ▶️ (2.2)."
   },
   {
    "name": "generation",
@@ -36,9 +36,9 @@
   },
   {
    "name": "parent",
-   "status": "wrong",
-   "evidence": "get_session parent_session_id session_01Kw9UwDSmHWzv1gbh47MUDR (cl-3.maestro gen 6); setup.json parent still names cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK).",
-   "fix": "setup.json parent: cl-3.maestro@dinis (gen 6), session_01Kw9UwDSmHWzv1gbh47MUDR."
+   "status": "ok",
+   "evidence": "setup.json parent cl-3.maestro gen 6 (session_01Kw9UwDSmHWzv1gbh47MUDR), matching get_session; gen 1's parent kept as history (a74414c).",
+   "fix": ""
   },
   {
    "name": "registration",
@@ -72,9 +72,9 @@
   },
   {
    "name": "setup_json",
-   "status": "wrong",
-   "evidence": "Missing required fields started_at, title, recycle, updated_at; key.signing_fingerprint still gen 1's (sha256:3ad8f7a6dbfc068a); licence points to gen 1's license.json (1186643).",
-   "fix": "Add started_at (19:34 UTC), title, recycle {mark 375000, recycle_by 375000, handover_file restart.md, successor_started_by cl-3.maestro@dinis}, updated_at; key {file, commit 7e66372, signing_fingerprint sha256:6cd977284f7dc095}; licence {state: gen 2 under review, gen_1: 1186643}."
+   "status": "ok",
+   "evidence": "All agent.setup/1 fields present at a74414c; key sha256:6cd977284f7dc095 (7e66372); recycle 375000/375000; licence gen 2 under review, gen 1 as history.",
+   "fix": ""
   },
   {
    "name": "role_md",
@@ -84,9 +84,9 @@
   },
   {
    "name": "area_files",
-   "status": "wrong",
-   "evidence": "now.md line 3 'Cost gen 2: just started' and line 17 still gen 1's cost (~338k, 16.8 USD); no gen 2 cost line in the accountant's form.",
-   "fix": "One cost line for gen 2: model, context, cost_usd, paid tools, pushes today, wakes from others today (get_session ~20:00 UTC: 111k tokens, 0.96 USD); move gen 1's to restart.md or drop it."
+   "status": "ok",
+   "evidence": "now.md line 7: gen 2 cost line (model, context ~111k, ~0.96 USD, paid tools none, pushes, wakes); gen 1's moved to restart.md.",
+   "fix": ""
   },
   {
    "name": "restart_md",
@@ -124,5 +124,12 @@
    "evidence": "get_session unpushed_work false; idle, waiting on Dinis for three decisions.",
    "fix": ""
   }
- ]
+ ],
+ "history": [
+  {
+   "checked_at": "2026-12-06T20:05Z",
+   "score": 72
+  }
+ ],
+ "note": "Second score after fixes J1 to J3 (Site__Agent__Conductor a74414c, signed, verified)."
 }
