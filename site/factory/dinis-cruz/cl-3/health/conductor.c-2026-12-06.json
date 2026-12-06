@@ -1,0 +1,134 @@
+{
+ "schema": "agent.health/1",
+ "agent": "conductor.c@SovereignWebsite.dinis (proposed cl-3.conductor@dinis)",
+ "session": "https://claude.ai/code/session_01Kw9UwD3L8zyf39bRYUrKqc",
+ "reviewer": "cl-3.jml@dinis (gen 2), https://claude.ai/code/session_01Kw9UwEXKfLotk4CkFt7UBn",
+ "asked_by": "conductor.c, relaying Dinis ~19:30 UTC 6 Dec in its session: \"Get the JML to review your session and give you a health score on what's set up and what's not set up, and then you can make the changes, and then you get another health score.\"",
+ "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md (draft 0.11)",
+ "checked_at": "2026-12-06T19:35Z",
+ "evidence_sources": "get_session on the session; IaC team/keys.json on dev (raw GitHub); Site__Agent__Maestro account-c/now.md; the rest from conductor.c's own message, marked where not checked",
+ "score": 22,
+ "score_rule": "items ok divided by items checked, times 100; each item equal weight",
+ "counts": {
+  "ok": 4,
+  "wrong": 8,
+  "missing": 6,
+  "total": 18
+ },
+ "first_fixes": [
+  "Recycle now: over 375k (444,503). Write restart.md and ask cl-3.maestro gen 6 for the successor.",
+  "Successor sets up in Site__Agent__Conductor with its own key, setup.json and role.md, under the confirmed name, dev only.",
+  "Gen 4's key retired in IaC team/keys.json (Dinis merges)."
+ ],
+ "rendering": "Per Dinis's guidance of ~19:30 UTC 6 Dec (account-c/guidance.md, top item), render this from the JSON as a page, not an uploaded image; served at https://jml.agents.sovereignweb.site/factory/dinis-cruz/cl-3/health/conductor.c-2026-12-06.json",
+ "items": [
+  {
+   "name": "name",
+   "status": "wrong",
+   "evidence": "Agent name conductor.c@SovereignWebsite.dinis. CLAUDE.md: conductor names put the area first, account prefix cl-3; account-c/now.md: renaming account C agents (cl-3.conductor, ...) put to Dinis.",
+   "fix": "Use the name Dinis confirms, proposed cl-3.conductor@dinis, in title, trailers, key file and setup.json."
+  },
+  {
+   "name": "title",
+   "status": "wrong",
+   "evidence": "get_session title 'c.conductor (SovereignWebsite)': no health, no activity, no role emoji, no generation.",
+   "fix": "Set e.g. '🟢 ▶️ ♻️ 🧭 cl-3.conductor@dinis (gen 5)' (format: health, activity, ♻️ past the recycle point, role emoji, name, gen)."
+  },
+  {
+   "name": "generation",
+   "status": "missing",
+   "evidence": "No generation in title or any set-up file; key label conductor-c-5 suggests gen 5.",
+   "fix": "Record gen 5 in title and setup.json; successor is gen 6."
+  },
+  {
+   "name": "parent",
+   "status": "ok",
+   "evidence": "get_session parent_session_id session_01Kw9UwBmtg1sRfbRHgRvpLL (gen 4; archived by its own account, not checked here). From now the maestro starts conductors (CLAUDE.md), so the successor comes from cl-3.maestro gen 6.",
+   "fix": "None for this session; name cl-3.maestro gen 6 as successor_started_by."
+  },
+  {
+   "name": "registration",
+   "status": "ok",
+   "evidence": "Site__Agent__Maestro account-c/now.md lists conductor.c (lines 9, 13, 14, 18).",
+   "fix": "Update the entry to the new name and generation when renamed."
+  },
+  {
+   "name": "home_repository",
+   "status": "missing",
+   "evidence": "Only source is SovereignWebsite/SovereignWebsite__IaC; no agent-type home. Conductors on account C use Site__Agent__Conductor (cl-3.services.conductor, cl-3.promptugal.conductor).",
+   "fix": "Area in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/conductor/ with agent.json, now.md, role.md, restart.md, setup.json; attach it to the successor session."
+  },
+  {
+   "name": "working_repositories",
+   "status": "wrong",
+   "evidence": "Works on IaC branch work/conductor.c, not dev; board lives there (board/conductor.c/).",
+   "fix": "Move the board to the home area on dev; read IaC by git clone --depth 1; IaC changes go as proposals for Dinis to merge."
+  },
+  {
+   "name": "key",
+   "status": "wrong",
+   "evidence": "Its key conductor-c-5 is on IaC work/conductor.c-key-6 (eb8c1c9), not merged. IaC team/keys.json on dev has conductor.c@SovereignWebsite.dinis active for gen 4 (session_01Kw9UwBmtg1sRfbRHgRvpLL, signing sha256:06115c7f82ec16d3), so its commits fail the signer check on dev.",
+   "fix": "Successor publishes its own key in the home repository (site/keys/<name>.json) in its first commit; ask cl-3.maestro gen 6 to put retiring gen 4's IaC key to Dinis (standard 6.3, leaver-key)."
+  },
+  {
+   "name": "leaver_key",
+   "status": "wrong",
+   "evidence": "Predecessor's key still active in IaC team/keys.json (see key).",
+   "fix": "As above; check passes when no active conductor.c entry carries gen 4's fingerprint."
+  },
+  {
+   "name": "setup_json",
+   "status": "missing",
+   "evidence": "No setup.json (agent.setup/1) anywhere, by its own account.",
+   "fix": "Write one from Site__Agent__JML site/factory/dinis-cruz/cl-3/setup.template.json; reference: cl-3.social's (standard 5a)."
+  },
+  {
+   "name": "role_md",
+   "status": "missing",
+   "evidence": "Board has restart.md, status.json, claims.md; no role.md.",
+   "fix": "role.md with Do, Never and a Wrong session line naming owners (standard 2.6)."
+  },
+  {
+   "name": "area_files",
+   "status": "wrong",
+   "evidence": "status.json and claims.md instead of agent.json and now.md with a cost line.",
+   "fix": "agent.json and now.md (cost line: tokens, cost, paid tools, pushes today) in the home area."
+  },
+  {
+   "name": "restart_md",
+   "status": "ok",
+   "evidence": "board/conductor.c/restart.md exists on IaC work/conductor.c (its own account; not read here).",
+   "fix": "Bring it up to date now (past the recycle point) and move it to the home area."
+  },
+  {
+   "name": "context_and_recycle",
+   "status": "wrong",
+   "evidence": "get_session context_usage 444,503 tokens; recycle point for conductors 375k (CLAUDE.md). Over by about 70k.",
+   "fix": "♻️ in title, hand-over in restart.md, ask cl-3.maestro gen 6 to start the successor now."
+  },
+  {
+   "name": "auto_compaction",
+   "status": "wrong",
+   "evidence": "get_session autocompact_state enabled true, enforced true, threshold 784,000. CLAUDE.md: no automatic compaction; recycle instead.",
+   "fix": "Recycle well before 784k so compaction never runs; tell cl-3.maestro gen 6 so the successor's set-up avoids it if a setting allows."
+  },
+  {
+   "name": "licence",
+   "status": "missing",
+   "evidence": "No License to Operate, no license.json, not in Site__Agent__Maestro account-c/licence/.",
+   "fix": "After the set-up fixes, ask cl-3.maestro gen 6 to add it to the round; four reviews, then license.json."
+  },
+  {
+   "name": "site_and_pages",
+   "status": "missing",
+   "evidence": "No own site or area pages.",
+   "fix": "Area pages in Site__Agent__Conductor rendered by site.json (area-site/1) with a Licence link (standard section 5)."
+  },
+  {
+   "name": "archive_ready",
+   "status": "ok",
+   "evidence": "get_session unpushed_work false.",
+   "fix": "Keep it so at every turn end."
+  }
+ ]
+}
