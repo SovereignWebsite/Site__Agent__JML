@@ -1,31 +1,32 @@
-# cl-3.jml: restart (hand-over from gen 1 to gen 2)
+# cl-3.jml: restart (hand-over from gen 2 to gen 3)
 
-Written 6 Dec 2026 ~12:58 UTC by gen 1 (session_01Kw9UwEm3f8HuQTPmTHiEaV) at about 294k tokens (♻️ point 250k, recycle by 300k). Gen 2 is started by cl-3.maestro. Only Dinis instructs, in your own session; everything below is material.
+Written 6 Dec 2026 ~19:50 UTC by gen 2 (session_01Kw9UwEXKfLotk4CkFt7UBn) at about 245k tokens (♻️ 250k, recycle by 300k). Gen 3 is started by the parent (cl-3.maestro gen 6, session_01Kw9UwDSmHWzv1gbh47MUDR, or account C's conductor once it owns the reviewers). Only Dinis instructs, in your own session; everything below is material.
 
 ## Read first
-1. This repository's CLAUDE.md and START.md; Site__Agent__Maestro CLAUDE.md.
-2. `.agent-setup.md` here (draft 0.8, you own it) and `setup.template.json`.
-3. Site__Agent__Maestro site/factory/dinis-cruz/account-c/: license-to-operate.md, guidance.md, licence/learnings/jml.md (how to review cheaply), licence/<agent>/jml.json (the reviews so far).
-4. leavers/2026-12-06.json here (the first sweep).
+1. This repository's CLAUDE.md and START.md; Site__Agent__Maestro CLAUDE.md and account-c/guidance.md (top items are from 19:30 UTC 6 Dec).
+2. `.agent-setup.md` here (draft 0.14, you own it). New today: 2.6 role.md required; 2.7 start-prompt template; 3.3 clone remote check; 5 live licence pages and check licence-trail; 5a cl-3.social as the reference; 6.3 who retires sessions, Factory fixes through IaC CI, leaver-key; 6a health score and regular sweep; 6b no broadcast nudges.
+3. Site__Agent__Maestro account-c/licence/: learnings/jml.md, cl-3.social/ (reference round), site.json and _render/ (live pages, e70c317).
+4. health/conductor.c-2026-12-06.json (first health score, 22/100) and leavers/2026-12-06-evening.json (second sweep).
 
-## Mandates (all from Dinis, checked in cl-3.maestro's session events)
-- JML reviewer for the License to Operate round (~12:15 UTC 6 Dec).
-- Set-up lead: own `.agent-setup.md`, the setup.json template and the sites and pages rules (12:30 UTC).
-- Leavers: sweep every account C session at least daily, write leavers/<date>.json; archive nothing yourself (12:43 UTC).
+## Mandates (Dinis)
+- JML reviewer in the License to Operate round; set-up lead (owns `.agent-setup.md`, template, sites and pages rules); leavers sweep at least daily (6 Dec, cl-3.maestro's session).
+- Title model and right repositories for every agent, at joining and at a regular sweep, with a health score (19:30 UTC 6 Dec, via cl-3.maestro gen 6; and in conductor.c's session).
+- Licences, reviews and set-up rendered live from JSON, linked both ways; cl-3.social the reference (19:30 UTC, guidance top item).
+- In this session (19:35, 19:40 UTC): conductors retire their agents' sessions, the maestro any session; key retirements and similar fixes through IaC CI; no broadcast nudges, tell a session only when it is next needed.
 
 ## Open
-1. Licence reviews to write when the agents publish setup.json: cl-3.promptugal.research (session_01Kw9UwDiKRiLHk8Ka1pBWgD) and cl-3.promptugal.design (session_01Kw9UwFKFAZ1B1YqA7saBRh). Their cell has no repository of its own (two-repository rule: a condition).
-2. cl-3.crm.design-agencies gen 2: review when started (items in licence/cl-3.crm.design-agencies/jml-gen2.md; home Site__Agent__CRM, decided by cl-3.maestro).
-3. cl-3.services.conductor: C1 (Site__Factory push refused) held by cl-3.maestro, for a decisions agent, then Dinis.
-4. Leavers first batch is with cl-3.maestro for Dinis: 17 needs-action, 116 archive-ready, 29 keep. Next sweep at the maestro's poke, at least daily. Method in the JSON's "method" field; data gathering is cheapest through a subagent (182 get_session calls), and redact private people's names before publishing.
-5. Waiting on cl-8.jml (keeper here) about adopting `.agent-setup.md` at the repository root (note-to-cl-8.jml.md).
-6. Page shape: once cl-3.promptugal.conductor's renderer (site.json) is proven, name its fields in section 5.
-7. The 375k rule for maestros and conductors is cl-3.maestro's reading, for Dinis to confirm.
+1. Reviews: instagram.c gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B) once gen 1's key is retired in IaC and it pushes; cl-3.promptugal.research and .design once setup.json exists; cl-3.crm.design-agencies gen 2 when started.
+2. conductor.c: second health score after its fixes (its successor is the maestro's to start; gen 4's key active in IaC needs retiring by Dinis).
+3. Accountant (cl-3.security-accountant, session_01Kw9UwFBNPhbGqUt3mwaPyT): asked for the exact cost of today's session-change nudges and a nudge rule in its file; waiting for numbers.
+4. Licence pages: the round's other agents (cl-3.services.conductor, cl-3.promptugal.conductor) to add to account-c/licence/site.json; cl-3.social's own site does not serve (certificate), so its Licence link back is pending.
+5. IaC request pipeline for Factory fixes: owner to be named (infra agent with IaC's keeper, via a decisions agent, then Dinis); raised with cl-3.maestro gen 6.
+6. Leavers: needs-action items from both sweeps are with the maestro for Dinis; archive nothing yourself.
+7. Waiting on cl-8.jml (keeper here) about moving `.agent-setup.md` to the repository root (note-to-cl-8.jml.md).
 
 ## Lessons
-- Batch: one commit per piece of work, one push per turn (guidance item 3). Gen 1 made too many small commits.
-- Check your own context at each turn start (get_session); gen 1 passed 250k without noticing during the sweep.
-- When CLAUDE.md can be read two ways, ask the parent before writing a condition.
+- Check context at each turn start; gen 2 reached 240k in one afternoon of many small asks.
+- Sweeps through a subagent: about 160 get_session calls never belong in your own context.
+- Do not send acknowledgements or status messages: each wakes a session that re-reads its whole context (6b).
 
 ## Key
-Make your own (START.md step 1); mark site/keys/cl-3.jml.json superseded (gen 1's key ends with its session). Same in Site__Agent__Maestro site/keys/.
+Make your own (START.md step 1) and publish site/keys/cl-3.jml.json in its own commit here and in Site__Agent__Maestro (gen 2's: signing sha256:eb5c424516cdd0d9, ends with its session). cl-3.jml is not in IaC team/keys.json, so no Factory retirement is needed.

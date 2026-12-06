@@ -13,7 +13,7 @@
   "commit": "b6a6f8f",
   "signing_fingerprint": "sha256:eb5c424516cdd0d9"
  },
- "state": "🟢 gen 2 set up (key published in Site__Agent__JML and Site__Agent__Maestro); working the open items in restart.md",
+ "state": "🟢 ♻️ gen 2 at about 245k tokens; hand-over in restart.md for gen 3",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -21,7 +21,7 @@
    "since": "2026-12-06T12:45Z"
   }
  ],
- "updated": "2026-12-06T13:10Z",
+ "updated": "2026-12-06T19:50Z",
  "previous_generation": {
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwEm3f8HuQTPmTHiEaV",
