@@ -1,0 +1,21 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "<account>.<area>.<role>@<owner>",
+ "session": "https://claude.ai/code/session_...",
+ "generation": 1,
+ "account": "<account>",
+ "parent": {"agent": "", "session": ""},
+ "started_at": "YYYY-MM-DDTHH:MMZ",
+ "basis": {"words": "", "where": "", "when": ""},
+ "lane": "",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__<Type>", "branch": "dev", "area": "site/factory/<owner>/<account>/<agent>/", "access": "push"},
+ "working_repositories": [{"repo": "", "branch": "dev", "role": "", "access": "read|push", "push_needed": false, "checked": ""}],
+ "key": {"file": "site/keys/<agent short name>.json", "commit": "", "signing_fingerprint": ""},
+ "title": "🟣 ▶️ <role emoji> <agent> (gen 1)",
+ "wake": "",
+ "budget": {"owner": "Dinis Cruz", "paid_tools": "none without Dinis's yes", "cost_line": "now.md"},
+ "recycle": {"mark": 250000, "recycle_by": 300000, "handover_file": "restart.md", "successor_started_by": ""},
+ "licence": {"file": "", "commit": ""},
+ "updated_at": ""
+}

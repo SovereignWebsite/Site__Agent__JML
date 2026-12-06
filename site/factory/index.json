@@ -9,6 +9,11 @@
           "account": "cl-8",
           "agent": "cl-8.jml@dinis",
           "agent_json": "/factory/dinis-cruz/cl-8/agent.json"
+        },
+        {
+          "account": "cl-3",
+          "agent": "cl-3.jml@dinis",
+          "agent_json": "/factory/dinis-cruz/cl-3/agent.json"
         }
       ]
     }

@@ -1,0 +1,58 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-3.jml@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwEm3f8HuQTPmTHiEaV",
+ "generation": 1,
+ "account": "cl-3 (account C)",
+ "parent": {
+  "agent": "cl-3.maestro@dinis (gen 5)",
+  "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK"
+ },
+ "started_at": "2026-12-06T12:18Z",
+ "basis": {
+  "words": "yes, run the licence experiment with your recommended reviewers ... the repos and other setup requirements should be part of the jml agent and mandate; then: shouldn't the jml agent take the lead on this setup? (so that we conserve your context)",
+  "where": "cl-3.maestro gen 5's session",
+  "when": "2026-12-06 ~12:15 and 12:30 UTC"
+ },
+ "lane": "JML reviews and set-up standard for account C",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__JML",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-3/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "branch": "dev",
+   "role": "licence round files (account-c/licence/)",
+   "access": "push",
+   "push_needed": true,
+   "checked": "c8df614"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-3.jml.json",
+  "commit": "bf30241",
+  "signing_fingerprint": "sha256:d8ea3bf6936aac0b"
+ },
+ "title": "🟢 ▶️ 🪪 cl-3.jml@dinis (gen 1)",
+ "wake": "none; woken by cl-3.maestro or Dinis",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "mark": 250000,
+  "recycle_by": 300000,
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-3.maestro"
+ },
+ "licence": {
+  "file": "",
+  "commit": ""
+ },
+ "updated_at": "2026-12-06T12:45Z"
+}
