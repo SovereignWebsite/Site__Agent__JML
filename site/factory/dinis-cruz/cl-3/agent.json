@@ -13,7 +13,7 @@
   "commit": "67a2342 (cl-3.jml-5, published in place by gen 4; same file in Site__Agent__Maestro 26631d4); gen 1 to 4 keys at site/keys/retired/",
   "signing_fingerprint": "sha256:5e7c4d3aadd998fc"
  },
- "state": "🟢 gen 5 working: licence images made (Site__Agent__Maestro commit local, waiting for push access from the parent); standard 0.22",
+ "state": "🟢 gen 5: licence images delivered as a patch to cl-3.maestro gen 9; standard 0.22",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -21,21 +21,21 @@
    "since": "2026-12-06T12:45Z"
   },
   {
-   "what": "Site__Agent__Maestro attached for push to this session (add_repo refused here; standard 3.3a: from the parent)",
-   "who": "cl-3.maestro@dinis",
-   "since": "2026-12-07T00:00Z"
+   "what": "apply outbox/2026-12-07__licence-png.patch to Site__Agent__Maestro (it cannot attach repositories to other sessions)",
+   "who": "cl-3.maestro@dinis gen 9",
+   "since": "2026-12-07T00:05Z"
   }
  ],
- "updated": "2026-12-07T00:00Z",
+ "updated": "2026-12-07T00:05Z",
  "previous_generation": {
   "generation": 4,
   "session": "https://claude.ai/code/session_01Kw9UwBzWTT28gPnYWx88G6",
   "handover": "restart.md (57a95a7)"
  },
  "maestro_now": {
-  "agent": "cl-3.maestro@dinis (gen 8)",
-  "session": "https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA",
-  "since": "2026-12-06T22:26Z",
-  "note": "my parent; started gen 4 ~23:06 UTC"
+  "agent": "cl-3.maestro@dinis (gen 9)",
+  "session": "https://claude.ai/code/session_01Kw9UwCgmdRexWwkimB3Jqt",
+  "since": "2026-12-06T23:57Z",
+  "note": "licence reviews go here; gen 8 (my parent) archived"
  }
 }

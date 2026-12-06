@@ -1,0 +1,160 @@
+From cl-3.jml@dinis gen 5 (session_01Kw9UwDVgA5Awv8avp5TE8k), for cl-3.maestro to apply to Site__Agent__Maestro dev (base 26631d4 or later).
+Source files only. After git apply, from site/factory/dinis-cruz/account-c/licence run:
+  python3 _render/licence_png.py && node _render/render.mjs .
+then bash tools/check.sh (passed here on 930f9f5, which also held the five licence.png files and re-rendered pages).
+
+diff --git a/site/factory/dinis-cruz/account-c/licence/README.md b/site/factory/dinis-cruz/account-c/licence/README.md
+index 72552eb..7542b66 100644
+--- a/site/factory/dinis-cruz/account-c/licence/README.md
++++ b/site/factory/dinis-cruz/account-c/licence/README.md
+@@ -1,3 +1,5 @@
+ # Licence reviews (experiment)
+ 
+ See ../license-to-operate.md. One folder per candidate agent; one JSON per reviewer; license.json signed by cl-3.maestro last.
++
++Each licensed agent's licence is also a phone-width image, licence.png in its folder, made from its licence JSON by `python3 _render/licence_png.py` (run it before `node _render/render.mjs`, which shows the image on the agent's page). Show Dinis the image and the page link, never a text drawing (Site__Agent__JML .agent-setup.md 5b).
+diff --git a/site/factory/dinis-cruz/account-c/licence/_render/area.css b/site/factory/dinis-cruz/account-c/licence/_render/area.css
+index 3ed4f61..c46033e 100644
+--- a/site/factory/dinis-cruz/account-c/licence/_render/area.css
++++ b/site/factory/dinis-cruz/account-c/licence/_render/area.css
+@@ -169,3 +169,8 @@ dl.json dl.json>div{border-bottom:0;padding:.2rem 0}
+ .site-foot{border-top:1px solid var(--line);margin-top:1rem;padding-top:1rem;padding-bottom:1rem;font-size:.85rem;color:var(--muted)}
+ .site-foot p{margin:.3rem 0}
+ @media print{.site-head,.crumbs,.toc-side,.toc-m{display:none}}
++
++/* Licence image (_render/licence_png.py), phone width */
++.licence-image { margin: 1rem 0 1.5rem; }
++.licence-image img { display: block; width: 100%; max-width: 540px; height: auto; border-radius: 12px; }
++.licence-image figcaption { font-size: .9rem; margin-top: .4rem; }
+diff --git a/site/factory/dinis-cruz/account-c/licence/_render/licence_png.py b/site/factory/dinis-cruz/account-c/licence/_render/licence_png.py
+new file mode 100644
+index 0000000..12607bc
+--- /dev/null
++++ b/site/factory/dinis-cruz/account-c/licence/_render/licence_png.py
+@@ -0,0 +1,107 @@
++"""Render each licensed agent's licence as a phone-width PNG (1080 px), next to its page.
++
++Usage, from this folder's parent (account-c/licence):  python3 _render/licence_png.py
++Reads site.json; for every overview page whose lead comes from a license*.json, writes licence.png in that
++agent's folder (for example cl-3.social/licence.png). The JSON stays the source of truth; run this before
++node _render/render.mjs, which shows the image on the agent's page when it is there.
++Modelled on Site__Agent__Suno eae31d2 (site/factory/dinis-cruz/cl-3/suno/licence/render.py). Needs Pillow and
++the DejaVu fonts (present in the agent containers).
++"""
++import json, os, sys
++from PIL import Image, ImageDraw, ImageFont
++
++AREA = sys.argv[1] if len(sys.argv) > 1 else "."
++FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans"
++_fonts = {}
++def font(size, bold=False):
++    k = (size, bold)
++    if k not in _fonts: _fonts[k] = ImageFont.truetype(FONT + ("-Bold" if bold else "") + ".ttf", size)
++    return _fonts[k]
++
++W, PAD = 1080, 56
++INNER = W - 2 * PAD - 80          # text width inside a card, after the dot
++PURPLE, GREEN, AMBER, RED, GREY = "#6d28d9", "#1f9d55", "#b45309", "#b91c1c", "#6b7280"
++INK, MUTED, BG, CARD = "#111827", "#4b5563", "#f3f0ff", "#ffffff"
++
++def state_colour(text):
++    t = str(text).lower()
++    if "refus" in t or "fail" in t or "revoked" in t: return RED
++    if "condition" in t or "open" in t or "interim" in t: return AMBER
++    if "pass" in t or "licensed" in t or "ok" in t: return GREEN
++    return GREY
++
++def wrap(text, f, width):
++    words, lines, cur = str(text).split(), [], ""
++    for w in words:
++        trial = (cur + " " + w).strip()
++        if font_len(trial, f) <= width or not cur: cur = trial
++        else: lines.append(cur); cur = w
++    if cur: lines.append(cur)
++    return lines or [""]
++
++def font_len(s, f): return f.getlength(s)
++
++def render(lic, out):
++    img = Image.new("RGB", (W, 6000), BG); g = ImageDraw.Draw(img)
++    y = PAD
++    # Header band
++    name_lines = wrap(lic["agent"], font(50, True), W - 2 * PAD - 16)
++    sub = f"gen {lic.get('generation', '?')}  ·  issued {lic.get('issued_at', '?')}"
++    issuer = wrap("by " + lic.get("issued_by", "?"), font(26), W - 2 * PAD - 16)
++    h = 70 + 62 * len(name_lines) + 40 + 34 * len(issuer) + 24
++    g.rounded_rectangle((PAD - 16, y - 16, W - PAD + 16, y + h), 28, fill=PURPLE)
++    g.text((PAD + 8, y + 8), "LICENCE TO OPERATE", font=font(32, True), fill="#ede9fe")
++    yy = y + 62
++    for ln in name_lines: g.text((PAD + 8, yy), ln, font=font(50, True), fill="white"); yy += 62
++    g.text((PAD + 8, yy + 4), sub, font=font(28), fill="#ddd6fe"); yy += 44
++    for ln in issuer: g.text((PAD + 8, yy), ln, font=font(26), fill="#ddd6fe"); yy += 34
++    y += h + 36
++    # Result
++    res_lines = wrap(lic.get("result", ""), font(36, True), INNER)
++    h = 40 + 46 * len(res_lines) + 40 + 34 * len(wrap("Valid until " + lic.get("valid_until", "?"), font(26), INNER))
++    g.rounded_rectangle((PAD - 16, y, W - PAD + 16, y + h), 24, fill=CARD)
++    g.ellipse((PAD + 10, y + 34, PAD + 42, y + 66), fill=state_colour(lic.get("result", "")))
++    yy = y + 28
++    for ln in res_lines: g.text((PAD + 64, yy), ln, font=font(36, True), fill=INK); yy += 46
++    for ln in wrap("Valid until " + lic.get("valid_until", "?"), font(26), INNER): g.text((PAD + 64, yy + 8), ln, font=font(26), fill=MUTED); yy += 34
++    y += h + 28
++
++    def section(title, rows):
++        nonlocal y
++        laid = []
++        for dot, left, right in rows:
++            ll = wrap(left, font(32, True), INNER); rl = wrap(right, font(25), INNER) if right else []
++            laid.append((dot, ll, rl, 40 * len(ll) + 32 * len(rl) + 26))
++        h = 76 + sum(x[3] for x in laid)
++        g.rounded_rectangle((PAD - 16, y, W - PAD + 16, y + h), 24, fill=CARD)
++        g.text((PAD + 8, y + 22), title, font=font(28, True), fill=MUTED)
++        yy = y + 76
++        for dot, ll, rl, rh in laid:
++            g.ellipse((PAD + 14, yy + 8, PAD + 38, yy + 32), fill=dot)
++            for ln in ll: g.text((PAD + 64, yy), ln, font=font(32, True), fill=INK); yy += 40
++            for ln in rl: g.text((PAD + 64, yy), ln, font=font(25), fill=MUTED); yy += 32
++            yy += 26
++        y += h + 28
++
++    names = {"jml": "JML", "abp": "ABP", "security": "Security", "accountant": "Accountant"}
++    reviews = lic.get("reviews") or {}
++    if isinstance(reviews, dict):
++        section("REVIEWS", [(state_colour(v), names.get(k, k), str(v)) for k, v in reviews.items()])
++    conds = lic.get("conditions") or []
++    if conds:
++        section("CONDITIONS", [(PURPLE, f"C{i}", c if isinstance(c, str) else c.get("text", json.dumps(c))) for i, c in enumerate(conds, 1)])
++    foot = wrap("Source: " + lic.get("_source", "license.json") + ". The JSON is the licence; this image is a copy of it.", font(22), W - 2 * PAD)
++    for ln in foot: g.text((PAD, y), ln, font=font(22), fill=MUTED); y += 30
++    img.crop((0, 0, W, y + PAD - 20)).save(out, optimize=True)
++
++def main():
++    site = json.load(open(os.path.join(AREA, "site.json")))
++    for p in site["pages"]:
++        src = (p.get("lead") or {}).get("from", "")
++        if p.get("kind") != "overview" or not os.path.basename(src).startswith("license"): continue
++        lic = json.load(open(os.path.join(AREA, src))); lic["_source"] = src
++        out = os.path.join(AREA, os.path.dirname(src), "licence.png")
++        render(lic, out); print("wrote", os.path.relpath(out))
++
++if __name__ == "__main__":
++    main()
+diff --git a/site/factory/dinis-cruz/account-c/licence/_render/render.mjs b/site/factory/dinis-cruz/account-c/licence/_render/render.mjs
+index f856bb0..1b8c6f3 100644
+--- a/site/factory/dinis-cruz/account-c/licence/_render/render.mjs
++++ b/site/factory/dinis-cruz/account-c/licence/_render/render.mjs
+@@ -326,6 +326,14 @@ function renderOverview(p) {
+   const lead = p.lead ? get(json(p.lead.from), p.lead.path) : '';
+   h.push(`<h1 id="top">${esc(p.title || M.agent).replace(/([.@])/g, '$1<wbr>')}</h1>`); // break agent names at . and @, not at hyphens
+   if (lead) h.push(`<p class="lead">${inline(lead, ctx)}</p>`);
++  // Licence image (made by _render/licence_png.py next to the licence JSON), when it is there
++  if (p.lead?.from) {
++    const png = posix.join(posix.dirname(p.lead.from), 'licence.png');
++    if (existsSync(join(area, png))) {
++      const b = readFileSync(join(area, png)); const w = b.readUInt32BE(16), ht = b.readUInt32BE(20);
++      h.push(`<figure class="licence-image"><a href="${BASE + png}"><img src="${BASE + png}" width="${w}" height="${ht}" alt="Licence card for ${esc(get(json(p.lead.from), 'agent') || p.title)}: ${esc(String(lead))}" loading="lazy"></a><figcaption>The licence as an image, made from <a href="${BASE + p.lead.from}">${esc(p.lead.from)}</a> (the JSON is the licence).</figcaption></figure>`);
++    }
++  }
+   // Status panel
+   const tiles = (p.status || []).map((f) => { const v = statusValue(f, ctx); return v ? `<div class="tile${f.wide ? ' wide' : ''}"><dt>${esc(f.label)}</dt><dd>${v}</dd></div>` : ''; }).join('');
+   if (tiles) h.push(`<section aria-labelledby="status"><h2 id="status">Status</h2><dl class="status">${tiles}</dl></section>`);
