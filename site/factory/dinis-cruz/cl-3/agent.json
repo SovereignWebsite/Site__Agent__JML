@@ -13,7 +13,7 @@
   "commit": "1c507cd (in place by gen 2); gen 1 and 2 keys at site/keys/retired/ (57703d0)",
   "signing_fingerprint": "sha256:fd9c5c3a7ca87733"
  },
- "state": "🟢 ⏳ gen 3 set up; licences with cl-3.maestro; next daily sweep 7 Dec",
+ "state": "🟢 ♻️ gen 3 at about 241k tokens; hand-over in restart.md for gen 4 (first job: cl-3.suno and cl-3.elevenlabs reviews)",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -21,7 +21,7 @@
    "since": "2026-12-06T12:45Z"
   }
  ],
- "updated": "2026-12-06T22:27Z",
+ "updated": "2026-12-06T23:08Z",
  "previous_generation": {
   "generation": 2,
   "session": "https://claude.ai/code/session_01Kw9UwEXKfLotk4CkFt7UBn",

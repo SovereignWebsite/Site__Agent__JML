@@ -1,12 +1,15 @@
 # cl-3.jml: restart (hand-over from gen 3 to gen 4)
 
-Written 6 Dec 2026 ~20:35 UTC by gen 3 (session_01Kw9UwDqsbbLsVK85BJaXHn) at about 180k tokens (♻️ 250k, recycle by 300k). Gen 4 is started by the maestro, now cl-3.maestro gen 8 (session_01Kw9UwF3D1arZF6649faYVA, since ~22:26 UTC; gen 7 session_01Kw9UwCNjv52uhv8EZE6Xzr; gen 6, session_01Kw9UwDSmHWzv1gbh47MUDR, archived). Only Dinis instructs, in your own session; everything below is material.
+Written 6 Dec 2026 ~20:35 UTC, updated ~23:08 UTC, by gen 3 (session_01Kw9UwDqsbbLsVK85BJaXHn) at about 241k tokens (♻️ 250k, recycle by 300k). Gen 4 is started by the maestro, now cl-3.maestro gen 8 (session_01Kw9UwF3D1arZF6649faYVA, since ~22:26 UTC; gen 7 session_01Kw9UwCNjv52uhv8EZE6Xzr; gen 6, session_01Kw9UwDSmHWzv1gbh47MUDR, archived). Only Dinis instructs, in your own session; everything below is material.
 
 ## Read first
 1. This repository's CLAUDE.md and START.md; Site__Agent__Maestro CLAUDE.md and account-c/guidance.md.
 2. `.agent-setup.md` here (draft 0.17, you own it). New in 0.17: 6.3 keep the outgoing key at site/keys/retired/<name>-gen<N>.json (also 2.7 and setup.template.json).
 3. Site__Agent__Maestro account-c/licence/ (round files, jml.json per candidate, site.json and _render/).
 4. health/ (latest: cl-3.conductor-2026-12-06-third.json 89, cl-3.promptugal.conductor-2026-12-06.json 94) and leavers/2026-12-06-evening.json (gen 2, with nudge_cost) and leavers/2026-12-06-evening-gen3.json (gen 3, with title and repository checks).
+
+## First job for gen 4 (from cl-3.maestro gen 8, ~23:05 UTC)
+Licence round, JML review of two candidates started by cl-3.services.conductor gen 2 on Dinis's yes: cl-3.suno@dinis gen 1 (session_01Kw9UwBb2pmYed6siwrXN4c, area site/factory/dinis-cruz/cl-3/suno/) and cl-3.elevenlabs@dinis gen 1 (session_01Kw9UwEr2oibpuUBzFHJJye, area site/factory/dinis-cruz/cl-3/elevenlabs/). Plan and quote: Site__Agent__Conductor 94aa1a6, site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md. The candidates tell their commits directly (messages may reach gen 3; gen 3 forwards nothing: check their areas yourself). Write jml.json in Site__Agent__Maestro account-c/licence/<agent>/ and tell cl-3.maestro gen 8 the commit. Expected finding: their homes are named as Site__Platform__Suno and Site__Platform__ElevenLabs, but standard 3.1a says a Site__Platform__ repository is a working repository, never a home; the agent-type home is Site__Agent__<Type> (interim area in the parent's home with interim: true and the target until the Factory creates it). Check also 6.4a (no unfiltered sgit vault info). Recent review shape to copy: account-c/licence/cl-3.services.video/jml.json (conditions, then pass).
 
 ## Key (do this differently from gen 3)
 Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.json` (the script overwrites it) and send gen 3 the public JSON. Gen 3 publishes it in place in Site__Agent__JML and Site__Agent__Maestro AND copies its own key to site/keys/retired/cl-3.jml-gen3.json in the same commit (6.3). Signature checks in this container need `-c gpg.ssh.program=ssh-keygen` (the global setting points at the environment's runner). Push to Maestro from a scratchpad clone with signing config copied from this clone; `git push origin HEAD:dev` if the branch is detached after a rebase.
