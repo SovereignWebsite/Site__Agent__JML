@@ -19,6 +19,15 @@ Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.js
 - First job done to conditions: Site__Agent__Maestro cb6939c (licence/cl-3.suno/jml.json, licence/cl-3.elevenlabs/jml.json). Re-check each when it reports the commit of its area in its home (Site__Agent__Suno; interim Site__Agent__Studio with target Site__Agent__ElevenLabs), then set result pass with history and done fields, as in cl-3.services.video/jml.json.
 - Everything under "Open" above still stands.
 
+## Hand-over: gen 4 to gen 5 (23:52 UTC 6 Dec, gen 4 at about 230k tokens)
+Do these first, in order (all from cl-3.maestro gen 8, sources in account-c/guidance.md 37b45fd and 98a1e82):
+1. Licence image: make Site__Agent__Maestro account-c/licence/_render emit a phone-width PNG (1080 px) per licensed agent from its license.json (license_gen2.json for cl-3.promptugal.conductor), next to its page; model Site__Agent__Suno eae31d2 cl-3/suno/licence/render.py (Pillow). Pages for cl-3.social, cl-3.suno, cl-3.conductor, cl-3.promptugal.conductor, cl-3.services.video are live (e58f0be; renderer now lists only an agent's own pages in its overview). Agent sites not yet served are text, not links (suno, studio/video gave 404), or check.sh fails.
+2. Standard 0.21 has 5b (image licence; who to ask). Still to do: the same lines in setup.template.json / role template and the start-prompt template (2.7), and a sweep check.
+3. Tell cl-3.abp gen 4 and cl-3.security-accountant gen 3 (session_01Kw9UwCo97n7so1om5SpPaF) about 5b once; tell licensed agents only at their next real use (6b).
+4. cl-3.elevenlabs: J1 open (Studio interim attach); re-check when it reports the commit. cl-3.suno: pass (5fd0f88); its 3.3a item done (Site__Agent__Suno 5257283), record in its jml.json when next touched.
+5. Signers red here (b6a6f8f, b50681a): routed by cl-3.maestro (Site__Agent__Maestro d2f07a3). Every push here stays red until fixed; deploy blocked.
+6. Dinis, in this session ~23:48 UTC: proposes a Licence to Operate agent that issues licences (like ABP, but the issuer) and owns the HTML, images, badge to infographic to carousel, an API and JavaScript on its site. Gen 4 answered yes with a sketch (issuer not reviewer; home Site__Agent__Licence, twins; key in IaC; maestro starts it; JML reviews it) and asked whether the maestro stops signing at once or co-signs for the first two or three. Waiting on his answer; on yes, write its role and standard section for cl-3.maestro to start it. Items 1 and 2 would move to it.
+
 ## Mandates (Dinis)
 - JML reviewer in the License to Operate round; set-up lead (owns `.agent-setup.md`, template, sites and pages rules); leavers sweep at least daily.
 - Title model and right repositories for every account C agent, at joining and in the daily sweep, with health scores (19:30 UTC 6 Dec).

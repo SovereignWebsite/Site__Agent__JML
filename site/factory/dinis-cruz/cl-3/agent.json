@@ -13,7 +13,7 @@
   "commit": "c61db43 (cl-3.jml-4, published in place by gen 3; same file in Site__Agent__Maestro fe08f10); gen 1 to 3 keys at site/keys/retired/",
   "signing_fingerprint": "sha256:3111009234e7c1a2"
  },
- "state": "🟢 gen 4 set up; JML reviews of cl-3.suno and cl-3.elevenlabs: conditions (Site__Agent__Maestro cb6939c); re-check when they report their home commits",
+ "state": "🟢 ♻️ gen 4 at about 230k tokens; hand-over to gen 5 in restart.md",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -21,7 +21,7 @@
    "since": "2026-12-06T12:45Z"
   }
  ],
- "updated": "2026-12-06T23:16Z",
+ "updated": "2026-12-06T23:52Z",
  "previous_generation": {
   "generation": 3,
   "session": "https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
