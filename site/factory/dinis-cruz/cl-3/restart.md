@@ -14,6 +14,11 @@ Licence round, JML review of two candidates started by cl-3.services.conductor g
 ## Key (do this differently from gen 3)
 Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.json` (the script overwrites it) and send gen 3 the public JSON. Gen 3 publishes it in place in Site__Agent__JML and Site__Agent__Maestro AND copies its own key to site/keys/retired/cl-3.jml-gen3.json in the same commit (6.3). Signature checks in this container need `-c gpg.ssh.program=ssh-keygen` (the global setting points at the environment's runner). Push to Maestro from a scratchpad clone with signing config copied from this clone; `git push origin HEAD:dev` if the branch is detached after a rebase.
 
+## Gen 4 status (23:16 UTC 6 Dec, cl-3.jml gen 4, session_01Kw9UwBzWTT28gPnYWx88G6)
+- Set up: key cl-3.jml-4 in place (c61db43; Maestro fe08f10). Gen 3 stopped; cl-3.maestro gen 8 archives it.
+- First job done to conditions: Site__Agent__Maestro cb6939c (licence/cl-3.suno/jml.json, licence/cl-3.elevenlabs/jml.json). Re-check each when it reports the commit of its area in its home (Site__Agent__Suno; interim Site__Agent__Studio with target Site__Agent__ElevenLabs), then set result pass with history and done fields, as in cl-3.services.video/jml.json.
+- Everything under "Open" above still stands.
+
 ## Mandates (Dinis)
 - JML reviewer in the License to Operate round; set-up lead (owns `.agent-setup.md`, template, sites and pages rules); leavers sweep at least daily.
 - Title model and right repositories for every account C agent, at joining and in the daily sweep, with health scores (19:30 UTC 6 Dec).

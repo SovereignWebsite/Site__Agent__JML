@@ -1,19 +1,19 @@
 {
  "agent": "cl-3.jml@dinis",
- "generation": 3,
- "session": "https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
+ "generation": 4,
+ "session": "https://claude.ai/code/session_01Kw9UwBzWTT28gPnYWx88G6",
  "account": "cl-3 (account C)",
  "parent": {
-  "agent": "cl-3.maestro@dinis (gen 6)",
-  "session": "https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR"
+  "agent": "cl-3.maestro@dinis (gen 8)",
+  "session": "https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA"
  },
  "role": "JML reviewer for the License to Operate round on account C, and the set-up lead (Dinis, 6 Dec 2026 12:30 UTC, in cl-3.maestro's session); leavers sweep at least daily (Dinis, 12:43 UTC)",
  "key": {
   "file": "site/keys/cl-3.jml.json",
-  "commit": "1c507cd (in place by gen 2); gen 1 and 2 keys at site/keys/retired/ (57703d0)",
-  "signing_fingerprint": "sha256:fd9c5c3a7ca87733"
+  "commit": "c61db43 (cl-3.jml-4, published in place by gen 3; same file in Site__Agent__Maestro fe08f10); gen 1 to 3 keys at site/keys/retired/",
+  "signing_fingerprint": "sha256:3111009234e7c1a2"
  },
- "state": "🟢 ♻️ gen 3 at about 241k tokens; hand-over in restart.md for gen 4 (first job: cl-3.suno and cl-3.elevenlabs reviews)",
+ "state": "🟢 gen 4 set up; JML reviews of cl-3.suno and cl-3.elevenlabs: conditions (Site__Agent__Maestro cb6939c); re-check when they report their home commits",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -21,16 +21,16 @@
    "since": "2026-12-06T12:45Z"
   }
  ],
- "updated": "2026-12-06T23:08Z",
+ "updated": "2026-12-06T23:16Z",
  "previous_generation": {
-  "generation": 2,
-  "session": "https://claude.ai/code/session_01Kw9UwEXKfLotk4CkFt7UBn",
-  "handover": "restart.md (5891389)"
+  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
+  "handover": "restart.md (3186766)"
  },
  "maestro_now": {
   "agent": "cl-3.maestro@dinis (gen 8)",
   "session": "https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA",
   "since": "2026-12-06T22:26Z",
-  "note": "gen 7 (session_01Kw9UwCNjv52uhv8EZE6Xzr) handed over; gen 6, my parent, archived"
+  "note": "my parent; started gen 4 ~23:06 UTC"
  }
 }

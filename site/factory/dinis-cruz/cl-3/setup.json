@@ -1,14 +1,14 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-3.jml@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
- "generation": 3,
+ "session": "https://claude.ai/code/session_01Kw9UwBzWTT28gPnYWx88G6",
+ "generation": 4,
  "account": "cl-3 (account C)",
  "parent": {
-  "agent": "cl-3.maestro@dinis (gen 6)",
-  "session": "https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR"
+  "agent": "cl-3.maestro@dinis (gen 8)",
+  "session": "https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA"
  },
- "started_at": "2026-12-06T19:40Z",
+ "started_at": "2026-12-06T23:06Z",
  "basis": {
   "words": "yes, run the licence experiment with your recommended reviewers ... the repos and other setup requirements should be part of the jml agent and mandate; then: shouldn't the jml agent take the lead on this setup? (so that we conserve your context)",
   "where": "cl-3.maestro gen 5's session",
@@ -34,10 +34,10 @@
  ],
  "key": {
   "file": "site/keys/cl-3.jml.json",
-  "commit": "1c507cd (published in place by gen 2; same file in Site__Agent__Maestro)",
-  "signing_fingerprint": "sha256:fd9c5c3a7ca87733"
+  "commit": "c61db43 (cl-3.jml-4, published in place by gen 3; same file in Site__Agent__Maestro fe08f10); gen 1 to 3 keys at site/keys/retired/",
+  "signing_fingerprint": "sha256:3111009234e7c1a2"
  },
- "title": "🟢 ▶️ 🪪 cl-3.jml@dinis (gen 3)",
+ "title": "🟢 ▶️ 🪪 cl-3.jml@dinis (gen 4)",
  "wake": "none; woken by cl-3.maestro or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -55,7 +55,7 @@
   "commit": "",
   "state": "none issued for cl-3.jml; reviewer role given by Dinis (12:30 UTC 6 Dec)"
  },
- "updated_at": "2026-12-06T20:15Z",
+ "updated_at": "2026-12-06T23:16Z",
  "previous_generations": [
   {
    "generation": 1,
