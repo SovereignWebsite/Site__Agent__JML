@@ -4,18 +4,65 @@
  "session": "https://claude.ai/code/session_...",
  "generation": 1,
  "account": "<account>",
- "parent": {"agent": "", "session": ""},
+ "parent": {
+  "agent": "",
+  "session": ""
+ },
  "started_at": "YYYY-MM-DDTHH:MMZ",
- "basis": {"words": "", "where": "", "when": ""},
+ "basis": {
+  "words": "",
+  "where": "",
+  "when": ""
+ },
+ "start_prompt": "link to the start prompt (commit or event id), optional",
  "lane": "",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
- "home_repository": {"repo": "SovereignWebsite/Site__Agent__<Type>", "branch": "dev", "area": "site/factory/<owner>/<account>/<agent>/", "access": "push"},
- "working_repositories": [{"repo": "", "branch": "dev", "role": "", "access": "read|push", "push_needed": false, "checked": ""}],
- "key": {"file": "site/keys/<agent short name>.json", "commit": "", "signing_fingerprint": ""},
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__<Type>",
+  "branch": "dev",
+  "area": "site/factory/<owner>/<account>/<agent>/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {
+   "repo": "",
+   "branch": "dev",
+   "role": "",
+   "access": "read|push",
+   "push_needed": false,
+   "checked": ""
+  }
+ ],
+ "key": {
+  "file": "site/keys/<agent short name>.json",
+  "commit": "",
+  "signing_fingerprint": ""
+ },
  "title": "🟣 ▶️ <role emoji> <agent> (gen 1)",
  "wake": "",
- "budget": {"owner": "Dinis Cruz", "paid_tools": "none without Dinis's yes", "cost_line": "now.md"},
- "recycle": {"mark": 250000, "recycle_by": 300000, "handover_file": "restart.md", "successor_started_by": ""},
- "licence": {"file": "", "commit": ""},
- "updated_at": ""
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "opus (served claude-opus-5-5)",
+  "paid_tools": "none",
+  "sg_send": "free for now (Dinis, 6 Dec 2026)",
+  "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "mark": 250000,
+  "recycle_by": 300000,
+  "handover_file": "restart.md",
+  "successor_started_by": ""
+ },
+ "licence": {
+  "file": "",
+  "commit": ""
+ },
+ "updated_at": "",
+ "credentials_used": {
+  "used": [
+   "GitHub (session)"
+  ],
+  "not_used": "no other credential"
+ }
 }
