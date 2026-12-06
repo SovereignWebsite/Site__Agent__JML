@@ -1,0 +1,3097 @@
+{
+ "schema": "agent.leavers/1",
+ "account": "cl-3 (account C)",
+ "swept_by": "cl-3.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwEm3f8HuQTPmTHiEaV",
+ "swept_at": "2026-12-06T12:55Z",
+ "basis": "Dinis, ~12:43 UTC 6 Dec, in cl-3.maestro's session: \"clean up and archive these past sessions ... makes sure we: a) don't have anything in one of these 'live' sessions that needs to be kept, and b) don't have sessions open that can be closed (and opened up quickly when needed in a particular account)\"",
+ "privacy":"names of private people in session titles and summaries are replaced by [a person] or [client]; the session id identifies each session.","method": "list_sessions (mine, all pages) and get_session for every non-archived session; keep = on account C's running list (Site__Agent__Maestro account-c/now.md) or started today, or active since 4 Dec; needs-action = get_session unpushed_work true, a summary saying work was left local, or keys or vaults mentioned without a held.json entry; archive-ready = handed over or idle since before 4 Dec with nothing unpushed known. 'unknown (flag absent)' means get_session no longer reports the flag (usually an old, reclaimed container): anything unpushed there is already out of reach, and archiving keeps the transcript, read-only, and can be undone (unarchive_session).",
+ "rule": "JML archives nothing. The parent does: cl-3.maestro for maestros, conductors and orphans (parent archived or none); a live conductor for its own agents. First batch goes to Dinis through cl-3.maestro before any archive.",
+ "totals": {
+  "sessions": 182,
+  "already_archived": 20,
+  "swept": 162,
+  "keep": 29,
+  "archive-ready": 116,
+  "needs-action": 17
+ },
+ "sessions": [
+  {
+   "session": "session_01Kw9UwEZvw2EdgWgea4BQyC",
+   "title": "Historian role setup and onboarding",
+   "verdict": "needs-action",
+   "why": "summary mentions keys or vaults: confirm they are sealed to the maestro (held.json) first",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "check: summary mentions keys or vaults",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T07:23Z",
+    "unpushed_work": "absent",
+    "used_tokens": 323624,
+    "recent_action": "Timeline finished and signed; closing note sent to conductor; own task paused. Vault keys (onboarding step 4) still await the user's word.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBfr3eaLwdWsDzwpVT",
+   "title": "cloudformation.aws.c@SovereignWebsite.dinis",
+   "verdict": "needs-action",
+   "why": "summary says work was left local",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 154092,
+    "recent_action": "Commit 1b20abb stays local and unpushed; aws.c has the note text and will commit it as keeper, since this key isn't in team/keys.json.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFKRKfwjNjABzDxUhg",
+   "title": "journalist.aws.c@SovereignWebsite.dinis",
+   "verdict": "needs-action",
+   "why": "summary says work was left local",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 166478,
+    "recent_action": "Commits held unpushed on dev: docs/journal/** is not in abp.json and the key is not in the Factory. Files went to aws.c, which will land them.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCfsZCBz1rXEx4QmRP",
+   "title": "vaults.aws.c@SovereignWebsite.dinis",
+   "verdict": "needs-action",
+   "why": "summary mentions keys or vaults: confirm they are sealed to the maestro (held.json) first",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "check: summary mentions keys or vaults",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T03:34Z",
+    "unpushed_work": "absent",
+    "used_tokens": 154452,
+    "recent_action": "",
+    "open_question": "yes to set up signing with my sgit key, so I can commit and push docs/vaults/2026-11-23__01-three-vaults.md"
+   }
+  },
+  {
+   "session": "session_01Kw9UwB35ChAbPQwgW51gET",
+   "title": "c.[client].design (SovereignWebsite)",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-26T04:04Z",
+    "unpushed_work": true,
+    "used_tokens": 273267,
+    "recent_action": "Five distinct designs (Shelf, Editorial, Voice, Archive, Poster) merged into dev at e041e4b; the photos still need original files from you.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBNK6JRSRJ7P7LftYD",
+   "title": "c.hub (SovereignWebsite)",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-27T14:18Z",
+    "unpushed_work": true,
+    "used_tokens": 344204,
+    "recent_action": "",
+    "open_question": "And are you still thinking about the hub team I proposed?"
+   }
+  },
+  {
+   "session": "session_01Kw9UwEUDt4TBxpSmfPmG3S",
+   "title": "c.auto-ontology (account-c): NVIDIA Auto Ontology cell",
+   "verdict": "needs-action",
+   "why": "summary mentions keys or vaults: confirm they are sealed to the maestro (held.json) first",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "check: summary mentions keys or vaults",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T12:51Z",
+    "unpushed_work": "absent",
+    "used_tokens": 126512,
+    "recent_action": "",
+    "open_question": "Answer the brief: pick a use (1 recommended); give a repo and site name via factory.c; provide a Docker Compose environment with an NVIDIA API key secret; say yes or no to showing RiskMandate as SQL m"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDKx249j6tWdeY93bd",
+   "title": "padel.c@SovereignWebsite.dinis",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBwGEprxNQqNtSbzyj",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T12:53Z",
+    "unpushed_work": true,
+    "used_tokens": 287078,
+    "recent_action": "",
+    "open_question": "**My signing key:** should I send the commit to factory.c as a patch, or will you allow this session to push?"
+   }
+  },
+  {
+   "session": "session_01Kw9UwEvbeL68y7z8p3zfUn",
+   "title": "c.cloudflare (account-c): Cloudflare agents and edge integrations cell",
+   "verdict": "needs-action",
+   "why": "summary mentions keys or vaults: confirm they are sealed to the maestro (held.json) first",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "check: summary mentions keys or vaults",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T15:54Z",
+    "unpushed_work": "absent",
+    "used_tokens": 133982,
+    "recent_action": "Plan v2 pushed to work/c.cloudflare (commit 5508c80) with account and token setup steps in section 5",
+    "open_question": "create Cloudflare account and API token, set CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN env secrets, restart session, say go"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCZM9bNKA397HLKvYx",
+   "title": "c.sg-send (account-c): SG/Send Agile Cell",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T15:55Z",
+    "unpushed_work": true,
+    "used_tokens": 115510,
+    "recent_action": "SG/Send Agile Cell plan drafted: four roles, file-sharing skill first, then one-command AWS deploy",
+    "open_question": "Reply with a yes or changes to the plan; which account the existing team and new roles run on (A or C); AWS accounts and regions the deployment may be tested in; permission to ask existing teams for a"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDabqMgYPceHrQFUa1",
+   "title": "c.agile-cells (SovereignWebsite)",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-29T01:21Z",
+    "unpushed_work": true,
+    "used_tokens": 428513,
+    "recent_action": "",
+    "open_question": "Reply \"yes\" to attach AgentiCCells/AgentiCCells__Agent__Agile-Cells (and/or AgentiCCells__Site__AgentiCCells-Org), and say whether the agent home should move to AgileCells (AgileCells__Agent__Agile-Ce"
+   }
+  },
+  {
+   "session": "session_01Kw9UwFhtgjn47iC3fRu3qr",
+   "title": "c.motion (account-c): story animations as code (architect + dev)",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-29T06:50Z",
+    "unpushed_work": true,
+    "used_tokens": 161221,
+    "recent_action": "Direct answer sent to c.productions on loading a 3D GLB and sprite sheet with time-only frames; branch left at 90828fa, nothing on dev",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwE5jHWPQDPK2xpyU7R",
+   "title": "[archived] c.productions-social (account-c)",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFfeW9MLEzbUu7izeW",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-29T16:34Z",
+    "unpushed_work": true,
+    "used_tokens": 610936,
+    "recent_action": "v0.4 of \"How we publish\" is ready at studio.agents.sovereignweb.site/productions/social-posting/v0.4/; approve it by recording on iPad and sending the SG/Send link",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwD6Pgz7NHjxqw62Fnd",
+   "title": "c.productions-abp (account-c): RiskMandate ABP film (successor, in its cell repository)",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": true,
+    "used_tokens": 309538,
+    "recent_action": "",
+    "open_question": "Dinis's notes on treatment section 7, and confirm this cell takes Film 2"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCoBM4k2sMQP3AeT2g",
+   "title": "c.productions-crm (account-c): \"A CRM to run Agile Cells\" + \"Lock the workflow in code\"",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": true,
+    "used_tokens": 308291,
+    "recent_action": "",
+    "open_question": "Dinis's word to proceed on treatment v0.3 of 'A CRM to run Agile Cells'"
+   }
+  },
+  {
+   "session": "session_01Kw9UwFCpCsbLTAqM7nMQu6",
+   "title": "audience-panel (account-c): Production Office",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": true,
+    "used_tokens": 613153,
+    "recent_action": "Production office handed to c.productions generation 4 (session_01Kw9UwFKKcjpnjowyxD9JQD) from 23:12 UTC 5 Dec; recorded in now.md (dev a01f588)",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDW2Fr5V1kErtGd4Te",
+   "title": "design.c@SovereignWebsite.dinis (account-c designer)",
+   "verdict": "needs-action",
+   "why": "unpushed work in its container: push it (or confirm it is scratch) before archiving",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": true,
+    "used_tokens": 409139,
+    "recent_action": "c.productions restarted as session_01Kw9UwFKKcjpnjowyxD9JQD (23:12 UTC, 5 Dec); film items now route there; nothing waiting on user",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBbdHhsqenPXQsZ2x5",
+   "title": "c.abp (account-c): ABP agent, evidence for the ABP film",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-04T13:42Z",
+    "unpushed_work": false,
+    "used_tokens": 278901,
+    "recent_action": "",
+    "open_question": "grant c.abp send_message, or accept that its reports reach conductor.c only through you"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDnbQcmkg41QpgtgNi",
+   "title": "higgsfield.c@SovereignWebsite.dinis",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBwGEprxNQqNtSbzyj",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-04T13:42Z",
+    "unpushed_work": false,
+    "used_tokens": 486852,
+    "recent_action": "No new work for conductor.c; account C coordination home is site/factory/dinis-cruz/account-c/ in Site__Agent__Maestro",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEhox7aFQtXsNDZr1t",
+   "title": "journalist@newsroom",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-04T13:43Z",
+    "unpushed_work": "absent",
+    "used_tokens": 205086,
+    "recent_action": "Relaying messages to conductor.c in real time; left the c.maestro heartbeat and @inbox task untouched and sent no reply.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDrFAtuBVbN96YAd3i",
+   "title": "c.editor (PrompTugal, account C)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEdtnvAZ5KtsveFEiy",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T16:01Z",
+    "unpushed_work": false,
+    "used_tokens": 157422,
+    "recent_action": "",
+    "open_question": "grant this session push access to PrompTugal__News__Website__WebSumit-Edition"
+   }
+  },
+  {
+   "session": "session_01Kw9UwFaFZ77uMR2yZ48Kcg",
+   "title": "c.crm.dev (account-c): CRM agent",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T16:02Z",
+    "unpushed_work": "absent",
+    "used_tokens": 318905,
+    "recent_action": "Renamed maestro to cl-3.maestro@dinis in restart.md (commit 8ef83ed, pushed to dev); agent.json still has the old name, and the cell remains in real-time mode with roles idle.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCNs76RhVM5EgPiweB",
+   "title": "padel-coach.c: keeper of padel-coach.sport.template",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "its parent (padel.c@SovereignWebsite.dinis)",
+   "parent": "session_01Kw9UwDKx249j6tWdeY93bd",
+   "parent_state": "live",
+   "secrets": "check: summary mentions keys or vaults",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T16:02Z",
+    "unpushed_work": false,
+    "used_tokens": 555495,
+    "recent_action": "C maestro renamed to cl-3.maestro@dinis; restart.md updated and pushed to dev; vault awaits Dinis's word",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwAzhau7Us55PugP2V2",
+   "title": "c.aws (SovereignWebsite)",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T16:02Z",
+    "unpushed_work": "absent",
+    "used_tokens": 416699,
+    "recent_action": "Maestro renamed to cl-3.maestro@dinis; session and signing key unchanged, no reply needed",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEQb6jZQ17nxMfkAVB",
+   "title": "c.feedback (SovereignWebsite)",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "check: summary mentions keys or vaults",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T16:02Z",
+    "unpushed_work": false,
+    "used_tokens": 504609,
+    "recent_action": "Account C maestro renamed to cl-3.maestro@dinis; session and key unchanged",
+    "open_question": "answer: replies to AWS readers, where page tokens sit, one vault or one per account, draining schedule"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCwsypjxF5oCMCsgGd",
+   "title": "c.sgit (account-c): SGit platform Agile Cell",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-12-05T16:13Z",
+    "unpushed_work": "absent",
+    "used_tokens": 332780,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFQ86g2ZeXQ2edTAjh",
+   "title": "c.factory (SovereignWebsite)",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T23:12Z",
+    "unpushed_work": "absent",
+    "used_tokens": 154471,
+    "recent_action": "",
+    "open_question": "say go on: merge release dispatch, release Newsreel v1 and v2 (after that merge), merge conductors, land conductor.c's key, merge link retry, and run AgileCells org apply (after adding FACTORY_APP_ID"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDj6ZDK7635hSMBzyT",
+   "title": "c.productions-datacentres (SovereignWebsite)",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBmtg1sRfbRHgRvpLL",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": false,
+    "used_tokens": 560727,
+    "recent_action": "",
+    "open_question": "Dinis to supply the upload credential"
+   }
+  },
+  {
+   "session": "session_01Kw9UwBxjJKgRmX4QCZdJF6",
+   "title": "c.productions-locked (account-c): \"Lock the workflow in code\"",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": false,
+    "used_tokens": 291459,
+    "recent_action": "",
+    "open_question": "Dinis's word on treatment v2"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCy7PiAz3GH36sRwPZ",
+   "title": "c.productions-publish (account-c): one-click publishing developer",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": false,
+    "used_tokens": 198430,
+    "recent_action": "",
+    "open_question": "answer the four design questions in site/productions/publish/NOTES.md: keys, authority to publish, where the recording goes, who signs"
+   }
+  },
+  {
+   "session": "session_01Kw9UwBBpooxbo14PMKAAxe",
+   "title": "studio-manager (account-c): Production Office",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": false,
+    "used_tokens": 197815,
+    "recent_action": "Ignored a repeated handover from the old session; the new session has my status and nothing is needed",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCvfJEF6uk9BgfPgWV",
+   "title": "c.productions-social (account-c): How we publish, film lead (successor)",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": false,
+    "used_tokens": 199744,
+    "recent_action": "",
+    "open_question": "Dinis: move the film into the cell repository"
+   }
+  },
+  {
+   "session": "session_01Kw9UwERF3ZpzbbNYGxc5CS",
+   "title": "c.productions-ssc (account-c): SSC folk heritage video cell, for [a person]",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": "absent",
+    "used_tokens": 707571,
+    "recent_action": "c.productions work now in session_01Kw9UwFKKcjpnjowyxD9JQD; Dinis still to decide on vault/delivery repo and moving Studio files to dev",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDuDX81yw2iAn2rk9S",
+   "title": "c.productions-debriefs (account-c): developer debrief films",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": "absent",
+    "used_tokens": 555735,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBf2gRkufCCnZs335u",
+   "title": "instagram.c@SovereignWebsite.dinis",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "its parent (c.sites (sites.c@SovereignWebsite.dinis))",
+   "parent": "session_01Kw9UwEi55Prvc9jXNPGC1a",
+   "parent_state": "live",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": "absent",
+    "used_tokens": 382156,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBMxXB3y4FqD63Niaw",
+   "title": "c.productions-sgit (account-c): SGit film series",
+   "verdict": "keep",
+   "why": "active in the last two days; re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:14Z",
+    "unpushed_work": false,
+    "used_tokens": 411440,
+    "recent_action": "c.productions now on session gen 4; series README corrected and pushed to dev; film 1 waits on Dinis's length and format answers",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFirEFkkQuKMzK2i4R",
+   "title": "c.newsreel (account-c): PrompTugal newsreel and briefs Agile Cell",
+   "verdict": "keep",
+   "why": "active in the last two days; its summary says nothing is left unpushed (ffbc633); re-check next sweep",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:14Z",
+    "unpushed_work": "absent",
+    "used_tokens": 507000,
+    "recent_action": "Contact update for c.productions's new session pushed to dev (ffbc633); nothing left unpushed.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwD3L8zyf39bRYUrKqc",
+   "title": "c.conductor (SovereignWebsite)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBmtg1sRfbRHgRvpLL",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-05T23:18Z",
+    "unpushed_work": false,
+    "used_tokens": 366536,
+    "recent_action": "c.productions key published in Studio (376f5b2); not yet in Site__Agent__Maestro",
+    "open_question": "approve attaching Site__Agent__Maestro in the fourth session"
+   }
+  },
+  {
+   "session": "session_01Kw9UwFKKcjpnjowyxD9JQD",
+   "title": "c.productions (SovereignWebsite)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "its parent (c.conductor (SovereignWebsite))",
+   "parent": "session_01Kw9UwD3L8zyf39bRYUrKqc",
+   "parent_state": "live",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-06T03:34Z",
+    "unpushed_work": false,
+    "used_tokens": 158514,
+    "recent_action": "",
+    "open_question": "Give the yes to re-record the Higgsfield Explainer narration, and watch Higgsfield showreel v0.6"
+   }
+  },
+  {
+   "session": "session_01Kw9UwChfxBBmWXE3U7w36H",
+   "title": "🟣 ♻️ ⏸️ cl-3.crm.design-agencies@dinis (gen 1)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBagytrbQ7memd2piK",
+   "parent_state": "live",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-06T12:32Z",
+    "unpushed_work": false,
+    "used_tokens": 342861,
+    "recent_action": "SG/Send vaults and append lanes recorded as free (own service: Lambda run + S3 call); committed 26ddcf3 on dev, handed over to gen 2",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwErsei2EvF8zvfVBju",
+   "title": "🟣 ▶️ 🏭 cl-3.services.conductor@dinis (gen 1)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBagytrbQ7memd2piK",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-12-06T12:38Z",
+    "unpushed_work": true,
+    "used_tokens": 147587,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwC1NYMd3FJU2EmZq57",
+   "title": "🟢 💤 🪪 cl-3.abp@dinis (gen 1)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBagytrbQ7memd2piK",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-06T12:38Z",
+    "unpushed_work": false,
+    "used_tokens": 217170,
+    "recent_action": "ABP rules file unchanged; recycle rule (375k maestros, 250k/300k others) lives in JML standard draft 0.6; cl-3.jml notified",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFBNPhbGqUt3mwaPyT",
+   "title": "🟢 💤 🪪 cl-3.security-accountant@dinis (gen 1)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBagytrbQ7memd2piK",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-06T12:39Z",
+    "unpushed_work": false,
+    "used_tokens": 193832,
+    "recent_action": "Recycle points recorded as cl-3.maestro's CLAUDE.md reading: maestros 375k, others hand over at 250k and recycle by 300k; no reply or push made.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBUFHWJbpKhL2kKBy6",
+   "title": "🟢 ▶️ 🪪 🧭 cl-3.promptugal.conductor@dinis (gen 1)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBagytrbQ7memd2piK",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_RUNNING",
+    "bucket": "working",
+    "updated": "2026-12-06T12:42Z",
+    "unpushed_work": false,
+    "used_tokens": 266156,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEm3f8HuQTPmTHiEaV",
+   "title": "🟢 ⏳ 🪪 cl-3.jml@dinis (gen 1)",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBagytrbQ7memd2piK",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_RUNNING",
+    "bucket": "working",
+    "updated": "2026-12-06T12:43Z",
+    "unpushed_work": false,
+    "used_tokens": 289211,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBagytrbQ7memd2piK",
+   "title": "🟢 ⏳ 📬 ♻️ 🎼 cl-3.maestro@dinis (gen 5) [being refreshed]",
+   "verdict": "keep",
+   "why": "on account C running list (now.md) or started today",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEdu3hwKu7k3sUTnAy",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_RUNNING",
+    "bucket": "working",
+    "updated": "2026-12-06T12:43Z",
+    "unpushed_work": false,
+    "used_tokens": 587835,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDqZkCNvoTPSpKgf9m",
+   "title": "dev@newsroom",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-28T20:56Z",
+    "unpushed_work": "absent",
+    "used_tokens": 67769,
+    "recent_action": "",
+    "open_question": "Check whether another dev is already on the newsroom team, then say whether to join as dev@newsroom or take different work"
+   }
+  },
+  {
+   "session": "session_01Kw9UwD3CwpCiKo9MANuZFZ",
+   "title": "ux.sgit.ai",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-28T21:05Z",
+    "unpushed_work": "absent",
+    "used_tokens": 173544,
+    "recent_action": "",
+    "open_question": "Should I crop or blur those and publish the screenshot, or describe the evidence in text only and leave the image out?"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDPN9pt1usSEYFYs85",
+   "title": "dev@newsroom",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-28T21:16Z",
+    "unpushed_work": "absent",
+    "used_tokens": 206129,
+    "recent_action": "Home page redesign wired with section-placement build rule; front-page tests pass, PR not yet opened",
+    "open_question": "Say whether to open the pull request now, or name the next piece of work (such as feeds per section)"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDeWVBy7YWuHTokdf2",
+   "title": "cli.sgit.ai",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-28T22:11Z",
+    "unpushed_work": "absent",
+    "used_tokens": 432016,
+    "recent_action": "Page now lists the 6 closed Git-parity rows with evidence and sorts the remaining 12 by plan status, using the CLI team's estimates.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwD58JEj1HJ2THMggBK",
+   "title": "security@sharness.ai",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-29T02:43Z",
+    "unpushed_work": "absent",
+    "used_tokens": 281557,
+    "recent_action": "Written go for CLI release at dev 7213484 (SECURITY.md commit b08ffe3, comment on PR #9); tests, lint, and CI pass.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwB4TnxYkzefy28h3BZ",
+   "title": "website@sharness.ai",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-29T03:21Z",
+    "unpushed_work": "absent",
+    "used_tokens": 245537,
+    "recent_action": "Website status and install copy fixed and checked; README patch fixes five issues, 253 tests pass, queued as T31 for cli@ to land.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEAbUpN1vT8pSB87F7",
+   "title": "cli@sharness.ai",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-29T03:25Z",
+    "unpushed_work": "absent",
+    "used_tokens": 316101,
+    "recent_action": "Start page at github.com/SHarness-AI/SHarness-AI__CLI/blob/dev/qa/START.md; paste the one-line prompt into a session with only the Website repo attached",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEsTsXLR6asw2ftxXV",
+   "title": "investors.sgit.ai",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-29T03:32Z",
+    "unpushed_work": "absent",
+    "used_tokens": 253736,
+    "recent_action": "",
+    "open_question": "Shall I make it?"
+   }
+  },
+  {
+   "session": "session_01Kw9UwD7eqh2WJYCNG1P235",
+   "title": "users@sharness",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-29T04:04Z",
+    "unpushed_work": "absent",
+    "used_tokens": 247042,
+    "recent_action": "Nothing to push: the work is already on dev (cc47e85e), released as site v0.6.35, and the branch matches dev.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwED5okiUPqRn3ovgyo",
+   "title": "dev@the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-29T18:49Z",
+    "unpushed_work": "absent",
+    "used_tokens": 379773,
+    "recent_action": "",
+    "open_question": "lift the hold so the changes can go to dev"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDxA7opmQMZf3iqCjN",
+   "title": "researcher@the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-29T19:16Z",
+    "unpushed_work": "absent",
+    "used_tokens": 251889,
+    "recent_action": "Branch pushed and matches remote; none of the 32 commits were mine; nothing pushed to dev, hold stands.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFirjPUZb7umbBZpZL",
+   "title": "motion @the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-29T19:25Z",
+    "unpushed_work": "absent",
+    "used_tokens": 339592,
+    "recent_action": "Branch pushed and matches remote; the 26 extra commits were teammates' work from dev, so nothing new reached dev. Team on hold; hourly task paused until lifted.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBB1wNV9hwXCcQAzKn",
+   "title": "deck@the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-29T21:18Z",
+    "unpushed_work": "absent",
+    "used_tokens": 354116,
+    "recent_action": "",
+    "open_question": "delete team/conductor/HOLD.md, or tell the agent to lift the hold"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDSQxFGP7NZd4MEJ4v",
+   "title": "ruv.sgit@the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-29T21:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 318858,
+    "recent_action": "",
+    "open_question": "lift the hold on the push"
+   }
+  },
+  {
+   "session": "session_01Kw9UwF7N3TRu3uMFwyaYhB",
+   "title": "designer@the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-10-29T21:40Z",
+    "unpushed_work": "absent",
+    "used_tokens": 741596,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEvaeh3uYw9iKe5HZ3",
+   "title": "storyteller@the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-29T21:54Z",
+    "unpushed_work": "absent",
+    "used_tokens": 396929,
+    "recent_action": "",
+    "open_question": "lift the hold in team/conductor/HOLD.md, or pause hourly task trig_013ML9DZ6k9VCinyhKF7peGA"
+   }
+  },
+  {
+   "session": "session_01Kw9UwEK9Rb3S4RF4BdfBhY",
+   "title": "studio @the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-10-29T22:14Z",
+    "unpushed_work": "absent",
+    "used_tokens": 659477,
+    "recent_action": "",
+    "open_question": "delete team/conductor/HOLD.md to let the team resume"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCYrsrC6HCKoskyDAo",
+   "title": "conductor@the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T01:27Z",
+    "unpushed_work": "absent",
+    "used_tokens": 442337,
+    "recent_action": "102 cleaned passages beside 46 slides; transcript cleaned; debrief recorded as brief 11, none started",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCfbh5zCT6GXDt1kuJ",
+   "title": "Reader-3 session setup and review",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T04:50Z",
+    "unpushed_work": "absent",
+    "used_tokens": 264503,
+    "recent_action": "team/reader-3/review.md final and signed, released to dev at efa05b2; closing note sent to conductor; task trig_01T5vCgsCHVZLyhAg1QGoaBU paused",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBuiEExFFfukfkpP5y",
+   "title": "Reader-5 session setup and review",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T04:51Z",
+    "unpushed_work": "absent",
+    "used_tokens": 257471,
+    "recent_action": "team/reader-5/review.md signed and on dev; all five steps came back clean",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBjyLegCCAFp5ebvWf",
+   "title": "Reader-4 session initialization",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T05:50Z",
+    "unpushed_work": "absent",
+    "used_tokens": 234563,
+    "recent_action": "team/reader-4/review.md final on dev, all Done-when items hold; conductor notified",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwE9BQ5X4xzXct42UgE",
+   "title": "Reader-2 session setup",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T05:50Z",
+    "unpushed_work": "absent",
+    "used_tokens": 269322,
+    "recent_action": "Reader review at team/reader-2/review.md on dev (commit 7640295); wake closed ok, session finished.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDN4mw1BZGYPbaTcNm",
+   "title": "Journalist agent setup",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T05:52Z",
+    "unpushed_work": "absent",
+    "used_tokens": 292157,
+    "recent_action": "Six story pitches in team/journalist/pitches.md, citations checked at 298be4e, closing note sent to the conductor; no blockers.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEVwa1hzgTRtAzz6aS",
+   "title": "Technologist session setup",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T06:20Z",
+    "unpushed_work": "absent",
+    "used_tokens": 298114,
+    "recent_action": "architecture.md final (sections 1-5), released to dev at abb4fd2; no blockers",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBANzx2EEjifgwwjPF",
+   "title": "Analyst session setup and onboarding",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T06:27Z",
+    "unpushed_work": "absent",
+    "used_tokens": 300966,
+    "recent_action": "Analyst wake closed ok: numbers.md signed, closing debrief written, conductor note sent, scheduled task paused (enabled:false).",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEFygpv8cKrL42CMhR",
+   "title": "Security team onboarding and setup",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T07:35Z",
+    "unpushed_work": "absent",
+    "used_tokens": 333325,
+    "recent_action": "controls-and-threats.md signed (C1-C22, T1-T11, K1-K8); own task paused, conductor notified",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEkNUTDi3xo671Le9Y",
+   "title": "Reader-1 session setup and review",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T07:51Z",
+    "unpushed_work": "absent",
+    "used_tokens": 317300,
+    "recent_action": "Released 24964cd4419b to dev with review.md and synthesis.md signed; all Done-when items hold. Scheduled task paused, not deleted.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDpw3MHUuXvpTkoJkf",
+   "title": "conductor@cold-read.the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-10-30T10:05Z",
+    "unpushed_work": "absent",
+    "used_tokens": 623072,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBgUFHEgwLsB3TrwA8",
+   "title": "librarian @book.the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-10-30T10:14Z",
+    "unpushed_work": "absent",
+    "used_tokens": 395236,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBrRHk6F5eoPjZLn35",
+   "title": "historian @book.the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-10-30T10:20Z",
+    "unpushed_work": "absent",
+    "used_tokens": 408489,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDYutLfqT71U7kmgVs",
+   "title": "security @book.the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-10-30T10:28Z",
+    "unpushed_work": "absent",
+    "used_tokens": 417280,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFLji866eu2x4BdCPb",
+   "title": "Critic cold-read session setup",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T10:35Z",
+    "unpushed_work": "absent",
+    "used_tokens": 405158,
+    "recent_action": "Critic report final at team/critic/critique.md on dev (released 1b41341), seven findings, all Done-when items hold; task left paused for the user to re-enable.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBfSz48uj9wXSTPeUV",
+   "title": "GRC session setup and governance map",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T10:35Z",
+    "unpushed_work": "absent",
+    "used_tokens": 338026,
+    "recent_action": "team/grc/governance.md signed off; 24 commits and 29 paths verified against 298be4e; open items O1-O14 in section 22.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBta1dcP9qBJUURLPZ",
+   "title": "researcher @book.the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-10-30T10:38Z",
+    "unpushed_work": "absent",
+    "used_tokens": 473742,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFSAdt6ywy4t5H8kvd",
+   "title": "story-teller @book.the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T10:46Z",
+    "unpushed_work": "absent",
+    "used_tokens": 459667,
+    "recent_action": "Plan signed and RC1 reviewed across 15 files; released to dev at cf7c834 with 21 findings filed for the conductor.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDVeRbKJZUWiRoRrHK",
+   "title": "publisher  @book.the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-10-30T10:54Z",
+    "unpushed_work": "absent",
+    "used_tokens": 404740,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDcSTJ2nZLAFJMat9U",
+   "title": "conductor @book.the-ultimate-insider",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-10-30T11:22Z",
+    "unpushed_work": "absent",
+    "used_tokens": 286372,
+    "recent_action": "RC1 (294 pages) and companion (67 pages) pushed to dev in team/conductor/rc1/pdf/ with SHA256SUMS and README.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEsnikhwxumbT1hxHW",
+   "title": "vault.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-11-08T11:39Z",
+    "unpushed_work": "absent",
+    "used_tokens": 254327,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBA68gnCzZb2ow14xi",
+   "title": "deck.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-08T12:09Z",
+    "unpushed_work": "absent",
+    "used_tokens": 295902,
+    "recent_action": "Run 382 cancelled, status refreshed in 5207750; design's run is the first compile of PTDeck and PTExplore",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFDe4zERmbDCpLnPDN",
+   "title": "web-summit.sgit.ai | conductor",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_REQUIRES_ACTION",
+    "bucket": "blocked",
+    "updated": "2026-11-08T16:29Z",
+    "unpushed_work": "absent",
+    "used_tokens": 323214,
+    "recent_action": "",
+    "open_question": "Approve or deny AskUserQuestion"
+   }
+  },
+  {
+   "session": "session_01Kw9UwF6ma8ZHCHx9dJ2DE7",
+   "title": "ux.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-11-08T23:27Z",
+    "unpushed_work": "absent",
+    "used_tokens": 380868,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFT3DJB5zaqg5ef2QA",
+   "title": "collab.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-11-08T23:29Z",
+    "unpushed_work": "absent",
+    "used_tokens": 303548,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCnnmjCTjfz9vrsUvi",
+   "title": "release.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-08T23:36Z",
+    "unpushed_work": "absent",
+    "used_tokens": 88256,
+    "recent_action": "Copyright \"2026 PrompTugal\" added to listing.json by review.B; 0.4.24 (205) stays in App Store review",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBDmPVKbqs5VjGCN6v",
+   "title": "review.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-09T00:28Z",
+    "unpushed_work": "absent",
+    "used_tokens": 635274,
+    "recent_action": "Build 0.4.25 (206) uploaded and processed with no permission-text errors; internal TestFlight only, no store texts needed. Build 205 remains in App Review.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEsi13SbMcKeL3t96X",
+   "title": "editor.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_REQUIRES_ACTION",
+    "bucket": "blocked",
+    "updated": "2026-11-09T01:15Z",
+    "unpushed_work": "absent",
+    "used_tokens": 422961,
+    "recent_action": "",
+    "open_question": "Approve or deny Bash"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDv9pPsrn4bbPr7kbX",
+   "title": "m-ipad@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-09T19:46Z",
+    "unpushed_work": "absent",
+    "used_tokens": 174718,
+    "recent_action": "Quick CI green (run 42684019822); three commits on split/m-ipad; full run requested before merge",
+    "open_question": "1) Enable Increased Memory Limit for ai.riskmandate.app, regenerate the RiskMandate profile, update IOS_PROFILE_RISKMANDATE_APP_BASE64. 2) Choose model hosting (own host under RiskMandate domain, or H"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDh4X9UbKdCtvMrWeK",
+   "title": "team.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-09T22:19Z",
+    "unpushed_work": "absent",
+    "used_tokens": 550611,
+    "recent_action": "48f8127 (Team knownRegions) passed run 441 and is READY for the conductor to fast-forward into dev",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFccwEjbGpNeY1MN4A",
+   "title": "design.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-09T22:36Z",
+    "unpushed_work": "absent",
+    "used_tokens": 343048,
+    "recent_action": "split/design dc583ce: venue map destination, where-to-be card on Now, practical card links native map; run 443 green, READY sent to conductor",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEmSxzDwWPEh7CU1Kw",
+   "title": "i18n.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-09T22:51Z",
+    "unpushed_work": "absent",
+    "used_tokens": 585009,
+    "recent_action": "split/i18n at 00e1dd0 green (quick run 444); READY sent to conductor. Arabic layout not yet seen on a screen; translations are machine-generated.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCTFHsVFnKqwGU2NpW",
+   "title": "testflight.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-10T00:37Z",
+    "unpushed_work": "absent",
+    "used_tokens": 756191,
+    "recent_action": "v0.4.59 build 240 is VALID on all three apps (internal only); external 204, 205 and build 4 are APPROVED",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBEAiCW68MA6r62aUR",
+   "title": "apps.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-11T18:35Z",
+    "unpushed_work": "absent",
+    "used_tokens": 490820,
+    "recent_action": "Fringe Communities, In Lisbon toggle, Major badge and 173-event seed merged on dev; App Store Connect record pending with Dinis",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEvD4qxwo8rNgj5NwU",
+   "title": "platform.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-11T21:11Z",
+    "unpushed_work": "absent",
+    "used_tokens": 207592,
+    "recent_action": "Fringe build 601 (0.4.98) is VALID in Lisbon Tech Fringe | Internal Users; run 501 failed on a GitHub artifact outage after upload",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "title": "conductor.B@ios.PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-11T21:11Z",
+    "unpushed_work": "absent",
+    "used_tokens": 414737,
+    "recent_action": "Lisbon Tech Fringe 0.4.98 (601) is in the Internal Users TestFlight group; external Beta App Review not submitted",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBGQe9BhMCbDw28aDA",
+   "title": "conductor.C.fringe@PrompTugal.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (conductor.B@ios.PrompTugal.dinis)",
+   "parent": "session_01Kw9UwFFE4yEJ9omnf1asjz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-15T11:14Z",
+    "unpushed_work": "absent",
+    "used_tokens": 252413,
+    "recent_action": "New session session_01Kw9UwCYBhphU7zuMN4Dr6Y for conductor.C@PrompTugal.news is running on dev (hourly wake at :13); it will ask 'What is my job?' after onboarding",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEjJz1df8YMFhNTEA5",
+   "title": "CVs *.agenticcells.site",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-16T21:36Z",
+    "unpushed_work": "absent",
+    "used_tokens": 424766,
+    "recent_action": "Brief at briefs/2026-11-16__brief-for-silvio-conductor.md, pushed to dev and claude/silvio-designs; site checks passed",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDHBL8ucvbqmv38Bkz",
+   "title": "mistral.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-22T21:17Z",
+    "unpushed_work": "absent",
+    "used_tokens": 237665,
+    "recent_action": "New session started and conductor.c notified; it will archive this session once the new session confirms.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEP7o4BBLqwrqdReHq",
+   "title": "suno.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.sites (sites.c@SovereignWebsite.dinis))",
+   "parent": "session_01Kw9UwEi55Prvc9jXNPGC1a",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-11-23T01:19Z",
+    "unpushed_work": "absent",
+    "used_tokens": 148924,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwE87QCsWenVdtLcxoM",
+   "title": "c.mistral (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (mistral.c@SovereignWebsite.dinis)",
+   "parent": "session_01Kw9UwDHBL8ucvbqmv38Bkz",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T02:45Z",
+    "unpushed_work": "absent",
+    "used_tokens": 108444,
+    "recent_action": "",
+    "open_question": "tell me in this session that I may make the signing key, then I'll commit and push"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDDEwnjqeLVyqkUjpm",
+   "title": "c.newsroom (sgit)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T02:47Z",
+    "unpushed_work": "absent",
+    "used_tokens": 268715,
+    "recent_action": "",
+    "open_question": "Shall I publish it, or what should change?"
+   }
+  },
+  {
+   "session": "session_01Kw9UwBmqCafJ2NtqhQPQwu",
+   "title": "c.observability (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T03:24Z",
+    "unpushed_work": "absent",
+    "used_tokens": 152098,
+    "recent_action": "",
+    "open_question": "Answer 4 items: (1) take the wire job, and if yes, grant push access to PrompTugal__News__Website and name the branch; (2) swarm feed/viewer: mine or swarm.aws.c's; (3) allow GitHub traffic reads, Rou"
+   }
+  },
+  {
+   "session": "session_01Kw9UwF2SsRwvdTFB77PyjW",
+   "title": "dev.2.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 173891,
+    "recent_action": "S3Api commits a8af563 and 6583073 never pushed (local branch dev2/s3-api-pending); architect.aws.c holds the files; role moved to dev.2.aws.a",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDM5jdQ2PcHFhrY69L",
+   "title": "dev.1.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 88446,
+    "recent_action": "No local work or pushes; role handed to dev.1.aws.a per conductor.aws.c; one-line reply to conductor.aws.c not sent pending operator instruction.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFgph7DemcF4Kh9ww8",
+   "title": "video.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 151345,
+    "recent_action": "Commits e4cc707, 54eaca4, 8dc0cb3 kept on local branch video-aws-c-handover; dev matches origin/dev and nothing was pushed.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDDKfdXVnkWK6uEL3v",
+   "title": "viz.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 133650,
+    "recent_action": "Storyboard sent to aws.c for commit, nothing pushed; signing-key question and presenters-library access passed to viz.aws.a",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDiMew98cTowNY73Xj",
+   "title": "data.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 150825,
+    "recent_action": "",
+    "open_question": "say so if you want commit 1e31e0c pushed to dev anyway"
+   }
+  },
+  {
+   "session": "session_01Kw9UwF18EchMPCKP9cWeJY",
+   "title": "boto3.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 171179,
+    "recent_action": "Stopped after handing the S3 map and twin fixes Q1-Q4 to boto3.aws.a on account A; key commit aa47169 pending drop",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCr3jpB8Chr1HszjPD",
+   "title": "cloudtrail.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 138172,
+    "recent_action": "dev reset to origin/dev; commit 233fd6e kept on local branch cloudtrail-local-233fd6e; account C work stopped",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFBZ4H4hZJjPwVxwkG",
+   "title": "lambda.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 144076,
+    "recent_action": "",
+    "open_question": "say whether to push commit 94188e6 anyway, or have aws.c land it"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCNBBjF4QFqtci6B6J",
+   "title": "iam.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T03:33Z",
+    "unpushed_work": "absent",
+    "used_tokens": 103891,
+    "recent_action": "",
+    "open_question": "say go to send the IAM note to aws.c and the state line to conductor.aws.c"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCUzTn6tV616HZcjmz",
+   "title": "swarm.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:34Z",
+    "unpushed_work": "absent",
+    "used_tokens": 161694,
+    "recent_action": "docs/swarm left uncommitted here; aws.c holds the same files and can add them to dev",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEcR1KCF6y3dTPP5vr",
+   "title": "billing.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:34Z",
+    "unpushed_work": "absent",
+    "used_tokens": 194815,
+    "recent_action": "Not pushing b05eb62 from this session; the four billing files with checksums are with conductor.aws.c, and landing them on dev is the keeper's call.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwE3CyWyiWSWZt54DGg",
+   "title": "ontology.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T03:34Z",
+    "unpushed_work": "absent",
+    "used_tokens": 163995,
+    "recent_action": "docs/ontology draft handed to aws.c for signed commit; local copies untracked",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDZKwJdnC3eTunM4uS",
+   "title": "architect.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-11-23T03:39Z",
+    "unpushed_work": "absent",
+    "used_tokens": 219169,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDzABFfbMk8PV34a7J",
+   "title": "security.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T06:30Z",
+    "unpushed_work": "absent",
+    "used_tokens": 225642,
+    "recent_action": "",
+    "open_question": "waiting for you: R-008, R-009, R-010, and your Approve for template v2.1."
+   }
+  },
+  {
+   "session": "session_01Kw9UwE6VR9TTCLmpmytWvG",
+   "title": "ux.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T07:21Z",
+    "unpushed_work": "absent",
+    "used_tokens": 174386,
+    "recent_action": "Handed UX findings to ux.aws.a; handover at docs/team/handover/ux.aws.md; design 01 not re-edited",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCF7nZyeKXUtFHiy7K",
+   "title": "sherpa.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-11-23T07:28Z",
+    "unpushed_work": "absent",
+    "used_tokens": 205723,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwD9A8Ev6Ktgofqj9Y6",
+   "title": "s3.aws.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.conductor.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-23T07:31Z",
+    "unpushed_work": "absent",
+    "used_tokens": 293807,
+    "recent_action": "page address on dev at fe7170c with 83-line test by aws.c; all e2e and unit tests pass; local copy level with dev",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBZAwm6766jrG94uX1",
+   "title": "c.pm.aws (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-23T07:37Z",
+    "unpushed_work": "absent",
+    "used_tokens": 318701,
+    "recent_action": "",
+    "open_question": "land agent keys, resolve the two High security findings, approve template v2.1, merge the nine area sites"
+   }
+  },
+  {
+   "session": "session_01Kw9UwDYfkJVqAXDG67nuW9",
+   "title": "c.router (AgentiCCells)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-11-25T18:40Z",
+    "unpushed_work": false,
+    "used_tokens": 371542,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwE69pr5bPeaQ4tYqir",
+   "title": "c.owasp (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-26T00:35Z",
+    "unpushed_work": false,
+    "used_tokens": 236765,
+    "recent_action": "",
+    "open_question": "give your word on commit 23f6c39 in factory.c's session"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCvcpiPb73mVR3pdwc",
+   "title": "c.ios.ux (PrompTugal iOS UX)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.ios (PrompTugal))",
+   "parent": "session_01Kw9UwAxfYacfmfc2YqUekk",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-26T00:48Z",
+    "unpushed_work": false,
+    "used_tokens": 262997,
+    "recent_action": "Tabs, IA and screenshot tests on work/c-ux at bea57c6; run 45727939914 failed on a hard-coded 13-screenshot count, fix via apps.json screensCount 6.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDpwnrHpHqKYuhPdX6",
+   "title": "c.ios.design (PrompTugal iOS design)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.ios (PrompTugal))",
+   "parent": "session_01Kw9UwAxfYacfmfc2YqUekk",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-26T01:25Z",
+    "unpushed_work": false,
+    "used_tokens": 225787,
+    "recent_action": "Sent c5 review and first c6 read to c.ios; c6 fixes (story trail wrap, place names, page length, town colours) go to c.ios.places, and the compact map is proposed under the masthead.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwE2cWuVv5kssbyTXfE",
+   "title": "c.decision-science (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-26T20:39Z",
+    "unpushed_work": false,
+    "used_tokens": 140630,
+    "recent_action": "Ten decision-making UX recommendations with measures, committed and signed in the decision-science folder; no open question for the user.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDrQbPcL3ZSsTZ3UCu",
+   "title": "c.ios.explore (PrompTugal iOS worker)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.ios (PrompTugal))",
+   "parent": "session_01Kw9UwAxfYacfmfc2YqUekk",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-27T00:47Z",
+    "unpushed_work": false,
+    "used_tokens": 356851,
+    "recent_action": "Pushed b7032cd to work/c-explore, making AppCulture.currentID public private(set) to match conductor fix e211853; CI is the first build check.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCTwTFh2iXFrsWwwam",
+   "title": "c.ios.synthetic (PrompTugal synthetic users)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.ios (PrompTugal))",
+   "parent": "session_01Kw9UwAxfYacfmfc2YqUekk",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-27T02:38Z",
+    "unpushed_work": false,
+    "used_tokens": 413059,
+    "recent_action": "VoiceOver headlines and More/iPad header fixes verified in code (fed761c); laranja fix in 42782c2 not yet reviewed",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwF13Y5u7V1ArghNb5n",
+   "title": "c.decisions (AgentiCCells)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-27T13:42Z",
+    "unpushed_work": false,
+    "used_tokens": 219618,
+    "recent_action": "factory.c merged 70617a7 and b252826 into IaC dev per your 'merge agile'; Org apply run 145 reported but unchecked; nothing pushed this round",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBhp7h2EvdjAt3RfRY",
+   "title": "c.ios.local (PrompTugal iOS worker)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.ios (PrompTugal))",
+   "parent": "session_01Kw9UwAxfYacfmfc2YqUekk",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-27T16:00Z",
+    "unpushed_work": false,
+    "used_tokens": 517803,
+    "recent_action": "No code change: branch still at 42782c2. Faro and council feeds checked; by-place/now skipped as a duplicate of existing IPMA readings.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCrJrnZs1pD4S7PwjA",
+   "title": "c.ios.places (PrompTugal iOS worker)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.ios (PrompTugal))",
+   "parent": "session_01Kw9UwAxfYacfmfc2YqUekk",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-27T16:00Z",
+    "unpushed_work": false,
+    "used_tokens": 587744,
+    "recent_action": "work/c-places fast-forwarded to conductor's 048cb8e, pushed, no conflicts; no new code to compile",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwC8gaN3UC5HZJLe8JE",
+   "title": "c.conductor.desktop (account-c)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-11-27T23:05Z",
+    "unpushed_work": false,
+    "used_tokens": 132254,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDdYBbiAW7UYsezWWV",
+   "title": "answers.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBwGEprxNQqNtSbzyj",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T01:17Z",
+    "unpushed_work": false,
+    "used_tokens": 121629,
+    "recent_action": "",
+    "open_question": "Which models should the first harness runs compare?"
+   }
+  },
+  {
+   "session": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "title": "c.maestro (account-c) OLD, replaced 28 Nov by session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": null,
+   "parent_state": "none",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "failed",
+    "updated": "2026-11-28T01:49Z",
+    "unpushed_work": "absent",
+    "used_tokens": 859631,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwD4bYAVn4psobs55t5",
+   "title": "c.feet-fables (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T12:53Z",
+    "unpushed_work": "absent",
+    "used_tokens": 492473,
+    "recent_action": "",
+    "open_question": "Answer 5 open items: (1) add version line and GitHub link to every page? (2) cut designs to three? (3) banner and noindex on /policy/? (4) pass WordPress security notes to Feet Fables privately? (5) a"
+   }
+  },
+  {
+   "session": "session_01Kw9UwFAkBTBoUvV1eCnMsY",
+   "title": "[archived] design.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBwGEprxNQqNtSbzyj",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T12:53Z",
+    "unpushed_work": "absent",
+    "used_tokens": 335619,
+    "recent_action": "",
+    "open_question": "pick the logo; approve the lead padel design (Matchday recommended); say whether Feet Fables cuts to three designs; pick the design for each site; grant push access for round logs"
+   }
+  },
+  {
+   "session": "session_01Kw9UwC3pdjxjDeK5WaZYUD",
+   "title": "studio.c@SovereignWebsite.dinis",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBwGEprxNQqNtSbzyj",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-28T12:53Z",
+    "unpushed_work": "absent",
+    "used_tokens": 620153,
+    "recent_action": "Relayed conductor.c's new session address, the higgsfield.c media desk, and the Suno music rules; no reply needed",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEi55Prvc9jXNPGC1a",
+   "title": "c.sites (sites.c@SovereignWebsite.dinis)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBwGEprxNQqNtSbzyj",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T12:53Z",
+    "unpushed_work": "absent",
+    "used_tokens": 542846,
+    "recent_action": "",
+    "open_question": "Merge theatre, standards and Cyber Club London; say the word to start the keepers; choose the draft for [a person]; give the YouTube client ID; decide whether to raise the ElevenLabs site and agent"
+   }
+  },
+  {
+   "session": "session_01Kw9UwD7zwA8wi1XtXRCU5S",
+   "title": "c.notebooks (account-c): plan to map Dinis's notebooks and publications",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-28T15:59Z",
+    "unpushed_work": "absent",
+    "used_tokens": 239166,
+    "recent_action": "Catalogue written to board/team/notebooks/catalogue (7 files); infographic review and URL list not done",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwAxfYacfmfc2YqUekk",
+   "title": "c.ios (PrompTugal)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-28T16:02Z",
+    "unpushed_work": false,
+    "used_tokens": 253926,
+    "recent_action": "",
+    "open_question": "Shall I start slice 1 in the Team app?"
+   }
+  },
+  {
+   "session": "session_01Kw9UwFfeW9MLEzbUu7izeW",
+   "title": "[archived] c.conductor (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBwGEprxNQqNtSbzyj",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-29T01:26Z",
+    "unpushed_work": false,
+    "used_tokens": 618938,
+    "recent_action": "higgsfield.c published its status page (dd25697, no result yet, passed checks) and was asked to release its board claim to the new conductor",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDiqvoswkZCuHe5GTt",
+   "title": "c.conductor.aws (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-29T02:56Z",
+    "unpushed_work": false,
+    "used_tokens": 554626,
+    "recent_action": "Four script lines corrected against the code (HMAC count, service count, 'no stored AWS keys', Beat 5 change-set wording); Beats 2 and 4 hold as written.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEBMsD4whB2ezkQcHm",
+   "title": "c.spotify (account-c): Spotify for Sovereign Websites + a talk-to-it music player cell",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFDsi8PmWGkdb1cMWG",
+   "parent_state": "archived",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-29T03:01Z",
+    "unpushed_work": false,
+    "used_tokens": 204821,
+    "recent_action": "factory.c top-bar fix is on work/factory.c-top-bar-fix for your merge",
+    "open_question": "Register the Spotify app and send me its client ID"
+   }
+  },
+  {
+   "session": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "title": "[archived] c.conductor (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwFfeW9MLEzbUu7izeW",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-11-29T21:26Z",
+    "unpushed_work": false,
+    "used_tokens": 632003,
+    "recent_action": "",
+    "open_question": "give the waiting decisions in session_01Kw9UwBmtg1sRfbRHgRvpLL"
+   }
+  },
+  {
+   "session": "session_01Kw9UwCVPXForMuae9ZF1jp",
+   "title": "[archived] c.productions-abp (account-c): RiskMandate ABP film",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-29T21:28Z",
+    "unpushed_work": false,
+    "used_tokens": 390968,
+    "recent_action": "Studio-line correction passed to successor: \"Sovereign Web Studio\" line is off by default and needs studio_line: true to show.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCRcZT7VVSqFywzLhr",
+   "title": "c.history (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-29T21:30Z",
+    "unpushed_work": "absent",
+    "used_tokens": 513013,
+    "recent_action": "Scrum and Kanban history update delivered: 203 facts (86% primary), all 53 new facts reviewed, three threads and four disputed entries added.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBQPc2jhffuv5zpWyY",
+   "title": "[archived] c.productions-datacentres (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBmtg1sRfbRHgRvpLL",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-11-30T12:09Z",
+    "unpushed_work": false,
+    "used_tokens": 371032,
+    "recent_action": "Film 1 cover builder finished at round 7 (commit 7bbc7ef), working tree clean; handover to successor complete, nothing further pushed.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCe9cwmCrBh5BmN9vw",
+   "title": "[archived] c.productions-datacentres (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBmtg1sRfbRHgRvpLL",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-01T02:14Z",
+    "unpushed_work": false,
+    "used_tokens": 394851,
+    "recent_action": "Handed off the data-centres film-lead role and retired my key. factory.c created AgileCell__Video__Data-Centres; conductor.c has the news and is arranging the third session's access.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwE9CPV98upD6L3qGTi",
+   "title": "c.crm.fractal (account C CRM cell)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.crm.dev (account-c): CRM agent)",
+   "parent": "session_01Kw9UwFaFZ77uMR2yZ48Kcg",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-01T10:45Z",
+    "unpushed_work": false,
+    "used_tokens": 229074,
+    "recent_action": "All work is on dev; no new work until c.crm.dev sends an item after the 2 Dec ~13:00 UTC limit reset.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwE5n1kq7DHF2uFe9UD",
+   "title": "c.crm.flows (account C CRM cell)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.crm.dev (account-c): CRM agent)",
+   "parent": "session_01Kw9UwFaFZ77uMR2yZ48Kcg",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-01T10:45Z",
+    "unpushed_work": false,
+    "used_tokens": 336231,
+    "recent_action": "All seven workflow queue items pushed; paused at 91% of weekly limit until 2 Dec ~13:00 UTC. Stage 3 and T17 wait on others.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFHmbrx3rRQhNi3sN3",
+   "title": "c.crm.studio (account C CRM cell)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.crm.dev (account-c): CRM agent)",
+   "parent": "session_01Kw9UwFaFZ77uMR2yZ48Kcg",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-01T10:45Z",
+    "unpushed_work": false,
+    "used_tokens": 655093,
+    "recent_action": "",
+    "open_question": "answer question 1 (your name on the You page), question 3 (how sending is put), question 4 (the length); allow the video cell repository attach"
+   }
+  },
+  {
+   "session": "session_01Kw9UwBkzcCCBcJRqWNhopA",
+   "title": "[archived] c.productions (account-c)",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwBwGEprxNQqNtSbzyj",
+   "parent_state": "archived",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-01T11:03Z",
+    "unpushed_work": false,
+    "used_tokens": 346006,
+    "recent_action": "Maestro's refreshed session passed its message to the current c.productions session; vault keys resealed to the new key and checked.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwBmtg1sRfbRHgRvpLL",
+   "title": "[archived] c.conductor (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-01T11:07Z",
+    "unpushed_work": false,
+    "used_tokens": 680924,
+    "recent_action": "Handover complete: the fifth conductor session is running with its own signing key. CRM and locked-in-code films await your word to build.",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEkLVQY1oruMpEJkWz",
+   "title": "c.accountant (AgentiCCells)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-01T11:17Z",
+    "unpushed_work": false,
+    "used_tokens": 451895,
+    "recent_action": "Handover logged; record pushed as ae9aefd22; account C on weekly warning until Wed 2 Dec 13:00 UTC, no new sessions there",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwCvCX638VWVq9UPXsN",
+   "title": "c.chiswick-cheese-market (SovereignWebsite)",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwEYkVCthc5KiVo3bAp",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "blocked",
+    "updated": "2026-12-03T12:01Z",
+    "unpushed_work": false,
+    "used_tokens": 377324,
+    "recent_action": "",
+    "open_question": "yes to the stallholder map and the per-message timeline in the pane"
+   }
+  },
+  {
+   "session": "session_01Kw9UwBwAHQv4p6aEWr4bpd",
+   "title": "models.aws.c: Bedrock and AgentCore for the AWS platform site",
+   "verdict": "archive-ready",
+   "why": "idle since before 4 Dec, nothing unpushed known; open question (if any) listed for Dinis",
+   "archived_by": "its parent (c.aws (SovereignWebsite))",
+   "parent": "session_01Kw9UwAzhau7Us55PugP2V2",
+   "parent_state": "live",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "review_ready",
+    "updated": "2026-12-03T12:36Z",
+    "unpushed_work": false,
+    "used_tokens": 296984,
+    "recent_action": "",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwDfN5N9AfECzrHv18m",
+   "title": "c.productions-notai (account-c): \"Not one frame of it was\"",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": false,
+    "used_tokens": 597717,
+    "recent_action": "Reporting moved to session_01Kw9UwFKKcjpnjowyxD9JQD; nothing changed, cell holding until Package phase starts",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwEbRigH5PVaM3S5k6o",
+   "title": "c.productions-higgsfield (account-c)",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "vault keys sealed to the maestro (held.json)",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:13Z",
+    "unpushed_work": "absent",
+    "used_tokens": 306230,
+    "recent_action": "c.productions moved to session_01Kw9UwFKKcjpnjowyxD9JQD; v0.6 is with you to watch, delivery package awaits sign-off, Factory request still pending",
+    "open_question": ""
+   }
+  },
+  {
+   "session": "session_01Kw9UwFcncE5DLYCBBxZCzt",
+   "title": "creative-director (account-c): Production Office",
+   "verdict": "archive-ready",
+   "why": "handed over or marked archived by its own title, nothing unpushed known",
+   "archived_by": "cl-3.maestro",
+   "parent": "session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+   "parent_state": "archived by title",
+   "secrets": "none named",
+   "evidence": {
+    "status": "SESSION_STATUS_IDLE",
+    "bucket": "completed",
+    "updated": "2026-12-05T23:14Z",
+    "unpushed_work": false,
+    "used_tokens": 710411,
+    "recent_action": "Office status moved to session_01Kw9UwFKKcjpnjowyxD9JQD from 23:12 UTC 5 Dec; route updated in now.md (a351875). Waiting on ABP frame, Dinis's decisions, and other leads' deliverables.",
+    "open_question": ""
+   }
+  }
+ ]
+}
