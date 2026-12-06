@@ -10,10 +10,10 @@
  "role": "JML reviewer for the License to Operate round on account C, and the set-up lead (Dinis, 6 Dec 2026 12:30 UTC, in cl-3.maestro's session); leavers sweep at least daily (Dinis, 12:43 UTC)",
  "key": {
   "file": "site/keys/cl-3.jml.json",
-  "commit": "published in place by gen 2 (pending)",
+  "commit": "1c507cd (in place by gen 2); gen 1 and 2 keys at site/keys/retired/ (57703d0)",
   "signing_fingerprint": "sha256:fd9c5c3a7ca87733"
  },
- "state": "🟣 gen 3 setting up: key with gen 2 to publish in place; licence round reviews written; evening sweep rerun",
+ "state": "🟢 ⏳ gen 3 set up; licences with cl-3.maestro; next daily sweep 7 Dec",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -21,7 +21,7 @@
    "since": "2026-12-06T12:45Z"
   }
  ],
- "updated": "2026-12-06T20:10Z",
+ "updated": "2026-12-06T20:35Z",
  "previous_generation": {
   "generation": 2,
   "session": "https://claude.ai/code/session_01Kw9UwEXKfLotk4CkFt7UBn",
