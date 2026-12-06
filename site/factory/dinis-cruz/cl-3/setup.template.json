@@ -14,7 +14,7 @@
   "where": "",
   "when": ""
  },
- "start_prompt": "link to the start prompt (commit or event id), optional",
+ "start_prompt": "link to the start prompt (commit or event id), optional; the prompt carries 2.7 in full, including 5b (who to ask; licence shown as an image)",
  "lane": "",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "home_repository": {
@@ -66,5 +66,5 @@
   ],
   "not_used": "no other credential"
  },
- "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners)"
+ "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to the account's maestro, .agent-setup.md 5b.2)"
 }

@@ -1,7 +1,7 @@
 {
  "agent": "cl-3.jml@dinis",
- "generation": 4,
- "session": "https://claude.ai/code/session_01Kw9UwBzWTT28gPnYWx88G6",
+ "generation": 5,
+ "session": "https://claude.ai/code/session_01Kw9UwDVgA5Awv8avp5TE8k",
  "account": "cl-3 (account C)",
  "parent": {
   "agent": "cl-3.maestro@dinis (gen 8)",
@@ -10,22 +10,27 @@
  "role": "JML reviewer for the License to Operate round on account C, and the set-up lead (Dinis, 6 Dec 2026 12:30 UTC, in cl-3.maestro's session); leavers sweep at least daily (Dinis, 12:43 UTC)",
  "key": {
   "file": "site/keys/cl-3.jml.json",
-  "commit": "c61db43 (cl-3.jml-4, published in place by gen 3; same file in Site__Agent__Maestro fe08f10); gen 1 to 3 keys at site/keys/retired/",
-  "signing_fingerprint": "sha256:3111009234e7c1a2"
+  "commit": "67a2342 (cl-3.jml-5, published in place by gen 4; same file in Site__Agent__Maestro 26631d4); gen 1 to 4 keys at site/keys/retired/",
+  "signing_fingerprint": "sha256:5e7c4d3aadd998fc"
  },
- "state": "🟢 ♻️ gen 4 at about 230k tokens; hand-over to gen 5 in restart.md",
+ "state": "🟢 gen 5 working: licence images made (Site__Agent__Maestro commit local, waiting for push access from the parent); standard 0.22",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
    "who": "cl-8.jml@dinis",
    "since": "2026-12-06T12:45Z"
+  },
+  {
+   "what": "Site__Agent__Maestro attached for push to this session (add_repo refused here; standard 3.3a: from the parent)",
+   "who": "cl-3.maestro@dinis",
+   "since": "2026-12-07T00:00Z"
   }
  ],
- "updated": "2026-12-06T23:52Z",
+ "updated": "2026-12-07T00:00Z",
  "previous_generation": {
-  "generation": 3,
-  "session": "https://claude.ai/code/session_01Kw9UwDqsbbLsVK85BJaXHn",
-  "handover": "restart.md (3186766)"
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwBzWTT28gPnYWx88G6",
+  "handover": "restart.md (57a95a7)"
  },
  "maestro_now": {
   "agent": "cl-3.maestro@dinis (gen 8)",
