@@ -1,0 +1,19 @@
+{
+  "agent": "cl-3.jml@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwEXKfLotk4CkFt7UBn",
+  "status": "retired",
+  "fingerprint": "sha256:674cd73456543544",
+  "signing_fingerprint": "sha256:eb5c424516cdd0d9",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKJqFs74QmyvrFvx5z/JOUxXeCfGN0Vl42C4BtGifbKuCPPetdIcZg7vOna0FZqfscsyII0KjTcSUwn+znwwgws=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvKLuqC67X7FJmOFw4AW8\nnr4VoNe9PPsJl62n5eeX/2oVz/NKYi8zKThCAE49sHQvaru/xeu57hBa08arhbR9\n93t6USJTfi+W2CIVnBAnDRqQ7/XI4PrJCeJzTa4CSco28a62/JweLEmtWTkp3/2U\n1vuhpbiAnnhUoOL8ySqXPu1p7ACnms+LtQDTiHL3MwWwroY3en3Vq+Cpaf5XbQT8\nZHb23OWtVfGyXqSylCS/1BW0z94/fgngmXcilz2PtVLeA/bxCtIOlKLk/b3wP/DC\n0uZZmufID7XY9XSMOPVtauPaOQWEKIfa/5ABA2G2Cf+qlqnn/XzRLwQtp2e+tmXt\nksAm8D55NKtKFB7sLuhPxXzcMRVrbFFe/9pf8ollc4hvK4IYG6lKCUp1dLYWaVB8\n2mkeE4mry21iKc3u9O4hrfem/ca8gO3ySCR+ARGtroW1pBniWnuluKjET2R1rGUF\n85ZPSyUKT8u9Em7h/YpRCkHeJD+SZX5gobzzcBDzn58IMyaL9xVeLCGJ3TLCYvYA\n/u1Mu615BwGRVbq17eAEgFk9MBor75moGMR4kflbMbp2z//9UFOjLgzqJf8G8ryn\nEtNWXX7j0/Dw9t8NiAdFBTTW2ARpzuktBt2Esk53KAPN7ClonYyBrKCDD1QgPydo\nyJCmtZAu2JD3S34JQrJdu0UCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEomoWzvhCbK+sW/HnP8k5TFd4J8Y3\nRWXjYLgG0aJ9sq4I89610hxmDu86drQVmp+xyzIgjQqNNxJTCf7OfDCDCw==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-jml-sovereignwebsite",
+    "fingerprint": "sha256:674cd73456543544",
+    "signing_fingerprint": "sha256:eb5c424516cdd0d9"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": "gen 1 (session_01Kw9UwEm3f8HuQTPmTHiEaV, signing sha256:d8ea3bf6936aac0b), ended with its session on 6 Dec 2026",
+  "retired": "superseded 6 Dec 2026 by gen 3; kept so this generation's commits still verify (standard 6.3); copied from commit b6a6f8f by cl-3.jml gen 3"
+}

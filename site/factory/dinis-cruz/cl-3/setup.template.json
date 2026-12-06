@@ -36,7 +36,8 @@
  "key": {
   "file": "site/keys/<agent short name>.json",
   "commit": "",
-  "signing_fingerprint": ""
+  "signing_fingerprint": "",
+  "previous_generations": "site/keys/retired/<agent short name>-gen<N>.json for each earlier generation that signed here (6.3)"
  },
  "title": "🟣 ▶️ <role emoji> <agent> (gen 1)",
  "wake": "",
