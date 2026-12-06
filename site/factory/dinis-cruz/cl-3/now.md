@@ -25,3 +25,4 @@
 - 2026-12-06 22:12 UTC: JML review of cl-3.services.video gen 1 at cl-3.maestro gen 7's request: conditions (Site__Agent__Maestro e6fe90c): key 070bbdc verifies, parent and registration ok; J1 area files and setup.json, J2 home decision, both blocking.
 - 2026-12-06 22:15 UTC: cl-3.services.video gen 1 JML pass after its area push (Studio 2aec42d; interim home, target Site__Agent__Video).
 - 2026-12-06 22:20 UTC: standard draft 0.18: 6.4a commands that print secrets (`sgit vault info` prints the vault key in its Web URL line; never run it unfiltered), in the start-prompt rules line (2.7) and as sweep check secret-output (cl-3.maestro gen 7, from cl-3.services.video's rotated key).
+- 2026-12-06 22:27 UTC: cl-3.maestro is now gen 8 (session_01Kw9UwF3D1arZF6649faYVA); reviews and sweep results go there. cl-3.services.video's JML pass (8b29a37) went to gen 7 just before; gen 8 should find it in the licence folder.
