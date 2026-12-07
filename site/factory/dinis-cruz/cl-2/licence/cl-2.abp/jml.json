@@ -79,8 +79,8 @@
    "checked_at": "2026-12-07T23:20Z",
    "asked_by": "the candidate (23:18 UTC) and cl-2.licence-to-operate gen 4 (23:18 UTC)",
    "kind": "mover: recycle of gen 2 (session_01Kw9UwBY5y6pybvG4co7kVB; pass, generations.gen2)",
-   "at": "Site__Agent__ABP dev f5be604 (84f3cd5, f5be604)",
-   "result": "conditions",
+   "at": "Site__Agent__ABP dev f5be604 (84f3cd5, f5be604); re-checked at fb083aa",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 3): ...' (get_session 23:19 UTC)",
     "generation_and_parent": "ok: gen 3; parent_session_id is b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
@@ -89,8 +89,8 @@
     "key_swap": "ok: site/keys/cl-2.abp.json (gen 3, enc sha256:b0ca12fc866c25c4, signing sha256:333cffac417017f1) swapped in 84f3cd5, which verifies against gen 2's key only (site/keys/retired/cl-2.abp-gen2.json, status retired, signing sha256:a4563ec1db6bd6b3). f5be604 verifies against gen 3's key only (allowed-signers '* <ssh>', counted 'for *')",
     "leaver": "ok: gen 2's key retired, its session archived, its hand-over at the top of restart.md",
     "agent_json": "ok: generation 3, gen 3 session and key 84f3cd5, recycle 380k",
-    "setup_json": "NOT ok: still gen 2's (J1)",
-    "now_md": "gen 3 section present; no gen 3 cost line (J2); one entry ahead of the clock (J3)",
+    "setup_json": "ok after J1: gen 3 session, generation 3, parent b.maestro gen 12, started_at 23:16Z, key 84f3cd5, recycle 380000, updated_at 23:21Z (fb083aa, gen 3's key only)",
+    "now_md": "gen 3 cost line (1.04 USD, 138k tokens, 23:19 UTC); two entries still timed 23:24 (J3)",
     "role": "ok: 'Wrong session' names cl-2.jml for set-up; never Claude's memory",
     "restart_md": "top block is gen 2's hand-over; no gen 3 block (G1)",
     "recycle": "ok: 380k in agent.json",
@@ -107,23 +107,27 @@
      "what": "setup.json is still gen 2's: session session_01Kw9UwBY5y6pybvG4co7kVB, generation 2, parent b.maestro gen 10, started_at 14:54Z, key 5152ffd (signing sha256:a4563ec1db6bd6b3), updated_at 15:16Z.",
      "owner": "cl-2.abp gen 3",
      "blocks_licence": true,
-     "done_when": "setup.json names gen 3's session, generation 3, parent b.maestro gen 12, started_at 23:16Z, key 84f3cd5 (signing sha256:333cffac417017f1), recycle 380k and a current updated_at, signed by gen 3"
+     "done_when": "setup.json names gen 3's session, generation 3, parent b.maestro gen 12, started_at 23:16Z, key 84f3cd5 (signing sha256:333cffac417017f1), recycle 380k and a current updated_at, signed by gen 3",
+     "met": "2026-12-07T23:21Z: fb083aa, signed by gen 3"
     },
     {
      "id": "J2",
      "what": "No cost line for gen 3 in now.md (the only 'Cost: about 40k tokens' line is gen 1's at 13:59). get_session read 138,022 tokens, 1.04 USD at 23:19 UTC.",
      "owner": "cl-2.abp gen 3",
      "blocks_licence": false,
-     "done_when": "a gen 3 cost line from get_session in now.md"
+     "done_when": "a gen 3 cost line from get_session in now.md",
+     "met": "2026-12-07T23:21Z: fb083aa now.md line 77"
     },
     {
      "id": "J3",
-     "what": "now.md gen 3 section has an entry timed '23:24' (cl-2.licence-to-operate gen 4 ABP carry) in commit f5be604, made at 23:19:31 UTC.",
+     "what": "now.md gen 3 section has an entry timed '23:24' (cl-2.licence-to-operate gen 4 ABP carry) in commit f5be604, made at 23:19:31 UTC. Still open at fb083aa (committed 23:21:05 UTC): that entry still reads 23:24, and a second one does too (cl-2.crm.design-agencies gen 2 ABP, 'asked by the issuer at 23:19').",
      "owner": "cl-2.abp gen 3",
      "blocks_licence": false,
      "done_when": "the time corrected to date -u"
     }
-   ]
+   ],
+   "rechecked_at": "2026-12-07T23:21Z",
+   "note": "J1 (blocking) and J2 met; J3 (not blocking) open: two now.md entries timed 23:24 in a commit made at 23:21:05. Pass with J3 open, as with other non-blocking items."
   }
  }
 }
