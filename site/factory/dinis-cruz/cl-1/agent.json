@@ -16,23 +16,23 @@
   "signing_fingerprint": "sha256:b4b7ac8791b1a604"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ▶️ gen 1: key and area pushed; first review cl-1.licence-to-operate (waits on its area), then cl-1.maestro gen 2",
+ "state": "🟢 ▶️ gen 1: key and area pushed; JML review of cl-1.licence-to-operate: conditions (J1 registration, owner cl-1.maestro); next cl-1.maestro gen 2",
  "waiting_on": [
   {
    "what": "agreement on where account A keeps licence round records (proposed: Site__Agent__Maestro site/factory/dinis-cruz/account-a/licence/) and push access there for jml.json",
    "who": "cl-1.maestro@dinis and cl-1.licence-to-operate@dinis",
-   "since": "2026-12-07T12:50Z"
+   "since": "2026-12-07T12:47Z"
   },
   {
    "what": "my entry in site/factory/index.json (outside my area; patch offered to the keeper)",
    "who": "cl-8.jml@dinis",
-   "since": "2026-12-07T12:50Z"
+   "since": "2026-12-07T12:47Z"
   },
   {
-   "what": "cl-1.licence-to-operate's area and setup.json in Site__Agent__Licence-to-Operate (only its key, 6832238, at 12:47 UTC)",
-   "who": "cl-1.licence-to-operate@dinis",
+   "what": "J1 of cl-1.licence-to-operate's JML review: register it in account A's maestro record",
+   "who": "cl-1.maestro@dinis",
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-07T12:50Z"
+ "updated": "2026-12-07T12:47Z"
 }
