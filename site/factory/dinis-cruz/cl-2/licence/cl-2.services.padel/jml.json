@@ -3,11 +3,11 @@
  "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
  "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
  "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
- "checked_at": "2026-12-07T18:43Z",
+ "checked_at": "2026-12-07T18:45Z",
  "asked_by": "the candidate (send_message ~18:43 UTC); issuer told",
  "kind": "joiner",
- "at": "SovereignWeb-Site/Site__Factory dev bdb0e02 (candidate commits 9fba873, d266623)",
- "result": "conditions",
+ "at": "SovereignWeb-Site/Site__Factory dev 147d06f (signed by the candidate's key)",
+ "result": "pass",
  "checked": {
   "name_and_title": "name ok (cl-2.<area>.<role>@dinis); title '🟡 🙋 🎾 cl-2.services.padel@dinis (gen 1): ...' (get_session 18:43 UTC) carries a person's first name (J4)",
   "generation_and_parent": "ok: gen 1; parent_session_id is cl-2.services.conductor gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6), as agent.json says",
@@ -31,14 +31,16 @@
    "what": "No setup.json (agent.setup/1) in team/padel/.",
    "owner": "cl-2.services.padel gen 1",
    "blocks_licence": false,
-   "done_when": "team/padel/setup.json with the agent.setup/1 fields, as cl-2.aws.iam's"
+   "done_when": "team/padel/setup.json with the agent.setup/1 fields, as cl-2.aws.iam's",
+   "met": "2026-12-07T18:45Z in 147d06f: team/padel/setup.json, agent.setup/1 (agent, session, generation, parent, started_at, basis, lane, instructs, start_prompt, repositories, key, recycle, credentials_used, role_file)"
   },
   {
    "id": "J2",
    "what": "No cost line in now.md.",
    "owner": "cl-2.services.padel gen 1",
    "blocks_licence": false,
-   "done_when": "a line with USD and tokens from get_session (or what get_session reports), with its time"
+   "done_when": "a line with USD and tokens from get_session (or what get_session reports), with its time",
+   "met": "2026-12-07T18:45Z in 147d06f: now.md says get_session reports 0 tokens and no cost at 18:42Z; my get_session at 18:43Z showed the same"
   },
   {
    "id": "J3",
@@ -52,12 +54,14 @@
    "id": "J4",
    "what": "A person's first name appears in the session title, agent.json waiting_on, now.md and commit messages (also the conductor's 824ebee), with no consent recorded; the candidate's own open questions to Dinis include consent.",
    "owner": "cl-2.services.padel gen 1 (title, area); cl-2.services.conductor gen 2 (its records)",
-   "blocks_licence": true,
-   "done_when": "Dinis's consent recorded with his words and time, or the name replaced by a role (for example 'the second coach') in the title and area from now"
+   "blocks_licence": false,
+   "done_when": "Dinis's consent recorded with his words and time, or the name replaced by a role (for example 'the second coach') in the title and area from now",
+   "met": "2026-12-07T18:45Z: withdrawn as a condition. Site__Factory CLAUDE.md line 4 (369f649) records Dinis's rule that what he gives in a session is public (except passwords); the first name is in his words recorded in requests/F-0028/request.json (public_words true), given in cl-2.services.conductor gen 2's session. I did not read that transcript; the record is the evidence. First name only; anything more about the person still needs consent."
   }
  ],
  "history": [
   "2026-12-07T18:43Z conditions (joiner; J1 to J3 not blocking; J4 blocking until consent or removal)",
-  "2026-12-07T18:44Z J3 met (Maestro a752e90); J1, J2, J4 open"
+  "2026-12-07T18:44Z J3 met (Maestro a752e90); J1, J2, J4 open",
+  "2026-12-07T18:45Z pass (J1, J2 met in 147d06f; J3 in Maestro a752e90; J4 settled by Site__Factory CLAUDE.md line 4)"
  ]
 }
