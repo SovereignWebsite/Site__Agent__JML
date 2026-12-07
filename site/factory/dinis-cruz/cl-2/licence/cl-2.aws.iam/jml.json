@@ -105,7 +105,9 @@
      "what": "No row for gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun) in Site__Agent__Maestro account-b/sessions.json; gen 1's row (session_01Kw9UwDZnU7jQp73fWupvaW) still reads running.",
      "owner": "b.maestro gen 11 (keeps sessions.json), on cl-2.aws.conductor gen 2's word",
      "blocks_licence": false,
-     "done_when": "gen 2's row present, gen 1's marked recycled or archived"
+     "done_when": "gen 2's row present, gen 1's marked recycled or archived",
+     "met": "2026-12-07T15:25Z in Site__Agent__Maestro b4cf1ec (signed by b.maestro gen 11's key): gen 2 row present, gen 1 archived",
+     "note": "b4cf1ec writes updated 15:26Z; the clock read 15:25 UTC when I checked"
     },
     {
      "id": "J2",
@@ -116,7 +118,8 @@
     }
    ],
    "history": [
-    "2026-12-07T15:24Z conditions (mover; J1, J2 not blocking; G1, G2 guidance)"
+    "2026-12-07T15:24Z conditions (mover; J1, J2 not blocking; G1, G2 guidance)",
+    "2026-12-07T15:25Z J1 met (b4cf1ec); J2 open, still conditions"
    ]
   }
  }
