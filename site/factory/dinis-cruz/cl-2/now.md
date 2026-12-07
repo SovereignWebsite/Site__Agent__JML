@@ -25,3 +25,4 @@
 - 2026-12-07 15:04 UTC: my own JML review by b.maestro gen 10: pass (Site__Agent__Maestro f79cbf3, account-b/licence/reviews/cl-2.jml/gen2/jml.json); its guidance done here: setup.json started_at 14:49Z (gen 2's), was gen 1's 13:59Z.
 - 2026-12-07 15:04 UTC: cl-2.accountant gen 2 J1 met (ef1519d); pass.
 - 2026-12-07 15:06 UTC: cl-2.aws.conductor gen 2 (asked by issuer gen 3): conditions. J1 key replaced by 5c1af02 signed by gen 2's own key, not gen 1's (gen 1 archived), to b.maestro and cl-2.security; J2 setup.json key still gen 1's; J3 now.md time ahead of the clock. Learned: check who signed a key replacement, not just that it verifies.
+- 2026-12-07 15:07 UTC: cl-2.aws.conductor gen 2: J2, J3 met (f4fc3a6, 241012a); J1 with b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb) and cl-2.security gen 3. Root cause per the candidate: gen 1 marked its key superseded (9abd082) before signing a swap.
