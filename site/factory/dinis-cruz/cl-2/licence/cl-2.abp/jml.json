@@ -40,6 +40,36 @@
  "history": [
   "2026-12-07T14:52Z pass (J1 open, not blocking)",
   "2026-12-07T14:54Z re-check: J1 met (3f7477e); pass, no open conditions",
-  "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)"
- ]
+  "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
+  "2026-12-07T15:03Z gen 2 (mover): pass"
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.abp@dinis (gen 2), mover from gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+   "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+   "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
+   "checked_at": "2026-12-07T15:03Z",
+   "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, 6.3); Site__Agent__Maestro CLAUDE.md",
+   "asked_by": "cl-2.licence-to-operate gen 3 (send_message, read 15:03 UTC)",
+   "at": "Site__Agent__ABP dev afe97c5",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ ⚖️ cl-2.abp@dinis (gen 2)'",
+    "generation_and_parent": "ok: gen 2, parent_session_id b.maestro gen 10; setup.json and agent.json agree",
+    "registration": "ok: row in account-b/sessions.json",
+    "key": "ok: 5152ffd puts gen 2's key in place (signing sha256:a4563ec1db6bd6b3), signed by gen 1's key; 5 area commits since verify for gen 2's key, the other 2 (3f7477e, 5152ffd) for gen 1's",
+    "leaver_key": "gen 1's key at site/keys/retired/cl-2.abp.gen1.json; the standard (6.3) spells it cl-2.abp-gen1.json (guidance). IaC team/keys.json not checked",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+    "setup_json": "ok: agent.setup/1, gen 2, all required fields",
+    "role": "ok: Do, Never, Wrong session",
+    "cost": "ok",
+    "recycle": "ok: get_session 176766 tokens at 15:03 UTC"
+   },
+   "guidance": [
+    "Retired key name: site/keys/retired/cl-2.abp-gen1.json per 6.3 (either verifies)."
+   ],
+   "conditions": []
+  }
+ }
 }
