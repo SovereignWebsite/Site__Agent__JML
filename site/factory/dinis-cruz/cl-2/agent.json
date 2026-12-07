@@ -23,6 +23,11 @@
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
    "who": "cl-8.jml@dinis",
    "since": "2026-12-07T14:03Z"
+  },
+  {
+   "what": "ABP R1: one line from Dinis in this session confirming my lane (Site__Agent__ABP 7ef286f)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-07T23:14Z"
   }
  ],
  "updated": "2026-12-07T22:28Z",
