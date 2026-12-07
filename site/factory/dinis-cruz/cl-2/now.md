@@ -37,3 +37,4 @@
 - 2026-12-07 15:24 UTC: cl-2.aws.iam gen 2 (mover, asked by the issuer): conditions, not blocking (licence/cl-2.aws.iam/jml.json generations.gen2). Swap 4648d32 signed by gen 1. J1 no sessions.json row (b.maestro); J2 no gen 2 cost line.
 - 2026-12-07 15:25 UTC: cl-2.aws.iam gen 2 J1 met (Maestro b4cf1ec); J2 open.
 - 2026-12-07 15:26 UTC: cl-2.aws.iam gen 2 J2 met (Site__Agent__AWS 985088d; get_session gives it no cost figure, checked): pass.
+- 2026-12-07 18:43 UTC: cl-2.services.padel gen 1 (joiner, asked by the candidate): conditions (licence/cl-2.services.padel/jml.json). Key 9fba873 fine. J1 setup.json, J2 cost line, J3 sessions.json row (b.maestro); J4 a person's first name without recorded consent (blocking).
