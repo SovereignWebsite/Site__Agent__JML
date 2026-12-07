@@ -27,13 +27,8 @@
    "what": "view on the title conflict: .agent-setup.md 2.3 (🟣 until licensed) against Site__Agent__Maestro CLAUDE.md (🟣 for onboarding only); cl-1.maestro puts the rule to Dinis",
    "who": "cl-3.jml@dinis (owner of the standard), via cl-1.maestro",
    "since": "2026-12-07T12:51Z"
-  },
-  {
-   "what": "folder layout per licence decision; cl-1.licence-to-operate publishes my evidence and decision JSON (Dinis ~13:45 UTC 7 Dec, relayed by cl-1.maestro)",
-   "who": "cl-1.licence-to-operate@dinis",
-   "since": "2026-12-07T13:34Z"
   }
  ],
- "updated": "2026-12-07T13:35Z",
- "records": "evidence and decision JSON in licence/<agent>/jml.json here; only cl-1.licence-to-operate publishes them (Dinis, relayed by cl-1.maestro, ~13:45 UTC 7 Dec); I do not attach Site__Agent__Maestro"
+ "updated": "2026-12-07T13:37Z",
+ "records": "evidence and decision JSON in licence/<agent>/jml.json here; only cl-1.licence-to-operate publishes them (Dinis, relayed by cl-1.maestro, ~13:45 UTC 7 Dec); I do not attach Site__Agent__Maestro; layout: Site__Agent__Licence-to-Operate 5ca11e6 licence-records.md (keep licence/<agent>/jml.json, supporting files in licence/<agent>/evidence/; send repository, commit, paths)"
 }
