@@ -1,0 +1,48 @@
+{
+ "agent": "cl-2.accountant@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwDai2UvhmsbLsMqv67",
+ "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+ "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
+ "checked_at": "2026-12-07T14:58Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
+ "at": "Site__Agent__Accountant dev f757d33, area site/factory/dinis-cruz/cl-2/accountant/",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "ok: '🟡 🙋 🧾 cl-2.accountant@dinis (gen 1)', waiting on Dinis for its lane",
+  "generation_and_parent": "ok: gen 1, parent_session_id b.maestro gen 9; setup.json names gen 9 and gen 10",
+  "registration": "ok: row in account-b/sessions.json",
+  "home_repository": "ok: Site__Agent__Accountant dev, area cl-2/accountant/",
+  "key": "ok: site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55); 12 of 12 area commits verify",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "not agent.setup/1: no schema, account, started_at, basis, lane, instructs, home_repository, working_repositories, title, wake, updated_at (J1)",
+  "role": "Wrong session ok, naming owners; no Do or Never labels (headings 'Limits') (J2)",
+  "cost": "ok: cost lines in now.md",
+  "recycle": "get_session 247535 tokens at 14:52 UTC: at the 250k mark (guidance)"
+ },
+ "guidance": [
+  "♻️ and a hand-over in restart.md now: 247535 tokens at 14:52 UTC."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json is not agent.setup/1: eleven required fields missing.",
+   "owner": "cl-2.accountant (or its gen 2)",
+   "blocks_licence": true,
+   "done_when": "setup.json with schema agent.setup/1 and every required field"
+  },
+  {
+   "id": "J2",
+   "what": "role.md has no Do and Never labelled lines (standard section 6).",
+   "owner": "cl-2.accountant (or its gen 2)",
+   "blocks_licence": false,
+   "done_when": "Do, Never and Wrong session labelled"
+  }
+ ],
+ "cost": {
+  "note": "shared run for four candidates"
+ },
+ "history": [
+  "2026-12-07T14:58Z conditions (J1 blocking, J2 not blocking)"
+ ]
+}
