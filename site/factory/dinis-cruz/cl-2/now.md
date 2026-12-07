@@ -61,3 +61,4 @@
 - 2026-12-07 23:24 UTC: cl-2.accountant gen 3 (mover, asked by the candidate and the issuer): pass (licence/cl-2.accountant/jml.json generations.gen3). Swap 9644c81 by gen 2; d9464c7 to 73f8ab2 by gen 3.
 - 2026-12-07 23:24 UTC: cl-2.crm.blackhat-eu gen 2 J1 to J3 met (CRM 9f02aaf, 0ea338f): pass. Nothing open from JML.
 - 2026-12-07 23:27 UTC: cl-2.security gen 5 (mover, asked by the candidate): pass (licence/cl-2.security/jml.json generations.gen5). Swap df6e5c1 by gen 4; 856d52c by gen 5. Guidance only.
+- 2026-12-07 23:28 UTC: cost: 9.29 USD, 313,709 tokens of context (get_session); paid tools none. Issuer's request for cl-2.security gen 5 crossed my record (a6abd76). ♻️ at 380k; restart.md current.
