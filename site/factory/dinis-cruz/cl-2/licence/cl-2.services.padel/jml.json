@@ -45,7 +45,8 @@
    "what": "No row in Site__Agent__Maestro account-b/sessions.json.",
    "owner": "b.maestro gen 11 (keeps sessions.json), on cl-2.services.conductor gen 2's word",
    "blocks_licence": false,
-   "done_when": "a gen 1 row with parent and started_at"
+   "done_when": "a gen 1 row with parent and started_at",
+   "met": "2026-12-07T18:44Z in Site__Agent__Maestro a752e90 (signed by b.maestro gen 11's key): gen 1 row with parent and started_at"
   },
   {
    "id": "J4",
@@ -56,6 +57,7 @@
   }
  ],
  "history": [
-  "2026-12-07T18:43Z conditions (joiner; J1 to J3 not blocking; J4 blocking until consent or removal)"
+  "2026-12-07T18:43Z conditions (joiner; J1 to J3 not blocking; J4 blocking until consent or removal)",
+  "2026-12-07T18:44Z J3 met (Maestro a752e90); J1, J2, J4 open"
  ]
 }

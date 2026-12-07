@@ -38,3 +38,4 @@
 - 2026-12-07 15:25 UTC: cl-2.aws.iam gen 2 J1 met (Maestro b4cf1ec); J2 open.
 - 2026-12-07 15:26 UTC: cl-2.aws.iam gen 2 J2 met (Site__Agent__AWS 985088d; get_session gives it no cost figure, checked): pass.
 - 2026-12-07 18:43 UTC: cl-2.services.padel gen 1 (joiner, asked by the candidate): conditions (licence/cl-2.services.padel/jml.json). Key 9fba873 fine. J1 setup.json, J2 cost line, J3 sessions.json row (b.maestro); J4 a person's first name without recorded consent (blocking).
+- 2026-12-07 18:44 UTC: cl-2.services.padel gen 1 J3 met (Maestro a752e90). b.maestro's message said 18:45 at 18:44 by date -u (second time today, after b4cf1ec).
