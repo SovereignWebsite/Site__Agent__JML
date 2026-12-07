@@ -1,0 +1,78 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.jml@dinis",
+ "session": "https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "started_at": "2026-12-07T12:44Z",
+ "basis": {
+  "words": "do we have the JML and LtP agents here (see latest thinking), if not set that up first",
+  "where": "cl-1.maestro gen 2's session (relayed in my start prompt; not read first hand)",
+  "when": "2026-12-07"
+ },
+ "start_prompt": "first message of this session, from cl-1.maestro gen 2",
+ "lane": "JML reviews for the Licence to Operate round on account A; account A leavers list",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__JML",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "branch": "dev",
+   "role": "licence round records (account-c/licence/ as the model; account A place to be agreed)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "b8fe6fe"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "branch": "dev",
+   "role": "the issuer's home; read for cl-1.licence-to-operate's review",
+   "access": "read",
+   "push_needed": false,
+   "checked": "6832238"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.jml.json",
+  "commit": "e326c87",
+  "signing_fingerprint": "sha256:b4b7ac8791b1a604",
+  "previous_generations": "none (gen 1)"
+ },
+ "title": "🟢 ▶️ 🪪 cl-1.jml@dinis (gen 1)",
+ "wake": "none; woken by cl-1.maestro or Dinis",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "opus (served claude-opus-5-5)",
+  "paid_tools": "none",
+  "sg_send": "free for now (Dinis, 6 Dec 2026)",
+  "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "mark": 250000,
+  "recycle_by": 300000,
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro"
+ },
+ "licence": {
+  "file": "",
+  "commit": ""
+ },
+ "updated_at": "2026-12-07T12:50Z",
+ "credentials_used": {
+  "used": [
+   "GitHub (session)"
+  ],
+  "not_used": "no other credential"
+ },
+ "role_file": "role.md next to this file"
+}

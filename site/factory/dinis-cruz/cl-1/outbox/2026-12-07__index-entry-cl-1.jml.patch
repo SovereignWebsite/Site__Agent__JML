@@ -1,0 +1,16 @@
+diff --git a/site/factory/index.json b/site/factory/index.json
+index c9d4e9b..0b63ae5 100644
+--- a/site/factory/index.json
++++ b/site/factory/index.json
+@@ -14,6 +14,11 @@
+           "account": "cl-3",
+           "agent": "cl-3.jml@dinis",
+           "agent_json": "/factory/dinis-cruz/cl-3/agent.json"
++        },
++        {
++          "account": "cl-1",
++          "agent": "cl-1.jml@dinis",
++          "agent_json": "/factory/dinis-cruz/cl-1/agent.json"
+         }
+       ]
+     }
