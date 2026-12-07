@@ -1,0 +1,30 @@
+{
+ "agent": "cl-3.services.conductor@dinis (gen 3)",
+ "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7",
+ "kind": "carry-forward delta check from gen 2's licence (Site__Agent__Maestro account-c/licence/cl-3.services.conductor/license_gen2.json, 6826931)",
+ "reviewer": "cl-3.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN",
+ "reviewer_key": "Site__Agent__JML site/keys/cl-3.jml.json (cl-3.jml-7, signing sha256:cfc3e446b90049e2)",
+ "checked_at": "2026-12-07T15:09Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.27 (2, 3, 6, 6.3)",
+ "asked_by": "cl-3.maestro gen 12, message to cl-3.jml gen 7 ~15:06 UTC 7 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone without credentials); Site__Agent__Maestro dev for registration",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: get_session '🟡 🙋 🏭 cl-3.services.conductor@dinis (gen 3)' at 15:07 UTC, same in setup.json; 🙋 because a question waits on Dinis in its session",
+  "generation": "ok: 3, after gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS)",
+  "parent": "ok: get_session parent_session_id session_01Kw9UwE61uSXwbXASqqy6xJ (cl-3.maestro gen 12), as setup.json says",
+  "registration": "ok: Site__Agent__Maestro account-c/now.md lists gen 3 with its session",
+  "successor_path": "ok: gen 2's hand-over 041045b, then gen 2 published gen 3's key in place in 0be5e77 (signed by gen 2's key, gen 2 trailers) and kept its own at site/keys/retired/cl-3.services.conductor-2.json (6.3); gen 3's commits 78ae624, 11d6c91 and d89a047 verify against key cl-3.services.conductor-3 (signing sha256:7fc021be4f028dc2) with its own Claude-Session trailer",
+  "recycle": "ok: 375k mark and recycle point, restart.md hand-over, successor started by cl-3.maestro (6.1); 121,232 tokens at 15:07 UTC (get_session)",
+  "repositories": "ok: home Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-3/services/, the session's only source; working repositories as gen 2 had them; unpushed_work false",
+  "start_prompt": "ok: start-prompt-gen3.md in its area, verbatim from cl-3.maestro gen 12",
+  "unchanged_since_gen2": "role.md, yes-gates, lanes and credentials not re-reviewed here (a delta check)"
+ },
+ "conditions": [],
+ "notes": [
+  "The retired key file is named cl-3.services.conductor-2.json, not -gen2.json as 6.3 writes it; the checker skips site/keys/retired/ by path, so it works either way. No change needed."
+ ],
+ "history": [
+  "2026-12-07T15:09Z pass (carry-forward from gen 2's licence), no conditions, cl-3.jml gen 7"
+ ]
+}
