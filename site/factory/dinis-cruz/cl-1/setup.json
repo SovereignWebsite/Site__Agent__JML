@@ -27,7 +27,7 @@
   {
    "repo": "SovereignWebsite/Site__Agent__Maestro",
    "branch": "dev",
-   "role": "licence round records (account-c/licence/ as the model; account A place to be agreed)",
+   "role": "read only: account C model; account A licence records are published by cl-1.licence-to-operate, not by me",
    "access": "read",
    "push_needed": false,
    "checked": "b8fe6fe"
@@ -67,7 +67,7 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-07T12:47Z",
+ "updated_at": "2026-12-07T13:34Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"

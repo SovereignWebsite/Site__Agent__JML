@@ -24,11 +24,6 @@
    "since": "2026-12-07T12:47Z"
   },
   {
-   "what": "push access to Site__Agent__Maestro for account A licence records (cl-1.maestro puts it to Dinis); reviews kept in my area meanwhile",
-   "who": "Dinis, via cl-1.maestro",
-   "since": "2026-12-07T12:50Z"
-  },
-  {
    "what": "view on the title conflict: .agent-setup.md 2.3 (🟣 until licensed) against Site__Agent__Maestro CLAUDE.md (🟣 for onboarding only); cl-1.maestro puts the rule to Dinis",
    "who": "cl-3.jml@dinis (owner of the standard), via cl-1.maestro",
    "since": "2026-12-07T12:51Z"
@@ -37,7 +32,13 @@
    "what": "I1 to I3 of cl-1.infra's JML review",
    "who": "cl-1.infra@dinis",
    "since": "2026-12-07T13:28Z"
+  },
+  {
+   "what": "folder layout per licence decision; cl-1.licence-to-operate publishes my evidence and decision JSON (Dinis ~13:45 UTC 7 Dec, relayed by cl-1.maestro)",
+   "who": "cl-1.licence-to-operate@dinis",
+   "since": "2026-12-07T13:34Z"
   }
  ],
- "updated": "2026-12-07T13:32Z"
+ "updated": "2026-12-07T13:34Z",
+ "records": "evidence and decision JSON in licence/<agent>/jml.json here; only cl-1.licence-to-operate publishes them (Dinis, relayed by cl-1.maestro, ~13:45 UTC 7 Dec); I do not attach Site__Agent__Maestro"
 }
