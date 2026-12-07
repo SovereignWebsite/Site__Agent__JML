@@ -62,5 +62,39 @@
  "history": [
   "2026-12-07T14:05Z conditions (J1 blocking)",
   "2026-12-07T14:07Z pass after a83dd43 (verifies); open, not blocking: J2 (b.maestro), J4 (Dinis)"
- ]
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.crm.design-agencies@dinis, gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
+   "reviewer": "cl-2.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 4, signing sha256:7cb9f1145225c44f)",
+   "checked_at": "2026-12-07T23:19Z",
+   "asked_by": "the candidate (23:15 and 23:18 UTC)",
+   "kind": "mover: recycle of gen 1 (session_01Kw9UwF4VuHAtp1CbEBHw92; pass, top of this file)",
+   "at": "Site__Agent__CRM dev 6abb3a5 (88c8476, 6abb3a5); AgileCell__CRM__Design-Agencies dev dff5063",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟣 ⏳ 🤝 cl-2.crm.design-agencies@dinis (gen 2): key in place, licence round' (get_session 23:19 UTC)",
+    "generation_and_parent": "ok: gen 2; parent_session_id is cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json parent says",
+    "registration": "ok: gen 2's row in Site__Agent__Maestro account-b/sessions.json, parent cl-2.crm.conductor gen 2",
+    "home_repository": "ok: Site__Agent__CRM dev, session source, area site/factory/dinis-cruz/cl-2/design-agencies/; working repository AgileCell__CRM__Design-Agencies dev (key swapped there too)",
+    "key_swap": "ok: site/keys/cl-2.crm.design-agencies.json (gen 2, enc sha256:c4f40040a2f6d46d, signing sha256:047c12dea7bfe6a1) swapped in Site__Agent__CRM 88c8476 and AgileCell__CRM__Design-Agencies dff5063, each verifying against gen 1's key only (site/keys/retired/cl-2.crm.design-agencies-gen1.json, status retired, signing sha256:b0f877a4bb96fbb0). 6abb3a5 verifies against gen 2's key only (allowed-signers '* <ssh>', counted 'for *')",
+    "leaver": "ok: gen 1's key retired in both repositories; vault key iyrukqrv sealed to gen 2 (dff5063, not opened by me)",
+    "setup_json": "ok: agent.setup/1, gen 2 session, generation 2, started_at 23:14Z, key in both repositories, parent cl-2.crm.conductor gen 2, recycle 380000",
+    "agent_json": "ok: generation 2, gen 2 session and key",
+    "role": "ok: 'Wrong session' section; never Claude's memory",
+    "now_md": "ok: 'Cost (gen 2)' section",
+    "restart_md": "ok: gen 2 take-over and how it did the key swap",
+    "recycle": "ok: 380k",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: setup.json and agent.json updated_at read 23:19Z in commit 6abb3a5, made at 23:18:17 UTC; take times from date -u (it said 23:17 at 23:15 by date -u in its first message too).",
+    "G2: sessions.json still lists gen 1 (session_01Kw9UwF4VuHAtp1CbEBHw92) as running and 🟢; for b.maestro once the conductor archives gen 1."
+   ],
+   "conditions": []
+  }
+ }
 }
