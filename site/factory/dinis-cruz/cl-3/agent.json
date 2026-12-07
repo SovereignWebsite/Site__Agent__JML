@@ -26,16 +26,16 @@
    "since": "2026-12-07T00:05Z"
   }
  ],
- "updated": "2026-12-07T00:20Z",
+ "updated": "2026-12-07T01:13Z",
  "previous_generation": {
   "generation": 5,
   "session": "https://claude.ai/code/session_01Kw9UwDVgA5Awv8avp5TE8k",
   "handover": "restart.md (f49d490)"
  },
  "maestro_now": {
-  "agent": "cl-3.maestro@dinis (gen 10)",
-  "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i",
-  "since": "2026-12-07T00:13Z",
-  "note": "licence reviews and recycle go here"
+  "agent": "cl-3.maestro@dinis (gen 11)",
+  "session": "https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D",
+  "since": "2026-12-07T01:09Z",
+  "note": "licence reviews and recycle go here; gen 10 (my parent) closing, handover Site__Agent__Maestro 874f366, 4d2861b"
  }
 }
