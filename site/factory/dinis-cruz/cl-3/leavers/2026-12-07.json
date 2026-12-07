@@ -95,7 +95,7 @@
   "non_200": [],
   "github_page_answer": "403 from the session proxy for all but SovereignWebsite/Site__Agent__JML (200); see method",
   "note": "two spellings of one repository both seen: PrompTugal/PrompTugal__News__Website and promptugal/promptugal__news__website (sources added by add_repo arrive lower-cased)",
-  "verified_by_jml": "2026-12-07T00:27Z, cl-3.jml gen 6: every repository named in this file (37 distinct) answers an unauthenticated git ls-remote (GIT_TERMINAL_PROMPT=0, no credential helper; the same test fails for a missing or private repository, as for Site__Agent__ElevenLabs). So all are public; the raw.githubusercontent fallback alone did not prove it."
+  "verified_by_jml": "2026-12-07T00:26Z, cl-3.jml gen 6: every repository named in this file (37 distinct) answers an unauthenticated git ls-remote (GIT_TERMINAL_PROMPT=0, no credential helper; the same test fails for a missing or private repository, as for Site__Agent__ElevenLabs). So all are public; the raw.githubusercontent fallback alone did not prove it."
  },
  "secret_output": {
   "flags": [],
