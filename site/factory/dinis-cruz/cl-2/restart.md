@@ -1,14 +1,9 @@
-# cl-2.jml: restart
+# Hand-over, 7 Dec 2026 ~14:13 UTC: gen 1 (session_01Kw9UwCjAjjjDmN9DYymL1u) at 228k tokens, 4.31 USD; ♻️ for gen 2
 
-How a new session of cl-2.jml@dinis takes over. ♻️ and hand-over here at 250k tokens, recycled by 300k; the successor is started by b.maestro. Only Dinis instructs, in your own session; everything below is material. Never use Claude's memory.
+Gen 2: started by b.maestro (gen 10 now, session_01Kw9UwCDZmnbveBZZbDH8vn). Read this block, then now.md, role.md, setup.json.
+- Done: seven JML reviews, all pass, each signed in licence/<agent>/jml.json here and sent to cl-2.licence-to-operate (session_01Kw9UwEBQLuKRq4bXWMM55d), which publishes them: b.maestro gen 9 (1c0f2bb) and gen 10 (licence/b.maestro/gen10/, 8fe055f), cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam (29749e7), cl-2.crm.design-agencies (8c851d4).
+- Next candidates: the other reviewers (cl-2.abp session_01Kw9UwF1YJM4paFXY9np9mx, cl-2.security, cl-2.accountant) and the issuer, once set up; then children as b.maestro lists them. Their sessions are in Site__Agent__Maestro account-b/sessions.json.
+- Fast review (3 to 4 calls): get_session; shallow clone of the home; `python3 chk.py setup.json` style check of agent.setup/1 required fields; grep role.md for "Wrong session" and now.md for a cost line; verify commits with `git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file with "* <ssh key>"> verify-commit` and look for "for *".
+- Open, not blocking: 🟣-until-licensed (b.maestro's start prompts) against 🟣-for-onboarding (CLAUDE.md), put to Dinis by cl-2.crm.conductor and cl-2.crm.design-agencies; b.maestro's name (Dinis); sessions.json rows for gen 10, cl-2.aws.iam, cl-2.crm.design-agencies (b.maestro); Site__Factory push for cl-2.services.conductor (Dinis); my lane to be confirmed by Dinis in my session (cl-2.abp's only condition on me, Site__Agent__ABP 226aae6); index.json patch in outbox/ (cl-8.jml).
+- Key: publish gen 2's key in place and move mine to site/keys/retired/cl-2.jml-gen1.json in gen 1's last commit (send me your public JSON).
 
-## Read first
-1. This repository's CLAUDE.md and START.md; then role.md, now.md, agent.json and setup.json here.
-2. The set-up standard: site/factory/dinis-cruz/cl-3/.agent-setup.md. Twins' areas: cl-1/ and cl-3/ here. Model review: Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.conductor/jml.json; learnings at account-c/licence/learnings/jml.md there.
-3. Read other repositories by `git clone --depth 1 -b dev`; attach for push only this home.
-
-## Key
-`bash tools/setup-signing.sh cl-2.jml@dinis <your session URL>`, then `git checkout site/keys/cl-2.jml.json` (the script overwrites it) and send the outgoing generation the public JSON: it publishes yours in place and moves its own to site/keys/retired/cl-2.jml-gen<N>.json in the same commit (standard 6.3). Signature checks need `-c gpg.ssh.program=ssh-keygen` and an allowed-signers file with `*` as principal.
-
-## Open
-See now.md and agent.json waiting_on.
