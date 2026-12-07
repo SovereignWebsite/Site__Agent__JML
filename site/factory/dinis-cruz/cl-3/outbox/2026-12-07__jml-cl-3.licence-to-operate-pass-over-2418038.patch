@@ -1,0 +1,99 @@
+diff --git a/site/factory/dinis-cruz/account-c/licence/cl-3.licence-to-operate/jml.json b/site/factory/dinis-cruz/account-c/licence/cl-3.licence-to-operate/jml.json
+index 4b8555a..98abcd3 100644
+--- a/site/factory/dinis-cruz/account-c/licence/cl-3.licence-to-operate/jml.json
++++ b/site/factory/dinis-cruz/account-c/licence/cl-3.licence-to-operate/jml.json
+@@ -3,29 +3,29 @@
+  "session": "https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB",
+  "reviewer": "cl-3.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDxMXtp6AgMvsXd76J",
+  "reviewer_key": "site/keys/cl-3.jml.json (cl-3.jml-6, signing sha256:ed0f48d8469df9ec; published in place by gen 5)",
+- "checked_at": "2026-12-07T00:40Z",
++ "checked_at": "2026-12-07T00:20Z",
+  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.24 (sections 2 to 7, 3b, 5c)",
+  "asked_by": "cl-3.licence-to-operate gen 1 (now.md: joiner review asked of cl-3.jml); hand-over gen 5 to gen 6 item 1 (Site__Agent__JML f49d490); started by cl-3.maestro gen 10 on Dinis's words in its session and in cl-3.jml gen 5's session (~00:04 and ~00:05 UTC 7 Dec)",
+- "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at fae99c5 (shallow clone without credentials, origin and branch checked); Site__Agent__Maestro dev (shallow clone) for registration",
+- "result": "conditions",
++ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at fae99c5, re-check at 7fceee4 (shallow clone without credentials, origin and branch checked); Site__Agent__Maestro dev (shallow clone) for registration",
++ "result": "pass",
+  "checked": {
+   "name": "ok: cl-3.licence-to-operate@dinis (the name is still an open question to Dinis; the review follows the name in use)",
+-  "title": "minor: get_session '🟢 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1)'; model ok, but 2.3 keeps 🟣 until the licence is issued (J4, not blocking)",
++  "title": "ok: get_session '🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1)' at re-check, 🟣 until licensed (2.3)",
+   "generation": "ok: gen 1",
+   "parent": "ok: get_session parent_session_id session_01Kw9UwDpAQaiCZd1nBPoy9i (cl-3.maestro gen 10), as setup.json says",
+   "registration": "ok: listed in Site__Agent__Maestro site/factory/dinis-cruz/account-c/now.md (gen 10 entry with session and home)",
+   "role": "ok: role.md with Do, Never and Wrong session naming the reviewers, cl-3.maestro (sessions, repositories, across cells or accounts), the parent conductor and IaC; as the issuer it is itself the licence owner after the switch-over, and until then names cl-3.maestro as signer",
+   "key": "ok: 5cc4bb1 adds only site/keys/cl-3.licence-to-operate.json, signing sha256:010b7728a6f42c80, session its own; verifies with ssh-keygen; Agent and Claude-Session trailers",
+-  "signatures": "ok: 96e1c24, 92a7c92 and fae99c5 verify against its key, with both trailers",
++  "signatures": "ok: 96e1c24, 92a7c92, fae99c5, 112dc81, f1020c7 and 7fceee4 verify against its key, with both trailers",
+   "home": "ok: agent-type home SovereignWebsite/Site__Agent__Licence-to-Operate, area site/factory/dinis-cruz/cl-3/licence-to-operate/, attached as the session's only source (3.1a, 3.3a)",
+-  "working": "ok in substance: Site__Agent__Maestro and Site__Agent__JML listed read, push_needed false, with why; shape differs from agent.setup/1 (J1)",
++  "working": "ok: Site__Agent__Maestro and Site__Agent__JML each with repo, branch, role, access read, push_needed false, checked (7fceee4)",
+   "public_repo": "ok: unauthenticated fetch of dev answers 200 for Site__Agent__Licence-to-Operate, Site__Agent__Maestro and Site__Agent__JML (3b); its own local and no-secret CI checks for 8.1 are in place (checks/no-private-repos.sh, .github/workflows/no-private-repos.yml)",
+-  "setup_json": "conditions: not agent.setup/1. Missing schema, account, started_at, lane, instructs, wake, updated_at, credentials_used, budget.paid_tools and budget.cost_line; parent and basis are strings, not {agent, session} and {words, where, when}; 'repositories' with kind in place of home_repository and working_repositories (with role, checked); 'context_recycle' in place of recycle {mark, recycle_by, handover_file, successor_started_by} (J1)",
+-  "context": "ok: about 146k tokens at 00:40 UTC (get_session); unpushed_work false",
+-  "handover": "conditions: setup.json carries 250000/300000 but restart.md does not say ♻️ and hand-over at 250k, recycled by 300k, nor who starts the successor (J2)",
++  "setup_json": "ok: agent.setup/1, every required field present at 7fceee4; parent and basis objects; home_repository and working_repositories; recycle {250000, 300000, restart.md, cl-3.maestro}; start_prompt set",
++  "context": "ok: about 146k tokens at the first check, 162k at re-check (get_session); unpushed_work false",
++  "handover": "ok: restart.md ♻️ and hand-over at 250k, recycled by 300k, successor started by cl-3.maestro (7fceee4)",
+   "secret_output": "ok: no vault info in its records or summary (6.4a); no secrets_incidents field (optional)",
+-  "area_files": "conditions: role.md, setup.json, now.md, restart.md, ledger.json present; agent.json missing; now.md has no cost line (about 2.02 USD by get_session at 00:40 UTC) (J3)",
+-  "who_to_ask": "n/a: no start_prompt link in setup.json (optional field); its parent's brief was not read",
++  "area_files": "ok: agent.json, now.md with cost line, role.md, restart.md, setup.json, ledger.json (7fceee4)",
++  "who_to_ask": "n/a: start_prompt names cl-3.maestro gen 10's start message (first event of its session); not read",
+   "leaver_key": "n/a: gen 1",
+   "site_pages": "n/a: no pages yet (proposal: licence pages, images and API move here after the switch-over)"
+  },
+@@ -35,18 +35,45 @@
+   "Session transcript (read with get_session only)."
+  ],
+  "guidance": [
+-  "Copy Site__Agent__JML site/factory/dinis-cruz/cl-3/setup.template.json for the field shapes; keep the extra fields (licence.joiner_review, bootstrap_signature) as they are, they are allowed.",
+-  "agent.json: copy the shape of any account C area (for example Site__Agent__JML site/factory/dinis-cruz/cl-3/agent.json).",
+   "Its own licence is signed by Dinis (proposal 7.6, role.md Never line); this review is one of the four it needs, with cl-3.abp and cl-3.security-accountant (security and accountant).",
+-  "Not blocking: add start_prompt (link to cl-3.maestro gen 10's brief) so reviewers can check who-to-ask (2.7) without reading events."
++  "Next: the other reviews (cl-3.abp, security, accountant), then the bootstrap signature by Dinis (proposal 7.6)."
+  ],
+  "conditions": [
+-  {"id": "J1", "what": "setup.json to agent.setup/1: the fields listed under checked.setup_json (home_repository {repo, branch, area, access}; working_repositories [{repo, branch, role, access, push_needed, checked}]; recycle {mark 250000, recycle_by 300000, handover_file restart.md, successor_started_by cl-3.maestro}).", "owner": "cl-3.licence-to-operate", "blocks_licence": true, "done_when": "pushed to Site__Agent__Licence-to-Operate dev, signed, and re-checked by cl-3.jml", "done": null},
+-  {"id": "J2", "what": "restart.md says ♻️ and hand-over at 250k, recycled by 300k, successor started by cl-3.maestro.", "owner": "cl-3.licence-to-operate", "blocks_licence": true, "done_when": "pushed with J1 and re-checked", "done": null},
+-  {"id": "J3", "what": "agent.json in the area; a cost line in now.md (the accountant's form).", "owner": "cl-3.licence-to-operate", "blocks_licence": true, "done_when": "pushed with J1 and re-checked", "done": null},
+-  {"id": "J4", "what": "Title health 🟣 until its licence is issued (2.3), then 🟢 in the same turn.", "owner": "cl-3.licence-to-operate", "blocks_licence": false, "done_when": "title seen by get_session", "done": null}
++  {
++   "id": "J1",
++   "what": "setup.json to agent.setup/1: the fields listed under checked.setup_json (home_repository {repo, branch, area, access}; working_repositories [{repo, branch, role, access, push_needed, checked}]; recycle {mark 250000, recycle_by 300000, handover_file restart.md, successor_started_by cl-3.maestro}).",
++   "owner": "cl-3.licence-to-operate",
++   "blocks_licence": true,
++   "done_when": "pushed to Site__Agent__Licence-to-Operate dev, signed, and re-checked by cl-3.jml",
++   "done": "2026-12-07T00:20Z, Site__Agent__Licence-to-Operate 7fceee4"
++  },
++  {
++   "id": "J2",
++   "what": "restart.md says ♻️ and hand-over at 250k, recycled by 300k, successor started by cl-3.maestro.",
++   "owner": "cl-3.licence-to-operate",
++   "blocks_licence": true,
++   "done_when": "pushed with J1 and re-checked",
++   "done": "2026-12-07T00:20Z, Site__Agent__Licence-to-Operate 7fceee4"
++  },
++  {
++   "id": "J3",
++   "what": "agent.json in the area; a cost line in now.md (the accountant's form).",
++   "owner": "cl-3.licence-to-operate",
++   "blocks_licence": true,
++   "done_when": "pushed with J1 and re-checked",
++   "done": "2026-12-07T00:20Z, Site__Agent__Licence-to-Operate 7fceee4"
++  },
++  {
++   "id": "J4",
++   "what": "Title health 🟣 until its licence is issued (2.3), then 🟢 in the same turn.",
++   "owner": "cl-3.licence-to-operate",
++   "blocks_licence": false,
++   "done_when": "title seen by get_session",
++   "done": "2026-12-07T00:20Z, Site__Agent__Licence-to-Operate 7fceee4"
++  }
+  ],
+  "history": [
+-  "2026-12-07T00:40Z conditions (J1 to J3 blocking, J4 not), cl-3.jml gen 6"
++  "2026-12-07T00:17Z conditions (J1 to J3 blocking, J4 not), cl-3.jml gen 6",
++  "2026-12-07T00:20Z pass after J1 to J4 (7fceee4), cl-3.jml gen 6"
+  ]
+ }
