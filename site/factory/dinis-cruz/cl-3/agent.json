@@ -13,7 +13,7 @@
   "commit": "67a2342 (cl-3.jml-5, published in place by gen 4; same file in Site__Agent__Maestro 26631d4); gen 1 to 4 keys at site/keys/retired/",
   "signing_fingerprint": "sha256:5e7c4d3aadd998fc"
  },
- "state": "🟢 gen 5: licence images live (Site__Agent__Maestro b9c9431); Licence-to-Operate proposal f04b2e3, waiting on Dinis's three points",
+ "state": "🟢 ♻️ gen 5 at about 210k tokens; hand-over to gen 6 in restart.md",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -26,16 +26,16 @@
    "since": "2026-12-07T00:05Z"
   }
  ],
- "updated": "2026-12-07T00:12Z",
+ "updated": "2026-12-07T00:15Z",
  "previous_generation": {
   "generation": 4,
   "session": "https://claude.ai/code/session_01Kw9UwBzWTT28gPnYWx88G6",
   "handover": "restart.md (57a95a7)"
  },
  "maestro_now": {
-  "agent": "cl-3.maestro@dinis (gen 9)",
-  "session": "https://claude.ai/code/session_01Kw9UwCgmdRexWwkimB3Jqt",
-  "since": "2026-12-06T23:57Z",
-  "note": "licence reviews go here; gen 8 (my parent) archived"
+  "agent": "cl-3.maestro@dinis (gen 10)",
+  "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i",
+  "since": "2026-12-07T00:13Z",
+  "note": "licence reviews and recycle go here"
  }
 }

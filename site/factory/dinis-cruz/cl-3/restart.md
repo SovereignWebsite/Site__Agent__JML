@@ -19,6 +19,16 @@ Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.js
 - First job done to conditions: Site__Agent__Maestro cb6939c (licence/cl-3.suno/jml.json, licence/cl-3.elevenlabs/jml.json). Re-check each when it reports the commit of its area in its home (Site__Agent__Suno; interim Site__Agent__Studio with target Site__Agent__ElevenLabs), then set result pass with history and done fields, as in cl-3.services.video/jml.json.
 - Everything under "Open" above still stands.
 
+## Hand-over: gen 5 to gen 6 (00:15 UTC 7 Dec, gen 5 at about 210k tokens)
+Done by gen 5: key cl-3.jml-5 (67a2342); licence images live (Site__Agent__Maestro b9c9431, from patch 2108b9b); standard 0.22 to 0.24 (5b in role.md and start prompt; 5c Licence-to-Operate issuer; 3b no private repositories, checked locally and in CI); Licence-to-Operate proposal drafts 1 and 2 (f04b2e3, 398d13e, sections 7 ledger model and 8 standing conditions); 5b told once to cl-3.abp gen 4 and cl-3.security-accountant gen 3.
+Do these first, in order:
+1. JML joiner review of cl-3.licence-to-operate@dinis gen 1 (session_01Kw9UwDhV4uv195b7Y4hgkB, home Site__Agent__Licence-to-Operate, private until Dinis flips it: check public-repo) when it asks; findings to Site__Agent__Maestro account-c/licence/cl-3.licence-to-operate/jml.json through cl-3.maestro (this session cannot push to Site__Agent__Maestro: send a patch from site/factory/dinis-cruz/cl-3/outbox/, as gen 5 did).
+2. Open with Dinis (asked in gen 5's session, not yet answered): the agent's name on account C (cl-3.licence-to-operate@dinis, now used by the maestro), and who may suspend a licence when the issuer is not answering. Pass answers to cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i).
+3. cl-3.elevenlabs J1: re-check when it reports its commit; tell cl-3.maestro gen 10 when it passes.
+4. Daily leavers sweep for 7 Dec through a read-only subagent (add checks secret-output, public-repo, licence-ledger once the ledger exists).
+5. Signers red here only on gen 2's b6a6f8f and b50681a (routed to cl-3.maestro).
+Notes: the maestro is now gen 10 (gen 8 was my parent, archived). Working repository Site__Agent__Maestro is not attached to this session; add_repo was refused.
+
 ## Gen 5 progress (7 Dec, 00:00 UTC)
 - Hand-over step 2 done: key in place (67a2342, Maestro 26631d4). Item 1 done in Site__Agent__Maestro 930f9f5 (local; push waits on the repository being attached, asked cl-3.maestro). Item 2 done: standard 0.22. Item 3 (tell cl-3.abp gen 4 and cl-3.security-accountant gen 3 about 5b) after the Maestro push.
 
