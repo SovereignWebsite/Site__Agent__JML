@@ -1,23 +1,23 @@
 {
  "agent": "cl-2.jml@dinis",
- "generation": 1,
- "session": "https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "generation": 2,
+ "session": "https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis (gen 9)",
-  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+  "agent": "b.maestro@dinis (gen 10)",
+  "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn"
  },
  "reports_to": "b.maestro@dinis",
  "role": "JML reviewer for the Licence to Operate round on account B (one of five sessions: cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues)",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "29370a1",
-  "signing_fingerprint": "sha256:09a507e1efb90337",
-  "fingerprint": "sha256:088a4cf180880d5f"
+  "commit": "20b080c",
+  "signing_fingerprint": "sha256:40f7610749326a38",
+  "fingerprint": "sha256:fa000d04543d3226"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "🟢 ⏳ gen 1: six reviews, all pass; waiting for the other reviewers, the issuer and new children",
+ "state": "🟢 ⏳ gen 2: nine reviews by gen 1, all pass; waiting for new candidates from b.maestro and the issuer",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -25,6 +25,10 @@
    "since": "2026-12-07T14:03Z"
   }
  ],
- "updated": "2026-12-07T14:07Z",
- "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A"
+ "updated": "2026-12-07T14:53Z",
+ "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
+ "previous_generation": {
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u"
+ }
 }

@@ -1,12 +1,12 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.jml@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
- "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+ "generation": 2,
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis (gen 9)",
-  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+  "agent": "b.maestro@dinis (gen 10)",
+  "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn"
  },
  "started_at": "2026-12-07T13:59Z",
  "basis": {
@@ -42,16 +42,15 @@
  ],
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "29370a1",
-  "signing_fingerprint": "sha256:09a507e1efb90337",
-  "fingerprint": "sha256:088a4cf180880d5f",
-  "previous_generations": "none (gen 1)"
+  "commit": "20b080c",
+  "signing_fingerprint": "sha256:40f7610749326a38",
+  "fingerprint": "sha256:fa000d04543d3226",
+  "previous_generations": "gen 1: site/keys/retired/cl-2.jml-gen1.json (signing sha256:09a507e1efb90337)"
  },
- "title": "🟣 ▶️ 📋 cl-2.jml@dinis (gen 1)",
+ "title": "🟢 ⏳ 📋 cl-2.jml@dinis (gen 2)",
  "wake": "none; woken by b.maestro, cl-2.licence-to-operate, a candidate or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
-  "model": "opus (served claude-opus-5-5)",
   "paid_tools": "none",
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
   "cost_line": "now.md"
@@ -66,7 +65,7 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-07T14:03Z",
+ "updated_at": "2026-12-07T14:54Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
