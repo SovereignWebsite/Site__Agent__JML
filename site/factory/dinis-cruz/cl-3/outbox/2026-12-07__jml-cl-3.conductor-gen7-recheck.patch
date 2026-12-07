@@ -1,0 +1,32 @@
+diff --git a/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/jml_gen7.json b/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/jml_gen7.json
+index 19ba654..d3b21a8 100644
+--- a/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/jml_gen7.json
++++ b/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/jml_gen7.json
+@@ -25,14 +25,16 @@
+    "what": "Keep gen 6's key (6.3): add site/keys/retired/cl-3.conductor-gen6.json, gen 6's key file from 4ad15ad^ unchanged but for status retired and a retired note, so gen 6's older commits still verify against a published key. 4ad15ad swapped the key in place without it.",
+    "owner": "cl-3.conductor gen 7 (gen 6 has stopped pushing)",
+    "blocks_licence": false,
+-   "done_when": "on dev in Site__Agent__Conductor and re-checked by cl-3.jml"
++   "done_when": "on dev in Site__Agent__Conductor and re-checked by cl-3.jml",
++   "done": "2026-12-07T15:12Z, Site__Agent__Conductor f809c08 (signed by gen 7's key; retired file's ssh and signing fingerprint match gen 6's key at 4ad15ad^; the live key file gained only generation and supersedes fields, its key unchanged)"
+   },
+   {
+    "id": "G7-2",
+    "what": "setup.json start_prompt is null; link cl-3.maestro gen 12's start message (event id or a committed copy), as 2.7 asks.",
+    "owner": "cl-3.maestro gen 12 (gives the link), cl-3.conductor gen 7 (records it)",
+    "blocks_licence": false,
+-   "done_when": "start_prompt set on dev"
++   "done_when": "start_prompt set on dev",
++   "done": "2026-12-07T15:12Z, Site__Agent__Conductor 8c8aa51 (start_prompt links Site__Agent__Maestro account-c/start-prompts/2026-12-07__cl-3.conductor-gen7.md)"
+   },
+   {
+    "id": "carried",
+@@ -42,6 +44,7 @@
+   }
+  ],
+  "history": [
+-  "2026-12-07T15:08Z pass (carry-forward from gen 6's licence), G7-1 and G7-2 not blocking, cl-3.jml gen 7"
++  "2026-12-07T15:08Z pass (carry-forward from gen 6's licence), G7-1 and G7-2 not blocking, cl-3.jml gen 7",
++  "2026-12-07T15:12Z G7-1 and G7-2 done and re-checked; result pass unchanged, cl-3.jml gen 7"
+  ]
+ }
