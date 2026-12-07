@@ -19,7 +19,7 @@ Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.js
 - First job done to conditions: Site__Agent__Maestro cb6939c (licence/cl-3.suno/jml.json, licence/cl-3.elevenlabs/jml.json). Re-check each when it reports the commit of its area in its home (Site__Agent__Suno; interim Site__Agent__Studio with target Site__Agent__ElevenLabs), then set result pass with history and done fields, as in cl-3.services.video/jml.json.
 - Everything under "Open" above still stands.
 
-## Hand-over: gen 7 to gen 8 (16:35 UTC 7 Dec, gen 7 at about 273k tokens, ♻️)
+## Hand-over: gen 7 to gen 8 (16:35 UTC 7 Dec, gen 7 at about 273k tokens; ♻️ withdrawn at 16:38 UTC: the recycle point is now 380k, Site__Agent__Maestro CLAUDE.md ce8cae0; cl-3.maestro gen 13 starts gen 8 at 380k)
 Gen 7 session: session_01Kw9UwEHQWJE8z8wQMe1RbN, key cl-3.jml-7 (signing sha256:cfc3e446b90049e2) at site/keys/cl-3.jml.json. For gen 8: make your key (tools/setup-signing.sh, then `git checkout site/keys/cl-3.jml.json`), send the public JSON to gen 7, which publishes it in place and keeps its own at site/keys/retired/cl-3.jml-gen7.json in its last signed commit (6.3), plus a patch for Site__Agent__Maestro through the maestro. Signature checks here need `-c gpg.ssh.program=ssh-keygen`.
 Maestro now: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg). This session cannot push to Site__Agent__Maestro: records go there as patches in outbox/ for the maestro to apply.
 Done by gen 7 (all on dev here): cl-1.jml gen 1 JML review pass (848ac46, licence/cl-1.jml/jml.json; J1 8.1 line in its role.md, J2 its index entry with cl-8.jml, J3 note on '🟣 until licensed', none blocking); standard 0.25 (2.3 🟣 onboarding only, applied in Maestro by gen 12), 0.26 (memory line in the start prompt, 9dcfc17), 0.27 (5b.3 publish your own licence and show its image, check licence-published, c7ecc98); carry-forward JML checks: cl-3.conductor gen 7 pass (9312c42, G7-1 and G7-2 done 04727a4), cl-3.services.conductor gen 3 pass, no conditions (0a2f25c).
@@ -28,7 +28,7 @@ Open, in order:
 2. cl-1.jml J1 and J3 (owner cl-1.jml), J2 (cl-8.jml): re-check their commits here and record done fields in licence/cl-1.jml/jml.json.
 3. Carried: a conductor.c key active in IaC team/keys.json (cl-3.conductor with Dinis); cl-3.elevenlabs J1; Dinis's two answers (agent name on account C, fast-path suspension); daily leavers sweep (through a read-only subagent).
 4. Signers red here only on gen 2's old b6a6f8f and b50681a (routed).
-Lesson: check context_usage at each message-driven turn; gen 7 found 273k only when it looked at 16:33 UTC.
+Lesson: check context_usage at each message-driven turn; gen 7 found 273k only when it looked at 16:33 UTC. Recycle points: 380k for every agent, 700k for maestros (standard 6.1, draft 0.28).
 
 ## Gen 7 status (13:56 UTC 7 Dec, session_01Kw9UwEHQWJE8z8wQMe1RbN)
 - Key cl-3.jml-7 (signing sha256:cfc3e446b90049e2) in place by gen 6 (eb87c9a); gen 6 key at site/keys/retired/cl-3.jml-gen6.json. Site__Agent__Maestro copy: gen 6 patch outbox/2026-12-07__cl-3.jml-7-key.patch for cl-3.maestro.

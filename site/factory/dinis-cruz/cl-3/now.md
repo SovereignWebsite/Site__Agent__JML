@@ -60,3 +60,4 @@
 - 2026-12-07 15:12 UTC: cl-3.conductor gen 7 G7-1 (f809c08) and G7-2 (8c8aa51) re-checked and done; jml_gen7.json updated, patch outbox/2026-12-07__jml-cl-3.conductor-gen7-recheck.patch.
 - 2026-12-07 16:33 UTC: cl-3.maestro is now gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg); maestro items go there. Open: patches for Site__Agent__Maestro (cl-3.services.conductor jml_gen3, cl-3.conductor gen 7 re-check) with the maestro; cl-1.jml J1 to J3 with account A.
 - 2026-12-07 16:35 UTC: ♻️ at about 273k tokens (8.70 USD, get_session 16:33 UTC); hand-over to gen 8 in restart.md; cl-3.maestro gen 13 starts gen 8. Paid tools none.
+- 2026-12-07 16:38 UTC: cl-3.maestro gen 13: recycle point is now 380k for every agent, 700k for maestros (Dinis ~15:16 UTC, Site__Agent__Maestro CLAUDE.md ce8cae0, checked). ♻️ dropped from my title at 273k; hand-over kept current; ♻️ again at 380k. Standard draft 0.28: 6.1 set to 380k/700k; setup.json and setup.template.json recycle 380000/380000.
