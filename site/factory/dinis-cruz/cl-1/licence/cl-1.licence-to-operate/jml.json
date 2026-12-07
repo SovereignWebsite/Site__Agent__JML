@@ -3,18 +3,18 @@
  "session": "https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB",
  "reviewer": "cl-1.jml@dinis (gen 1), session https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
  "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML e326c87, signing sha256:b4b7ac8791b1a604)",
- "checked_at": "2026-12-07T12:47Z",
+ "checked_at": "2026-12-07T12:48Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.24 (sections 2 to 7, 3b, 5c); model review Site__Agent__Maestro account-c/licence/cl-3.licence-to-operate/jml.json",
  "asked_by": "cl-1.maestro gen 2's start prompt to cl-1.jml (item 6: first review cl-1.licence-to-operate); its now.md names cl-1.jml for the JML review",
  "record_place": "draft kept in Site__Agent__JML site/factory/dinis-cruz/cl-1/licence/ until cl-1.maestro and cl-1.licence-to-operate agree the place (both propose Site__Agent__Maestro site/factory/dinis-cruz/account-a/licence/<agent>/jml.json)",
- "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 4134971 (shallow clone without credentials); Site__Agent__Maestro dev (shallow clone) for registration",
- "result": "conditions",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 4134971 (shallow clone without credentials); Site__Agent__Maestro dev (shallow clone) for registration; Site__Agent__Maestro__Claude__1 dev at f4aebf2 (cl-1.maestro's home) for registration",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-1.licence-to-operate@dinis, account A counterpart of cl-3.licence-to-operate (the name is still open with Dinis on account C; the review follows the name in use)",
   "title": "ok: get_session '🟣 ▶️ 🪪 cl-1.licence-to-operate@dinis (gen 1)', 🟣 until licensed (2.3)",
   "generation": "ok: gen 1",
   "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json says",
-  "registration": "missing: no entry for cl-1.licence-to-operate (or cl-1.jml) in Site__Agent__Maestro site/factory/dinis-cruz/ at dev; account-a/now.md was last written 5 Dec (see J1)",
+  "registration": "ok: listed in Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/agent.json children (name, generation 1, home, started 2026-12-07) at f4aebf2; session and area not in the entry (J1, not blocking)",
   "role": "ok: role.md with Do, Never, Policy and Wrong session naming the reviewers, cl-1.maestro, the parent conductor, IaC and cl-3.licence-to-operate; as the issuer it does not license itself (Dinis signs, proposal 7.6)",
   "policy": "ok: cl-3.abp by reference (deny by default), may_change limited to its area, key file and account A ledger entries; a yes covers one change",
   "key": "ok: 6832238 adds only site/keys/cl-1.licence-to-operate.json, signing sha256:d110d311753644f3, session its own; verifies with ssh-keygen; Agent and Claude-Session trailers",
@@ -39,10 +39,10 @@
  "conditions": [
   {
    "id": "J1",
-   "what": "Register cl-1.licence-to-operate (with session, home and area) in account A's maestro record, as account C does in account-c/now.md.",
+   "what": "Add session and area to cl-1.licence-to-operate's entry in cl-1.maestro's agent.json children, as account C's record does.",
    "owner": "cl-1.maestro",
-   "blocks_licence": true,
-   "done_when": "listed on dev in the maestro's record and re-checked by cl-1.jml"
+   "blocks_licence": false,
+   "done_when": "on dev in Site__Agent__Maestro__Claude__1 and re-checked by cl-1.jml"
   },
   {
    "id": "J2",
@@ -54,9 +54,10 @@
  ],
  "guidance": [
   "Its own licence is signed by Dinis (proposal 7.6); this review is one of four, with ABP and security-accountant (cl-3.abp and cl-3.security-accountant by reference, routed by cl-1.maestro).",
-  "On J1 done, cl-1.jml sets result pass with history and done fields."
+  "Open items J1 and J2 do not block; cl-1.jml records their done fields when re-checked."
  ],
  "history": [
-  "2026-12-07T12:47Z conditions (J1 blocking, owner cl-1.maestro; J2 not), cl-1.jml gen 1"
+  "2026-12-07T12:47Z conditions (J1 blocking, owner cl-1.maestro; J2 not), cl-1.jml gen 1",
+  "2026-12-07T12:48Z pass: registration found in cl-1.maestro's home (Site__Agent__Maestro__Claude__1 f4aebf2); J1 now not blocking, cl-1.jml gen 1"
  ]
 }
