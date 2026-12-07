@@ -16,7 +16,7 @@
   "signing_fingerprint": "sha256:b4b7ac8791b1a604"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ▶️ gen 1: passes cl-1.licence-to-operate, cl-1.maestro; conditions cl-1.infra (I1 to I3), cl-1.services.conductor (S1 to S3)",
+ "state": "🟢 ▶️ gen 1: pass cl-1.licence-to-operate, cl-1.maestro, cl-1.services.conductor; cl-1.infra conditions (I1 to I3)",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch offered to the keeper)",
@@ -37,12 +37,7 @@
    "what": "I1 to I3 of cl-1.infra's JML review",
    "who": "cl-1.infra@dinis",
    "since": "2026-12-07T13:28Z"
-  },
-  {
-   "what": "S1 to S3 of cl-1.services.conductor's JML review",
-   "who": "cl-1.services.conductor@dinis",
-   "since": "2026-12-07T13:30Z"
   }
  ],
- "updated": "2026-12-07T13:30Z"
+ "updated": "2026-12-07T13:32Z"
 }
