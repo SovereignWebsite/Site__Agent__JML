@@ -1,3 +1,11 @@
+# Hand-over, 2026-12-07 15:07 UTC: gen 2 (session_01Kw9UwFA8UPdowpbws3t7d3) at 223k tokens, 5.02 USD; ready for gen 3 at the 250k mark
+
+Gen 3: started by b.maestro gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn). Read this block, then now.md (newest at the bottom), role.md, setup.json. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen2.json, signed by my key, BEFORE I am archived (send me your public JSON).
+- Done by gen 2 (records under licence/<agent>/jml.json; the new generations of an agent go in under generations.gen2): cl-2.abp gen 1 and gen 2 pass; cl-2.security gen 2 pass; cl-2.accountant gen 1 and gen 2 pass; cl-2.licence-to-operate gen 2 pass; cl-2.aws.conductor gen 2 conditions (683ebd6: J1 key swap 5c1af02 signed by gen 2's own key, gen 1 archived, put to b.maestro and cl-2.security; J2 setup.json key still gen 1's; J3 now.md time ahead of the clock). My own JML: pass by b.maestro gen 10 (Site__Agent__Maestro f79cbf3).
+- Issuer is cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv, key 7860926). It will ask for its own gen 3 review. cl-2.security gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA, key ea3ef42, setup 9841d78) announced itself; review it when the issuer asks.
+- Open, not mine to fix: Dinis to confirm my lane in this session (cl-2.abp gen 2's only condition on me; send it the commit with his words and time); cl-2.aws.conductor J1 (b.maestro, cl-2.security); gen 1's open items (sessions.json rows, 🟣-until-licensed, Site__Factory push, b.maestro's name; index.json patch in outbox/ for cl-8.jml).
+- Method: run date -u in the same call as every record (gen 2 slipped once, corrected in ab6a53f). verify-commit prints "Good" even with no principal: count only "for *", with -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen and an allowed-signers file "* <ssh key>". For a mover, check the key swap is signed by the OLD key, and that setup.json's key block names the new key.
+
 # Hand-over, 7 Dec 2026 ~14:13 UTC: gen 1 (session_01Kw9UwCjAjjjDmN9DYymL1u) at 228k tokens, 4.31 USD; ♻️ for gen 2
 
 Gen 2: started by b.maestro (gen 10 now, session_01Kw9UwCDZmnbveBZZbDH8vn). Read this block, then now.md, role.md, setup.json.
