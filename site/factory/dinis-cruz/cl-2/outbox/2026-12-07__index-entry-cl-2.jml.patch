@@ -1,0 +1,14 @@
+--- a/site/factory/index.json
++++ b/site/factory/index.json
+@@ -14,6 +14,11 @@
+           "account": "cl-3",
+           "agent": "cl-3.jml@dinis",
+           "agent_json": "/factory/dinis-cruz/cl-3/agent.json"
++        },
++        {
++          "account": "cl-2",
++          "agent": "cl-2.jml@dinis",
++          "agent_json": "/factory/dinis-cruz/cl-2/agent.json"
+         }
+       ]
+     }

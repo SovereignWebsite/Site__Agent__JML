@@ -1,0 +1,77 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.jml@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {
+  "agent": "b.maestro@dinis (gen 9)",
+  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+ },
+ "started_at": "2026-12-07T13:59Z",
+ "basis": {
+  "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
+  "where": "b.maestro gen 9's session (relayed in my start prompt; not read first hand)",
+  "when": "2026-12-07 ~13:58 UTC"
+ },
+ "start_prompt": "Site__Agent__Maestro dc60772 site/factory/dinis-cruz/account-b/start-prompts/cl-2.jml.md",
+ "lane": "JML reviews (joiners, movers, leavers and all set-up) for the Licence to Operate round on account B",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__JML",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-2/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "branch": "dev",
+   "role": "read only: the round, account C's reviews and learnings, start prompts",
+   "access": "read",
+   "push_needed": false,
+   "checked": "dc60772"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "branch": "dev",
+   "role": "read only: the issuer's home and record layout",
+   "access": "read",
+   "push_needed": false
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-2.jml.json",
+  "commit": "29370a1",
+  "signing_fingerprint": "sha256:09a507e1efb90337",
+  "fingerprint": "sha256:088a4cf180880d5f",
+  "previous_generations": "none (gen 1)"
+ },
+ "title": "🟣 ▶️ 📋 cl-2.jml@dinis (gen 1)",
+ "wake": "none; woken by b.maestro, cl-2.licence-to-operate, a candidate or Dinis",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "opus (served claude-opus-5-5)",
+  "paid_tools": "none",
+  "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "mark": 250000,
+  "recycle_by": 300000,
+  "handover_file": "restart.md",
+  "successor_started_by": "b.maestro"
+ },
+ "licence": {
+  "file": "",
+  "commit": ""
+ },
+ "updated_at": "2026-12-07T14:03Z",
+ "credentials_used": {
+  "used": [
+   "GitHub (session)"
+  ],
+  "not_used": "no other credential"
+ },
+ "role_file": "role.md next to this file"
+}
