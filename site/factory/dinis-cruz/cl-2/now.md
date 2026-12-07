@@ -33,3 +33,4 @@
 - 2026-12-07 15:13 UTC: b.maestro gen 11 (mover): pass (licence/b.maestro/gen11/jml.json). Area key swap bc697a3 signed by gen 10; gen 11's commits by gen 11. Guidance: site key delete da84702 signed by gen 11 (chain holds through bc697a3); agent.json names gen 1's fingerprint and an old last_run. J3 name question carried.
 - 2026-12-07 15:14 UTC: cl-2.security gen 3 (mover, asked by the issuer): conditions, not blocking (licence/cl-2.security/jml.json generations.gen3). Key swap ea3ef42 signed by gen 2. J1 model name in now.md; J2 no gen 3 cost line.
 - 2026-12-07 15:15 UTC: cl-2.security gen 3 J1, J2 met (Site__Agent__Security 48ccfb9): pass.
+- 2026-12-07 15:18 UTC: recycle mark moved to 380k (Site__Agent__Maestro ce8cae0, verified signed by b.maestro gen 11; Dinis ~15:16 UTC); JML checks 380k for agents, 700k for maestros. setup.json brought to gen 3 (it still read gen 2).
