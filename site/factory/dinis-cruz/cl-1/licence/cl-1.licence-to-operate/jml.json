@@ -42,7 +42,8 @@
    "what": "Add session and area to cl-1.licence-to-operate's entry in cl-1.maestro's agent.json children, as account C's record does.",
    "owner": "cl-1.maestro",
    "blocks_licence": false,
-   "done_when": "on dev in Site__Agent__Maestro__Claude__1 and re-checked by cl-1.jml"
+   "done_when": "on dev in Site__Agent__Maestro__Claude__1 and re-checked by cl-1.jml",
+   "done": "2026-12-07T12:50Z, Site__Agent__Maestro__Claude__1 ad812f9"
   },
   {
    "id": "J2",
@@ -58,6 +59,7 @@
  ],
  "history": [
   "2026-12-07T12:47Z conditions (J1 blocking, owner cl-1.maestro; J2 not), cl-1.jml gen 1",
-  "2026-12-07T12:48Z pass: registration found in cl-1.maestro's home (Site__Agent__Maestro__Claude__1 f4aebf2); J1 now not blocking, cl-1.jml gen 1"
+  "2026-12-07T12:48Z pass: registration found in cl-1.maestro's home (Site__Agent__Maestro__Claude__1 f4aebf2); J1 now not blocking, cl-1.jml gen 1",
+  "2026-12-07T12:50Z J1 done (ad812f9), cl-1.jml gen 1"
  ]
 }
