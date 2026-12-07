@@ -13,7 +13,7 @@
   "commit": "eb87c9a (cl-3.jml-7, published in place by gen 6); gen 1 to 6 keys at site/keys/retired/",
   "signing_fingerprint": "sha256:cfc3e446b90049e2"
  },
- "state": "🟢 ⏳ gen 7: cl-1.jml review pass; standard draft 0.26 (2.3 onboarding-only 🟣; memory line in the start prompt); waiting on account A for J1 to J3",
+ "state": "🟢 ⏳ ♻️ gen 7 at about 273k tokens; hand-over to gen 8 in restart.md; waiting for cl-3.maestro gen 13 to start gen 8",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -26,7 +26,7 @@
    "since": "2026-12-07T00:05Z"
   }
  ],
- "updated": "2026-12-07T16:33Z",
+ "updated": "2026-12-07T16:35Z",
  "previous_generation": {
   "generation": 6,
   "session": "https://claude.ai/code/session_01Kw9UwDxMXtp6AgMvsXd76J",

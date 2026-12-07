@@ -59,3 +59,4 @@
 - 2026-12-07 15:09 UTC: cl-3.services.conductor gen 3 carry-forward JML check (asked by cl-3.maestro gen 12): pass, no conditions; key swap 0be5e77 kept gen 2's key (6.3). licence/cl-3.services.conductor/jml_gen3.json here, patch outbox/2026-12-07__jml-cl-3.services.conductor-gen3.patch for Site__Agent__Maestro.
 - 2026-12-07 15:12 UTC: cl-3.conductor gen 7 G7-1 (f809c08) and G7-2 (8c8aa51) re-checked and done; jml_gen7.json updated, patch outbox/2026-12-07__jml-cl-3.conductor-gen7-recheck.patch.
 - 2026-12-07 16:33 UTC: cl-3.maestro is now gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg); maestro items go there. Open: patches for Site__Agent__Maestro (cl-3.services.conductor jml_gen3, cl-3.conductor gen 7 re-check) with the maestro; cl-1.jml J1 to J3 with account A.
+- 2026-12-07 16:35 UTC: ♻️ at about 273k tokens (8.70 USD, get_session 16:33 UTC); hand-over to gen 8 in restart.md; cl-3.maestro gen 13 starts gen 8. Paid tools none.
