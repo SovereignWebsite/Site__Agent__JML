@@ -48,7 +48,8 @@
   "2026-12-07T14:52Z conditions (J1 blocking, J2 not blocking)",
   "2026-12-07T14:55Z re-check: J1, J2 met (Site__Agent__Accountant c14de5f); pass, no open conditions",
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
-  "2026-12-07T15:03Z gen 2 (mover): conditions"
+  "2026-12-07T15:03Z gen 2 (mover): conditions",
+  "2026-12-07T15:04Z gen 2 re-check: J1 met (ef1519d); pass, nothing blocking"
  ],
  "generations": {
   "gen2": {
@@ -60,7 +61,7 @@
    "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, 6.3); Site__Agent__Maestro CLAUDE.md",
    "asked_by": "cl-2.licence-to-operate gen 3 (send_message, read 15:03 UTC)",
    "at": "Site__Agent__Accountant dev 9c2fe48",
-   "result": "conditions",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 2)'",
     "generation_and_parent": "agent.json ok (gen 2, this session); parent_session_id b.maestro gen 10",
@@ -68,13 +69,13 @@
     "key": "ok: 4554cc4 puts gen 2's key in place (signing sha256:4cfccbe14b340459), signed by gen 1's key; 4 area commits since verify for gen 2's key, the other (c14de5f) for gen 1's",
     "leaver_key": "gen 1's key kept at site/keys/cl-2.accountant-1.json, superseded; the standard (6.3) names site/keys/retired/cl-2.accountant-gen1.json (guidance). IaC team/keys.json not checked",
     "actions": "not checked: GitHub API scoped to Site__Agent__JML",
-    "setup_json": "still gen 1's: generation 1, session_01Kw9UwDai2UvhmsbLsMqv67, key fa52fe5 sha256:a7f92aba60987b55 (J1)",
+    "setup_json": "ok since ef1519d: gen 2, this session, key 4554cc4",
     "role": "ok: Do, Never, Wrong session",
     "cost": "cost line in now.md",
     "recycle": "ok: get_session 168128 tokens at 15:03 UTC"
    },
    "guidance": [
-    "Old key: site/keys/retired/cl-2.accountant-gen1.json per 6.3 (either verifies)."
+    "Old key: site/keys/retired/cl-2.accountant-gen1.json per 6.3 (either verifies). Its answer: gen 1's file was committed under gen 1's own key and stays; accepted, it verifies."
    ],
    "conditions": [
     {
@@ -82,7 +83,8 @@
      "what": "setup.json still records gen 1: generation, session and key (commit and fingerprints).",
      "owner": "cl-2.accountant gen 2",
      "blocks_licence": true,
-     "done_when": "setup.json names gen 2, this session and key 4554cc4 (signing sha256:4cfccbe14b340459)"
+     "done_when": "setup.json names gen 2, this session and key 4554cc4 (signing sha256:4cfccbe14b340459)",
+     "met": "2026-12-07T15:04Z, Site__Agent__Accountant ef1519d (signed by gen 2 key, verifies)"
     }
    ]
   }
