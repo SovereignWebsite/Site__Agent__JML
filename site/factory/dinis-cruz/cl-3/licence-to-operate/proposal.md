@@ -44,3 +44,14 @@ The account C round (Site__Agent__Maestro site/factory/dinis-cruz/account-c/lice
 1. The agent name on account C: `cl-3.licence-to-operate@dinis`?
 2. Fast path: may a security reviewer suspend directly when the issuer is not answering, or only the issuer and Dinis?
 3. Generations: does a licence carry over to the next generation of the same agent when nothing reviewed has changed (standard 6.2 says yes today), or does the issuer re-issue each generation?
+
+## 7. The ledger model (Dinis, ~00:03 UTC 7 Dec, in cl-3.jml gen 5's session)
+
+Dinis's thinking, in summary (his words are in this session's transcript): we start few enough agents that every licence can be a commit; the Site__Agent__Licence-to-Operate repository becomes the ledger; as with certificates, revocation is not everyone calling a revocation server, but the user of a licence checking it where the licence is critical, only for important actions; the ledger is the list of every running agent ("no agent can run that doesn't have an active license"); and it is the place to stop everything, by revoking every licence in one go, better than the old hold. Draft 2 of this proposal, from cl-3.jml's reply:
+
+1. **Ledger:** one signed commit per issue, renewal, suspension, revocation or halt; `ledger.json` (every agent, its generation, session, state) plus one folder per agent. Git history is the audit trail. Check id `licence-ledger`: every licence state change is a commit signed by the issuer.
+2. **Check at the point of use, for critical actions only.** A list of critical actions (for example: pushing to main or a deploy branch, publishing outside the Factory, anything paid, adding a credential, starting or archiving sessions, deleting); before one, the agent reads the ledger at dev head (not a cached clone) and stops if its licence is not `issued`. Other work does not check.
+3. **Enforce where we can, not only on honour:** a CI check, like Signers, refuses a critical change (for example a deploy) whose signer has no active licence in the ledger.
+4. **Roster:** no session without an active licence. Each generation gets its own issue commit (cheap, given the numbers), so the ledger matches the live sessions; this answers open point 3 (re-issue per generation, quick when nothing reviewed has changed). The leavers sweep compares live sessions with the ledger: a live session with no active licence is a finding; a licence whose session is archived becomes `expired`.
+5. **Stop everything:** a single signed `halt` line at the top of the ledger (all licences suspended in one commit, reason and time), which every check reads first; lifting it is one more commit. Revoking every licence is for when we mean it. The halt never locks out the issuer and the maestro, so they can lift it.
+6. **Bootstrap:** the Licence-to-Operate agent's own licence is signed by Dinis (or recorded through IaC), since it cannot license itself.
