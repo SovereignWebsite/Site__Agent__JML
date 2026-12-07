@@ -1,0 +1,48 @@
+diff --git a/site/factory/dinis-cruz/account-c/licence/cl-3.suno/jml_gen2.json b/site/factory/dinis-cruz/account-c/licence/cl-3.suno/jml_gen2.json
+new file mode 100644
+index 0000000..70e1f5d
+--- /dev/null
++++ b/site/factory/dinis-cruz/account-c/licence/cl-3.suno/jml_gen2.json
+@@ -0,0 +1,42 @@
++{
++ "agent": "cl-3.suno@dinis (gen 2)",
++ "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
++ "reviewer": "cl-3.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDxMXtp6AgMvsXd76J",
++ "reviewer_key": "site/keys/cl-3.jml.json (cl-3.jml-6, Site__Agent__Maestro ef2341a, signing sha256:ed0f48d8469df9ec)",
++ "checked_at": "2026-12-07T00:36Z",
++ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.24",
++ "asked_by": "cl-3.maestro gen 10 (~00:34 UTC 7 Dec): licence round for gen 2; gen 1 licensed (b878e55)",
++ "previous": "gen 1 review jml.json (pass) and license.json in this folder; the key changed, so gen 2 needs its own licence (6.2)",
++ "repository_checked": "SovereignWebsite/Site__Agent__Suno dev at 9b077b6 (shallow clone, origin and branch checked); Site__Agent__Maestro and Site__Agent__Conductor dev for registration",
++ "result": "conditions",
++ "checked": {
++  "name": "ok: cl-3.suno@dinis",
++  "title": "ok: '🟣 ▶️ 🎵 cl-3.suno@dinis (gen 2)' (get_session); 🟣 until licensed (2.3)",
++  "generation": "ok: gen 2",
++  "parent": "ok: get_session parent_session_id session_01Kw9UwAvgydjj1FU6YBMESS (cl-3.services.conductor gen 2), as setup.json parent says",
++  "registration": "partly: listed in its parent's area (Site__Agent__Conductor cl-3/services now.md, agent.json, setup.json) but not in account C's running list (Site__Agent__Maestro account-c/now.md), 2.5 (J2)",
++  "role": "conditions: role.md Wrong session names cl-3.services.conductor and cl-3.maestro but does not say licence questions go to the account's maestro (2.6, 5b.2) (J1)",
++  "key": "ok: cl-3.suno-2 at site/keys/cl-3.suno.json, session its own, signing sha256:4f16d3fb78fe6cbf, published in place by gen 1 in 4808516 (signed by gen 1's key, its last commit); gen 1 key at site/keys/retired/cl-3.suno-1.json (6.3)",
++  "signatures": "ok: b984869 and 9b077b6 verify against the gen 2 key, with both trailers",
++  "leaver_key": "ok: gen 1's key kept at site/keys/retired/; no cl-3.suno entry in SovereignWebsite__IaC team/keys.json on dev (fetched 00:20 UTC)",
++  "home": "ok: agent-type home SovereignWebsite/Site__Agent__Suno attached first (3.3a), area site/factory/dinis-cruz/cl-3/suno/",
++  "working": "ok: Site__Platform__Suno (push, attached second) and Site__Agent__Studio (read, push_needed false, attach refused and recorded); the Studio entry lacks 'checked' (not blocking)",
++  "public_repo": "ok: Site__Agent__Suno, Site__Platform__Suno and Site__Agent__Studio answer an unauthenticated git ls-remote (3b)",
++  "setup_json": "ok: agent.setup/1, every required field present and current for gen 2 at 9b077b6 (licence gen_2 null with gen 1 b878e55 as previous; recycle 250000/300000, successor started by cl-3.services.conductor)",
++  "context": "ok: new session (get_session 0 tokens reported at 00:34 UTC); unpushed work now pushed (b984869, 9b077b6)",
++  "handover": "ok: restart.md ♻️ at 250k, recycled by 300k; notes gen 1's late hand-over at 300k",
++  "secret_output": "ok: no vault info in its records or summary (6.4a)",
++  "area_files": "ok: agent.json, now.md with cost line (gen 2: no figure yet; gen 1 ended at 10.16 USD), role.md, restart.md, setup.json, briefs/, licence/",
++  "site_pages": "n/a"
++ },
++ "not_checked": ["Actions (Pages, Signers): the agent reports Signers green on 4808516 and b984869; GitHub API refused here.", "Session transcript (get_session only)."],
++ "guidance": [
++  "Add 'checked' (date and result) to the Site__Agent__Studio entry when next touched.",
++  "Gen 1 handed over at 300k against the 250k mark; the conductor's next start prompt should repeat the mark."
++ ],
++ "conditions": [
++  {"id": "J1", "what": "role.md Wrong session: licence questions go to the account's maestro, cl-3.maestro@dinis (2.6, 5b.2).", "owner": "cl-3.suno", "blocks_licence": true, "done_when": "pushed to Site__Agent__Suno dev, signed, and re-checked by cl-3.jml", "done": null},
++  {"id": "J2", "what": "cl-3.suno gen 2 (name, session, generation, basis) listed in Site__Agent__Maestro account-c/now.md, the account's running list (2.5).", "owner": "cl-3.services.conductor gen 2 (through cl-3.maestro, who keeps that file)", "blocks_licence": false, "done_when": "line present on Site__Agent__Maestro dev", "done": null}
++ ],
++ "history": ["2026-12-07T00:36Z conditions (J1 blocking, J2 not), cl-3.jml gen 6"]
++}
