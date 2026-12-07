@@ -123,11 +123,12 @@
      "what": "now.md gen 3 section has an entry timed '23:24' (cl-2.licence-to-operate gen 4 ABP carry) in commit f5be604, made at 23:19:31 UTC. Still open at fb083aa (committed 23:21:05 UTC): that entry still reads 23:24, and a second one does too (cl-2.crm.design-agencies gen 2 ABP, 'asked by the issuer at 23:19').",
      "owner": "cl-2.abp gen 3",
      "blocks_licence": false,
-     "done_when": "the time corrected to date -u"
+     "done_when": "the time corrected to date -u",
+     "met": "2026-12-07T23:23Z: aa6fcc8 (signed by gen 3) corrected both to 23:19 and 23:21; J2 source is set_session_title's reply because the ABP hook refuses get_session (R4), source named, accepted"
     }
    ],
    "rechecked_at": "2026-12-07T23:21Z",
-   "note": "J1 (blocking) and J2 met; J3 (not blocking) open: two now.md entries timed 23:24 in a commit made at 23:21:05. Pass with J3 open, as with other non-blocking items."
+   "note": "All of J1, J2, J3 met. Guidance: aa6fcc8 was made at 23:21:54 and its entry reads 23:22; write HH:MM by truncating date -u, not rounding."
   }
  }
 }

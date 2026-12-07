@@ -41,8 +41,8 @@
    "checked_at": "2026-12-07T23:21Z",
    "asked_by": "the candidate (23:20 UTC)",
    "kind": "mover: recycle of gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv)",
-   "at": "Site__Agent__Licence-to-Operate dev c4769df (169168b to c4769df)",
-   "result": "conditions",
+   "at": "Site__Agent__Licence-to-Operate dev c4769df (169168b to c4769df); re-checked at 0685703",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 4): ...' (get_session 23:20 UTC)",
     "generation_and_parent": "ok: gen 4; parent_session_id is b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json and agent.json parent say",
@@ -50,11 +50,11 @@
     "home_repository": "ok: Site__Agent__Licence-to-Operate dev, session source, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
     "key_swap": "ok: site/keys/cl-2.licence-to-operate.json (gen 4, enc sha256:b9a9c3ab5c2ce973, signing sha256:732f612c795f7511) swapped in 169168b, which verifies against gen 3's key only (site/keys/retired/cl-2.licence-to-operate-gen3.json, status retired, signing sha256:6e672475f0c48ff4). All 21 commits from 7f19f72 to c4769df verify against gen 4's key only (allowed-signers '* <ssh>', counted 'for *'); tools/issue.py names gen 4's key and fingerprint",
     "leaver": "ok: gen 3's key retired, its session archived",
-    "setup_json": "NOT ok: key block and updated_at are gen 3's (J1)",
-    "agent_json": "NOT ok: key commit says 169168b but fingerprints are gen 3's (J1)",
+    "setup_json": "ok after J1: key 169168b, enc sha256:b9a9c3ab5c2ce973, signing sha256:732f612c795f7511, updated 23:22Z (57e8721, 0685703, gen 4's key only)",
+    "agent_json": "ok after J1: key 169168b, enc sha256:b9a9c3ab5c2ce973, signing sha256:732f612c795f7511, updated 23:22Z (57e8721, 0685703, gen 4's key only)",
     "role": "ok: 'Wrong session' names b.maestro gen 12 (7302dca); never Claude's memory",
-    "now_md": "no gen 4 cost line (J2)",
-    "restart_md": "lists gen 1 to gen 3 and how gen 4 swaps; no gen 4 line (G1)",
+    "now_md": "ok after J2: gen 4 cost line (get_session 23:20 UTC, 234,069 tokens, 6.27 USD)",
+    "restart_md": "ok: gen 4 line (G1 done)",
     "recycle": "ok: setup.json 380000",
     "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
     "actions": "not checked: GitHub API not used from this session"
@@ -69,16 +69,19 @@
      "what": "setup.json key names commit 7860926 and fingerprints sha256:2136ee31721af747 / signing sha256:6e672475f0c48ff4 (gen 3's), updated_at 15:05Z; agent.json key names commit 169168b but the same gen 3 fingerprints, updated 15:05Z. The issuer's own key record must match the key that signs the ledger (gen 4: enc sha256:b9a9c3ab5c2ce973, signing sha256:732f612c795f7511).",
      "owner": "cl-2.licence-to-operate gen 4",
      "blocks_licence": true,
-     "done_when": "setup.json and agent.json key blocks name 169168b and gen 4's fingerprints, with a current updated_at, signed by gen 4"
+     "done_when": "setup.json and agent.json key blocks name 169168b and gen 4's fingerprints, with a current updated_at, signed by gen 4",
+     "met": "2026-12-07T23:23Z: 57e8721, 0685703"
     },
     {
      "id": "J2",
      "what": "No gen 4 cost line in now.md (its '## Cost line' holds gen 1's 14:50 figure only). get_session read 234,069 tokens, 6.27 USD at 23:20 UTC.",
      "owner": "cl-2.licence-to-operate gen 4",
      "blocks_licence": false,
-     "done_when": "a gen 4 cost line from get_session in now.md"
+     "done_when": "a gen 4 cost line from get_session in now.md",
+     "met": "2026-12-07T23:23Z: 0685703"
     }
-   ]
+   ],
+   "rechecked_at": "2026-12-07T23:23Z"
   }
  }
 }
