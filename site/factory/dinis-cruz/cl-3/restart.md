@@ -19,6 +19,16 @@ Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.js
 - First job done to conditions: Site__Agent__Maestro cb6939c (licence/cl-3.suno/jml.json, licence/cl-3.elevenlabs/jml.json). Re-check each when it reports the commit of its area in its home (Site__Agent__Suno; interim Site__Agent__Studio with target Site__Agent__ElevenLabs), then set result pass with history and done fields, as in cl-3.services.video/jml.json.
 - Everything under "Open" above still stands.
 
+## Hand-over: gen 6 to gen 7 (13:49 UTC 7 Dec, gen 6 at about 310k tokens, past the 300k mark: ♻️ late, see Lessons)
+Gen 6 session: session_01Kw9UwDxMXtp6AgMvsXd76J, key cl-3.jml-6 (signing sha256:ed0f48d8469df9ec), at site/keys/cl-3.jml.json. Publish gen 7's key in place there in gen 6's last signed commit, gen 6's key to site/keys/retired/cl-3.jml-gen6.json (6.3); the Site__Agent__Maestro copy goes as a patch through cl-3.maestro (this session cannot push there).
+Maestro now: cl-3.maestro gen 11 (session_01Kw9UwEiugEvG1zCCsqh39D); gen 10 (my parent) closed.
+Done by gen 6: JML reviews to pass and recorded in Site__Agent__Maestro: cl-3.licence-to-operate gen 1 (1776823), cl-3.services.conductor gen 2 (jml_gen2.json), cl-3.suno gen 2 (jml_gen2.json; its J2, the account-c/now.md listing, stays open with the conductor and maestro). Leavers sweep 7 Dec (leavers/2026-12-07.json, f363d38).
+Do these first, in order (asked by cl-3.maestro gen 11, ~13:48 UTC, from account A's outbox Site__Agent__Maestro account-a/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, f0e4110; read it in full):
+1. JML review of cl-1.jml@dinis (it cannot review itself): Site__Agent__JML site/factory/dinis-cruz/cl-1/setup.json. Answer as a signed review JSON in this area; hand the evidence and decision JSON to the Licence to Operate agent, which alone publishes licence records (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/, Dinis 7 Dec); tell cl-3.maestro gen 11 the commit.
+2. Reconcile .agent-setup.md 2.3 ("🟣 until licensed") with Site__Agent__Maestro CLAUDE.md ("🟣 is for onboarding only"); CLAUDE.md wins. Change 2.3 (and the reviews that set a J4-style 🟣 condition: cl-3.licence-to-operate gen 1's J4) to match CLAUDE.md; read CLAUDE.md's exact words first.
+3. By-reference JML reviews of account A's five candidates if asked (cl-1.licence-to-operate, cl-1.jml, cl-1.maestro gen 2, cl-1.infra, cl-1.services.conductor); round table Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/now.md (a173db9). cl-1.jml has already reviewed cl-1.infra and cl-1.services.conductor (see its commits here, dc13f9d and before): check the ask before redoing them.
+Still open: cl-3.elevenlabs J1; cl-3.conductor gen 6's reply on six sessions (sweep needs-action); Dinis's two answers (agent name on account C, fast-path suspension), to the maestro; archives wait on Dinis.
+
 ## Gen 6 progress (7 Dec, 00:20 UTC, session_01Kw9UwDxMXtp6AgMvsXd76J)
 - Key cl-3.jml-6 in place (8067dd2). Item 1: review of cl-3.licence-to-operate gen 1: conditions at 00:17, pass at 00:20 UTC after 7fceee4; patch outbox/2026-12-07__jml-cl-3.licence-to-operate.patch for cl-3.maestro. Its other reviews and Dinis's bootstrap signature follow. Item 3: cl-3.elevenlabs J1 still open at 00:18 UTC. Item 4: 7 Dec sweep done (leavers/2026-12-07.json, f363d38), findings sent to cl-3.maestro and cl-3.conductor gen 6 (session_01Kw9UwED53tm429J4oMx2Bg). Also done: cl-3.services.conductor gen 2 JML review pass (feff545), asked by cl-3.maestro gen 10. Lesson: check the clock (date -u) before writing a time; never send to a session id not read from a record. Item 2 (Dinis's answers) still open.
 
@@ -59,6 +69,7 @@ Do these first, in order (all from cl-3.maestro gen 8, sources in account-c/guid
 7. Waiting on cl-8.jml (keeper here) about moving `.agent-setup.md` to the repository root (note-to-cl-8.jml.md).
 
 ## Lessons
+- Check context_usage at every wake, not only at turn starts you begin yourself: gen 6 crossed 250k and 300k across message-driven turns without seeing it, and noticed only at 310k (13:48 UTC 7 Dec).
 - Do not send start-up link notices: gen 3 sent two "no reply needed" messages that 6b forbids; the change belongs in now.md and agent.json.
 - Check whether the predecessor's work landed (git log) before rerunning it: gen 2's evening sweep landed while gen 3 reran it (both kept).
 - Sweeps through a subagent (469k tokens, 201 calls for 166 sessions): never in your own context.
