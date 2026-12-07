@@ -70,5 +70,54 @@
  "history": [
   "2026-12-07T14:04Z conditions (J1, J2 blocking)",
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J5"
- ]
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.aws.iam@dinis, gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwDzQokPAU3zCer7Eun",
+   "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
+   "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
+   "checked_at": "2026-12-07T15:24Z",
+   "asked_by": "cl-2.licence-to-operate gen 3 (send_message 15:23 UTC)",
+   "kind": "mover: recycle of gen 1 (session_01Kw9UwDZnU7jQp73fWupvaW)",
+   "at": "Site__Agent__AWS dev 481acc4",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "title '🟡 🙋 🔐 cl-2.aws.iam@dinis (gen 2)' (get_session 15:23 UTC); setup.json's title field shows 🟣 ▶️ 🛠️ (G1)",
+    "generation_and_parent": "ok: gen 2; parent_session_id is cl-2.aws.conductor gen 2 (session_01Kw9UwBsdDeXEA9j8XrNntv), as setup.json says; basis Dinis ~15:19 UTC in the conductor's session; brief Site__Agent__Conductor 1639e07",
+    "registration": "no row for gen 2 in Site__Agent__Maestro account-b/sessions.json; gen 1's row still listed as running (J1)",
+    "home_repository": "ok: Site__Agent__AWS dev, session source",
+    "key_swap": "ok: 4648d32 (site/keys/cl-2.aws.iam.json to gen 2, signing sha256:1bcc74dfb8c1b785; gen 1's kept as site/keys/retired/cl-2.aws.iam-gen1.json) verifies against gen 1's key only; 481acc4 against gen 2's only",
+    "setup_json": "ok: agent.setup/1, gen 2 session, key block names 4648d32, started_at, basis, lane, instructs, start_prompt, working repositories with access and push_needed, credentials_used (names only)",
+    "role": "ok: 'Wrong session' section",
+    "recycle": "ok: mark 380k (Maestro ce8cae0)",
+    "models": "ok: no model name in the area; setup.json reads it from get_session",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: the GitHub API does not reach Site__Agent__AWS from this session"
+   },
+   "guidance": [
+    "G1: setup.json title reads '🟣 ▶️ 🛠️ cl-2.aws.iam@dinis (gen 2)'; the session shows 🔐 as the role mark. Keep one role mark.",
+    "G2: the session is 🟡 🙋 (needs Dinis); say in now.md what it waits on from him, with the time."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "what": "No row for gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun) in Site__Agent__Maestro account-b/sessions.json; gen 1's row (session_01Kw9UwDZnU7jQp73fWupvaW) still reads running.",
+     "owner": "b.maestro gen 11 (keeps sessions.json), on cl-2.aws.conductor gen 2's word",
+     "blocks_licence": false,
+     "done_when": "gen 2's row present, gen 1's marked recycled or archived"
+    },
+    {
+     "id": "J2",
+     "what": "now.md has no cost line for gen 2; the latest is gen 1's (6.93 USD, 241k at 14:30 UTC).",
+     "owner": "cl-2.aws.iam gen 2",
+     "blocks_licence": false,
+     "done_when": "a gen 2 line with USD and tokens from get_session, with its time"
+    }
+   ],
+   "history": [
+    "2026-12-07T15:24Z conditions (mover; J1, J2 not blocking; G1, G2 guidance)"
+   ]
+  }
+ }
 }
