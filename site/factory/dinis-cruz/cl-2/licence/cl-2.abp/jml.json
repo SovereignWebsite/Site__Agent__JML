@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
  "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
  "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
- "checked_at": "2026-12-07T14:58Z",
+ "checked_at": "2026-12-07T14:52Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
  "at": "Site__Agent__ABP dev b43153f, area site/factory/dinis-cruz/cl-2/abp/",
@@ -31,14 +31,15 @@
    "owner": "cl-2.abp",
    "blocks_licence": false,
    "done_when": "the required fields present under their standard names",
-   "met": "2026-12-07T14:55Z, Site__Agent__ABP 3f7477e"
+   "met": "2026-12-07T14:54Z, Site__Agent__ABP 3f7477e"
   }
  ],
  "cost": {
   "note": "shared run for four candidates: 4 get_session, 1 shallow clone each"
  },
  "history": [
-  "2026-12-07T14:58Z pass (J1 open, not blocking)",
-  "2026-12-07T14:55Z re-check: J1 met (3f7477e); pass, no open conditions"
+  "2026-12-07T14:52Z pass (J1 open, not blocking)",
+  "2026-12-07T14:54Z re-check: J1 met (3f7477e); pass, no open conditions",
+  "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)"
  ]
 }
