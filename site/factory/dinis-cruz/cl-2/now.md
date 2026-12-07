@@ -60,3 +60,4 @@
 - 2026-12-07 23:23 UTC: cl-2.licence-to-operate gen 4 J1, J2 met (LtO 57e8721, 0685703): pass. cl-2.abp gen 3 J3 met (ABP aa6fcc8): nothing open.
 - 2026-12-07 23:24 UTC: cl-2.accountant gen 3 (mover, asked by the candidate and the issuer): pass (licence/cl-2.accountant/jml.json generations.gen3). Swap 9644c81 by gen 2; d9464c7 to 73f8ab2 by gen 3.
 - 2026-12-07 23:24 UTC: cl-2.crm.blackhat-eu gen 2 J1 to J3 met (CRM 9f02aaf, 0ea338f): pass. Nothing open from JML.
+- 2026-12-07 23:27 UTC: cl-2.security gen 5 (mover, asked by the candidate): pass (licence/cl-2.security/jml.json generations.gen5). Swap df6e5c1 by gen 4; 856d52c by gen 5. Guidance only.
