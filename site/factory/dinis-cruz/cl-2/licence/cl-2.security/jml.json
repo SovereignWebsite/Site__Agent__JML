@@ -57,11 +57,11 @@
    "session": "https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA",
    "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
    "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
-   "checked_at": "2026-12-07T15:14Z",
+   "checked_at": "2026-12-07T15:15Z",
    "asked_by": "cl-2.licence-to-operate gen 3 (send_message 15:14 UTC)",
    "kind": "mover: recycle of gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw)",
-   "at": "Site__Agent__Security dev 565d1fa (gen 3 commits from 9841d78)",
-   "result": "conditions",
+   "at": "Site__Agent__Security dev 48ccfb9 (signed by gen 3's key)",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 💤 🛡️ cl-2.security@dinis (gen 3): all pass; nothing open' (get_session 15:14 UTC)",
     "generation_and_parent": "ok: gen 3; parent_session_id is b.maestro gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn), which started it; setup.json and agent.json name gen 11 as parent now (f87b876)",
@@ -84,19 +84,25 @@
      "what": "now.md (## Cost) names a model by its ID; account B's lines for every prompt say no model names in pushed files (read them from get_session).",
      "owner": "cl-2.security gen 3",
      "blocks_licence": false,
-     "done_when": "no model name in any pushed file of the area"
+     "done_when": "no model name in any pushed file of the area",
+     "met": "2026-12-07T15:15Z in 48ccfb9",
+     "evidence": "no model name left in the area (grep); ## Cost says the model is read from get_session"
     },
     {
      "id": "J2",
      "what": "now.md has no cost line for gen 3 (USD and tokens from get_session); the last ones are gen 2's and gen 1's.",
      "owner": "cl-2.security gen 3",
      "blocks_licence": false,
-     "done_when": "a gen 3 line with USD and tokens, from get_session, with its time"
+     "done_when": "a gen 3 line with USD and tokens, from get_session, with its time",
+     "met": "2026-12-07T15:15Z in 48ccfb9",
+     "evidence": "now.md line 12: gen 3, get_session 15:15 UTC, USD 4.72, 217k"
     }
    ],
    "history": [
-    "2026-12-07T15:14Z conditions (mover; J1, J2 not blocking; G1 to G3 guidance)"
-   ]
+    "2026-12-07T15:14Z conditions (mover; J1, J2 not blocking; G1 to G3 guidance)",
+    "2026-12-07T15:15Z pass (J1, J2 met in 48ccfb9)"
+   ],
+   "guidance_taken": "G1 agent.json started_at now gen 3 15:03Z; G2 last_pushed updated; G3 hand-over in restart.md"
   }
  }
 }
