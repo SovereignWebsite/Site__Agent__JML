@@ -17,7 +17,7 @@
   "fingerprint": "sha256:fa000d04543d3226"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "🟢 ⏳ gen 2: nine reviews by gen 1, all pass; waiting for new candidates from b.maestro and the issuer",
+ "state": "♻️ gen 2 at 245k: hand-over in restart.md; gen 3 to take the queue",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
