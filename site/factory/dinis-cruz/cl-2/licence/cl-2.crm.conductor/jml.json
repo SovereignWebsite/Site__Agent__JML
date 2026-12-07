@@ -63,5 +63,39 @@
  "history": [
   "2026-12-07T14:03Z conditions (J1, J2 blocking)",
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J4"
- ]
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.crm.conductor@dinis, gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
+   "reviewer": "cl-2.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 4, signing sha256:7cb9f1145225c44f)",
+   "checked_at": "2026-12-07T23:17Z",
+   "asked_by": "the candidate (23:15 UTC) and cl-2.licence-to-operate gen 4 (23:15 UTC)",
+   "kind": "mover: recycle of gen 1 (session_01Kw9UwBbExvodxKdstb3zWA; pass, top of this file)",
+   "at": "Site__Agent__Conductor dev 1222840 (27823bd, a782539, 1222840)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟣 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 2): ...' (get_session 23:15 UTC); 🟣 until licensed, as setup.json title says",
+    "generation_and_parent": "ok: gen 2; parent_session_id is b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json parent and agent.json reports_to say",
+    "registration": "ok: gen 2's row in Site__Agent__Maestro account-b/sessions.json (parent b.maestro gen 12, started 23:13Z); gen 1's row archived",
+    "home_repository": "ok: Site__Agent__Conductor dev, session source, area site/factory/dinis-cruz/cl-2/crm/",
+    "key_swap": "ok: site/keys/cl-2.crm.conductor.json (gen 2, enc sha256:0e6181dd9dc31661, signing sha256:610208171dd6042e) swapped in 27823bd, which verifies against gen 1's key only (site/keys/retired/cl-2.crm.conductor-gen1.json, status retired, signing sha256:16552ab8e186eff6). a782539 and 1222840 verify against gen 2's key only (allowed-signers '* <ssh>', counted 'for *')",
+    "leaver": "ok: gen 1's key retired, its row archived, hand-over in restart.md (1a79f69)",
+    "setup_json": "ok: agent.setup/1, gen 2 session, generation 2, started_at 23:13Z, key 27823bd, parent b.maestro gen 12, recycle 380000, updated_at 23:16Z",
+    "agent_json": "ok: generation 2, gen 2 session and key, reports_to b.maestro gen 12, recycle 380k",
+    "role": "ok: 'Wrong session' section; never Claude's memory under 'What I never do'",
+    "now_md": "ok: gen 2 cost line (get_session reports no usage yet at 23:16 UTC; true for a young session)",
+    "restart_md": "ok: 'Gen 2 took over' block",
+    "recycle": "ok: 380k",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: gen 1's row in sessions.json reads status archived but bucket working; b.maestro's file, for its next rebuild.",
+    "G2: the 🟣-until-licensed against 🟣-for-onboarding question (gen 1's J4) is still Dinis's; nothing for gen 2 to do."
+   ],
+   "conditions": []
+  }
+ }
 }
