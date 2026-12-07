@@ -17,7 +17,7 @@
   "fingerprint": "sha256:088a4cf180880d5f"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "🟣 ▶️ gen 1: set up; waiting for b.maestro's candidate list",
+ "state": "🟢 ⏳ gen 1: five reviews sent (all conditions); waiting on candidates' fixes for re-checks",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -25,6 +25,6 @@
    "since": "2026-12-07T14:03Z"
   }
  ],
- "updated": "2026-12-07T14:03Z",
+ "updated": "2026-12-07T14:06Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A"
 }
