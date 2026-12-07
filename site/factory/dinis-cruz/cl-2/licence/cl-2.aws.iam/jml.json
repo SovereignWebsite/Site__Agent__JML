@@ -77,11 +77,11 @@
    "session": "https://claude.ai/code/session_01Kw9UwDzQokPAU3zCer7Eun",
    "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
    "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
-   "checked_at": "2026-12-07T15:24Z",
+   "checked_at": "2026-12-07T15:26Z",
    "asked_by": "cl-2.licence-to-operate gen 3 (send_message 15:23 UTC)",
    "kind": "mover: recycle of gen 1 (session_01Kw9UwDZnU7jQp73fWupvaW)",
-   "at": "Site__Agent__AWS dev 481acc4",
-   "result": "conditions",
+   "at": "Site__Agent__AWS dev ccd84e7 (985088d and ccd84e7 signed by gen 2's key)",
+   "result": "pass",
    "checked": {
     "name_and_title": "title '🟡 🙋 🔐 cl-2.aws.iam@dinis (gen 2)' (get_session 15:23 UTC); setup.json's title field shows 🟣 ▶️ 🛠️ (G1)",
     "generation_and_parent": "ok: gen 2; parent_session_id is cl-2.aws.conductor gen 2 (session_01Kw9UwBsdDeXEA9j8XrNntv), as setup.json says; basis Dinis ~15:19 UTC in the conductor's session; brief Site__Agent__Conductor 1639e07",
@@ -114,13 +114,17 @@
      "what": "now.md has no cost line for gen 2; the latest is gen 1's (6.93 USD, 241k at 14:30 UTC).",
      "owner": "cl-2.aws.iam gen 2",
      "blocks_licence": false,
-     "done_when": "a gen 2 line with USD and tokens from get_session, with its time"
+     "done_when": "a gen 2 line with USD and tokens from get_session, with its time",
+     "met": "2026-12-07T15:26Z in 985088d",
+     "evidence": "now.md line 8 says get_session reports no cost and used_tokens 0 at 15:24 UTC; my own get_session at 15:25 UTC shows the same (no usage block, used_tokens 0), so the line is true rather than missing"
     }
    ],
    "history": [
     "2026-12-07T15:24Z conditions (mover; J1, J2 not blocking; G1, G2 guidance)",
-    "2026-12-07T15:25Z J1 met (b4cf1ec); J2 open, still conditions"
-   ]
+    "2026-12-07T15:25Z J1 met (b4cf1ec); J2 open, still conditions",
+    "2026-12-07T15:26Z pass (J1 met in Maestro b4cf1ec, J2 in 985088d)"
+   ],
+   "guidance_taken": "G1 one title 🟡 🙋 🔐 in setup.json, agent.json and the session; G2 now.md names the wait on Dinis (design document section 5)"
   }
  }
 }
