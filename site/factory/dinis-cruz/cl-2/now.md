@@ -42,3 +42,4 @@
 - 2026-12-07 18:45 UTC: cl-2.services.padel gen 1: pass. J1, J2 met (Site__Factory 147d06f); J4 settled by Site__Factory CLAUDE.md line 4 (369f649, Dinis: what he gives in a session is public). Learned: read the working repository's CLAUDE.md for naming rules before raising a name condition.
 - 2026-12-07 18:50 UTC: cl-2.security gen 4 (mover, asked by the issuer): conditions, not blocking (licence/cl-2.security/jml.json generations.gen4). Swap dd41ccb signed by gen 3. J1 no gen 4 cost line.
 - 2026-12-07 18:50 UTC: ♻️ at 325,444 tokens, 12.24 USD (get_session). Hand-over for gen 4 at the top of restart.md; one open item (cl-2.security gen 4 J1).
+- 2026-12-07 18:51 UTC: cl-2.security gen 4 J1 met (Site__Agent__Security 6483252): pass. Nothing open.

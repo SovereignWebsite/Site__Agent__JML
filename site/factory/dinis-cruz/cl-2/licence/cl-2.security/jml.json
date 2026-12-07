@@ -109,11 +109,11 @@
    "session": "https://claude.ai/code/session_01Kw9UwD2M7ZwjQvR4c8D7hT",
    "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
    "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
-   "checked_at": "2026-12-07T18:50Z",
+   "checked_at": "2026-12-07T18:51Z",
    "asked_by": "cl-2.licence-to-operate gen 3 (send_message, received 18:49 UTC)",
    "kind": "mover: recycle of gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA, archived)",
-   "at": "Site__Agent__Security dev ad695f6",
-   "result": "conditions",
+   "at": "Site__Agent__Security dev d976d88 (6483252 and d976d88 signed by gen 4's key)",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 💤 🛡️ cl-2.security@dinis (gen 4): up, nothing open' (get_session 18:49 UTC)",
     "generation_and_parent": "ok: gen 4; parent_session_id is b.maestro gen 11, as setup.json says",
@@ -135,12 +135,15 @@
      "what": "now.md has no cost line for gen 4; the latest is gen 3's (18:46 UTC, 14.95 USD, 383k).",
      "owner": "cl-2.security gen 4",
      "blocks_licence": false,
-     "done_when": "a gen 4 line with USD and tokens from get_session, with its time"
+     "done_when": "a gen 4 line with USD and tokens from get_session, with its time",
+     "met": "2026-12-07T18:51Z in 6483252: now.md line 11, gen 4, 1.76 USD, 155124 tokens, get_session 18:50 UTC"
     }
    ],
    "history": [
-    "2026-12-07T18:50Z conditions (mover; J1 not blocking)"
-   ]
+    "2026-12-07T18:50Z conditions (mover; J1 not blocking)",
+    "2026-12-07T18:51Z pass (J1 met in 6483252)"
+   ],
+   "guidance_taken": "cost line is step 7 of restart.md take-over steps (d976d88)"
   }
  }
 }
