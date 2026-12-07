@@ -44,3 +44,4 @@
 - 2026-12-07 18:50 UTC: ♻️ at 325,444 tokens, 12.24 USD (get_session). Hand-over for gen 4 at the top of restart.md; one open item (cl-2.security gen 4 J1).
 - 2026-12-07 18:51 UTC: cl-2.security gen 4 J1 met (Site__Agent__Security 6483252): pass. Nothing open.
 - 2026-12-07 22:25 UTC: cl-2.gcp gen 1 (joiner, asked by the candidate): pass (licence/cl-2.gcp/jml.json); G1 cost line wording.
+- 2026-12-07 22:27 UTC: issuer asked for b.maestro gen 12's JML; queued for gen 4 in restart.md (gen 3 at ~365k).
