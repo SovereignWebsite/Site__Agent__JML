@@ -1,20 +1,20 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.jml@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
- "generation": 3,
+ "session": "https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+ "generation": 4,
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis (gen 11)",
-  "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb"
+  "agent": "b.maestro@dinis (gen 12)",
+  "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
  },
- "started_at": "2026-12-07T15:11Z",
+ "started_at": "2026-12-07T22:26Z",
  "basis": {
   "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
   "where": "b.maestro gen 9's session (relayed in my start prompt; not read first hand)",
   "when": "2026-12-07 ~13:58 UTC"
  },
- "start_prompt": "Site__Agent__Maestro dc60772 site/factory/dinis-cruz/account-b/start-prompts/cl-2.jml.md",
+ "start_prompt": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.jml.md (base brief, read as gen 4, at ee01996) and b.maestro gen 11's start message",
  "lane": "JML reviews (joiners, movers, leavers and all set-up) for the Licence to Operate round on account B",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "home_repository": {
@@ -42,12 +42,12 @@
  ],
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "e097043 (published in place by gen 2, signed by gen 2's key)",
-  "signing_fingerprint": "sha256:b645b08f79ba3557",
-  "fingerprint": "sha256:d887aa5383ca460e",
-  "previous_generations": "gen 1: site/keys/retired/cl-2.jml-gen1.json (signing sha256:09a507e1efb90337); gen 2: site/keys/retired/cl-2.jml-gen2.json (signing sha256:40f7610749326a38)"
+  "commit": "d7bcdc8 (published in place by gen 3, signed by gen 3's key)",
+  "signing_fingerprint": "sha256:7cb9f1145225c44f",
+  "fingerprint": "sha256:2dc02790e59ae089",
+  "previous_generations": "gen 1: site/keys/retired/cl-2.jml-gen1.json (signing sha256:09a507e1efb90337); gen 2: site/keys/retired/cl-2.jml-gen2.json (signing sha256:40f7610749326a38); gen 3: site/keys/retired/cl-2.jml-gen3.json (signing sha256:b645b08f79ba3557)"
  },
- "title": "<health> <activity> 📋 cl-2.jml@dinis (gen 3): <state>",
+ "title": "<health> <activity> 📋 cl-2.jml@dinis (gen 4): <state>",
  "wake": "none; woken by b.maestro, cl-2.licence-to-operate, a candidate or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -65,7 +65,7 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-07T15:18Z",
+ "updated_at": "2026-12-07T22:28Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"

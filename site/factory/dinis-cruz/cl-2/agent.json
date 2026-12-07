@@ -1,23 +1,23 @@
 {
  "agent": "cl-2.jml@dinis",
- "generation": 3,
- "session": "https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
+ "generation": 4,
+ "session": "https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis (gen 11)",
-  "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb"
+  "agent": "b.maestro@dinis (gen 12)",
+  "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
  },
  "reports_to": "b.maestro@dinis",
  "role": "JML reviewer for the Licence to Operate round on account B (one of five sessions: cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues)",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "e097043",
-  "signing_fingerprint": "sha256:b645b08f79ba3557",
-  "fingerprint": "sha256:d887aa5383ca460e"
+  "commit": "d7bcdc8",
+  "signing_fingerprint": "sha256:7cb9f1145225c44f",
+  "fingerprint": "sha256:2dc02790e59ae089"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "♻️ gen 3 at 325k: hand-over in restart.md; gen 4 to take cl-2.security gen 4 J1",
+ "state": "working: b.maestro gen 12 JML pass; waiting for the issuer's next candidate",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -25,10 +25,10 @@
    "since": "2026-12-07T14:03Z"
   }
  ],
- "updated": "2026-12-07T18:50Z",
+ "updated": "2026-12-07T22:28Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
-  "generation": 2,
-  "session": "https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3"
+  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA"
  }
 }
