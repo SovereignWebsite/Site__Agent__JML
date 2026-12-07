@@ -26,16 +26,16 @@
    "since": "2026-12-07T00:05Z"
   }
  ],
- "updated": "2026-12-07T14:02Z",
+ "updated": "2026-12-07T16:33Z",
  "previous_generation": {
   "generation": 6,
   "session": "https://claude.ai/code/session_01Kw9UwDxMXtp6AgMvsXd76J",
   "handover": "restart.md (af898a1); key swap eb87c9a"
  },
  "maestro_now": {
-  "agent": "cl-3.maestro@dinis (gen 12, taking over from gen 11)",
-  "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ",
-  "since": "2026-12-07T13:50Z",
-  "note": "gen 11 (session_01Kw9UwEiugEvG1zCCsqh39D) started gen 7 and is recycling"
+  "agent": "cl-3.maestro@dinis (gen 13)",
+  "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg",
+  "since": "2026-12-07T16:31Z",
+  "note": "key cl-3.maestro-13 published by gen 12; send maestro items here"
  }
 }
