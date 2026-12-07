@@ -16,7 +16,7 @@
   "signing_fingerprint": "sha256:b4b7ac8791b1a604"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ⏸️ gen 1: pass cl-1.licence-to-operate, cl-1.maestro, cl-1.services.conductor, cl-1.infra; records with cl-1.licence-to-operate to publish",
+ "state": "🟢 ▶️ gen 1: four gen 1 reviews pass and published; cl-1.licence-to-operate gen 2 review: conditions (G1)",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch offered to the keeper)",
@@ -27,8 +27,13 @@
    "what": "view on the title conflict: .agent-setup.md 2.3 (🟣 until licensed) against Site__Agent__Maestro CLAUDE.md (🟣 for onboarding only); cl-1.maestro puts the rule to Dinis",
    "who": "cl-3.jml@dinis (owner of the standard), via cl-1.maestro",
    "since": "2026-12-07T12:51Z"
+  },
+  {
+   "what": "G1 of cl-1.licence-to-operate gen 2's review (retired gen 1 key)",
+   "who": "cl-1.licence-to-operate@dinis",
+   "since": "2026-12-07T13:48Z"
   }
  ],
- "updated": "2026-12-07T13:37Z",
+ "updated": "2026-12-07T13:48Z",
  "records": "evidence and decision JSON in licence/<agent>/jml.json here; only cl-1.licence-to-operate publishes them (Dinis, relayed by cl-1.maestro, ~13:45 UTC 7 Dec); I do not attach Site__Agent__Maestro; layout: Site__Agent__Licence-to-Operate 5ca11e6 licence-records.md (keep licence/<agent>/jml.json, supporting files in licence/<agent>/evidence/; send repository, commit, paths)"
 }
