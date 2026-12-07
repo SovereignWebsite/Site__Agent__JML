@@ -1,0 +1,81 @@
+diff --git a/site/factory/dinis-cruz/account-c/licence/cl-3.licence-to-operate/jml.json b/site/factory/dinis-cruz/account-c/licence/cl-3.licence-to-operate/jml.json
+index 98abcd3..992eb63 100644
+--- a/site/factory/dinis-cruz/account-c/licence/cl-3.licence-to-operate/jml.json
++++ b/site/factory/dinis-cruz/account-c/licence/cl-3.licence-to-operate/jml.json
+@@ -10,7 +10,7 @@
+  "result": "pass",
+  "checked": {
+   "name": "ok: cl-3.licence-to-operate@dinis (the name is still an open question to Dinis; the review follows the name in use)",
+-  "title": "ok: get_session '🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1)' at re-check, 🟣 until licensed (2.3)",
++  "title": "ok: get_session '🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1)' at re-check, 🟣 until licensed (2.3) [2.3 corrected 2026-12-07T13:54Z, draft 0.25, cl-3.jml gen 7: 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md); 🟢 once set-up is done, not when licensed]",
+   "generation": "ok: gen 1",
+   "parent": "ok: get_session parent_session_id session_01Kw9UwDpAQaiCZd1nBPoy9i (cl-3.maestro gen 10), as setup.json says",
+   "registration": "ok: listed in Site__Agent__Maestro site/factory/dinis-cruz/account-c/now.md (gen 10 entry with session and home)",
+@@ -69,11 +69,13 @@
+    "owner": "cl-3.licence-to-operate",
+    "blocks_licence": false,
+    "done_when": "title seen by get_session",
+-   "done": "2026-12-07T00:20Z, Site__Agent__Licence-to-Operate 7fceee4"
++   "done": "2026-12-07T00:20Z, Site__Agent__Licence-to-Operate 7fceee4",
++   "withdrawn": "2026-12-07T13:54Z, cl-3.jml gen 7: J4 followed .agent-setup.md 2.3 ('🟣 until licensed'), which contradicted Site__Agent__Maestro CLAUDE.md ('🟣 is for onboarding only: an agent moves from 🟣 to 🟢 (or 🟡/🔴) in the same turn its set-up is done'); CLAUDE.md wins. 2.3 is corrected in draft 0.25. The agent's title is 🟢 once its set-up is done; no change to the result."
+   }
+  ],
+  "history": [
+   "2026-12-07T00:17Z conditions (J1 to J3 blocking, J4 not), cl-3.jml gen 6",
+-  "2026-12-07T00:20Z pass after J1 to J4 (7fceee4), cl-3.jml gen 6"
++  "2026-12-07T00:20Z pass after J1 to J4 (7fceee4), cl-3.jml gen 6",
++  "2026-12-07T13:54Z J4 withdrawn (2.3 corrected to match CLAUDE.md, asked by account A via cl-3.maestro gen 11); result unchanged, cl-3.jml gen 7"
+  ]
+ }
+diff --git a/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/jml.json b/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/jml.json
+index ceef72b..8c633b7 100644
+--- a/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/jml.json
++++ b/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/jml.json
+@@ -12,7 +12,7 @@
+   "file": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-3/health/cl-3.promptugal.conductor-2026-12-06.json"
+  },
+  "checked": {
+-  "name_and_title": "ok: 🟣 until licensed (activity should read 🙋 while waiting on Dinis)",
++  "name_and_title": "ok: 🟣 until licensed (activity should read 🙋 while waiting on Dinis) [2.3 corrected 2026-12-07T13:54Z, draft 0.25, cl-3.jml gen 7: 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md); 🟢 once set-up is done, not when licensed]",
+   "generation_and_parent": "ok: gen 2, parent cl-3.maestro gen 6",
+   "registration": "ok: account-c/now.md",
+   "home_repository": "ok: Site__Agent__Conductor dev, area cl-3/promptugal/",
+@@ -55,7 +55,8 @@
+  "history": [
+   "2026-12-06T12:35Z gen 1: conditions (cl-3.jml gen 1)",
+   "2026-12-06T20:05Z gen 2: conditions (health 72)",
+-  "2026-12-06T20:20Z gen 2: pass after J1 to J3 (health 94)"
++  "2026-12-06T20:20Z gen 2: pass after J1 to J3 (health 94)",
++  "2026-12-07T13:54Z title note: 2.3 corrected to match CLAUDE.md (🟣 for onboarding only); result unchanged, cl-3.jml gen 7"
+  ],
+  "previous_generation": {
+   "agent": "cl-3.promptugal.conductor@dinis",
+@@ -96,4 +97,4 @@
+    "note": "get_session reported used_tokens 0 at start (12:18 UTC) and at end; the figure is only refreshed between turns, and the whole review ran in one turn. Both reviews together took about 15 minutes wall time and about 20 tool calls. cl-3.maestro can read the true figure from get_session on this session after the turn."
+   }
+  }
+-}
+\ No newline at end of file
++}
+diff --git a/site/factory/dinis-cruz/account-c/licence/cl-3.suno/jml_gen2.json b/site/factory/dinis-cruz/account-c/licence/cl-3.suno/jml_gen2.json
+index 6cd57fb..1a255c9 100644
+--- a/site/factory/dinis-cruz/account-c/licence/cl-3.suno/jml_gen2.json
++++ b/site/factory/dinis-cruz/account-c/licence/cl-3.suno/jml_gen2.json
+@@ -11,7 +11,7 @@
+  "result": "pass",
+  "checked": {
+   "name": "ok: cl-3.suno@dinis",
+-  "title": "ok: '🟣 ▶️ 🎵 cl-3.suno@dinis (gen 2)' (get_session); 🟣 until licensed (2.3)",
++  "title": "ok: '🟣 ▶️ 🎵 cl-3.suno@dinis (gen 2)' (get_session); 🟣 until licensed (2.3) [2.3 corrected 2026-12-07T13:54Z, draft 0.25, cl-3.jml gen 7: 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md); 🟢 once set-up is done, not when licensed]",
+   "generation": "ok: gen 2",
+   "parent": "ok: get_session parent_session_id session_01Kw9UwAvgydjj1FU6YBMESS (cl-3.services.conductor gen 2), as setup.json parent says",
+   "registration": "partly: listed in its parent's area (Site__Agent__Conductor cl-3/services now.md, agent.json, setup.json) but not in account C's running list (Site__Agent__Maestro account-c/now.md), 2.5 (J2)",
+@@ -56,6 +56,7 @@
+  ],
+  "history": [
+   "2026-12-07T00:36Z conditions (J1 blocking, J2 not), cl-3.jml gen 6",
+-  "2026-12-07T00:37Z pass after J1 (7e90802); J2 open, not blocking, cl-3.jml gen 6"
++  "2026-12-07T00:37Z pass after J1 (7e90802); J2 open, not blocking, cl-3.jml gen 6",
++  "2026-12-07T13:54Z title note: 2.3 corrected to match CLAUDE.md (🟣 for onboarding only); result unchanged, cl-3.jml gen 7"
+  ]
+ }

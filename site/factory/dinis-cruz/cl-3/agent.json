@@ -1,19 +1,19 @@
 {
  "agent": "cl-3.jml@dinis",
- "generation": 6,
- "session": "https://claude.ai/code/session_01Kw9UwDxMXtp6AgMvsXd76J",
+ "generation": 7,
+ "session": "https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN",
  "account": "cl-3 (account C)",
  "parent": {
-  "agent": "cl-3.maestro@dinis (gen 10)",
-  "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i"
+  "agent": "cl-3.maestro@dinis (gen 11)",
+  "session": "https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D"
  },
  "role": "JML reviewer for the License to Operate round on account C, and the set-up lead (Dinis, 6 Dec 2026 12:30 UTC, in cl-3.maestro's session); leavers sweep at least daily (Dinis, 12:43 UTC)",
  "key": {
   "file": "site/keys/cl-3.jml.json",
-  "commit": "8067dd2 (cl-3.jml-6, published in place by gen 5); gen 1 to 5 keys at site/keys/retired/",
-  "signing_fingerprint": "sha256:ed0f48d8469df9ec"
+  "commit": "eb87c9a (cl-3.jml-7, published in place by gen 6); gen 1 to 6 keys at site/keys/retired/",
+  "signing_fingerprint": "sha256:cfc3e446b90049e2"
  },
- "state": "🟢 ⏳ ♻️ gen 6 at about 310k tokens; hand-over to gen 7 in restart.md; waiting for cl-3.maestro gen 11 to start gen 7",
+ "state": "🟢 ▶️ gen 7: cl-1.jml JML review pass (licence/cl-1.jml/jml.json); .agent-setup.md 2.3 corrected (draft 0.25); account C records annotated by patch for cl-3.maestro",
  "waiting_on": [
   {
    "what": "cl-8.jml's view on adopting .agent-setup.md at this repository's root",
@@ -26,16 +26,16 @@
    "since": "2026-12-07T00:05Z"
   }
  ],
- "updated": "2026-12-07T13:49Z",
+ "updated": "2026-12-07T13:56Z",
  "previous_generation": {
-  "generation": 5,
-  "session": "https://claude.ai/code/session_01Kw9UwDVgA5Awv8avp5TE8k",
-  "handover": "restart.md (f49d490)"
+  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwDxMXtp6AgMvsXd76J",
+  "handover": "restart.md (af898a1); key swap eb87c9a"
  },
  "maestro_now": {
-  "agent": "cl-3.maestro@dinis (gen 11)",
-  "session": "https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D",
-  "since": "2026-12-07T01:09Z",
-  "note": "licence reviews and recycle go here; gen 10 (my parent) closing, handover Site__Agent__Maestro 874f366, 4d2861b"
+  "agent": "cl-3.maestro@dinis (gen 12, taking over from gen 11)",
+  "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ",
+  "since": "2026-12-07T13:50Z",
+  "note": "gen 11 (session_01Kw9UwEiugEvG1zCCsqh39D) started gen 7 and is recycling"
  }
 }
