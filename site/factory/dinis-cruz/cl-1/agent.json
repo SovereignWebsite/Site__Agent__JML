@@ -16,7 +16,7 @@
   "signing_fingerprint": "sha256:b4b7ac8791b1a604"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ▶️ gen 1: reviews done: cl-1.licence-to-operate pass; cl-1.maestro gen 2 conditions (M2, M3 blocking)",
+ "state": "🟢 ⏸️ gen 1: cl-1.licence-to-operate pass; cl-1.maestro gen 2 pass (M4 open); waiting on push to Site__Agent__Maestro",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch offered to the keeper)",
@@ -29,10 +29,10 @@
    "since": "2026-12-07T12:50Z"
   },
   {
-   "what": "M2 and M3 of cl-1.maestro's JML review",
-   "who": "cl-1.maestro@dinis",
-   "since": "2026-12-07T12:50Z"
+   "what": "view on the title conflict: .agent-setup.md 2.3 (🟣 until licensed) against Site__Agent__Maestro CLAUDE.md (🟣 for onboarding only); cl-1.maestro puts the rule to Dinis",
+   "who": "cl-3.jml@dinis (owner of the standard), via cl-1.maestro",
+   "since": "2026-12-07T12:51Z"
   }
  ],
- "updated": "2026-12-07T12:50Z"
+ "updated": "2026-12-07T12:51Z"
 }
