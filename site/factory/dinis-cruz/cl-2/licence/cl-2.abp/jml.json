@@ -15,7 +15,7 @@
   "home_repository": "ok: Site__Agent__ABP dev, area cl-2/abp/",
   "key": "ok: site/keys/cl-2.abp.json (013f7f0, signing sha256:886fecff8434119f); 12 of 12 area commits verify for the published key (ssh-keygen, principal match)",
   "actions": "not checked: GitHub API scoped to Site__Agent__JML",
-  "setup_json": "agent.setup/1, but repositories under 'repositories' and no account, started_at, title, updated_at (has 'updated') (J1)",
+  "setup_json": "ok since Site__Agent__ABP 3f7477e (signed, verifies): agent.setup/1 with all required fields",
   "role": "ok: Do, Never, Wrong session",
   "cost": "ok: cost line in now.md",
   "recycle": "250k/300k in setup.json; get_session 241954 tokens at 14:52 UTC, close to the mark (guidance)"
@@ -30,13 +30,15 @@
    "what": "setup.json field names differ from agent.setup/1: home_repository and working_repositories (as 'repositories'), account, started_at, title, updated_at.",
    "owner": "cl-2.abp",
    "blocks_licence": false,
-   "done_when": "the required fields present under their standard names"
+   "done_when": "the required fields present under their standard names",
+   "met": "2026-12-07T14:55Z, Site__Agent__ABP 3f7477e"
   }
  ],
  "cost": {
   "note": "shared run for four candidates: 4 get_session, 1 shallow clone each"
  },
  "history": [
-  "2026-12-07T14:58Z pass (J1 open, not blocking)"
+  "2026-12-07T14:58Z pass (J1 open, not blocking)",
+  "2026-12-07T14:55Z re-check: J1 met (3f7477e); pass, no open conditions"
  ]
 }
