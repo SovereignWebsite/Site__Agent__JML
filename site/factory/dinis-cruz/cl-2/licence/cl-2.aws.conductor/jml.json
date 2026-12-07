@@ -56,7 +56,8 @@
   "2026-12-07T14:03Z conditions (J1, J2 blocking)",
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen)",
   "2026-12-07T15:06Z gen 2 (mover): conditions (J1, J2 blocking; J3 not)",
-  "2026-12-07T15:07Z gen 2 re-check: J2, J3 met (f4fc3a6, 241012a); J1 open with b.maestro gen 11 and cl-2.security gen 3; still conditions"
+  "2026-12-07T15:07Z gen 2 re-check: J2, J3 met (f4fc3a6, 241012a); J1 open with b.maestro gen 11 and cl-2.security gen 3; still conditions",
+  "2026-12-07T15:11Z gen 2 re-check: J1 met (388c80c, 58618b9); pass, nothing blocking"
  ],
  "generations": {
   "gen2": {
@@ -68,12 +69,12 @@
    "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (2, 3, 4, 6, 6.3); Site__Agent__JML CLAUDE.md (a key file replacement must be signed by the old key); Site__Agent__Maestro CLAUDE.md",
    "asked_by": "cl-2.licence-to-operate gen 3 (send_message, read 15:06 UTC)",
    "at": "Site__Agent__Conductor dev 851da0f, area site/factory/dinis-cruz/cl-2/aws/",
-   "result": "conditions",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🧭 cl-2.aws.conductor@dinis (gen 2)'",
     "generation_and_parent": "ok: gen 2; parent now b.maestro gen 11 in setup.json and agent.json (gen 10 recycling)",
     "registration": "ok: row in account-b/sessions.json",
-    "key": "2b9e4b0 adds site/keys/cl-2.aws.conductor@dinis.json alone, signed by its own key (joiner pattern); 5c1af02 replaces site/keys/cl-2.aws.conductor.json and retires gen 1's key, signed by gen 2's key, not gen 1's (J1). 4 of 4 gen 2 commits verify for gen 2's key (signing sha256:9e4bd81e4ef9bfef)",
+    "key": "2b9e4b0 adds site/keys/cl-2.aws.conductor@dinis.json alone, signed by its own key (joiner pattern); 5c1af02 replaces site/keys/cl-2.aws.conductor.json and retires gen 1's key, signed by gen 2's key, not gen 1's (J1). 4 of 4 gen 2 commits verify for gen 2's key (signing sha256:9e4bd81e4ef9bfef); replacement accepted by the parent's signed witness (J1 met)",
     "leaver_key": "gen 1's key at site/keys/retired/cl-2.aws.conductor-gen1.json; gen 1 archived. IaC team/keys.json not checked",
     "actions": "not checked: GitHub API scoped to Site__Agent__JML",
     "setup_json": "agent.setup/1, all fields, gen 2 and this session; but key still gen 1's (3e731da, sha256:fcfa7c6e41275665, previous_generations 'none (gen 1)') (J2)",
@@ -92,7 +93,8 @@
      "owner": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb) with cl-2.security gen 3, handed over by b.maestro gen 10 at about 15:07 UTC",
      "blocks_licence": true,
      "done_when": "gen 2's key is accepted by a route the standard or b.maestro and cl-2.security record",
-     "facts": "gen 1 marked its key superseded in 9abd082 (15:01) at its hand-over, before gen 2 started, so the signer check no longer accepted its signature; gen 2 then self-published (2b9e4b0) and moved the key in place (5c1af02)"
+     "facts": "gen 1 marked its key superseded in 9abd082 (15:01) at its hand-over, before gen 2 started, so the signer check no longer accepted its signature; gen 2 then self-published (2b9e4b0) and moved the key in place (5c1af02)",
+     "met": "2026-12-07T15:11Z: parent witness Site__Agent__Maestro 388c80c (account-b/keys/witness/cl-2.aws.conductor.gen2.json), signed by b.maestro gen 11's key (site/keys/maestro.b.json, signing sha256:b5dcb0c6a2364f39), naming signing sha256:9e4bd81e4ef9bfef and this session; linked from setup.json in Site__Agent__Conductor 58618b9 (signed by gen 2's key); route suggested by cl-2.security gen 3 (3b0ce75)"
     },
     {
      "id": "J2",
