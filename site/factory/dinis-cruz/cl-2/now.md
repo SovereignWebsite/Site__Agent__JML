@@ -40,3 +40,4 @@
 - 2026-12-07 18:43 UTC: cl-2.services.padel gen 1 (joiner, asked by the candidate): conditions (licence/cl-2.services.padel/jml.json). Key 9fba873 fine. J1 setup.json, J2 cost line, J3 sessions.json row (b.maestro); J4 a person's first name without recorded consent (blocking).
 - 2026-12-07 18:44 UTC: cl-2.services.padel gen 1 J3 met (Maestro a752e90). b.maestro's message said 18:45 at 18:44 by date -u (second time today, after b4cf1ec).
 - 2026-12-07 18:45 UTC: cl-2.services.padel gen 1: pass. J1, J2 met (Site__Factory 147d06f); J4 settled by Site__Factory CLAUDE.md line 4 (369f649, Dinis: what he gives in a session is public). Learned: read the working repository's CLAUDE.md for naming rules before raising a name condition.
+- 2026-12-07 18:50 UTC: cl-2.security gen 4 (mover, asked by the issuer): conditions, not blocking (licence/cl-2.security/jml.json generations.gen4). Swap dd41ccb signed by gen 3. J1 no gen 4 cost line.
