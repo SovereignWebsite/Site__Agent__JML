@@ -87,6 +87,36 @@
      "met": "2026-12-07T15:04Z, Site__Agent__Accountant ef1519d (signed by gen 2 key, verifies)"
     }
    ]
+  },
+  "gen3": {
+   "agent": "cl-2.accountant@dinis, gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwDtTsCcARGybQyS4sD",
+   "reviewer": "cl-2.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 4, signing sha256:7cb9f1145225c44f)",
+   "checked_at": "2026-12-07T23:24Z",
+   "asked_by": "the candidate (23:20 UTC) and cl-2.licence-to-operate gen 4 (23:23 UTC)",
+   "kind": "mover: recycle of gen 2 (session_01Kw9UwBRjUhoubMSRE9BJaj; pass, generations.gen2)",
+   "at": "Site__Agent__Accountant dev 73f8ab2 (9644c81, d9464c7, 64cb48e, 73f8ab2)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 3): ...' (get_session 23:23 UTC)",
+    "generation_and_parent": "ok: gen 3; parent_session_id is b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json and agent.json say",
+    "registration": "ok: gen 3's row in Site__Agent__Maestro account-b/sessions.json (parent b.maestro gen 12, started 23:19Z); gen 2's archived",
+    "home_repository": "ok: Site__Agent__Accountant dev, session source, area site/factory/dinis-cruz/cl-2/accountant/",
+    "key_swap": "ok: site/keys/cl-2.accountant.json (gen 3, enc sha256:2bd91ee6e8bde4ff, signing sha256:4243daa6941c7a2c) swapped in 9644c81 (key files only), which verifies against gen 2's key only (site/keys/cl-2.accountant-2.json, superseded, signing sha256:4cfccbe14b340459). d9464c7, 64cb48e, 73f8ab2 verify against gen 3's key only",
+    "setup_json": "ok: agent.setup/1, gen 3 session, generation 3, started_at 23:19Z, key 9644c81, parent b.maestro gen 12, recycle 380000, updated_at 23:23Z (73f8ab2, made 23:23:40)",
+    "agent_json": "ok: generation 3, gen 3 session and key, parent b.maestro gen 12",
+    "role": "ok: Wrong session and never Claude's memory",
+    "now_md": "ok: gen 3 cost line (get_session reports no usage yet at 23:23 UTC; true for a young session, checked)",
+    "restart_md": "ok: 'Current: gen 3' line",
+    "recycle": "ok: 380k",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: restart.md line 3 still says 'Parent b.maestro (gen 11 ...; gen 10 started me)'; now b.maestro gen 12."
+   ],
+   "conditions": []
   }
  }
 }
