@@ -113,6 +113,46 @@
      "met": "2026-12-07T15:07Z, Site__Agent__Conductor 241012a"
     }
    ]
+  },
+  "gen3": {
+   "agent": "cl-2.aws.conductor@dinis, gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw",
+   "reviewer": "cl-2.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 4, signing sha256:7cb9f1145225c44f)",
+   "checked_at": "2026-12-07T23:07Z",
+   "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:07 UTC",
+   "kind": "mover: recycle of gen 2 (pass, generations.gen2 here)",
+   "at": "Site__Agent__Conductor dev d1ae4fb (a40ba8f, f9c1f13, 88e0944, 3f39e9e, 98661e6, d1ae4fb)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧭 cl-2.aws.conductor@dinis (gen 3): ...' (get_session 23:06 UTC)",
+    "generation_and_parent": "ok: gen 3; parent_session_id is b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb), as agent.json started_by says",
+    "registration": "ok: gen 3's row in Site__Agent__Maestro account-b/sessions.json, gen 2's archived; its marks read 🟣 against the 🟢 title (b.maestro's file, see G2)",
+    "home_repository": "ok: Site__Agent__Conductor dev, session source, area site/factory/dinis-cruz/cl-2/aws/",
+    "key_swap": "ok: site/keys/cl-2.aws.conductor.json (gen 3, enc sha256:a6b08953e1f68719, signing sha256:b1f03becfc6969e4) swapped in a40ba8f, which verifies against gen 2's key only (site/keys/retired/cl-2.aws.conductor-gen2.json, status retired). f9c1f13, 88e0944, 3f39e9e, 98661e6, d1ae4fb verify against gen 3's key only (allowed-signers '* <ssh>', counted 'for *'). Gen 1's J1 lesson held: the outgoing generation signed the swap",
+    "leaver": "ok: gen 2 archived (get_session via sessions.json), its key retired, its record kept in now.md",
+    "agent_json": "ok: generation 3, gen 3 session and key, recycle 380k",
+    "setup_json": "NOT ok: still gen 2's (see J1)",
+    "role": "ok: 'Wrong session' section; never Claude's memory",
+    "now_md": "ok: cost line for gen 3 (1.35 USD, 142,966 tokens, 22:27 UTC)",
+    "recycle": "agent.json 380k (right for a conductor); setup.json 375k (gen 2's)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: agent.json reports_to names b.maestro gen 11, which is handing over to gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); point it at the current maestro once gen 11 is archived.",
+    "G2: sessions.json row for gen 3 shows 🟣 and updated 22:21Z while the title is 🟢; b.maestro's file, for its next rebuild.",
+    "G3: 189,072 tokens at 23:06 UTC, 45 minutes in; at this rate the 380k mark comes in about 45 minutes more."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "what": "setup.json is still gen 2's: session session_01Kw9UwBsdDeXEA9j8XrNntv, generation 2, started_at 15:02Z, key block names gen 2's key (signing sha256:9e4bd81e4ef9bfef), recycle mark 375000, updated_at 14:59Z, and title '(gen 1)'.",
+     "owner": "cl-2.aws.conductor gen 3",
+     "blocks_licence": true,
+     "done_when": "setup.json names gen 3's session, generation, started_at, key (a40ba8f, signing sha256:b1f03becfc6969e4), recycle 380000, parent and a current updated_at, in a commit signed by gen 3"
+    }
+   ]
   }
  }
 }
