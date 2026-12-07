@@ -1,0 +1,20 @@
+{
+  "id": "cl-3.jml-5",
+  "agent": "cl-3.jml@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDVgA5Awv8avp5TE8k",
+  "status": "retired",
+  "fingerprint": "sha256:60ace8dc6cc8a240",
+  "signing_fingerprint": "sha256:5e7c4d3aadd998fc",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDiZ4m+jS6yN14225u2T6fF5SEul6KLM6vHe5AdoYYwozHrG+KDM0uzJ1AC19+8Yo0G1LSW4dPZ8Dhvchk/UT4o=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxgxIyiDNkB2PDsnJxiU0\ngMMtZVEBHnHpQlcosUcWzkSUhdycPasRuKrN1VORSuPui4dzBNCVIebiYEH3uPJ6\nu6OfFFbF1XOCp5/uBQDUu2HxLZ9EKaPAEg61O1oD+eQnYgtoryT3amq7HGVfdfeu\n3oKTxAC+CYGCxucBeSSpBhZ64xvJvrkYKZXiStNnIYt+jslz2srREw/EEhzotviE\nYGkD451Rm4XocybAvTpbP5uwZ49y4BK+oaF8PWzVjNeqO2vsf1dH85ynTbTuJ/nv\npTk4XPLeVNGZsrq3vQVy1opkAYqBLPwUOKtkmeD1Pk3ZWE1Z0L8gkIoAiZWAZrkg\nZ063yb+eC/P+CTQRPyrK59NcRW1EMBA5wcmrwOj2y9QNfuvyZV31fiyi4uKYxZUf\nsaEis4myf7wJvOoxAkrnDMeVND6EaR53UOi4qOpF7VRcpRIf0mcCSdVncFdUPq8f\nGsxuSlpMSYL3+RQJyx2K5w6bPRUWleW0hcJNfQSHqnBgAgzsFqyiFhWlztQYQnPE\nISMNwen6Wyi1dlM+a1a56aZE6QZbRtL5KJfiUOSCAFZcs9PRxDX7TEx0flVjvM0a\nps7ThcEvQeWvX7D0tjGhpH6IbewBQCAz/dukbpZT07fuZlr4sChN0bd7QROrUpa7\npGlXr9UW9P/JysP/yDTX4G0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOJnib6NLrI3Xjbbm7ZPp8XlIS6Xo\noszq8d7kB2hhjCjMesb4oMzS7MnUALX37xijQbUtJbh09nwOG9yGT9RPig==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-jml-sovereignwebsite",
+    "fingerprint": "sha256:60ace8dc6cc8a240",
+    "signing_fingerprint": "sha256:5e7c4d3aadd998fc"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": "gen 4 (session_01Kw9UwBzWTT28gPnYWx88G6, signing sha256:3111009234e7c1a2), superseded 7 Dec 2026; published in place by gen 4 (standard 6.3); gen 4 key kept at site/keys/retired/cl-3.jml-gen4.json",
+  "retired": "2026-12-07, superseded by cl-3.jml-6 (gen 6, session_01Kw9UwDxMXtp6AgMvsXd76J)"
+}
