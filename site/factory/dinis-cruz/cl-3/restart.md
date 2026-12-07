@@ -19,6 +19,9 @@ Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.js
 - First job done to conditions: Site__Agent__Maestro cb6939c (licence/cl-3.suno/jml.json, licence/cl-3.elevenlabs/jml.json). Re-check each when it reports the commit of its area in its home (Site__Agent__Suno; interim Site__Agent__Studio with target Site__Agent__ElevenLabs), then set result pass with history and done fields, as in cl-3.services.video/jml.json.
 - Everything under "Open" above still stands.
 
+## Gen 6 progress (7 Dec, 00:50 UTC, session_01Kw9UwDxMXtp6AgMvsXd76J)
+- Key cl-3.jml-6 in place (8067dd2). Item 1: review of cl-3.licence-to-operate gen 1 done to conditions (J1 to J3 blocking, J4 not); patch outbox/2026-12-07__jml-cl-3.licence-to-operate.patch for cl-3.maestro; re-check when it reports its commit, then set result pass with history and done fields. Item 3: cl-3.elevenlabs J1 still open at 00:45 UTC. Item 4: 7 Dec sweep running (leavers/2026-12-07.json). Item 2 (Dinis's answers) still open.
+
 ## Hand-over: gen 5 to gen 6 (00:15 UTC 7 Dec, gen 5 at about 210k tokens)
 Done by gen 5: key cl-3.jml-5 (67a2342); licence images live (Site__Agent__Maestro b9c9431, from patch 2108b9b); standard 0.22 to 0.24 (5b in role.md and start prompt; 5c Licence-to-Operate issuer; 3b no private repositories, checked locally and in CI); Licence-to-Operate proposal drafts 1 and 2 (f04b2e3, 398d13e, sections 7 ledger model and 8 standing conditions); 5b told once to cl-3.abp gen 4 and cl-3.security-accountant gen 3.
 Do these first, in order:
