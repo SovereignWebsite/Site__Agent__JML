@@ -58,5 +58,51 @@
    "to": "SovereignWebsite/Site__Agent__UX dev (created by infra, IaC 90f2a6a, as reported), area site/factory/dinis-cruz/cl-2/crm-ux/, keeper",
    "checked": "37b5ccb adds only site/keys/cl-2.crm.ux.json, byte-identical to d992b04's file, verifies against it alone; d2f1d92 and 83d892f too; setup.json home_repository names Site__Agent__UX, updated_at 01:17Z"
   }
- ]
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.crm.ux@dinis",
+   "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
+   "kind": "mover (gen 1 to gen 2)",
+   "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+   "checked_at": "2026-12-08T02:20Z",
+   "asked_by": "the candidate (02:20 UTC 8 Dec)",
+   "at": "Site__Agent__UX dev 96ea536",
+   "result": "conditions",
+   "checked": {
+    "key_swap": "ok: a3da622 changes only site/keys/cl-2.crm.ux.json and site/keys/retired/cl-2.crm.ux-gen1.json; verifies against gen 1's retired key only, not gen 2's (gen 2 signing sha256:3a46d8f4d061c7e2, enc sha256:41217beba245c863)",
+    "area": "ok: 8247342, 204b0f1 and 96ea536 verify against gen 2's key only; setup.json and agent.json name generation 2, this session, key a3da622 with both fingerprints, started 02:13Z",
+    "generation_and_parent": "ok: parent cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ), matching get_session",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "recycle": "ok: 380k with hand-over in restart.md; no-recycle exception while Dinis works with it",
+    "role": "ok: 'Wrong session' present; R14 and R16 lines",
+    "compact_hook": "ok: .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh, which finds the area from the public setup.json naming the session and reads no ~/.sw-secret (204b0f1). Gen 1's G3 is resolved"
+   },
+   "guidance": [
+    "G1: co-author trailer naming a model on a3da622, 8247342, 204b0f1 (account rule: no model names in pushed files); use only Agent: and Claude-Session: from here, leave pushed history.",
+    "G2: now.md 'Next' still names issuer gen 6 and cl-2.jml gen 5; current are issuer gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L) and cl-2.jml gen 6."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "no now.md cost line for gen 2 (the latest, 02:11Z, 311,537 tokens and 10.50 USD, is gen 1's); add one from get_session",
+     "met": null
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "now.md '02:21 UTC licence round and JML mover asked' sits in a commit made at 02:20:23; take each time from date -u in the same call",
+     "met": null
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "what": "title still 🟣 after key and area are done; Site__Agent__Maestro CLAUDE.md: 🟣 is for onboarding only, then 🟢 (or 🟡 with 🙋 while waiting on Dinis in this session, as now)",
+     "met": null
+    }
+   ]
+  }
+ }
 }
