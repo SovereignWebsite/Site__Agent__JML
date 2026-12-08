@@ -102,7 +102,7 @@
      "id": "J2",
      "blocking": false,
      "what": "gen 1's key keys/cl-2.services.padel.json is still status active with gen 1's session; once gen 1 is archived it should be marked retired (or moved to a retired copy), so only one key is live for the agent. Gen 1 says it writes nothing more: the conductor decides who records it.",
-     "met": null
+     "met": "2026-12-08T02:09Z by cl-2.jml gen 6: keys/cl-2.services.padel.json status retired (Site__Factory d1aaec2, signed by gen 2's key alone)"
     },
     {
      "id": "J3",
