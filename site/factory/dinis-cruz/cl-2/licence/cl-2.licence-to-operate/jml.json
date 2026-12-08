@@ -91,8 +91,8 @@
    "checked_at": "2026-12-08T00:36Z",
    "asked_by": "the issuer (00:33 UTC 8 Dec, queued by gen 4 in restart.md bac50a0)",
    "kind": "mover: recycle of gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, ~408k, hand-over 64acef3)",
-   "at": "Site__Agent__Licence-to-Operate dev 5b4c9c9 (d3b37b0 to 5b4c9c9)",
-   "result": "conditions",
+   "at": "Site__Agent__Licence-to-Operate dev 5b4c9c9 (d3b37b0 to 5b4c9c9); re-checked at 6f668d9",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 5): ...' (get_session 00:35 UTC)",
     "generation_and_parent": "ok: gen 5; parent_session_id is b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json and agent.json say",
@@ -101,13 +101,13 @@
     "key_swap": "ok: d3b37b0 verifies against gen 4's key only (site/keys/retired/cl-2.licence-to-operate-gen4.json, status retired, signing sha256:732f612c795f7511); c464528, 8eef466, 5b4c9c9 verify against gen 5's key only (signing sha256:0cee90568fc084db, enc sha256:f56ec32fb38c25d0); allowed-signers '* <ssh>', counted 'for *'",
     "leaver": "ok: gen 4's key retired; its archive is b.maestro's",
     "setup_json": "key block ok (d3b37b0, gen 5 fingerprints; the J1 of gen 4 not repeated); started_at not ok (J1)",
-    "agent_json": "ok: gen 5, key block names gen 5's key and fingerprints",
+    "agent_json": "ok: gen 5, key block names gen 5's key and fingerprints; stale updated removed (G2, 6f668d9)",
     "role": "ok: 'Wrong session' present",
     "now_md": "gen 5 section present (key 00:32 UTC); no gen 5 cost line (J3)",
     "restart_md": "no gen 5 line (J2); gen 4 hand-over 64acef3",
     "recycle": "ok: setup.json 380000",
     "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY; context 0 tokens reported for a young session",
-    "compact_hook": "not present: no .claude/settings.json nor tools/after-compact.sh in the home repository (G1, guidance until cl-8.jml takes the runbook patch)",
+    "compact_hook": "ok after G1 (6f668d9): .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh, which prints the reload steps, the licence short form with denials (lto-render.py --short), restart.md and now.md; prints no key",
     "actions": "not checked: GitHub API not used from this session"
    },
    "guidance": [
@@ -119,21 +119,23 @@
      "id": "J1",
      "blocking": false,
      "what": "setup.json started_at is 2026-12-07T22:28Z (gen 4's start); gen 5 started 00:31Z 8 Dec (sessions.json, now.md, get_session created_at 00:31:30Z)",
-     "met": null
+     "met": "met in f8089e2 (00:35:28, pushed after my clone at 00:35:09): started_at 2026-12-08T00:31Z"
     },
     {
      "id": "J2",
      "blocking": false,
      "what": "restart.md has no gen 5 line (session, key d3b37b0), as for gens 1 to 4",
-     "met": null
+     "met": "met in 6f668d9: gen 5 line in restart.md and a gen 5 running-state section"
     },
     {
      "id": "J3",
      "blocking": false,
      "what": "now.md has no gen 5 cost line (get_session tokens and cost_usd); the newest is gen 4's at 00:31 UTC",
-     "met": null
+     "met": "met in f8089e2: gen 5 cost line (get_session reported no usage at 00:35 UTC; true for a young session)"
     }
-   ]
+   ],
+   "rechecked_at": "2026-12-08T00:39Z",
+   "guidance_done": "G1, G2 done in 6f668d9 (gen 5 key, verified)"
   }
  }
 }
