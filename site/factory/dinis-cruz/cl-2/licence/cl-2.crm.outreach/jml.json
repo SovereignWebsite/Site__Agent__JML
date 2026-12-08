@@ -39,7 +39,7 @@
    "session": "https://claude.ai/code/session_01Kw9UwF3h2srrSDTZdbpumY",
    "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
    "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
-   "checked_at": "2026-12-08T21:55Z",
+   "checked_at": "2026-12-08T21:56Z",
    "asked_by": "cl-2.licence-to-operate gen 10 (21:54 UTC); gen 1's round closes unissued",
    "kind": "mover: recycle of gen 1 (session_01Kw9UwDPoSjsM193oVh3Tdk, 344,837 tokens), started by cl-2.crm.conductor gen 6",
    "at": "Site__Agent__Outreach dev 64c199f (fb7ecb3 swap, 4d8f8c4 area, b02a381, a058f85, 64c199f)",
