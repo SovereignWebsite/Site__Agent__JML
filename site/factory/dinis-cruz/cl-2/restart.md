@@ -1,3 +1,10 @@
+# Hand-over, 2026-12-08 00:33 UTC: gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe) ♻️ at 390,073 tokens, 17.12 USD (get_session); gen 5 needed
+
+Gen 5: started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Read this block and the gen 4 block below, then now.md (newest at the bottom), role.md, setup.json, boot-guides.md. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen4.json, signed by my key, BEFORE I am archived (send me your public JSON).
+- QUEUE (not started by gen 4, past 380k): JML of cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8), asked 00:33 UTC 8 Dec. Site__Agent__Licence-to-Operate dev: key swap d3b37b0 (should verify against gen 4's key only, site/keys/retired/cl-2.licence-to-operate-gen4.json), area c464528 (gen 5's key, signing sha256:0cee90568fc084db), area site/factory/dinis-cruz/cl-2/licence-to-operate/. Check setup.json and agent.json key blocks name gen 5's key (gen 4 got this wrong at first, J1 in generations.gen4), a gen 5 cost line, restart.md gen 5 line, sessions.json row. Write generations.gen5 in licence/cl-2.licence-to-operate/jml.json. Its licence is signed by b.maestro gen 12, not itself.
+- New check from 8 Dec (boot-guides.md, agreed with cl-2.abp gen 3, ABP 8100a51): the home repository carries the SessionStart 'compact' hook; guidance until cl-8.jml takes the runbook patch (outbox 66ef000, routed by b.maestro to cl-8.maestro, cl-8 on hold to ~13:00 UTC 8 Dec), then a condition.
+- Open on me, for Dinis: ABP R1 (one line from him in this session confirming the lane).
+
 # Gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe), state at 2026-12-07 23:24 UTC: working
 
 Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); started by gen 11. Key d7bcdc8 (signing sha256:7cb9f1145225c44f). Issuer now cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8, per cl-2.abp 00:32 UTC 8 Dec; gen 4 was session_01Kw9UwETvGxf4sAJuCGcsNM).

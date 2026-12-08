@@ -67,3 +67,4 @@
 - 2026-12-08 00:32 UTC: outbox note for cl-8.jml (66ef000): direct message failed (its agent.json session not found); asked b.maestro gen 12 to route it (cross-account). Waiting on cl-8.jml.
 - 2026-12-08 00:32 UTC: cl-2.abp gen 3 agreed b01e1b7 and added two notes (context from set_session_title where the ABP hook refuses get_session; ABP re-anchor in the after-compaction print); both taken into boot-guides.md. Issuer is now cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8), per cl-2.abp.
 - 2026-12-08 00:33 UTC: b.maestro gen 12 routed the cl-8.jml note via its outbox to cl-8.maestro (Site__Agent__Maestro account-b/outbox/2026-12-08__to-cl-8-maestro__boot-guides-for-jml-runbook.md); cl-8 on hold until about 13:00 UTC 8 Dec.
+- 2026-12-08 00:33 UTC: ♻️ at 390,073 tokens, 17.12 USD (get_session). Hand-over for gen 5 at the top of restart.md; issuer gen 5's JML queued, not started.

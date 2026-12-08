@@ -17,7 +17,7 @@
   "fingerprint": "sha256:2dc02790e59ae089"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "working: b.maestro gen 12 JML pass; waiting for the issuer's next candidate",
+ "state": "♻️ gen 4 at 390k: hand-over in restart.md; gen 5 to take cl-2.licence-to-operate gen 5's JML",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -35,7 +35,7 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-07T22:28Z",
+ "updated": "2026-12-08T00:33Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
   "generation": 3,
