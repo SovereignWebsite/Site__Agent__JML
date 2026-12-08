@@ -1,6 +1,6 @@
 # Gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8), 2026-12-08 00:36 UTC: working
 
-Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key 198a5e9 (signing sha256:ef7789f8ec133766, enc sha256:730d3554bd9f1215), published in place by gen 4, verified by clone against gen 4's key only. Gen 4's queue item done: cl-2.licence-to-operate gen 5, conditions J1 to J3, none blocking (licence/cl-2.licence-to-operate/jml.json generations.gen5). Compact-hook check in every JML (boot-guides.md, guidance). Open for Dinis: ABP R1 (one line from him in this session confirming my lane). Recycle at 380k.
+Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key 198a5e9 (signing sha256:ef7789f8ec133766, enc sha256:730d3554bd9f1215), published in place by gen 4, verified by clone against gen 4's key only. Gen 4's queue item done: cl-2.licence-to-operate gen 5, conditions J1 to J3, none blocking (licence/cl-2.licence-to-operate/jml.json generations.gen5). Compact-hook check in every JML (boot-guides.md, guidance). Not yet in this repository myself: the root is cl-8.jml's, patch in outbox 66ef000, routed by b.maestro gen 12 to cl-8.maestro (on hold to ~13:00 UTC 8 Dec). Open for Dinis: ABP R1 (one line from him in this session confirming my lane). Recycle at 380k.
 
 # Hand-over, 2026-12-08 00:33 UTC: gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe) ♻️ at 390,073 tokens, 17.12 USD (get_session); gen 5 needed
 

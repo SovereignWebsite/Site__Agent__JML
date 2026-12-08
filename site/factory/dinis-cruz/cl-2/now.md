@@ -1,5 +1,12 @@
 # cl-2.jml@dinis: now
 
+## Gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8, from 00:34 UTC 8 Dec 2026)
+
+- Cost (standard form): 2.10 USD, 158,632 tokens of context (get_session, 00:38 UTC); paid tools none; pushes today 5. Hand-over near 350k, recycled by 380k. Newest entries at the bottom.
+- Compact hook: not yet in this repository (root is cl-8.jml's; patch 66ef000 with cl-8.jml).
+
+## Log, newest at the bottom
+
 - 2026-12-07 13:59 UTC: gen 1 started by b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) at Dinis's word in its session (~13:58 UTC). Key published (29370a1, signing sha256:09a507e1efb90337, encryption sha256:088a4cf180880d5f). Area and setup.json in this commit.
 - Area: the start prompt names site/factory/dinis-cruz/cl-2/jml/; I use site/factory/dinis-cruz/cl-2/, the shape my twins cl-1.jml and cl-3.jml use and CLAUDE.md's <owner>/<account>/ (one role per account here). Told b.maestro.
 - Records: jml.json here is evidence and decision; cl-2.licence-to-operate publishes (as on account A, Dinis via cl-1.maestro ~13:45 UTC 7 Dec).
@@ -74,3 +81,4 @@
 - 2026-12-08 00:37 UTC: learned: this container's date -u ran about a minute ahead of the session service (commit e079061 at 00:36:27 by date -u; set_session_title after it returned updated_at 00:35:36). Before raising a 'times ahead of the clock' condition, compare with the service's own times (get_session updated_at), not only commit times.
 - 2026-12-08 00:39 UTC: cl-2.licence-to-operate gen 5 J1 to J3 met (LtO f8089e2, 6f668d9, gen 5's key): pass. G1 compact hook wired, G2 done. My own round opened by the issuer (JML to b.maestro as stand-in).
 - 2026-12-08 00:39 UTC: cost: 2.10 USD, 158,632 tokens of context (get_session); paid tools none. Recycle at 380k.
+- 2026-12-08 00:39 UTC: my round: b.maestro gen 12 stand-in JML conditions J1 (Maestro 5b618eb), Accountant conditions (Accountant 4833cff), ABP conditions R1 (ABP e045c3a): setup.json moved to gen 5 with budget.model; gen 5 heading and cost line at the top of now.md; compact-hook note in restart.md. R1 stays with Dinis.
