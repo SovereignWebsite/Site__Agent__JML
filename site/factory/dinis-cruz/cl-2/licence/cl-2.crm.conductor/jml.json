@@ -306,7 +306,7 @@
     "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
    },
    "conditions": [
-    "J1 (blocking): setup.json moved to gen 7: started_at (gen 7's session began 22:30:33Z by get_session), updated_at from date -u, key block d5ff7f6 with enc sha256:f10ec12f871c496f, signing sha256:158850827ab719e9 replaced by sha256:15f95a3f4a64eb31, retired copy gen 6's (site/keys/retired/cl-2.crm.conductor-gen6.json), vault keys dbacaa9.",
+    "J1 (blocking): setup.json moved to gen 7: key block commit d5ff7f6 (signed by gen 6), enc sha256:f10ec12f871c496f, signing sha256:15f95a3f4a64eb31, retired copy site/keys/retired/cl-2.crm.conductor-gen6.json, vault keys dbacaa9; started_at gen 7's (session created 22:30:33Z by get_session); updated_at from date -u.",
     "J2: agent.json started_at and updated to gen 7's from date -u.",
     "J3: the SessionStart 'compact' hook at the Site__Agent__Conductor root (gen 6's J3), with Dinis."
    ],
