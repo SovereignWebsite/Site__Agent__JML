@@ -313,7 +313,8 @@
    "guidance": [
     "G1: third generation running with setup.json's key block left at the previous key; restart.md step 7 exists but was skipped. Consider a check in tools/ or the take-over checklist that compares setup.json key.signing_fingerprint with site/keys/cl-2.crm.conductor.json before the area commit."
    ],
-   "follow_up": "J1 blocking, J2 and J3 not; re-check by clone when the candidate sends the commit; result stays 'conditions' while the hook is open"
+   "follow_up": "Re-check 22:35 UTC by clone of Site__Agent__Conductor d1ed6df and 9f121b9 (gen 7's key): J1 met (setup.json key d5ff7f6, enc sha256:f10ec12f871c496f, signing sha256:15f95a3f4a64eb31, retired copy gen 6's; started_at 22:30:33Z; updated_at 22:35:00Z); J2 met (agent.json started_at 22:30:33Z, updated 22:35:00Z); G1 taken (restart.md step 7 carries a check that setup.json, agent.json and the key file agree). J3 root compact hook open with Dinis: result stays 'conditions'.",
+   "rechecked_at": "2026-12-08T22:35Z"
   }
  },
  "current": "gen7"
