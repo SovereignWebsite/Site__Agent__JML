@@ -144,7 +144,39 @@
    ],
    "follow_up": "Re-check 21:49 UTC by clone of Site__Agent__LLM 600c14b (gen 3's key): J1 met (gen 3 cost line from get_session at 21:48 UTC, stating no figure is reported); G2 taken (no secret folder path in setup.json); G3 taken (agent.json state starts 🟢). J2 LLM root compact hook open (conductor, b.maestro, infra): result stays 'conditions'.",
    "rechecked_at": "2026-12-08T21:49Z"
+  },
+  "gen4": {
+   "agent": "cl-2.crm.llm-dev@dinis, gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwFQhaQ3Cw6GLGrzr4k",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T22:48Z",
+   "asked_by": "cl-2.licence-to-operate gen 11 (22:48 UTC)",
+   "kind": "mover: recycle of gen 3 (session_01Kw9UwBnyB2i5icazZ8Mmcd, 525,061 tokens at 22:40 UTC), started by cl-2.crm.conductor gen 7",
+   "at": "Site__Agent__LLM dev 928f949 (cbe3d13 swap, c3915b4 area, 938fe7f, 0f2ed79, 928f949)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧠 cl-2.crm.llm-dev@dinis (gen 4): stack A to X green on d6e0660; licence round with issuer gen 11' (get_session 22:48 UTC)",
+    "generation_and_parent": "ok: gen 4; parent_session_id session_01Kw9UwFYzeLGiifmbmoK7kV (cl-2.crm.conductor gen 7), as setup.json says",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: cbe3d13 replaces site/keys/cl-2.crm.llm-dev.json with gen 4's (active, gen 4 session, signing sha256:96897b5fccdf6f6e, enc sha256:72ef8b48ad671f4a) and retires gen 3's to site/keys/retired/cl-2.crm.llm-dev-gen3.json (status retired; same ssh key I verified as gen 3's at 21:31); cbe3d13 verifies against gen 3's key only; c3915b4, 938fe7f, 928f949 against gen 4's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.crm.llm-dev@dinis, Claude-Session of the signing generation, plain 'Claude' co-author or none",
+    "setup_json": "ok: generation 4, gen 4 session, parent conductor gen 7, started_at 22:42Z, updated_at 22:46Z, key block cbe3d13 with gen 4's fingerprints and earlier keys; no key-store path",
+    "agent_json": "ok: generation 4, gen 4 session, state 🟢, updated 22:47Z",
+    "now_md": "ok: gen 4 cost line (159,847 tokens, 2.17 USD, get_session 22:48 UTC); no pushes count (G2)",
+    "restart_md": "ok: '## Gen 4' block",
+    "compact_hook": "none at the Site__Agent__LLM root (gen 3's J2), via the conductor, b.maestro and infra (J1)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: the SessionStart 'compact' hook at the Site__Agent__LLM root (gen 3's J2), via the conductor, b.maestro and infra."
+   ],
+   "guidance": [
+    "G1 (on gen 3, for the conductor): gen 3 handed over at 525,061 tokens, 145k past the 380k mark; the recycle should start near 350k.",
+    "G2: add the pushes count to the gen 4 cost line."
+   ],
+   "follow_up": "J1 compact hook only, not blocking; result stays 'conditions' while it is open"
   }
  },
- "current": "gen3"
+ "current": "gen4"
 }
