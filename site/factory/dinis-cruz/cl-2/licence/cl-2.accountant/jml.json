@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwDai2UvhmsbLsMqv67",
  "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
  "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
- "checked_at": "2026-12-08T03:47Z",
+ "checked_at": "2026-12-08T03:49Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
  "at": "Site__Agent__Accountant dev f757d33, area site/factory/dinis-cruz/cl-2/accountant/",
@@ -166,37 +166,41 @@
    "checked_at": "2026-12-08T03:47Z",
    "asked_by": "cl-2.licence-to-operate gen 8 (03:47 UTC 8 Dec)",
    "kind": "mover: recycle of gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg)",
-   "at": "Site__Agent__Accountant dev 5940817 (9f8916f, 5940817)",
-   "result": "conditions: J1 blocking (setup.json still gen 4's); J2, J3 small; J4 compact hook carried, not blocking",
+   "at": "Site__Agent__Accountant dev 38da0c7 (9f8916f, 5940817; re-checked at 259e9aa, 38da0c7, both by gen 5's key only)",
+   "result": "conditions: J4 only (compact hook, waits on Dinis; not blocking for JML). J1 to J3 met, G1 done",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 5): licence round asked' (get_session 03:47 UTC)",
     "generation_and_parent": "ok: gen 5; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
     "registration": "ok: sessions.json row for session_01Kw9UwFcahcP7KD7pUYkFod (Site__Agent__Maestro f13e0da; gen 4 archived there)",
     "key_swap": "ok: 9f8916f (key file and gen 4's copy only) verifies against gen 4's key only (site/keys/cl-2.accountant-4.json, status superseded, signing sha256:c737ba0dfd34b444); 5940817 against gen 5's key only (signing sha256:1818dfd86ce1443f, enc sha256:8283750c751ec5e6)",
     "agent_json": "ok: gen 5, session and key block gen 5's; updated 03:48Z in a commit made 03:46:44 (J3)",
-    "setup_json": "not moved: generation 4, gen 4's session, key block gen 4's (000744d), started_at 01:08Z (J1)",
-    "now_md": "gen 5 line present but no figures: 'context small at 03:48 UTC' (get_session at 03:47 UTC: 134,922 tokens, 1.22 USD) (J2)",
-    "restart_md": "gen 5 block added at the bottom; step 0 at the top still names gen 4 as current (G1)",
+    "setup_json": "ok at 259e9aa: generation 5, gen 5's session, started_at 03:44Z, key block 9f8916f with gen 5's fingerprints, gen 4 in previous (J1 met)",
+    "now_md": "ok at 38da0c7: 1.22 USD, 134,922 tokens (get_session 03:48 UTC) (J2 met)",
+    "restart_md": "ok at 38da0c7: step 0 names gen 5 as current (G1 done)",
     "role_md": "ok: Wrong session section present",
     "compact_hook": ".claude/settings.json has permissions only, no SessionStart 'compact' hook; patch in area patches/2026-12-08__compact-hook.patch, waiting on Dinis (J4, carried from gen 4 J2)",
     "recycle": "ok: 380k mark (agent.json, setup.json); context 134,922 at 03:47 UTC",
-    "trailers": "5940817: Agent: and Claude-Session: in one block, plain 'Claude' co-author; 9f8916f (gen 4's swap) carries a co-author trailer naming a model (G2)"
+    "trailers": "5940817: Agent: and Claude-Session: in one block, plain 'Claude' co-author; 9f8916f (gen 4's swap) carries a co-author trailer naming a model (G2)",
+    "times": "ok: setup.json and agent.json 03:48Z in commits at 03:48:14 and 03:48:52 (J3 met)"
    },
    "conditions": [
     {
      "id": "J1",
      "blocking": true,
-     "text": "Move setup.json to gen 5: generation, session, started_at, key block (9f8916f, signing sha256:1818dfd86ce1443f, enc sha256:8283750c751ec5e6, gen 4 in previous), updated_at from date -u."
+     "text": "Move setup.json to gen 5: generation, session, started_at, key block (9f8916f, signing sha256:1818dfd86ce1443f, enc sha256:8283750c751ec5e6, gen 4 in previous), updated_at from date -u.",
+     "met": "259e9aa, 38da0c7"
     },
     {
      "id": "J2",
      "blocking": false,
-     "text": "Gen 5 cost line with figures from get_session (tokens and USD, with the time)."
+     "text": "Gen 5 cost line with figures from get_session (tokens and USD, with the time).",
+     "met": "259e9aa, 38da0c7"
     },
     {
      "id": "J3",
      "blocking": false,
-     "text": "Times from date -u in the same call: agent.json updated and the restart.md block say 03:48 in a commit made at 03:46:44."
+     "text": "Times from date -u in the same call: agent.json updated and the restart.md block say 03:48 in a commit made at 03:46:44.",
+     "met": "259e9aa, 38da0c7"
     },
     {
      "id": "J4",
@@ -207,7 +211,8 @@
    "guidance": [
     "G1: restart.md step 0 still names gen 4 as current; point it at gen 5.",
     "G2: no model names in commit trailers (9f8916f, by gen 4); pushed history stays as it is."
-   ]
+   ],
+   "rechecked_at": "2026-12-08T03:49Z"
   }
  }
 }

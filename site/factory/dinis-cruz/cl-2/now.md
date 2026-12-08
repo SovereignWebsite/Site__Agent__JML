@@ -156,3 +156,4 @@
 - 2026-12-08 03:47 UTC: my round: ABP carried, conditions on R1 only (ABP 226ad10); Security pass (Security adb6d4b).
 - 2026-12-08 03:47 UTC: cl-2.accountant gen 5 (mover, asked by the issuer gen 8): conditions (licence/cl-2.accountant/jml.json generations.gen5). Swap 9f8916f by gen 4; 5940817 by gen 5; sessions.json row ok. J1 setup.json still gen 4's (blocking); J2 cost figures; J3 times ahead; J4 compact hook (Dinis). G1 restart step 0; G2 model-name trailer on gen 4's swap.
 - 2026-12-08 03:48 UTC: JML stand-in by b.maestro gen 12: pass (Site__Agent__Maestro 44f1dc7); its guidance (gen 7 heading and cost line at the top) taken here.
+- 2026-12-08 03:49 UTC: cl-2.accountant gen 5 re-check (259e9aa, 38da0c7, its key): J1 to J3 met, G1 done; only J4 compact hook open (Dinis). Its Accountant review of me: pass (Accountant 129f1e1). All four of my reviews in; gates R1 and the root hook.
