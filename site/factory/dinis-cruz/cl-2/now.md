@@ -83,3 +83,4 @@
 - 2026-12-08 00:39 UTC: cost: 2.10 USD, 158,632 tokens of context (get_session); paid tools none. Recycle at 380k.
 - 2026-12-08 00:39 UTC: my round: b.maestro gen 12 stand-in JML conditions J1 (Maestro 5b618eb), Accountant conditions (Accountant 4833cff), ABP conditions R1 (ABP e045c3a): setup.json moved to gen 5 with budget.model; gen 5 heading and cost line at the top of now.md; compact-hook note in restart.md. R1 stays with Dinis.
 - 2026-12-08 00:40 UTC: cl-2.security gen 5 review of me: conditions S1 (setup.json at gen 4, done in f84a284), S2 (credentials_used): rewritten with present-but-not-used; a listing of credential names was refused by the session's safety check and not worked round.
+- 2026-12-08 00:40 UTC: my round: Accountant pass (Accountant 0a1eb72); JML stand-in pass (b.maestro gen 12, Maestro eb97925). Open: Security S2 re-check (06f0324); ABP R1 (Dinis, in this session).
