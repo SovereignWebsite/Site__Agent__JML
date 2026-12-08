@@ -8,7 +8,7 @@
  "asked_by": "cl-2.licence-to-operate gen 9 (round Site__Agent__Licence-to-Operate 404504d; queued to gen 8 in restart.md 73854e7)",
  "kind": "mover: recycle of gen 12 (pass, licence/b.maestro/gen12/jml.json)",
  "at": "Site__Agent__Maestro dev 8e33434 (gen 12 commits fdace84, f92e8a9, 02eef4f, ceaa79e, 6b7422b; gen 13 commits 2584fd3, 3416906, 8f6f5c8, c8952ff, 68b8de5, b299ed4)",
- "result": "conditions",
+ "result": "pass after follow-up",
  "checked": {
   "name_and_title": "ok: '🟢 ⏳ 🎼 maestro.b@account-b.dinis (b.maestro, gen 13): licence round open (404504d), four reviews running' (get_session 21:22 UTC)",
   "generation_and_parent": "ok: gen 13; parent_session_id is gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json parent says",
@@ -35,5 +35,6 @@
  "guidance": [
   "G1: name question carried from gen 9 (maestro.b@account-b.dinis against cl-2.<area>.<role>@dinis), for Dinis; not blocking, as at gen 11 and gen 12."
  ],
- "follow_up": "conditions J1 to J3, none blocking; re-check by clone when gen 13 sends the commit"
+ "follow_up": "J1 to J3 met in Site__Agent__Maestro 342c9cb (signed by gen 13's key only, checked by clone 21:26 UTC): setup.json key.supersedes starts with keys/b.maestro.gen12.pki-public.json; sessions.json gen 12 row archived, completed, updated 21:20Z; restart.md opens with a 'Gen 13 state' block.",
+ "rechecked_at": "2026-12-08T21:26Z"
 }
