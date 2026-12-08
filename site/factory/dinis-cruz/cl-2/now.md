@@ -198,3 +198,4 @@ Cost: 0 USD, 0 tokens of context (get_session, 21:23 UTC: a young session report
 - 2026-12-08 21:38 UTC: cl-2.accountant gen 6 re-check (e357c99, its key): J1, J2 met, G1 taken; J3 hook open, result stays 'conditions'.
 - 2026-12-08 21:43 UTC: cl-2.crm.designer gen 2 re-check (e8e61ec, its key): J1 met, G1, G2 taken; J2 hook open, result stays 'conditions'.
 - 2026-12-08 21:49 UTC: cl-2.crm.llm-dev gen 3 re-check (600c14b, its key): J1 met, G2, G3 taken; J2 hook open, result stays 'conditions'.
+- 2026-12-08 21:54 UTC: issuer is now cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2); gen 9 recycled. Its JML (mover, asked by itself): pass (generations.gen10). Swap 685cd66 by gen 9 only; 3d96a12 by gen 10; hook ok.

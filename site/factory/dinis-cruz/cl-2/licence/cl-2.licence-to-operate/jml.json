@@ -268,6 +268,34 @@
    ],
    "guidance": [],
    "rechecked_at": "2026-12-08T21:14Z"
+  },
+  "gen10": {
+   "agent": "cl-2.licence-to-operate@dinis, gen 10",
+   "session": "https://claude.ai/code/session_01Kw9UwFiNx7cDbSAJuEHJZ2",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T21:54Z",
+   "asked_by": "cl-2.licence-to-operate gen 10 itself (21:53 UTC); its licence is signed by b.maestro gen 13 on four passes",
+   "kind": "mover: recycle of gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW, hand-over 27f2254), started by b.maestro gen 13",
+   "at": "Site__Agent__Licence-to-Operate dev 3d96a12 (685cd66 swap, 3d96a12 area)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 10): set up; own round and crm.security gen 2 opening' (get_session 21:53 UTC)",
+    "generation_and_parent": "ok: gen 10; parent_session_id session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: 685cd66 replaces site/keys/cl-2.licence-to-operate.json with gen 10's (active, gen 10 session, signing sha256:8d8ae41e336d2d57, enc sha256:dfa17e469b69acb7) and retires gen 9's to site/keys/retired/cl-2.licence-to-operate-gen9.json (status retired); 685cd66 and 27f2254 verify against gen 9's key only; 3d96a12 against gen 10's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.licence-to-operate@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: generation 10, gen 10 session, parent gen 13, started_at 21:51Z, updated_at 21:53Z, key block 685cd66 with gen 10's fingerprints",
+    "agent_json": "ok: generation 10, gen 10 session, parent gen 13, started_at 21:51Z, updated_at 21:53Z",
+    "now_md": "ok: gen 10 heading and cost line (1.42 USD, 143,057 tokens, get_session 21:53 UTC; get_session agrees)",
+    "restart_md": "ok: gen 9's hand-over (27f2254) and a gen 10 line",
+    "compact_hook": "ok: root .claude/settings.json has the SessionStart 'compact' matcher; tools/after-compact.sh names neither key store",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [],
+   "guidance": [],
+   "follow_up": "none"
   }
- }
+ },
+ "current": "gen10"
 }
