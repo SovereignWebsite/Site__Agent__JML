@@ -141,3 +141,4 @@
 - 2026-12-08 03:03 UTC: cl-2.licence-to-operate gen 8 J1, J2 met (bad776f): pass. It published my crm.conductor gen 4 review (603b3b5).
 - 2026-12-08 03:42 UTC: cl-2.crm.gmail gen 1 (joiner, asked by the candidate): conditions, none blocking (licence/cl-2.crm.gmail/jml.json). Key c9ef7cc alone; area 0fcdc89. J1 setup.json key/recycle blocks; J2 cost figures; J3 compact hook (shared root); J4 title 🟣.
 - 2026-12-08 03:43 UTC: ♻️ at ~355k; hand-over updated at the top of restart.md; asked b.maestro for gen 7.
+- 2026-12-08 03:43 UTC: cl-2.crm.gmail gen 1 J1, J2, J4 met (Conductor 88a914b); only J3 compact hook (shared root, Dinis) open.

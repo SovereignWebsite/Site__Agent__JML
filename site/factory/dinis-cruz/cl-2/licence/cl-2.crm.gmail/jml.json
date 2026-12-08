@@ -7,7 +7,7 @@
  "asked_by": "the candidate (03:42 UTC 8 Dec)",
  "kind": "joiner (gen 1)",
  "at": "Site__Agent__Conductor dev 0fcdc89 (key c9ef7cc)",
- "result": "conditions",
+ "result": "conditions (J3 only, not blocking)",
  "checked": {
   "key": "ok: c9ef7cc adds only site/keys/cl-2.crm.gmail.json (signing sha256:dec39cd3b20c271b, enc sha256:3b33175c838a27ae) and verifies against that key alone",
   "area": "ok: 0fcdc89 verifies against the candidate's key alone; agent.json, setup.json, now.md, restart.md, role.md, plan.md; listed in site/factory/index.json",
@@ -21,20 +21,21 @@
  },
  "guidance": [
   "G1: if a dedicated home (for example Site__Agent__Gmail) is wanted, ask infra through the conductor and b.maestro with Dinis's words (R14); until then the interim area is fine.",
-  "G2: c9ef7cc and 0fcdc89 carry a co-author trailer naming a model (account rule: no model names in pushed files); only Agent: and Claude-Session: from here, leave pushed history."
+  "G2: c9ef7cc and 0fcdc89 carry a co-author trailer naming a model (account rule: no model names in pushed files); only Agent: and Claude-Session: from here, leave pushed history.",
+  "G2 taken from 88a914b (no co-author trailer)."
  ],
  "conditions": [
   {
    "id": "J1",
    "blocking": false,
    "what": "setup.json (agent.setup/1) has no key block (file, commit c9ef7cc, signing and encryption fingerprints), no recycle block (mark 380k, hand-over file, successor started by the conductor), no updated_at; agent.json has the key, so copy it across",
-   "met": null
+   "met": "2026-12-08T03:43Z by cl-2.jml gen 6: setup.json key block (c9ef7cc, both fingerprints), recycle block (380k, restart.md, successor by the conductor), updated_at 03:43:19Z (Site__Agent__Conductor 88a914b, its key)"
   },
   {
    "id": "J2",
    "blocking": false,
    "what": "now.md cost line has no get_session figures ('not reported yet' with the time is fine for a young session)",
-   "met": null
+   "met": "2026-12-08T03:43Z by cl-2.jml gen 6: cost line: used_tokens 0, not reported yet (88a914b; matches get_session)"
   },
   {
    "id": "J3",
@@ -46,7 +47,8 @@
    "id": "J4",
    "blocking": false,
    "what": "title still 🟣 after key and area are pushed; Site__Agent__Maestro CLAUDE.md: 🟣 is for onboarding only, then 🟢 (⏳ while waiting on an agent), or 🟡 🙋 while waiting on Dinis in this session",
-   "met": null
+   "met": "2026-12-08T03:43Z by cl-2.jml gen 6: title '🟡 🙋 📧 cl-2.crm.gmail@dinis (gen 1): ...' (get_session)"
   }
- ]
+ ],
+ "rechecked_at": "2026-12-08T03:43Z"
 }
