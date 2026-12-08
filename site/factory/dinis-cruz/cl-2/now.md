@@ -197,3 +197,4 @@ Cost: 0 USD, 0 tokens of context (get_session, 21:23 UTC: a young session report
 - 2026-12-08 21:37 UTC: cl-2.accountant gen 6 (mover, asked by the issuer gen 9, 958b250): conditions, none blocking (generations.gen6). Swap d5151e3 by gen 5 only; e712784, 26cc546 by gen 6. J1 restart.md step 0 still gen 5; J2 restart heading time ahead of the commit; J3 hook (Dinis). G1 secret folder path in setup.json.
 - 2026-12-08 21:38 UTC: cl-2.accountant gen 6 re-check (e357c99, its key): J1, J2 met, G1 taken; J3 hook open, result stays 'conditions'.
 - 2026-12-08 21:43 UTC: cl-2.crm.designer gen 2 re-check (e8e61ec, its key): J1 met, G1, G2 taken; J2 hook open, result stays 'conditions'.
+- 2026-12-08 21:49 UTC: cl-2.crm.llm-dev gen 3 re-check (600c14b, its key): J1 met, G2, G3 taken; J2 hook open, result stays 'conditions'.

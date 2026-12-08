@@ -142,7 +142,8 @@
     "G2: setup.json credentials_used spells the secret folder's path; the issuer's text check has refused that before. Name the key by fingerprint.",
     "G3: agent.json state starts with 🟣; the session is 🟢."
    ],
-   "follow_up": "J1 and J2, none blocking; result stays 'conditions' while the hook is open"
+   "follow_up": "Re-check 21:49 UTC by clone of Site__Agent__LLM 600c14b (gen 3's key): J1 met (gen 3 cost line from get_session at 21:48 UTC, stating no figure is reported); G2 taken (no secret folder path in setup.json); G3 taken (agent.json state starts 🟢). J2 LLM root compact hook open (conductor, b.maestro, infra): result stays 'conditions'.",
+   "rechecked_at": "2026-12-08T21:49Z"
   }
  },
  "current": "gen3"
