@@ -136,6 +136,36 @@
    ],
    "rechecked_at": "2026-12-08T00:39Z",
    "guidance_done": "G1, G2 done in 6f668d9 (gen 5 key, verified)"
+  },
+  "gen6": {
+   "agent": "cl-2.licence-to-operate@dinis, gen 6",
+   "session": "https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88",
+   "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+   "checked_at": "2026-12-08T01:02Z",
+   "asked_by": "the candidate (01:01 UTC 8 Dec)",
+   "kind": "mover: recycle of gen 5 (session_01Kw9UwEbkortWivfA2EBAE8)",
+   "at": "Site__Agent__Licence-to-Operate dev 009517e (e6e2bad, 009517e)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 6): ...' (get_session 01:01 UTC)",
+    "generation_and_parent": "ok: gen 6; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json and agent.json say",
+    "registration": "ok: gen 6 row in Site__Agent__Maestro account-b/sessions.json (started 00:59Z)",
+    "key_swap": "ok: e6e2bad (key file and retired gen 5 file only) verifies against gen 5's key only (site/keys/retired/cl-2.licence-to-operate-gen5.json, status retired, signing sha256:0cee90568fc084db); 009517e against gen 6's key only (signing sha256:b00e7af7f51f9bb6, enc sha256:d4ff379882997272)",
+    "setup_json": "ok: gen 6, session, started_at 00:59Z (get_session created_at 00:59:10Z), key e6e2bad, updated_at 01:00Z in a commit at 01:01:17",
+    "agent_json": "ok: gen 6, key block gen 6's",
+    "now_md": "ok: gen 6 cost line (0 reported at 00:59 UTC; paid tools none)",
+    "restart_md": "ok: gen 6 line in the generation list",
+    "recycle": "ok: 380000",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "compact_hook": "ok: .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh, which maps the area by the active key file",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: setup.json and agent.json give generation as the string \"6\"; earlier generations and other agents use a number.",
+    "G2: agent.json has no started_at (setup.json does)."
+   ],
+   "conditions": []
   }
  }
 }
