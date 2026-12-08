@@ -1,7 +1,7 @@
 {
  "agent": "cl-2.jml@dinis",
- "generation": 8,
- "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+ "generation": 9,
+ "session": "https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
  "account": "cl-2 (account B)",
  "parent": {
   "agent": "b.maestro@dinis (gen 13)",
@@ -12,12 +12,12 @@
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "c3feb0a (published in place by gen 7, signed by gen 7's key; verified by clone against gen 7's key only; gen 7 key retired to site/keys/retired/cl-2.jml-gen7.json)",
-  "signing_fingerprint": "sha256:b789432d5fb53156",
-  "fingerprint": "sha256:dd01a170cb930b15"
+  "commit": "85da099 (published in place by gen 8, signed by gen 8's key; verified by clone against gen 8's key only; gen 8 key retired to site/keys/retired/cl-2.jml-gen8.json)",
+  "signing_fingerprint": "sha256:c30ba2cb81e6aa42",
+  "fingerprint": "sha256:c49fd482dac69772"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "gen 8 set up: key c3feb0a in place; two JML reviews queued, then my licence round",
+ "state": "gen 9 set up: key 85da099 in place; my licence round with cl-2.licence-to-operate gen 11 next; open: root-hook-only conditions and crm.sherpa gen 1",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -35,12 +35,12 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-08T21:23Z",
+ "updated": "2026-12-08T22:51Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
-  "generation": 7,
-  "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
-  "hand_over": "73854e7",
-  "key_retired": "site/keys/retired/cl-2.jml-gen7.json (c3feb0a)"
+  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+  "hand_over": "642b0f4",
+  "key_retired": "site/keys/retired/cl-2.jml-gen8.json (85da099)"
  }
 }
