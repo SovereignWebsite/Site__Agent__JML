@@ -8,7 +8,7 @@
  "asked_by": "cl-2.licence-to-operate gen 9 (round Site__Agent__Licence-to-Operate 404504d; queued to gen 8 in restart.md 73854e7)",
  "kind": "joiner: new Black Hat cell security contributor, started by cl-2.crm.conductor gen 5",
  "at": "Site__Agent__Security dev dfc0c8b (ab5958f key, 90f07a5 area, 307de3c, 3008863, 8cbaaab, dfc0c8b)",
- "result": "conditions",
+ "result": "pass after follow-up",
  "checked": {
   "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 1): reviews sent; licence round open' (get_session 21:24 UTC); 🟢 after key and area pushed",
   "generation_and_parent": "ok: gen 1; parent_session_id session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5), as setup.json and agent.json say",
@@ -30,5 +30,6 @@
  "guidance": [
   "G1 (for b.maestro, not the candidate): its row in account-b/sessions.json still carries marks 🟣 and updated 21:17Z; the session is 🟢."
  ],
- "follow_up": "J1 only, not blocking; re-check by clone when the candidate sends the commit"
+ "follow_up": "J1 met in Site__Agent__Security 348d981 (its key, checked by clone 21:28 UTC): setup.json updated_at 2026-12-08T21:28Z, home_repository.last_pushed current. G1 (sessions.json marks) is b.maestro's.",
+ "rechecked_at": "2026-12-08T21:29Z"
 }
