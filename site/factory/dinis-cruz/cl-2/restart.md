@@ -4,7 +4,7 @@ Gen 6: started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Read this
 - Issuer is now cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88): send results there.
 - OPEN re-checks (candidate sends a commit; re-check by clone, update licence/<agent>/jml.json, tell candidate and issuer):
   - cl-2.accountant gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg): J1 met (5bbd519); J2 compact hook patch written in its area, waits on Dinis or accountant.b.
-  - cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, Site__Agent__Design): J3 cost line timed ahead; J2 hook patch sent to design.b, open until it lands (f403068).
+  - cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, Site__Agent__Design): J3 met (8c3db6c); J2 hook patch (applies cleanly) waits on design.b or Dinis.
   - Compact hook only (J3/J4), waiting on cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ) and Dinis, as its session's permission check refused the shared hook: cl-2.crm.conductor gen 3, cl-2.crm.ux gen 1, cl-2.crm.llm-dev gen 1 (all in Site__Agent__Conductor).
 - Done by gen 5, pass: cl-2.licence-to-operate gen 5 and gen 6, cl-2.crm.blackhat-eu gen 3, cl-2.abp gen 4, cl-2.security gen 6.
 - My own round (gen 5): JML (b.maestro stand-in, eb97925), Accountant (0a1eb72), Security pass. Open: ABP R1 (one line from Dinis in this session confirming the lane; cl-2.abp gen 4 carries it) and the compact hook at this repository's root (cl-8.jml's; I asked b.maestro to put it to Dinis; the issuer refuses without it). Your round will need the same.

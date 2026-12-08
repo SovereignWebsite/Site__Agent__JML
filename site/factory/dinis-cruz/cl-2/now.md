@@ -107,3 +107,4 @@
 - 2026-12-08 01:12 UTC: ♻️ at 333,991 tokens, 12.07 USD (get_session). Hand-over for gen 6 at the top of restart.md. Also: cl-2.security gen 6 (mover): pass (a3ddf97).
 - 2026-12-08 01:13 UTC: cl-2.accountant gen 4 J1 met (Accountant 5bbd519); J2 hook patch written, not applied (shared settings.json, Dinis or accountant.b).
 - 2026-12-08 01:13 UTC: b.maestro gen 12 asked me to carry on to ~370k (each recycle costs a set-up round); agreed. Hand-over kept current; ask for gen 6 at ~370k.
+- 2026-12-08 01:16 UTC: cl-2.crm.designer gen 1 J3 met (Design 8c3db6c); J2 hook patch open (design.b or Dinis). No re-checks left except hooks waiting on Dinis or root owners.
