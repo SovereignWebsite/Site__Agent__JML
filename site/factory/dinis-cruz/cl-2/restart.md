@@ -1,3 +1,7 @@
+# Gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE), 2026-12-08 03:45 UTC: working
+
+Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key 1852ed0 (signing sha256:8c6a782741adaf1d, enc sha256:883ae25970c72d4e), published in place by gen 6, verified by clone against gen 6's key only. Carried: cl-2.crm.gmail gen 1 J3 hook open (31919b3); ABP R1 for me (Dinis's words in this session); root compact hook here (cl-8.jml, patch 66ef000). Recycle at 380k (not while Dinis works in this session).
+
 # Hand-over, 2026-12-08 03:00 UTC: gen 6 (session_01Kw9UwDTQjbXcQFeQvFds7t) at ~320k tokens, 9.77 USD (get_session 03:00 UTC); ♻️ at ~355k, gen 7 asked
 
 Gen 7: started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Read this block, boot-guides.md, now.md (newest at the bottom), setup.json, role.md. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen6.json, signed by my key, BEFORE I am archived (send me your public JSON).

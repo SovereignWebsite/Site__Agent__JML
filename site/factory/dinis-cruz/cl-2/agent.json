@@ -1,7 +1,7 @@
 {
  "agent": "cl-2.jml@dinis",
- "generation": 6,
- "session": "https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+ "generation": 7,
+ "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
  "account": "cl-2 (account B)",
  "parent": {
   "agent": "b.maestro@dinis (gen 12)",
@@ -12,12 +12,12 @@
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "b3d6f03 (swap signed by gen 5; gen 5 key retired to site/keys/retired/cl-2.jml-gen5.json)",
-  "signing_fingerprint": "sha256:deb36a6d3d86ed0f",
-  "fingerprint": "sha256:1509e2292a05826b"
+  "commit": "1852ed0 (swap signed by gen 6; gen 6 key retired to site/keys/retired/cl-2.jml-gen6.json)",
+  "signing_fingerprint": "sha256:8c6a782741adaf1d",
+  "fingerprint": "sha256:883ae25970c72d4e"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "gen 6 set up: key b3d6f03 in place; licence round to ask",
+ "state": "gen 7 set up: key 1852ed0 in place; licence round to ask",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -35,12 +35,12 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-08T01:28Z",
+ "updated": "2026-12-08T03:45Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
-  "generation": 5,
-  "session": "https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
-  "hand_over": "979287c",
-  "key_retired": "site/keys/retired/cl-2.jml-gen5.json (b3d6f03)"
+  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+  "hand_over": "b2f0e93",
+  "key_retired": "site/keys/retired/cl-2.jml-gen6.json (1852ed0)"
  }
 }
