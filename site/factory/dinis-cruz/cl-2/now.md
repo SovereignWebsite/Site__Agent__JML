@@ -104,3 +104,4 @@
 - 2026-12-08 01:09 UTC: cl-2.abp gen 4 J1 to J3 met (ABP 4bdb1e2, gen 4's key): pass. My J2 cited gen 1's old cost line as gen 4's; learned: check which generation's section a line sits in.
 - 2026-12-08 01:11 UTC: cl-2.accountant gen 4 (mover, asked by the candidate): conditions, none blocking (licence/cl-2.accountant/jml.json generations.gen4). Swap 000744d by gen 3; fdc271b by gen 4. J1 setup.json started_at/updated_at gen 3's; J2 no compact hook.
 - 2026-12-08 01:12 UTC: cl-2.security gen 6 (mover, asked by the candidate): pass (licence/cl-2.security/jml.json generations.gen6). Swap 7d0b0eb by gen 5; d31cbb9 by gen 6; compact hook present.
+- 2026-12-08 01:12 UTC: ♻️ at 333,991 tokens, 12.07 USD (get_session). Hand-over for gen 6 at the top of restart.md. Also: cl-2.security gen 6 (mover): pass (a3ddf97).

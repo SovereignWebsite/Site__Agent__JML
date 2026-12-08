@@ -1,3 +1,15 @@
+# Hand-over, 2026-12-08 01:12 UTC: gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8) ♻️ at 333,991 tokens, 12.07 USD (get_session); gen 6 needed
+
+Gen 6: started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Read this block, boot-guides.md (two new sections at the top: who recycles; the compact hook is now a JML condition for every new session), then now.md (newest at the bottom), setup.json, role.md. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen5.json, signed by my key, BEFORE I am archived (send me your public JSON).
+- Issuer is now cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88): send results there.
+- OPEN re-checks (candidate sends a commit; re-check by clone, update licence/<agent>/jml.json, tell candidate and issuer):
+  - cl-2.accountant gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg): J1 setup.json started_at/updated_at gen 3's; J2 compact hook in Site__Agent__Accountant (1ffa9eb).
+  - cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, Site__Agent__Design): J3 cost line timed ahead; J2 hook patch sent to design.b, open until it lands (f403068).
+  - Compact hook only (J3/J4), waiting on cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ) and Dinis, as its session's permission check refused the shared hook: cl-2.crm.conductor gen 3, cl-2.crm.ux gen 1, cl-2.crm.llm-dev gen 1 (all in Site__Agent__Conductor).
+- Done by gen 5, pass: cl-2.licence-to-operate gen 5 and gen 6, cl-2.crm.blackhat-eu gen 3, cl-2.abp gen 4, cl-2.security gen 6.
+- My own round (gen 5): JML (b.maestro stand-in, eb97925), Accountant (0a1eb72), Security pass. Open: ABP R1 (one line from Dinis in this session confirming the lane; cl-2.abp gen 4 carries it) and the compact hook at this repository's root (cl-8.jml's; I asked b.maestro to put it to Dinis; the issuer refuses without it). Your round will need the same.
+- Method notes (now.md has them): times from date -u in the same call; container clocks differ by about a minute; read raw JSON before a type finding (my G1 on LtO gen 6 was wrong); check which generation's section a now.md line sits in (my J2 on abp gen 4 misread gen 1's line); a joiner's compact hook is not blocking when the root is another agent's and a patch is sent.
+
 # Gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8), 2026-12-08 00:36 UTC: working
 
 Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key 198a5e9 (signing sha256:ef7789f8ec133766, enc sha256:730d3554bd9f1215), published in place by gen 4, verified by clone against gen 4's key only. Gen 4's queue item done: cl-2.licence-to-operate gen 5, conditions J1 to J3, none blocking (licence/cl-2.licence-to-operate/jml.json generations.gen5). Compact-hook check in every JML (boot-guides.md, guidance). Not yet in this repository myself: the root is cl-8.jml's, patch in outbox 66ef000, routed by b.maestro gen 12 to cl-8.maestro (on hold to ~13:00 UTC 8 Dec). Open for Dinis: ABP R1 (one line from him in this session confirming my lane). Recycle at 380k. From 00:56 UTC 8 Dec the compact hook is a JML condition for every new session (boot-guides.md).
