@@ -162,8 +162,8 @@
     "actions": "not checked: GitHub API not used from this session"
    },
    "guidance": [
-    "G1: setup.json and agent.json give generation as the string \"6\"; earlier generations and other agents use a number.",
-    "G2: agent.json has no started_at (setup.json does)."
+    "G1 withdrawn (01:04 UTC): generation is the number 6 in both files (009517e); my check script printed it through str(), my error.",
+    "G2: agent.json has no started_at (setup.json does). Done (c8bb564)."
    ],
    "conditions": []
   }
