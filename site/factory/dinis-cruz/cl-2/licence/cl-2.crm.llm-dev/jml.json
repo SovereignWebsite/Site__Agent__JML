@@ -7,7 +7,7 @@
  "asked_by": "the candidate (00:59 UTC 8 Dec)",
  "kind": "joiner (gen 1)",
  "at": "Site__Agent__Conductor dev ef9e331 (071f262, c9e90e6); re-checked at 2979f4f",
- "result": "conditions: J4 only (compact hook, not blocking for JML; waits on cl-2.crm.conductor). Pass once the hook lands mapped to its area",
+ "result": "conditions",
  "checked": {
   "name_and_title": "title '🟣 🙋 🧠 cl-2.crm.llm-dev (gen 1): ...' (get_session 00:59 UTC) lacks '@dinis' (J2); setup.json title pattern the same",
   "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00: 'add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2')",
@@ -109,6 +109,41 @@
      "met": null
     }
    ]
+  },
+  "gen3": {
+   "agent": "cl-2.crm.llm-dev@dinis, gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwBnyB2i5icazZ8Mmcd",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T21:31Z",
+   "asked_by": "cl-2.licence-to-operate gen 9 (record Site__Agent__Licence-to-Operate 95460e5, 21:31 UTC)",
+   "kind": "mover: recycle of gen 2 (session_01Kw9UwC3z4WHqVYpbq9t6cK), started by cl-2.crm.conductor gen 5 (prompt Site__Agent__Conductor 07a60e8)",
+   "at": "Site__Agent__LLM dev 21e486d (cbe959a swap, 21e486d area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ▶️ 🧠 cl-2.crm.llm-dev@dinis (gen 3): key and area pushed; licence round; R2-1 next' (get_session 21:31 UTC)",
+    "generation_and_parent": "ok: gen 3; parent_session_id session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5), as setup.json says",
+    "registration": "no row for session_01Kw9UwBnyB2i5icazZ8Mmcd in Site__Agent__Maestro account-b/sessions.json at dev head 21:31 UTC (G1, b.maestro's file)",
+    "key_swap": "ok: cbe959a replaces site/keys/cl-2.crm.llm-dev.json with gen 3's (active, gen 3 session, signing sha256:6883b874a7274ad9) and retires gen 2's to site/keys/retired/cl-2.crm.llm-dev-gen2.json (status retired); cbe959a verifies against gen 2's key only, 21e486d against gen 3's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.crm.llm-dev@dinis, Claude-Session of the signing generation, no model name",
+    "setup_json": "ok: gen 3 session, parent, started_at 21:25Z, updated_at 21:30Z, key block names cbe959a and gen 3's fingerprints, recycle 380k; one line spells the secret folder's path (G2)",
+    "agent_json": "generation 3, gen 3 session, key, updated 21:30Z; state still begins '🟣' though the title is 🟢 (G3)",
+    "now_md": "gen 3 heading and entries; the only cost line is gen 2's (21:20 UTC, 290,093 tokens, 10.23 USD): no gen 3 cost line (J1)",
+    "restart_md": "ok: running note names the swap cbe959a and the retired key",
+    "compact_hook": "none at the Site__Agent__LLM root (.claude/ holds only commands/); carried from gen 2 (J2 there), with Dinis via the conductor and b.maestro to infra (J2)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: a gen 3 cost line in now.md's Cost section, from get_session, in the standard form (what get_session reports, with the time).",
+    "J2: the SessionStart 'compact' hook at the Site__Agent__LLM root; carried from gen 2, with the conductor, b.maestro and infra."
+   ],
+   "guidance": [
+    "G1 (for b.maestro): add gen 3's row to account-b/sessions.json.",
+    "G2: setup.json credentials_used spells the secret folder's path; the issuer's text check has refused that before. Name the key by fingerprint.",
+    "G3: agent.json state starts with 🟣; the session is 🟢."
+   ],
+   "follow_up": "J1 and J2, none blocking; result stays 'conditions' while the hook is open"
   }
- }
+ },
+ "current": "gen3"
 }
