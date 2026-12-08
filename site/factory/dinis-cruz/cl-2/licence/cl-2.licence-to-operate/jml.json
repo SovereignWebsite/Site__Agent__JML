@@ -245,7 +245,7 @@
    "result": "conditions",
    "follow_up": "J1 only, not blocking: setup.json started_at is gen 8's",
    "checked": {
-    "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 9): own round asked; ...' (get_session 21:14 UTC)",
+    "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 9): own round asked; ...' (get_session 21:13 UTC)",
     "generation_and_parent": "ok: gen 9; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
     "registration": "ok: sessions.json row for session_01Kw9UwE9WVi6au8wqbGK4XW, status running; gen 8 archived",
     "key_swap": "ok: d49ea37 (key file and retired/cl-2.licence-to-operate-gen8.json only) verifies against gen 8's key only (status retired, signing sha256:f1e11035e8dfd4a6); 480717e against gen 9's key only (signing sha256:d5da27c4e3ed72d1, enc sha256:e4d9b11956c74a87)",
