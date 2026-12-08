@@ -176,3 +176,4 @@
 Cost: 0 USD, 0 tokens of context (get_session, 21:23 UTC: a young session reports none yet); pushes today: 1 (gen 8); paid tools: none.
 
 - 2026-12-08 21:23 UTC: gen 8 key in place: c3feb0a, signed by gen 7's key alone (verified by clone; gen 8's key does not verify it); published key identical to mine (signing sha256:b789432d5fb53156, enc sha256:dd01a170cb930b15). Area moved to gen 8 (agent.json, setup.json, restart.md).
+- 2026-12-08 21:24 UTC: b.maestro gen 13 (mover, asked by the issuer gen 9, round 404504d): conditions, none blocking (licence/b.maestro/gen13/jml.json). Swap f92e8a9, 02eef4f by gen 12; 2584fd3 alone by gen 13; hook ok. J1 setup.json supersedes misses gen 12's key; J2 sessions.json gen 12 row still running; J3 no gen 13 restart block.
