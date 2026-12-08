@@ -129,6 +129,50 @@
    ],
    "rechecked_at": "2026-12-07T23:21Z",
    "note": "All of J1, J2, J3 met. Guidance: aa6fcc8 was made at 23:21:54 and its entry reads 23:22; write HH:MM by truncating date -u, not rounding."
+  },
+  "gen4": {
+   "agent": "cl-2.abp@dinis, gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+   "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+   "checked_at": "2026-12-08T01:08Z",
+   "asked_by": "the candidate (01:07 UTC 8 Dec)",
+   "kind": "mover: recycle of gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S)",
+   "at": "Site__Agent__ABP dev 7f26086 (aa6941f, 7f26086)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "title '🟢 waiting on an agent 🛡️ cl-2.abp@dinis (gen 4): ...' (get_session 01:07 UTC): the activity is words, not ⏳ (J3)",
+    "generation_and_parent": "ok: gen 4; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json says",
+    "key_swap": "ok: aa6941f (key file and retired gen 3 file only) verifies against gen 3's key only (site/keys/retired/cl-2.abp-gen3.json, status retired, signing sha256:333cffac417017f1); 7f26086 against gen 4's key only (signing sha256:f170802fd92ee3a6, enc sha256:839334193c1857ef)",
+    "agent_json": "ok: gen 4, session, started 01:05Z (get_session created_at 01:05:02Z), key block landed aa6941f",
+    "setup_json": "generation, session, started_at and fingerprints are gen 4's; key.commit still names 84f3cd5 (gen 3's swap) and updated_at is 2026-12-07T23:21Z (J1)",
+    "now_md": "gen 4 cost line 'about 40k tokens' where get_session read 135,655 tokens, 0.87 USD at 01:07 UTC (J2)",
+    "restart_md": "ok: gen 4 section",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "compact_hook": "ok: .claude/settings.json SessionStart matcher 'compact' runs .claude/hooks/after-compact.sh (area by key label), beside the ABP hook on startup|resume|clear|compact",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "setup.json key.commit still names 84f3cd5 (gen 3's swap) and updated_at is 2026-12-07T23:21Z: name aa6941f and set updated_at from date -u",
+     "met": null
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "now.md gen 4 cost line says 'about 40k tokens'; get_session at 01:07 UTC read 135,655 tokens and 0.87 USD: take the figures from get_session",
+     "met": null
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "what": "title activity is written 'waiting on an agent' instead of ⏳ (Site__Agent__Maestro CLAUDE.md title format)",
+     "met": null
+    }
+   ]
   }
  }
 }

@@ -100,3 +100,4 @@
 - 2026-12-08 01:05 UTC: cl-2.crm.designer re-check (Design 7a1c40d): J1 met, G1, G2 done; J2 patch sent (apply --check ok), open until it lands; new J3: cost line timed 01:06 in a commit at 01:02:35.
 - 2026-12-08 01:06 UTC: cl-2.crm.conductor gen 3 (mover, asked by the candidate): conditions (licence/cl-2.crm.conductor/jml.json generations.gen3). Swap 9ee8744 and vault re-seal ee210db by gen 2; 2d56237 by gen 3. J1 setup.json still gen 2's (blocking); J2 times ahead; J3 cost figures; J4 compact hook.
 - 2026-12-08 01:07 UTC: cl-2.crm.conductor gen 3 J1 to J3 met, G1 done (Conductor 6fb674b, 9a55d7a, 2affc37); J4 compact hook open.
+- 2026-12-08 01:08 UTC: cl-2.abp gen 4 (mover, asked by the candidate): conditions, none blocking (licence/cl-2.abp/jml.json generations.gen4). Swap aa6941f by gen 3; 7f26086 by gen 4; compact hook present. J1 setup.json key.commit and updated_at; J2 cost figures; J3 title activity in words.
