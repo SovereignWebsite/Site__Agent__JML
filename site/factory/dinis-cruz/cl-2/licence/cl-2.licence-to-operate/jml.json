@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
  "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
  "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
- "checked_at": "2026-12-07T14:52Z",
+ "checked_at": "2026-12-08T21:13Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
  "at": "Site__Agent__Licence-to-Operate dev dc2dc4d, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
@@ -232,6 +232,40 @@
     }
    ],
    "rechecked_at": "2026-12-08T03:03Z"
+  },
+  "gen9": {
+   "agent": "cl-2.licence-to-operate@dinis, gen 9",
+   "session": "https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW",
+   "reviewer": "cl-2.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 7, signing sha256:8c6a782741adaf1d)",
+   "checked_at": "2026-12-08T21:13Z",
+   "asked_by": "the candidate (21:13 UTC 8 Dec)",
+   "kind": "mover: recycle of gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL)",
+   "at": "Site__Agent__Licence-to-Operate dev 480717e (d49ea37 by gen 8; 480717e by gen 9)",
+   "result": "conditions",
+   "follow_up": "J1 only, not blocking: setup.json started_at is gen 8's",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 9): own round asked; ...' (get_session 21:14 UTC)",
+    "generation_and_parent": "ok: gen 9; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
+    "registration": "ok: sessions.json row for session_01Kw9UwE9WVi6au8wqbGK4XW, status running; gen 8 archived",
+    "key_swap": "ok: d49ea37 (key file and retired/cl-2.licence-to-operate-gen8.json only) verifies against gen 8's key only (status retired, signing sha256:f1e11035e8dfd4a6); 480717e against gen 9's key only (signing sha256:d5da27c4e3ed72d1, enc sha256:e4d9b11956c74a87)",
+    "agent_json": "ok: gen 9, session, key block d49ea37; started_at 21:11Z, updated_at 21:13Z (commit 21:13:10)",
+    "setup_json": "generation 9, session, key block gen 9's; started_at 2026-12-08T02:59Z is gen 8's (J1)",
+    "now_md": "ok: gen 9 cost line, 1.20 USD, 134,258 tokens (get_session 21:12 UTC)",
+    "restart_md": "ok: generation list updated",
+    "role_md": "ok: Wrong session section present",
+    "compact_hook": "ok: .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh; it names neither ~/.sg-send nor ~/.sw-secret",
+    "recycle": "ok: 380k mark (setup.json); context 134,258 at 21:12 UTC",
+    "trailers": "ok: Agent: and Claude-Session: in one block, plain 'Claude' co-author"
+   },
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "text": "setup.json started_at to gen 9's start (2026-12-08T21:11Z), from date -u."
+    }
+   ],
+   "guidance": []
   }
  }
 }
