@@ -28,6 +28,11 @@
    "what": "ABP R1: one line from Dinis in this session confirming my lane (Site__Agent__ABP 7ef286f)",
    "who": "Dinis Cruz",
    "since": "2026-12-07T23:14Z"
+  },
+  {
+   "what": "boot guides in site/factory/dinis-cruz/cl-8/runbook.md and a compact hook at this repository's root (outbox 66ef000), routed via b.maestro gen 12",
+   "who": "cl-8.jml@dinis",
+   "since": "2026-12-08T00:34Z"
   }
  ],
  "updated": "2026-12-07T22:28Z",

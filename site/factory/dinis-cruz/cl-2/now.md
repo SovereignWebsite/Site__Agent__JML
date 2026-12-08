@@ -64,3 +64,4 @@
 - 2026-12-07 23:28 UTC: cost: 9.29 USD, 313,709 tokens of context (get_session); paid tools none. Issuer's request for cl-2.security gen 5 crossed my record (a6abd76). ♻️ at 380k; restart.md current.
 - 2026-12-08 00:31 UTC: b.maestro gen 12 asked (Dinis ~00:30 UTC, relayed): boot guides for fresh start and after compaction, with cl-2.abp gen 3 leading; JML draft in boot-guides.md; compact-hook check added to my JML method (guidance until agreed). Cost: 10.14 USD, 327,259 tokens (get_session 00:31 UTC).
 - 2026-12-08 00:32 UTC: boot guides agreed with cl-2.abp gen 3 (its proposal ABP 8100a51 plus my draft; boot-guides.md). Next: patch for cl-8.jml (runbook and this repository's root).
+- 2026-12-08 00:32 UTC: outbox note for cl-8.jml (66ef000): direct message failed (its agent.json session not found); asked b.maestro gen 12 to route it (cross-account). Waiting on cl-8.jml.
