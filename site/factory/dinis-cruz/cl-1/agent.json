@@ -17,7 +17,7 @@
   "previous": "gen 1 sha256:b4b7ac8791b1a604, superseded, kept at site/keys/retired/cl-1.jml-gen1.json"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ▶️ gen 2: set-up done (key 24833ff, area this commit); JML reviews of cl-1.ios.sgit gen 2 and cl-1.infra gen 2 in progress",
+ "state": "🟢 ▶️ gen 2: cl-1.ios.sgit gen 2 reviewed (fail, 4 blocking); cl-1.infra gen 2 next once its set-up is pushed",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch offered to the keeper)",
@@ -25,11 +25,11 @@
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-08T11:10Z",
+ "updated": "2026-12-08T11:14Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
   "used_tokens": null,
-  "at": "2026-12-08T11:10Z",
+  "at": "2026-12-08T11:14Z",
   "note": "get_session reports 0 for a new session"
  }
 }

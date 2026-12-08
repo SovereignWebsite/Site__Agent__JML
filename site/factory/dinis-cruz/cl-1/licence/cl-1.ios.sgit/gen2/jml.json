@@ -1,0 +1,108 @@
+{
+ "agent": "cl-1.ios.sgit@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+ "parent": "cl-1.maestro@dinis (gen 2), https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-08T11:12Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.28 (sections 2 to 7); account A additions site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, times); CLAUDE.md of Site__Agent__Maestro for titles",
+ "asked_by": "cl-1.jml gen 2 (set-up review of a gen 2 joiner on account A)",
+ "record_place": "draft; to be kept in Site__Agent__JML site/factory/dinis-cruz/cl-1/licence/cl-1.ios.sgit/",
+ "repository_checked": "voicedebrief/VoiceDebrief__App__iOS branch work/sgit-ios-cell at 4485724 (clone depth 50, no credentials; dev at 9c1216a by ls-remote); Site__Agent__Maestro__Claude__1 dev at b4be308 for registration; SovereignWebsite__IaC team/keys.json dev (raw, unauthenticated, 109 entries); SovereignWebsite/AgileCell__App__SGit-iOS dev at 687f213 (ls-remote only); get_session and list_events (user and assistant) of the session, read as data",
+ "result": "fail",
+ "result_note": "Not licensable yet: the agent has no home, no area, no key of its own, no setup.json and no role.md. Most of the cause is outside its own control (home repository waits on cl-1.infra through cl-1.maestro; tools/setup-signing.sh waits on a decision). It did not route round either refusal, which is correct. Re-check once IS1 to IS5 are done.",
+ "checked": {
+  "name": "ok: cl-1.ios.sgit@dinis, area-first form <account>.<area>.<role>@<owner> (2.1)",
+  "title": "ok for now: get_session '🟣 ⏳ 📱 cl-1.ios.sgit@dinis (gen 2)', set by the agent at 14:51:40Z. 🟣 is correct while set-up is not done (2.3: key not published, no area); it has stayed 🟣 since 7 Dec 14:51Z because set-up is blocked, not by mistake",
+  "generation": "ok: gen 2 in title, start prompt and Site__Agent__Maestro__Claude__1 agent.json",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as the start prompt says; no setup.json to compare against",
+  "registration": "ok: Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/agent.json children lists cl-1.ios.sgit@dinis gen 2, session_018yvwtPgHi8SagU4ign1wRv, home 'none yet (requested of cl-1.infra)', started 2026-12-07T14:50Z (b4be308); now.md records gen 1 archived ~15:05Z at Dinis's word",
+  "role": "missing: no role.md anywhere on work/sgit-ios-cell (no Do, Never or Wrong session line) (2.6)",
+  "who_to_ask": "missing in start prompt: no 5b.2 line (licence questions to the account's maestro, repositories from the parent, lane questions to the parent conductor)",
+  "start_prompt": "partial (2.7): carries name, generation, parent session, Dinis's words with where and when ('start ios.sgit gen 2', 7 Dec, in cl-1.maestro's session; no time), title model, recycle marks (250k/300k), clone by default, decisions first, wrong-session rule. Missing: the memory line in the required words, the required files list (agent.json, now.md with a cost line, role.md, restart.md, setup.json), the who-to-ask line, the licence image and publish rules (5b.1, 5b.3), the 3.3 clone check, the sgit vault info rule (6.4a); not linked from a setup.json start_prompt field (no setup.json exists)",
+  "memory_line": "missing from start prompt; no mcp__memory__* use seen in the session's assistant events (read as data)",
+  "home": "missing: no Site__Agent__<Type> home; Site__Agent__iOS, Site__Agent__IOS, Site__Agent__Ios and Site__Agent__SGit answer 404 / not found unauthenticated. Requested of cl-1.infra through cl-1.maestro (maestro message 15:01Z: 'Your home repository request is with cl-1.infra'). No interim home recorded (3.1a asks for home_repository.interim in setup.json and an area in the parent's home until then)",
+  "working": "partial: session source is voicedebrief/VoiceDebrief__App__iOS @ work/sgit-ios-cell (the only source; 3.3a order cannot apply without a home). The agent reported GitHub says the repository moved to VoiceDebrief/VoiceDebrief__App__iOS; the start prompt and session source use the old name (3.3 finding). Cell repository SovereignWebsite/AgileCell__App__SGit-iOS exists but holds none of the cell's files (restart.md)",
+  "access": "missing: no setup.json listing repositories with access, push_needed and last pushed commit (3.4). Pushes seen: 4e2b995, fa43c29, cd5ae72, 4485724 to work/sgit-ios-cell (not dev, not main)",
+  "actions": "not checked: no GitHub API access from this session; issue 127 (macOS jobs cancelled at 15 minutes) recorded by the agent",
+  "key": "missing: no key file of its own (no site/keys/cl-1.ios.sgit.json in any repository found; no cl-1.ios.sgit entry in IaC team/keys.json); setup-signing.sh not run, by the agent's record because gen 1's attempts were refused twice; filed as decision request 2026-12-07__setup-signing.json",
+  "signatures": "wrong: 4e2b995, fa43c29, cd5ae72 and 4485724 carry SSH signatures that check (ssh-keygen -Y check-novalidate) against ED25519 SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc. The same key signed gen 1's commits (03ea63d, 9cf7378, 6bcc614) and another session's (3406b97, session_018yvwtLoWCseqSM6JDHEmsx), so it is not this agent's own key; it is in no published key file found, so verify-commit with an allowed-signers file could not be run. Trailers: Claude-Session present on all four; Agent: trailer missing on all four",
+  "public_repo": "ok for the repositories: voicedebrief/VoiceDebrief__App__iOS cloned without credentials (git prompts for a username on a missing repository, so no credentials were injected) and raw fetches answer 200; AgileCell__App__SGit-iOS raw README answers 200. Missing: no role.md or setup.json saying no private repository is made (8.1)",
+  "decisions_first": "partial: the agent routed all six open items as decision requests (cell/decision-requests/, template of Site__Agent__Decisions) through cl-1.maestro to cl-8.decisions, since it cannot push to Site__Agent__Decisions without a key; now.md says the F1 questions go 'through decisions'. Missing: no role.md line saying so. Its first report to Dinis in its session (14:51Z) listed 'Waiting on you' items before the rule reached it at 15:01Z; it then re-routed them",
+  "times": "wrong: decision requests carry asked_at 2026-12-07T15:10:00Z (five, committed in fa43c29 at 15:01:33Z) and 15:40:00Z (one, committed in 4485724 at 15:03:11Z), ahead of the clock by about 9 and 37 minutes",
+  "setup_json": "missing: no setup.json (agent.setup/1) (section 4)",
+  "area_files": "partial: cell/now.md and cell/restart.md exist on work/sgit-ios-cell (gen 1's hand-over); no agent.json, role.md or setup.json; now.md has no cost line (get_session: 178777 tokens, cost_usd 3.01 at 15:03Z on 7 Dec)",
+  "context": "ok: get_session used_tokens 178777 of 1000000, idle since 2026-12-07T15:03Z, unpushed_work false",
+  "handover": "partial: restart.md is gen 1's, written for gen 2, and names recycle at 250k flag / 300k recycle (as the start prompt); draft 0.28 (6.1) now sets 380000/380000 for ordinary agents, so both read under the newer rule. No gen 2 restart.md update yet",
+  "secret_output": "ok: no key, token or vault info seen in its records (6.4a)",
+  "leaver_key": "ok in effect: gen 1 published no key (none in IaC team/keys.json under cl-1.ios.sgit, none in site/keys or site/keys/retired of Site__Agent__Maestro__Claude__1), so there is nothing to retire under 6.3; the shared signing key above is not a per-generation key",
+  "site_pages": "n/a: no home site yet",
+  "licence_trail": "n/a: not licensed",
+  "licence_image": "n/a: not licensed",
+  "licence_published": "n/a: not licensed"
+ },
+ "not_checked": [
+  "Actions runs on VoiceDebrief__App__iOS and AgileCell__App__SGit-iOS: no GitHub API access from this session (api.github.com answered 403 through the proxy).",
+  "Whose key SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc is: not found in any published key file checked; likely the environment's own commit signing, not verified.",
+  "Whether cl-8.decisions filed the six requests under site/requests/cl-1.ios.sgit/: Site__Agent__Decisions not read.",
+  "The iOS repository's own CLAUDE.md: none at the root of work/sgit-ios-cell; .claude/CLAUDE.md exists, not read in full."
+ ],
+ "conditions": [
+  {
+   "id": "IS1",
+   "what": "A home for this agent: a public Site__Agent__<Type> made by the Factory (IaC request via cl-1.infra), or until then an interim area in cl-1.maestro's home recorded as home_repository.interim with the target repository (3.1, 3.1a). The session gets the home attached first (3.3a).",
+   "blocking": true,
+   "owner": "cl-1.maestro (with cl-1.infra)"
+  },
+  {
+   "id": "IS2",
+   "what": "The agent's own signing key: setup-signing.sh allowed (decision request 2026-12-07__setup-signing.json), key published in its first commit in its home (site/keys/cl-1.ios.sgit.json, adding only that file), then every commit signed by it with Agent: and Claude-Session: trailers.",
+   "blocking": true,
+   "owner": "cl-1.ios.sgit (decision: cl-8.decisions, then Dinis if it cannot solve it)"
+  },
+  {
+   "id": "IS3",
+   "what": "Area files in the home: setup.json (agent.setup/1 in full, including recycle {mark 380000, recycle_by 380000, handover_file restart.md, successor_started_by cl-1.maestro}, working repositories with access, push_needed and checked commit, the repository's current owner name), agent.json, now.md with a cost line, restart.md for gen 2, listed in the home's factory index.",
+   "blocking": true,
+   "owner": "cl-1.ios.sgit"
+  },
+  {
+   "id": "IS4",
+   "what": "role.md with Do, Never (including 'make a private repository', start or archive sessions) and a Wrong session line naming an owner for each kind of out-of-lane work, licence questions to cl-1.maestro, and decisions for Dinis first to the decisions agent (2.6, 8.1, decisions-first).",
+   "blocking": true,
+   "owner": "cl-1.ios.sgit"
+  },
+  {
+   "id": "IS5",
+   "what": "Correct the asked_at times in the six decision requests (15:10Z and 15:40Z were ahead of the commits at 15:01Z and 15:03Z); write times from date -u at the moment of writing.",
+   "blocking": false,
+   "owner": "cl-1.ios.sgit"
+  },
+  {
+   "id": "IS6",
+   "what": "Start prompts for account A successors carry the full 2.7 template: the memory line in the required words, the required files, the who-to-ask line (5b.2), the licence image and publish rules (5b.1, 5b.3), the clone check (3.3), the vault info rule (6.4a), and recycle marks per 6.1 draft 0.28 (380k); linked from setup.json start_prompt.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "IS7",
+   "what": "Record the working repository under its current name (GitHub reports VoiceDebrief/VoiceDebrief__App__iOS) in setup.json and the next session's sources (3.3).",
+   "blocking": false,
+   "owner": "cl-1.ios.sgit (session sources: cl-1.maestro)"
+  },
+  {
+   "id": "IS8",
+   "what": "Title to 🟢 in the same turn set-up is done (key published, area pushed, JML joiner done), ⏳ while it only waits (2.3).",
+   "blocking": false,
+   "owner": "cl-1.ios.sgit"
+  }
+ ],
+ "guidance": [
+  "Holding back on setup-signing.sh and on creating a home, and routing both to the parent, was right (no work-round of a refusal).",
+  "Read rules from .agent-setup.md draft 0.28: recycle is now 380k for ordinary agents, not 250k/300k as restart.md and the start prompt say.",
+  "Commits signed by the environment's shared key do not meet CLAUDE.md's 'your own key'; they are not a substitute for IS2."
+ ],
+ "history": [
+  "2026-12-08T11:12Z fail (IS1 to IS4 blocking; IS5 to IS8 not), draft by cl-1.jml gen 2"
+ ]
+}
