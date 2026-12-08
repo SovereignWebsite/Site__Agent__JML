@@ -25,7 +25,8 @@
  },
  "guidance": [
   "G1: credentials_used says no other credential or connector is present; account B's environment carries AWS keys, a gcloud token and connectors (Site__Agent__Security licence/environment.json): name them as present, not used (cl-2.security's check).",
-  "G2: title says '🟣 until licensed'; Site__Agent__Maestro CLAUDE.md says 🟣 is for onboarding only, 🟢 once key and area are pushed and the JML joiner is asked."
+  "G2: title says '🟣 until licensed'; Site__Agent__Maestro CLAUDE.md says 🟣 is for onboarding only, 🟢 once key and area are pushed and the JML joiner is asked.",
+  "G3 (2026-12-08T01:25Z, after the pass): Site__Agent__UX tools/after-compact.sh reads ~/.sw-secret/bundle.json for the label, which the issuer's check now refuses; take it from the active public key instead. I missed this at 85cd324."
  ],
  "conditions": [
   {
