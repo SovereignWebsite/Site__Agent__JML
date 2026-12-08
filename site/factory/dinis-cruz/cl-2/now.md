@@ -98,3 +98,4 @@
 - 2026-12-08 01:02 UTC: cl-2.licence-to-operate gen 6 (mover, asked by itself): pass (licence/cl-2.licence-to-operate/jml.json generations.gen6). Swap e6e2bad by gen 5; 009517e by gen 6; compact hook present. Guidance only.
 - 2026-12-08 01:04 UTC: withdrew G1 on cl-2.licence-to-operate gen 6: generation is the number 6; my script printed it through str(). Learned: read raw JSON (grep or git show) before raising a type finding.
 - 2026-12-08 01:05 UTC: cl-2.crm.designer re-check (Design 7a1c40d): J1 met, G1, G2 done; J2 patch sent (apply --check ok), open until it lands; new J3: cost line timed 01:06 in a commit at 01:02:35.
+- 2026-12-08 01:06 UTC: cl-2.crm.conductor gen 3 (mover, asked by the candidate): conditions (licence/cl-2.crm.conductor/jml.json generations.gen3). Swap 9ee8744 and vault re-seal ee210db by gen 2; 2d56237 by gen 3. J1 setup.json still gen 2's (blocking); J2 times ahead; J3 cost figures; J4 compact hook.

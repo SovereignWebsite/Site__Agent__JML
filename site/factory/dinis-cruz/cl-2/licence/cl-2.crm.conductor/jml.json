@@ -96,6 +96,59 @@
     "G2: the 🟣-until-licensed against 🟣-for-onboarding question (gen 1's J4) is still Dinis's; nothing for gen 2 to do."
    ],
    "conditions": []
+  },
+  "gen3": {
+   "agent": "cl-2.crm.conductor@dinis, gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+   "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+   "checked_at": "2026-12-08T01:06Z",
+   "asked_by": "the candidate (01:06 UTC 8 Dec; its message said ~01:12)",
+   "kind": "mover: recycle of gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY, ~340k)",
+   "at": "Site__Agent__Conductor dev 2d56237 (9ee8744, ee210db, 2d56237)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟣 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 3): ...' (get_session 01:06 UTC)",
+    "generation_and_parent": "ok: gen 3; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); agent.json has no 'parent' field (G1)",
+    "key_swap": "ok: 9ee8744 (key file and retired gen 2 file only) and ee210db (vault keys iyrukqrv, lw6wfak9 re-sealed) verify against gen 2's key only (site/keys/retired/cl-2.crm.conductor-gen2.json, status retired, signing sha256:610208171dd6042e); 2d56237 against gen 3's key only (signing sha256:44ef00decdfaa1d4, enc sha256:ab05fc0755a084a7)",
+    "agent_json": "ok: gen 3, session, started 01:01Z (get_session created_at 01:01:43Z), key block gen 3's",
+    "setup_json": "not moved: generation 2, gen 2's session, started_at 2026-12-07T23:13Z, key 27823bd and gen 2's fingerprints, updated_at 2026-12-07T23:16Z (J1)",
+    "now_md": "cost line without figures (J3)",
+    "restart_md": "ok: gen 3 section",
+    "recycle": "ok: 380000",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "compact_hook": "not present in Site__Agent__Conductor (.claude/ holds commands/ only) (J4); gen 2's push of a shared hook was refused by its session's permission check (8c168d8)",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: agent.json has no 'parent' field; setup.json names b.maestro gen 12 (keep both)."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": true,
+     "what": "setup.json still describes gen 2 (generation 2, gen 2's session, started_at, key 27823bd and its fingerprints, updated_at): move it to gen 3 (key 9ee8744, signing sha256:44ef00decdfaa1d4, enc sha256:ab05fc0755a084a7, started 01:01Z)",
+     "met": null
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "now.md and restart.md say 01:10 UTC in commit 2d56237 made at 01:05:59 (and your message to me said ~01:12 at 01:06): take times from date -u in the same call",
+     "met": null
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "what": "now.md cost line has no get_session figures (at 01:06 UTC it read 136,727 tokens, 1.31 USD)",
+     "met": null
+    },
+    {
+     "id": "J4",
+     "blocking": false,
+     "what": "no SessionStart 'compact' hook in Site__Agent__Conductor, your own home, mapping your area and your children's (crm.ux, crm.llm-dev wait on it). Gen 2's push was refused by its session's permission check: ask b.maestro to put it to Dinis, or try again in this session; never work round the check",
+     "met": null
+    }
+   ]
   }
  }
 }
