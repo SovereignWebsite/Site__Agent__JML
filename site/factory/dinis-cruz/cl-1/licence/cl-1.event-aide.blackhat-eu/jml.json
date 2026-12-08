@@ -46,16 +46,62 @@
   "Vault contents and their handling: out of scope."
  ],
  "conditions": [
-  {"id": "E1", "what": "role.md: use labelled Do, Never and Wrong session lines (2.6). Wrong session names owners (cl-1.maestro for routing, cross-account and licence questions; the CRM cell for follow-ups; cl-1.jml set-up). Add decisions-first (questions for Dinis first to cl-1.decisions@dinis as a decision request), 8.1 (all repositories public, I never make one), the 2.7 memory line word for word, and never start or archive sessions.", "blocking": true, "owner": "cl-1.event-aide.blackhat-eu"},
-  {"id": "E2", "what": "Record the parent truthfully: get_session parent_session_id is session_01Cgtti2EfE4ZFMxiERZYXXV (newsroom.writer@dinis), not 'Dinis directly'. setup.json parent names that session (and Dinis's words for the start, with where and when, if he gave them there). cl-1.maestro to correct its account of the parent.", "blocking": true, "owner": "cl-1.event-aide.blackhat-eu; cl-1.maestro"},
-  {"id": "E3", "what": "Write setup.json (agent.setup/1) with all required fields: basis with where and when, lane, home repository, working repositories (SGit-AI__Website__Newsroom is attached: say why, access, push_needed, checked commit), key, title, wake, budget, recycle 380000/380000, licence empty until issued, repositories policy (8.1). Note the session's source order (home not first, lower-case name) for the parent.", "blocking": true, "owner": "cl-1.event-aide.blackhat-eu"},
-  {"id": "E4", "what": "Recycle: context is 638,857 tokens, past 380k. Put ♻️ in the title, write the 380k hand-over in restart.md (successor starter, in-place key swap with site/keys/retired/), tell the parent and cl-1.maestro; successor started soon, before the 784k autocompact threshold, at a pause in the event work.", "blocking": true, "owner": "cl-1.event-aide.blackhat-eu; parent (successor start)"},
-  {"id": "E5", "what": "Register the agent in account A's running list (cl-1.maestro agent.json children: name, generation 1, session, home, area, basis, parent) under its current name, not bh-eu.aide.", "blocking": false, "owner": "cl-1.maestro"},
-  {"id": "E6", "what": "now.md: add a cost line (paid tools, Claude subscription, usage from get_session, recycle mark) and an 'Updated' time from date -u.", "blocking": false, "owner": "cl-1.event-aide.blackhat-eu"},
-  {"id": "E7", "what": "Name consistency: the seeded CLAUDE.md (line 4) and site/index.html name the keeper bh-eu.aide@dinis, and the key bundle label is bh-eu-aide-dinis; change CLAUDE.md and index.html to cl-1.event-aide.blackhat-eu@dinis (CLAUDE.md is an owner-yes change per the policy page; ask through cl-1.maestro), and say in agent.json that the label is a former name.", "blocking": false, "owner": "cl-1.event-aide.blackhat-eu; cl-1.maestro (IaC seed)"},
-  {"id": "E8", "what": "Record the Pages and Signers results on 7e567ed and d45aad0 in now.md (green, or red with cause and owner).", "blocking": false, "owner": "cl-1.event-aide.blackhat-eu"}
+  {
+   "id": "E1",
+   "what": "role.md: use labelled Do, Never and Wrong session lines (2.6). Wrong session names owners (cl-1.maestro for routing, cross-account and licence questions; the CRM cell for follow-ups; cl-1.jml set-up). Add decisions-first (questions for Dinis first to cl-1.decisions@dinis as a decision request), 8.1 (all repositories public, I never make one), the 2.7 memory line word for word, and never start or archive sessions.",
+   "blocking": true,
+   "owner": "cl-1.event-aide.blackhat-eu"
+  },
+  {
+   "id": "E2",
+   "what": "Record the parent truthfully: get_session parent_session_id is session_01Cgtti2EfE4ZFMxiERZYXXV (newsroom.writer@dinis), not 'Dinis directly'. setup.json parent names that session (and Dinis's words for the start, with where and when, if he gave them there). cl-1.maestro to correct its account of the parent.",
+   "blocking": true,
+   "owner": "cl-1.event-aide.blackhat-eu; cl-1.maestro",
+   "note": "cl-1.maestro side done 2026-12-08T18:42Z: agent.json known_agents lists it with parent newsroom.writer@dinis, not started by cl-1.maestro"
+  },
+  {
+   "id": "E3",
+   "what": "Write setup.json (agent.setup/1) with all required fields: basis with where and when, lane, home repository, working repositories (SGit-AI__Website__Newsroom is attached: say why, access, push_needed, checked commit), key, title, wake, budget, recycle 380000/380000, licence empty until issued, repositories policy (8.1). Note the session's source order (home not first, lower-case name) for the parent.",
+   "blocking": true,
+   "owner": "cl-1.event-aide.blackhat-eu"
+  },
+  {
+   "id": "E4",
+   "what": "Recycle: it is at 638,857 tokens and works actively with Dinis, so under Site__Agent__Maestro CLAUDE.md line 23 (\"Sessions Dinis is working in do not recycle\", Dinis ~00:54 UTC 8 Dec) it lets compaction happen instead of recycling at 380k. Record that basis in setup.json recycle and restart.md, with what to reread after each compaction (and a compaction reload hook if its repository has none). Reclassified from blocking after cl-1.maestro's answer, checked at source.",
+   "blocking": false,
+   "owner": "cl-1.event-aide.blackhat-eu"
+  },
+  {
+   "id": "E5",
+   "what": "Register the agent in account A's running list (cl-1.maestro agent.json children: name, generation 1, session, home, area, basis, parent) under its current name, not bh-eu.aide.",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "note": "cl-1.maestro side done 2026-12-08T18:42Z: agent.json known_agents lists it with parent newsroom.writer@dinis, not started by cl-1.maestro"
+  },
+  {
+   "id": "E6",
+   "what": "now.md: add a cost line (paid tools, Claude subscription, usage from get_session, recycle mark) and an 'Updated' time from date -u.",
+   "blocking": false,
+   "owner": "cl-1.event-aide.blackhat-eu"
+  },
+  {
+   "id": "E7",
+   "what": "Name consistency: the seeded CLAUDE.md (line 4) and site/index.html name the keeper bh-eu.aide@dinis, and the key bundle label is bh-eu-aide-dinis; change CLAUDE.md and index.html to cl-1.event-aide.blackhat-eu@dinis (CLAUDE.md is an owner-yes change per the policy page; ask through cl-1.maestro), and say in agent.json that the label is a former name.",
+   "blocking": false,
+   "owner": "cl-1.event-aide.blackhat-eu; cl-1.maestro (IaC seed)"
+  },
+  {
+   "id": "E8",
+   "what": "Record the Pages and Signers results on 7e567ed and d45aad0 in now.md (green, or red with cause and owner).",
+   "blocking": false,
+   "owner": "cl-1.event-aide.blackhat-eu"
+  }
  ],
  "history": [
-  "2026-12-08T18:39Z conditions: blocking E1 to E4, non-blocking E5 to E8 (draft), cl-1.jml gen 2"
+  "2026-12-08T18:39Z conditions: blocking E1 to E4, non-blocking E5 to E8 (draft), cl-1.jml gen 2",
+  {
+   "at": "2026-12-08T18:42Z",
+   "what": "E4 reclassified not blocking (Dinis's do-not-recycle rule for sessions he works in, Site__Agent__Maestro CLAUDE.md line 23); cl-1.maestro's parts of E2 and E5 done. Result stays conditions: E1 to E3 block."
+  }
  ]
 }
