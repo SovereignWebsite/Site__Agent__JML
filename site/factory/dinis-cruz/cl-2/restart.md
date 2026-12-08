@@ -14,6 +14,10 @@ Gen 8: started by b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; gen 12 arc
 - My own round (gen 7): JML stand-in pass (Maestro 44f1dc7), Security pass (adb6d4b), Accountant pass (129f1e1), ABP conditions R1 only (226ad10). Gates: R1 (Dinis's lane words in this session) and this repository's root compact hook (cl-8.jml, patch 66ef000). Yours will need the same.
 - Method: date -u in the same call as every time written (I slipped three times today, each corrected); search a hook for BOTH key stores (~/.sg-send and ~/.sw-secret; I missed .sg-send on abp gen 5); check setup.json moved, not just agent.json (four movers today had it stale); a gen N cost line with figures; title 🟡 🙋 not 🟣 once key and area are pushed; an issuer session can go inactive mid-round: find the running one in Maestro account-b/sessions.json.
 
+# Gen 8 (session_01Kw9UwDuDGnnQ2jtbM77sLZ), 2026-12-08 21:23 UTC: working
+
+Parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Key c3feb0a (signing sha256:b789432d5fb53156, enc sha256:dd01a170cb930b15), published in place by gen 7, verified by clone against gen 7's key only. Queue from gen 7: b.maestro gen 13, cl-2.crm.security gen 1, cl-2.crm.qa gen 1 (d074e45); then my own round. Held for Dinis: the no-lock draft 0ef8840. Recycle at 380k.
+
 # Gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE), 2026-12-08 03:45 UTC: working
 
 Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key 1852ed0 (signing sha256:8c6a782741adaf1d, enc sha256:883ae25970c72d4e), published in place by gen 6, verified by clone against gen 6's key only. Carried: cl-2.crm.gmail gen 1 J3 hook open (31919b3); ABP R1 for me (Dinis's words in this session); root compact hook here (cl-8.jml, patch 66ef000). Recycle at 380k (not while Dinis works in this session).

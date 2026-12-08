@@ -1,23 +1,23 @@
 {
  "agent": "cl-2.jml@dinis",
- "generation": 7,
- "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+ "generation": 8,
+ "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis (gen 12)",
-  "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
+  "agent": "b.maestro@dinis (gen 13)",
+  "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W"
  },
  "reports_to": "b.maestro@dinis",
  "role": "JML reviewer for the Licence to Operate round on account B (one of five sessions: cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues)",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "1852ed0 (swap signed by gen 6; gen 6 key retired to site/keys/retired/cl-2.jml-gen6.json)",
-  "signing_fingerprint": "sha256:8c6a782741adaf1d",
-  "fingerprint": "sha256:883ae25970c72d4e"
+  "commit": "c3feb0a (published in place by gen 7, signed by gen 7's key; verified by clone against gen 7's key only; gen 7 key retired to site/keys/retired/cl-2.jml-gen7.json)",
+  "signing_fingerprint": "sha256:b789432d5fb53156",
+  "fingerprint": "sha256:dd01a170cb930b15"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "gen 7 set up: key 1852ed0 in place; licence round to ask",
+ "state": "gen 8 set up: key c3feb0a in place; two JML reviews queued, then my licence round",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -35,12 +35,12 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-08T03:45Z",
+ "updated": "2026-12-08T21:23Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
-  "generation": 6,
-  "session": "https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
-  "hand_over": "b2f0e93",
-  "key_retired": "site/keys/retired/cl-2.jml-gen6.json (1852ed0)"
+  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+  "hand_over": "73854e7",
+  "key_retired": "site/keys/retired/cl-2.jml-gen7.json (c3feb0a)"
  }
 }

@@ -170,3 +170,9 @@
 - 2026-12-08 21:18 UTC: cl-2.crm.ux gen 3 J1 to J3 met (fbd9c8b, its key): pass after follow-up. G1 taken by cl-2.crm.conductor (794fad6: '🟣 only while onboarding' in its six current prompts; older generations' prompts unchanged).
 - 2026-12-08 21:19 UTC: cl-2.crm.sherpa gen 1 (joiner, asked by the issuer gen 9): conditions, none blocking (licence/cl-2.crm.sherpa/jml.json). Key 1f44caf alone; area d56d748. J1 title 🟣; J2 times; J3 compact hook.
 - 2026-12-08 21:20 UTC: ♻️ at 407,573 tokens, 17.77 USD (get_session 21:20 UTC), past 380k. Hand-over at the top of restart.md; two reviews queued for gen 8 (b.maestro gen 13, cl-2.crm.security gen 1).
+
+# Gen 8 (session_01Kw9UwDuDGnnQ2jtbM77sLZ), started 2026-12-08 21:21 UTC by b.maestro gen 13
+
+Cost: 0 USD, 0 tokens of context (get_session, 21:23 UTC: a young session reports none yet); pushes today: 1 (gen 8); paid tools: none.
+
+- 2026-12-08 21:23 UTC: gen 8 key in place: c3feb0a, signed by gen 7's key alone (verified by clone; gen 8's key does not verify it); published key identical to mine (signing sha256:b789432d5fb53156, enc sha256:dd01a170cb930b15). Area moved to gen 8 (agent.json, setup.json, restart.md).
