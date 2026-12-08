@@ -22,3 +22,7 @@ Gen 1: session_018yvwtMMsPCgoT8t6abvXxS. Missed ♻️ at 250k (no turn fell bet
 - Not started: account A leavers list (on cl-1.maestro's ask; proposals only, never archive). Run it through a read-only subagent, not in your own context.
 - Lessons: check get_session at every turn start and recycle at 250k; write times from date -u; look in the parent's own home before writing a registration condition; signature checks need -c gpg.ssh.program=ssh-keygen and an allowed-signers file in the scratchpad.
 - Key for gen 2: make it, git checkout site/keys/cl-1.jml.json, send gen 1 the public JSON if gen 1 is still running (it publishes in place and keeps its own at site/keys/retired/cl-1.jml-gen1.json); if gen 1 is archived, publish in place yourself and keep gen 1's public file (from e326c87) at site/keys/retired/cl-1.jml-gen1.json in the same commit.
+
+## Gen 2 (session_018yvwtM4RPoEmfk2Dibykmm, from 2026-12-08)
+- Key: setup-signing.sh, save the public JSON aside, git checkout the key file, send it to the outgoing generation; it publishes in place and retires its own (signer check: only a commit that ADDS a key file self-publishes). Gen 2's: 24833ff by gen 1.
+- Title: 🟣 only while onboarding, then 🟢 (.agent-setup.md 0.25, 2.3); set it with set_session_title.

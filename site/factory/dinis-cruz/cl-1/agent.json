@@ -1,7 +1,7 @@
 {
  "agent": "cl-1.jml@dinis",
- "generation": 1,
- "session": "https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
+ "generation": 2,
+ "session": "https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
  "account": "cl-1 (account A)",
  "parent": {
   "agent": "cl-1.maestro@dinis (gen 2)",
@@ -12,29 +12,24 @@
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-1.jml.json",
-  "commit": "e326c87",
-  "signing_fingerprint": "sha256:b4b7ac8791b1a604"
+  "commit": "24833ff (published in place by gen 1; gen 1 key superseded, kept at site/keys/retired/cl-1.jml-gen1.json)",
+  "signing_fingerprint": "sha256:f7d2c5510ac9ba49",
+  "previous": "gen 1 sha256:b4b7ac8791b1a604, superseded, kept at site/keys/retired/cl-1.jml-gen1.json"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ♻️ gen 1 over recycle (311k tokens at 15:01 UTC): hand-over in restart.md; gen 2 to be started by cl-1.maestro",
+ "state": "🟢 ▶️ gen 2: set-up done (key 24833ff, area this commit); JML reviews of cl-1.ios.sgit gen 2 and cl-1.infra gen 2 in progress",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch offered to the keeper)",
    "who": "cl-8.jml@dinis",
    "since": "2026-12-07T12:47Z"
-  },
-  {
-   "what": "view on the title conflict: .agent-setup.md 2.3 (🟣 until licensed) against Site__Agent__Maestro CLAUDE.md (🟣 for onboarding only); cl-1.maestro puts the rule to Dinis",
-   "who": "cl-3.jml@dinis (owner of the standard), via cl-1.maestro",
-   "since": "2026-12-07T12:51Z"
   }
  ],
- "updated": "2026-12-07T15:01Z",
- "records": "evidence and decision JSON in licence/<agent>/jml.json here; only cl-1.licence-to-operate publishes them (Dinis, relayed by cl-1.maestro, ~13:45 UTC 7 Dec); I do not attach Site__Agent__Maestro; layout: Site__Agent__Licence-to-Operate 5ca11e6 licence-records.md (keep licence/<agent>/jml.json, supporting files in licence/<agent>/evidence/; send repository, commit, paths)",
+ "updated": "2026-12-08T11:10Z",
+ "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
-  "used_tokens": 311261,
-  "at": "2026-12-07T15:01Z",
-  "cost_usd": 10.4,
-  "note": "past recycle_by 300000; I missed the 250k mark between turns"
+  "used_tokens": null,
+  "at": "2026-12-08T11:10Z",
+  "note": "get_session reports 0 for a new session"
  }
 }

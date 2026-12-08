@@ -1,18 +1,18 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-1.jml@dinis",
- "session": "https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
- "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "generation": 2,
  "account": "cl-1 (account A)",
  "parent": {
   "agent": "cl-1.maestro@dinis (gen 2)",
   "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
  },
- "started_at": "2026-12-07T12:44Z",
+ "started_at": "2026-12-08T11:07Z",
  "basis": {
-  "words": "do we have the JML and LtP agents here (see latest thinking), if not set that up first",
+  "words": "yes recycle infra and jml",
   "where": "cl-1.maestro gen 2's session (relayed in my start prompt; not read first hand)",
-  "when": "2026-12-07"
+  "when": "2026-12-08"
  },
  "start_prompt": "first message of this session, from cl-1.maestro gen 2",
  "lane": "JML reviews for the Licence to Operate round on account A; account A leavers list",
@@ -43,11 +43,11 @@
  ],
  "key": {
   "file": "site/keys/cl-1.jml.json",
-  "commit": "e326c87",
-  "signing_fingerprint": "sha256:b4b7ac8791b1a604",
-  "previous_generations": "none (gen 1)"
+  "commit": "24833ff (published in place by gen 1; gen 1 key superseded, kept at site/keys/retired/cl-1.jml-gen1.json)",
+  "signing_fingerprint": "sha256:f7d2c5510ac9ba49",
+  "previous_generations": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604, superseded)"
  },
- "title": "🟢 ▶️ 🪪 cl-1.jml@dinis (gen 1)",
+ "title": "🟢 ▶️ 🛂 cl-1.jml@dinis (gen 2)",
  "wake": "none; woken by cl-1.maestro or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -67,12 +67,19 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-07T13:34Z",
+ "updated_at": "2026-12-08T11:10Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
   ],
   "not_used": "no other credential"
  },
- "role_file": "role.md next to this file"
+ "role_file": "role.md next to this file",
+ "predecessor": {
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
+  "handover": "restart.md (c51662e)"
+ },
+ "repositories_policy": "all repositories public; I never make a private one (8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools); state lives in this repository"
 }
