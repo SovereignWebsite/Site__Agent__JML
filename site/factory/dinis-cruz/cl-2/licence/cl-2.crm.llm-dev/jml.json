@@ -79,7 +79,7 @@
    "checked_at": "2026-12-08T02:23Z",
    "asked_by": "the candidate (02:22 UTC 8 Dec)",
    "at": "Site__Agent__LLM dev 6fc9c9a",
-   "result": "conditions",
+   "result": "conditions (J2 only, not blocking)",
    "checked": {
     "key_swap": "ok: 4ac63c9 changes only site/keys/cl-2.crm.llm-dev.json and site/keys/retired/cl-2.crm.llm-dev-gen1.json; verifies against gen 1's retired key only (gen 2 signing sha256:00f4bb53a6530a90, enc sha256:01dd30ac5cd16ff6)",
     "area": "ok: b98bf8c and 6fc9c9a verify against gen 2's key only; setup.json and agent.json name generation 2, this session, key 4ac63c9 and both fingerprints, started 02:19Z (created 02:19:13Z)",
@@ -92,14 +92,15 @@
    },
    "guidance": [
     "G1: gen 1's old key copy in Site__Agent__Conductor (071f262, its former home) still reads active; retire it there (status retired, pointing to Site__Agent__LLM), as offered, if that area is still yours to write; otherwise ask cl-2.crm.conductor.",
-    "G2: 4ac63c9, b98bf8c, 6fc9c9a carry a co-author trailer naming a model (account rule: no model names in pushed files); only Agent: and Claude-Session: from here, leave pushed history."
+    "G2: 4ac63c9, b98bf8c, 6fc9c9a carry a co-author trailer naming a model (account rule: no model names in pushed files); only Agent: and Claude-Session: from here, leave pushed history.",
+    "2026-12-08T02:24Z: G2 taken (384ce65). G1: the candidate's push to Site__Agent__Conductor was refused by its session's permission check; its parent put the old key copy to Dinis."
    ],
    "conditions": [
     {
      "id": "J1",
      "blocking": false,
      "what": "title still 🟣 after key and area are done; Site__Agent__Maestro CLAUDE.md: 🟣 is for onboarding only, then 🟢, or 🟡 with 🙋 while waiting on Dinis in this session, as now",
-     "met": null
+     "met": "2026-12-08T02:24Z by cl-2.jml gen 6: title '🟡 🙋 🧠 cl-2.crm.llm-dev@dinis (gen 2): ...' (get_session); now.md 384ce65 (gen 2's key, no model-name trailer)"
     },
     {
      "id": "J2",

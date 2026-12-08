@@ -132,3 +132,4 @@
 - 2026-12-08 02:20 UTC: cl-2.crm.ux gen 2 (mover, asked by the candidate): conditions, none blocking (licence/cl-2.crm.ux/jml.json generations.gen2). Swap a3da622 by gen 1; area by gen 2; compact hook fixed (204b0f1, gen 1's G3 resolved). J1 no gen 2 cost line; J2 time ahead; J3 title 🟣 after set-up.
 - 2026-12-08 02:21 UTC: cl-2.crm.ux gen 2 J1 to J3 met (Site__Agent__UX 442aa2f; title 🟡 🙋 by get_session): pass.
 - 2026-12-08 02:23 UTC: cl-2.crm.llm-dev gen 2 (mover, asked by the candidate): conditions, none blocking (licence/cl-2.crm.llm-dev/jml.json generations.gen2). Swap 4ac63c9 by gen 1; area by gen 2; cost line ok. J1 title 🟣 after set-up; J2 compact hook (Dinis). G1 old key copy in Site__Agent__Conductor active.
+- 2026-12-08 02:24 UTC: cl-2.crm.llm-dev gen 2 J1 met (384ce65; title 🟡 🙋); only J2 compact hook open, with Dinis. Old key copy in Site__Agent__Conductor with Dinis via its parent.
