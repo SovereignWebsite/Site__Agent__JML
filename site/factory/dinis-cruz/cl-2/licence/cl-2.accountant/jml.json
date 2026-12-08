@@ -167,7 +167,7 @@
    "asked_by": "cl-2.licence-to-operate gen 8 (03:47 UTC 8 Dec)",
    "kind": "mover: recycle of gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg)",
    "at": "Site__Agent__Accountant dev 38da0c7 (9f8916f, 5940817; re-checked at 259e9aa, 38da0c7, both by gen 5's key only)",
-   "result": "conditions: J4 only (compact hook, waits on Dinis; not blocking for JML). J1 to J3 met, G1 done",
+   "result": "conditions",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 5): licence round asked' (get_session 03:47 UTC)",
     "generation_and_parent": "ok: gen 5; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
@@ -212,7 +212,9 @@
     "G1: restart.md step 0 still names gen 4 as current; point it at gen 5.",
     "G2: no model names in commit trailers (9f8916f, by gen 4); pushed history stays as it is."
    ],
-   "rechecked_at": "2026-12-08T03:49Z"
+   "rechecked_at": "2026-12-08T03:49Z",
+   "follow_up": "conditions: J4 only (compact hook, waits on Dinis; not blocking for JML). J1 to J3 met, G1 done",
+   "result_set_at": "2026-12-08T04:20Z"
   }
  }
 }

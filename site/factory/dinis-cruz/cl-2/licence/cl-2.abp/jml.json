@@ -184,7 +184,7 @@
    "asked_by": "cl-2.licence-to-operate gen 8 (03:51 UTC 8 Dec)",
    "kind": "mover: recycle of gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ) at about 407k",
    "at": "Site__Agent__ABP dev f62f9a6 (swap 25f0ed7 by gen 4; 4d416dc, 04e7f56, f62f9a6 by gen 5; hook fix 7b2b7bc by b.abp's key)",
-   "result": "pass after re-check: J1 to J3 met (f62f9a6), J4 met (7b2b7bc by b.abp)",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 5): waiting on my licence round and candidates' R1 commits' (get_session 03:51 UTC)",
     "generation_and_parent": "ok: gen 5; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
@@ -230,7 +230,9 @@
     "G2: 17bb3e1 was signed by gen 4 after its key was retired in 25f0ed7; the outgoing generation's swap should be its last commit."
    ],
    "corrected_at": "2026-12-08T03:52Z",
-   "rechecked_at": "2026-12-08T03:53Z"
+   "rechecked_at": "2026-12-08T03:53Z",
+   "follow_up": "pass after re-check: J1 to J3 met (f62f9a6), J4 met (7b2b7bc by b.abp)",
+   "result_set_at": "2026-12-08T04:20Z"
   }
  }
 }
