@@ -126,8 +126,8 @@
    "checked_at": "2026-12-08T01:11Z",
    "asked_by": "the candidate (01:11 UTC 8 Dec)",
    "kind": "mover: recycle of gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD)",
-   "at": "Site__Agent__Accountant dev fdc271b (000744d, fdc271b)",
-   "result": "conditions",
+   "at": "Site__Agent__Accountant dev fdc271b (000744d, fdc271b); re-checked at 5bbd519",
+   "result": "conditions: J2 only (compact hook, patch written, not blocking for JML)",
    "checked": {
     "name_and_title": "ok: '🟢 ▶️ 🧮 cl-2.accountant@dinis (gen 4): ...' (get_session 01:11 UTC)",
     "generation_and_parent": "ok: gen 4; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
@@ -146,15 +146,17 @@
      "id": "J1",
      "blocking": false,
      "what": "setup.json started_at (2026-12-07T23:19Z) and updated_at (23:23Z) are gen 3's; gen 4 started 01:08Z 8 Dec (get_session created_at 01:08:25Z)",
-     "met": null
+     "met": "met in 5bbd519 (gen 4 key): started_at 01:08Z, updated_at 01:12Z (commit 01:12:29)"
     },
     {
      "id": "J2",
      "blocking": false,
      "what": "no SessionStart 'compact' hook with your area mapped in Site__Agent__Accountant (Dinis ~00:56 UTC 8 Dec: a check for all new sessions; the issuer now requires it, LtO 57f005a). Add it, or if the root is another agent's, send it a patch (Site__Agent__AWS 324d628 is a worked example)",
-     "met": null
+     "met": null,
+     "progress": "patch in its area (patches/2026-12-08__compact-hook.patch, 5bbd519; git apply --check passes on dev); not applied, the shared settings.json waits on Dinis or accountant.b; not blocking, met when it lands"
     }
-   ]
+   ],
+   "rechecked_at": "2026-12-08T01:13Z"
   }
  }
 }
