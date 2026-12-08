@@ -167,3 +167,4 @@
 - 2026-12-08 21:13 UTC: issuer is now cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW); gen 8 inactive. Its JML (mover, asked by itself): conditions, J1 only (setup.json started_at gen 8's). Swap d49ea37 by gen 8; 480717e by gen 9; hook ok.
 - 2026-12-08 21:14 UTC: cl-2.licence-to-operate gen 9 J1 met (4bc8b55, its key): pass after follow-up.
 - 2026-12-08 21:17 UTC: cl-2.crm.ux gen 3 (mover, asked by the issuer gen 9): conditions, none blocking (generations.gen3). Swap f4105c3 by gen 2; area by gen 3; hook ok. J1 cost figures; J2 title 🟣; J3 swap time. G1 to the conductor: '🟣 until licensed' in its prompts.
+- 2026-12-08 21:18 UTC: cl-2.crm.ux gen 3 J1 to J3 met (fbd9c8b, its key): pass after follow-up. G1 taken by cl-2.crm.conductor (794fad6: '🟣 only while onboarding' in its six current prompts; older generations' prompts unchanged).
