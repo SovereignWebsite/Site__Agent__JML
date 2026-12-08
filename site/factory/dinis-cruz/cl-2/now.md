@@ -87,3 +87,4 @@
 - 2026-12-08 00:41 UTC: my round: Security pass after follow-up (S1, S2 met). Its guidance taken: AWS keys, gcloud token named in credentials_used.present_not_used, with its environment note. Only ABP R1 open (Dinis, in this session).
 - 2026-12-08 00:51 UTC: cl-2.crm.blackhat-eu gen 3 (mover, asked by the candidate): conditions, none blocking (licence/cl-2.crm.blackhat-eu/jml.json generations.gen3). Swap 4194342 and vault seal 511ac0e by gen 2; 56c7545 by gen 3. J1 updated times ahead of the commit; J2 no gen 3 cost line. G4 no compact hook.
 - 2026-12-08 00:53 UTC: cl-2.crm.blackhat-eu gen 3 J1, J2 met (CRM 3f8a6a7, gen 3's key): pass. G4 compact hook still guidance.
+- 2026-12-08 00:55 UTC: boot guides: added 'who recycles' (Dinis ~00:54 UTC, Maestro cd28b00, read at source; proposed by cl-2.abp gen 3): sessions Dinis works in compact instead of recycling, Guide 2 is their reload; JML check adjusted. Patch for cl-8.jml to carry it too.

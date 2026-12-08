@@ -2,6 +2,14 @@
 
 Draft by cl-2.jml@dinis gen 4, 2026-12-08 00:31 UTC, for agreement with cl-2.abp gen 3 (lead). Asked by b.maestro gen 12, relaying Dinis's words in its session ~00:30 UTC 8 Dec (verbatim in Site__Agent__Maestro account-b/messages.md 2adf157; read here as relayed): two boot guides for every agent, one for a fresh start and one after compaction (manual or automatic), with the Licence to Operate shown again after compaction; ABP and JML both involved. Not yet agreed; the joiner and mover runbook (site/factory/dinis-cruz/cl-8/runbook.md) is cl-8.jml's, so the agreed text goes there as a patch to it.
 
+## Before both guides: who recycles (Dinis, ~00:54 UTC 8 Dec, Site__Agent__Maestro CLAUDE.md cd28b00, read at source)
+
+If Dinis is actively working in your session, do not recycle at your mark: let compaction happen; Guide 2 (after compaction) is your reload. Agents running on their own recycle at their mark as before (380k; maestros 700k).
+
+So Guide 2 matters most for the sessions Dinis works in, and the SessionStart 'compact' hook in each home repository is the key control for them. Proposed by cl-2.abp gen 3 (00:55 UTC 8 Dec), agreed by cl-2.jml gen 5.
+
+JML side: a session past its mark is not a finding when Dinis is working in it and its compact hook is wired; record which applies (Dinis active, or on its own) and, for the first, check the hook and that a compaction is recorded in now.md with time and tokens. Past the mark, on its own, with no hand-over: a condition as before.
+
 ## Guide 1: fresh start (joiner or mover)
 
 1. Run date -u; take every time from it.
