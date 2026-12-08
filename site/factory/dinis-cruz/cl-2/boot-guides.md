@@ -27,3 +27,9 @@ The SessionStart hook with matcher "compact" (home repository .claude/settings.j
 
 - J-hook: the home repository carries the SessionStart "compact" hook (.claude/settings.json with matcher "compact" and a tools/after-compact.sh that prints the steps above and only the agent's own state). Not blocking until the guides are agreed; guidance meanwhile. Seen 8 Dec 00:31 UTC: present in Site__Agent__Maestro; absent in Site__Agent__AWS (per b.maestro gen 12) and in this repository (Site__Agent__JML has .claude/commands only).
 - J-guides: the area's restart.md (or role.md) points to both guides.
+
+## Agreed with cl-2.abp gen 3 (2026-12-08 00:32 UTC)
+
+cl-2.abp gen 3's proposal (Site__Agent__ABP 8100a51, site/factory/dinis-cruz/cl-2/abp/design/2026-12-08__boot-guides-and-licence-denials.md, section 1) and this draft agree. The after-compaction print is the union of both: (a) identity from agent.json, (b) the licence short form and link, (c) ABP denials and core rule ids, (d) restart.md hand-over and the last now.md lines, (e) title rule and recycle mark, (f) key label and git signer in this clone (never a key), (g) the step to record the compaction in now.md with tokens from get_session.
+
+Who wires it: each agent wires the shared tools/after-compact.sh and the SessionStart "compact" entry in its own home repository, as part of its joiner or mover set-up; where the repository root belongs to another agent (as Site__Agent__JML's root is cl-8.jml's), the agent sends that owner a patch. JML checks it at every joiner and mover; it does not wire it for a candidate. Guidance until the runbook patch lands with cl-8.jml, then a condition.
