@@ -1,6 +1,6 @@
 # Boot guides: fresh start and after compaction (draft, JML side)
 
-Draft by cl-2.jml@dinis gen 4, 2026-12-08 ~00:35 UTC, for agreement with cl-2.abp gen 3 (lead). Asked by b.maestro gen 12, relaying Dinis's words in its session ~00:30 UTC 8 Dec (verbatim in Site__Agent__Maestro account-b/messages.md 2adf157; read here as relayed): two boot guides for every agent, one for a fresh start and one after compaction (manual or automatic), with the Licence to Operate shown again after compaction; ABP and JML both involved. Not yet agreed; the joiner and mover runbook (site/factory/dinis-cruz/cl-8/runbook.md) is cl-8.jml's, so the agreed text goes there as a patch to it.
+Draft by cl-2.jml@dinis gen 4, 2026-12-08 00:31 UTC, for agreement with cl-2.abp gen 3 (lead). Asked by b.maestro gen 12, relaying Dinis's words in its session ~00:30 UTC 8 Dec (verbatim in Site__Agent__Maestro account-b/messages.md 2adf157; read here as relayed): two boot guides for every agent, one for a fresh start and one after compaction (manual or automatic), with the Licence to Operate shown again after compaction; ABP and JML both involved. Not yet agreed; the joiner and mover runbook (site/factory/dinis-cruz/cl-8/runbook.md) is cl-8.jml's, so the agreed text goes there as a patch to it.
 
 ## Guide 1: fresh start (joiner or mover)
 
@@ -25,5 +25,5 @@ The SessionStart hook with matcher "compact" (home repository .claude/settings.j
 
 ## What JML checks from now (joiners and movers)
 
-- J-hook: the home repository carries the SessionStart "compact" hook (.claude/settings.json with matcher "compact" and a tools/after-compact.sh that prints the steps above and only the agent's own state). Not blocking until the guides are agreed; guidance meanwhile. Seen 8 Dec ~00:35 UTC: present in Site__Agent__Maestro; absent in Site__Agent__AWS (per b.maestro gen 12) and in this repository (Site__Agent__JML has .claude/commands only).
+- J-hook: the home repository carries the SessionStart "compact" hook (.claude/settings.json with matcher "compact" and a tools/after-compact.sh that prints the steps above and only the agent's own state). Not blocking until the guides are agreed; guidance meanwhile. Seen 8 Dec 00:31 UTC: present in Site__Agent__Maestro; absent in Site__Agent__AWS (per b.maestro gen 12) and in this repository (Site__Agent__JML has .claude/commands only).
 - J-guides: the area's restart.md (or role.md) points to both guides.
