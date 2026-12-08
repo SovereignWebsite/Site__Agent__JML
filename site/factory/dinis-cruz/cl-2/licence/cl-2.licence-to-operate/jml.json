@@ -193,6 +193,43 @@
     "G2: lane confirmation from Dinis is still gen 2's; ABP's matter, not a JML condition."
    ],
    "conditions": []
+  },
+  "gen8": {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "session": "https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL",
+   "kind": "mover (gen 7 to gen 8)",
+   "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+   "checked_at": "2026-12-08T03:02Z",
+   "asked_by": "the candidate (03:01 UTC 8 Dec)",
+   "at": "Site__Agent__Licence-to-Operate dev 6194811",
+   "result": "conditions",
+   "checked": {
+    "key_swap": "ok: cd37b21 changes only site/keys/cl-2.licence-to-operate.json and site/keys/retired/cl-2.licence-to-operate-gen7.json; verifies against gen 7's retired key only (gen 8 signing sha256:f1e11035e8dfd4a6, enc sha256:4c06bedc323301b7)",
+    "area": "ok: 6194811 verifies against gen 8's key only; setup.json and agent.json name generation 8, this session, key cd37b21 and both fingerprints, parent b.maestro gen 12; issue.py me= line names gen 8",
+    "title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 8): ...'",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "recycle": "ok: 380k, hand-over in restart.md, successor started by b.maestro; gen 7 handed over at ~349k",
+    "role": "ok: 'Wrong session' present; R14/R16",
+    "compact_hook": "ok: .claude/settings.json and tools/after-compact.sh present, no secret folder named"
+   },
+   "guidance": [
+    "G1: its message to me said 03:03 UTC; it was queued at 03:01:49; take the time from date -u in the same call."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "setup.json updated_at is 2026-12-08T01:36Z (an earlier generation's) while started_at is 02:59Z; set it from date -u",
+     "met": null
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "now.md gen 8 cost line says 'read from get_session at hand-over'; add the figures now (get_session at 03:01 UTC: 139,768 tokens, 1.32 USD)",
+     "met": null
+    }
+   ]
   }
  }
 }

@@ -137,3 +137,4 @@
 - 2026-12-08 02:53 UTC: cl-2.security gen 7 J1 met, G1, G2 taken (Security ad01484): pass.
 - 2026-12-08 03:00 UTC: cl-2.crm.conductor gen 4 (mover, asked by the issuer gen 7): conditions, J1 compact hook only, not blocking (licence/cl-2.crm.conductor/jml.json generations.gen4). Swap 844f9fe by gen 3; 7f8ce5d, 02f5f8c by gen 4. Context 312k at 03:00 UTC: hand-over next.
 - 2026-12-08 03:00 UTC: hand-over for gen 7 at the top of restart.md (~320k, 9.77 USD at 03:00 UTC); told b.maestro.
+- 2026-12-08 03:02 UTC: cl-2.licence-to-operate gen 8 (mover, asked by itself): conditions, none blocking (generations.gen8). Swap cd37b21 by gen 7; 6194811 by gen 8; hook ok. J1 setup.json updated_at stale; J2 no gen 8 cost figures.
