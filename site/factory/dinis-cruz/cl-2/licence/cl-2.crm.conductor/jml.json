@@ -151,6 +151,40 @@
    ],
    "rechecked_at": "2026-12-08T01:07Z",
    "guidance_done": "G1 done (2affc37, parent field in agent.json). 6fb674b, 9a55d7a by gen 3 key only"
+  },
+  "gen4": {
+   "agent": "cl-2.crm.conductor@dinis",
+   "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV",
+   "kind": "mover (gen 3 to gen 4)",
+   "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+   "checked_at": "2026-12-08T03:00Z",
+   "asked_by": "the issuer, cl-2.licence-to-operate gen 7 (03:00 UTC 8 Dec)",
+   "at": "Site__Agent__Conductor dev 02f5f8c",
+   "result": "conditions (J1 only, not blocking)",
+   "checked": {
+    "key_swap": "ok: 844f9fe changes only site/keys/cl-2.crm.conductor.json and site/keys/retired/cl-2.crm.conductor-gen3.json; verifies against gen 3's retired key only (gen 4 signing sha256:4bcfffa961717c05, enc sha256:35f9d3e8bf86a04f); vault copies re-sealed to gen 4 by gen 3 (e3adb38)",
+    "area": "ok: 7f8ce5d and 02f5f8c verify against gen 4's key only; setup.json and agent.json name generation 4, this session, key 844f9fe with both fingerprints, parent b.maestro gen 12, started 02:55:51Z",
+    "title": "ok: '🟢 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 4): ...'; parent session b.maestro gen 12",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "recycle": "ok: 380k, hand-over in restart.md, successor started by b.maestro",
+    "cost_line": "ok: gen 4 1.18 USD, 134k tokens at 02:58 UTC",
+    "role": "ok: 'Wrong session' present; R14 and R16 lines",
+    "compact_hook": "none: no .claude/settings.json in Site__Agent__Conductor (J1)"
+   },
+   "guidance": [
+    "G1: gen 3 recycled at 427k, past the 380k mark (its own now.md line); for gen 4: hand-over at 380k unless Dinis is working in the session.",
+    "G2: the CRM team is past its 15 to 60 USD quote (now.md cost line); the accountant's matter, noted only.",
+    "G3: llm-dev gen 1's old key file in this repository (071f262) still reads active; as this repository's keeper, put its retirement to Dinis with the compact hook (llm-dev's session could not push here)."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "no SessionStart 'compact' hook in Site__Agent__Conductor (gen 3's J4 carried; shared with cl-2.services.conductor gen 3's J4). Not blocking while it is with Dinis; model Site__Agent__Maestro d376182",
+     "met": null
+    }
+   ]
   }
  }
 }
