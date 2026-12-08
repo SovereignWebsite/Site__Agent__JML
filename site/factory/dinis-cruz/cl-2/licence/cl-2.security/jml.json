@@ -7,7 +7,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
  "at": "Site__Agent__Security dev 64f0a23, area site/factory/dinis-cruz/cl-2/security/",
- "result": "conditions",
+ "result": "pass after follow-up",
  "checked": {
   "name_and_title": "ok: '🟢 ⏸️ 🛡️ cl-2.security@dinis (gen 2)'",
   "generation_and_parent": "ok: gen 2, parent_session_id b.maestro gen 10; agent.json agrees",
@@ -247,7 +247,7 @@
    "asked_by": "cl-2.licence-to-operate gen 10 (21:58 UTC); gen 7's round closes unissued",
    "kind": "mover: recycle of gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8), started by b.maestro gen 13",
    "at": "Site__Agent__Security dev ee99985 (9af32d7 swap, c972d75 area, ee99985)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.security@dinis (gen 8): outreach gen 2 pass; waiting on licence round' (get_session 21:58 UTC)",
     "generation_and_parent": "ok: gen 8; parent_session_id session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13), as setup.json and agent.json say",
@@ -265,7 +265,8 @@
     "J1: a gen 8 block in restart.md (session, key 9af32d7, open items carried from gen 7) so a compaction or gen 9 reads gen 8's state."
    ],
    "guidance": [],
-   "follow_up": "J1, not blocking; re-check by clone when the candidate sends the commit"
+   "follow_up": "Re-check 21:59 UTC by clone of Site__Agent__Security 21227fb (gen 8's key, committed 21:59:42): J1 met (restart.md '### Gen 8' block: session, key 9af32d7, items carried from gen 7). Note: its message was stamped 22:00 UTC, ahead of the clock (received 21:59:48).",
+   "rechecked_at": "2026-12-08T21:59Z"
   }
  },
  "current": "gen8"
