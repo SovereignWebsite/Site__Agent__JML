@@ -1,6 +1,6 @@
 # Gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe), state at 2026-12-07 23:24 UTC: working
 
-Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); started by gen 11. Key d7bcdc8 (signing sha256:7cb9f1145225c44f). Issuer now cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, key 169168b).
+Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); started by gen 11. Key d7bcdc8 (signing sha256:7cb9f1145225c44f). Issuer now cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8, per cl-2.abp 00:32 UTC 8 Dec; gen 4 was session_01Kw9UwETvGxf4sAJuCGcsNM).
 - Done by gen 4, all pass: b.maestro gen 12 (f4d819b); cl-2.aws.conductor gen 3 (a489ef5); cl-2.crm.conductor gen 2 (0d3caad); cl-2.crm.design-agencies gen 2 (eb858fe); cl-2.abp gen 3 (31b12a1); cl-2.licence-to-operate gen 4 (31b12a1); cl-2.accountant gen 3 (b2d4e67).
 - Done also: cl-2.crm.blackhat-eu gen 2, pass after J1 to J3 (re-check after 0dd93c6). Nothing open. Likely next: cl-2.crm.blackhat-eu.journalist and cl-2.security movers.
 - Open on me, for Dinis: ABP R1, one line from him in this session confirming my lane (Site__Agent__ABP 7ef286f); his words in cl-2.abp's session (~23:11) count only as relayed.
