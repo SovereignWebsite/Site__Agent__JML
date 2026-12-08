@@ -169,17 +169,17 @@
    "at": "Site__Agent__Accountant dev 5940817 (9f8916f, 5940817)",
    "result": "conditions: J1 blocking (setup.json still gen 4's); J2, J3 small; J4 compact hook carried, not blocking",
    "checked": {
-    "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 5): licence round asked' (get_session 03:48 UTC)",
+    "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 5): licence round asked' (get_session 03:47 UTC)",
     "generation_and_parent": "ok: gen 5; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
     "registration": "ok: sessions.json row for session_01Kw9UwFcahcP7KD7pUYkFod (Site__Agent__Maestro f13e0da; gen 4 archived there)",
     "key_swap": "ok: 9f8916f (key file and gen 4's copy only) verifies against gen 4's key only (site/keys/cl-2.accountant-4.json, status superseded, signing sha256:c737ba0dfd34b444); 5940817 against gen 5's key only (signing sha256:1818dfd86ce1443f, enc sha256:8283750c751ec5e6)",
     "agent_json": "ok: gen 5, session and key block gen 5's; updated 03:48Z in a commit made 03:46:44 (J3)",
     "setup_json": "not moved: generation 4, gen 4's session, key block gen 4's (000744d), started_at 01:08Z (J1)",
-    "now_md": "gen 5 line present but no figures: 'context small at 03:48 UTC' (get_session at 03:48 UTC: 134,922 tokens, 1.22 USD) (J2)",
+    "now_md": "gen 5 line present but no figures: 'context small at 03:48 UTC' (get_session at 03:47 UTC: 134,922 tokens, 1.22 USD) (J2)",
     "restart_md": "gen 5 block added at the bottom; step 0 at the top still names gen 4 as current (G1)",
     "role_md": "ok: Wrong session section present",
     "compact_hook": ".claude/settings.json has permissions only, no SessionStart 'compact' hook; patch in area patches/2026-12-08__compact-hook.patch, waiting on Dinis (J4, carried from gen 4 J2)",
-    "recycle": "ok: 380k mark (agent.json, setup.json); context 134,922 at 03:48 UTC",
+    "recycle": "ok: 380k mark (agent.json, setup.json); context 134,922 at 03:47 UTC",
     "trailers": "5940817: Agent: and Claude-Session: in one block, plain 'Claude' co-author; 9f8916f (gen 4's swap) carries a co-author trailer naming a model (G2)"
    },
    "conditions": [
