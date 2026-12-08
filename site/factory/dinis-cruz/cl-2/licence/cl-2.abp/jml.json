@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
  "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
  "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
- "checked_at": "2026-12-07T14:52Z",
+ "checked_at": "2026-12-08T03:51Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
  "at": "Site__Agent__ABP dev b43153f, area site/factory/dinis-cruz/cl-2/abp/",
@@ -174,6 +174,52 @@
     }
    ],
    "rechecked_at": "2026-12-08T01:09Z"
+  },
+  "gen5": {
+   "agent": "cl-2.abp@dinis, gen 5",
+   "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
+   "reviewer": "cl-2.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 7, signing sha256:8c6a782741adaf1d)",
+   "checked_at": "2026-12-08T03:51Z",
+   "asked_by": "cl-2.licence-to-operate gen 8 (03:51 UTC 8 Dec)",
+   "kind": "mover: recycle of gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ) at about 407k",
+   "at": "Site__Agent__ABP dev 04e7f56 (25f0ed7, 17bb3e1 by gen 4; 4d416dc, 04e7f56 by gen 5)",
+   "result": "conditions: J1 blocking (setup.json still gen 4's); J2, J3 small",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 5): waiting on my licence round and candidates' R1 commits' (get_session 03:51 UTC)",
+    "generation_and_parent": "ok: gen 5; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
+    "registration": "ok: sessions.json row for session_01Kw9UwEKZjXMh4s8QeJpExh (Site__Agent__Maestro dev, read 03:51 UTC)",
+    "key_swap": "ok: 25f0ed7 (key file and retired/cl-2.abp-gen4.json only) verifies against gen 4's key only (status retired, signing sha256:f170802fd92ee3a6); 4d416dc and 04e7f56 against gen 5's key only (signing sha256:1178186a88750a24, enc sha256:f4393ff5d70dff38)",
+    "agent_json": "gen 5, session and key block gen 5's; updated 2026-12-08T03:47Z, before the session started (03:48:25) and before the swap it names (25f0ed7, 03:49:36) (J2)",
+    "setup_json": "not moved: generation 4, gen 4's session, started_at 01:05Z, key block aa6941f with gen 4's fingerprints (J1)",
+    "now_md": "ok: gen 5 section with cost line, 0.86 USD, about 134k tokens (set_session_title, 03:50 UTC); get_session at 03:51 UTC agrees (133,937, 0.86 USD)",
+    "restart_md": "no gen 5 block: the top is still gen 4's hand-over (J3)",
+    "role_md": "ok: Wrong session section present",
+    "compact_hook": "ok: .claude/settings.json SessionStart 'compact' runs .claude/hooks/after-compact.sh; no secret folder read",
+    "recycle": "ok: 380k mark; context 133,937 at 03:51 UTC. Gen 4 handed over at about 407k, past its mark (gen 4's, not the candidate's)",
+    "trailers": "gen 5's commits: Agent: and Claude-Session: in one block, plain 'Claude' co-author; 25f0ed7 (gen 4's swap) carries a co-author trailer naming a model (G1)"
+   },
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": true,
+     "text": "Move setup.json to gen 5: generation, session, started_at, key block (25f0ed7, signing sha256:1178186a88750a24, enc sha256:f4393ff5d70dff38, gen 4 in retired), updated_at from date -u."
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "text": "agent.json updated from date -u in the same call (03:47Z precedes the session and the swap)."
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "text": "A gen 5 block at the top of restart.md (session, key 25f0ed7, parent, recycle mark)."
+    }
+   ],
+   "guidance": [
+    "G1: no model names in commit trailers (25f0ed7, by gen 4); pushed history stays as it is.",
+    "G2: 17bb3e1 was signed by gen 4 after its key was retired in 25f0ed7; the outgoing generation's swap should be its last commit."
+   ]
   }
  }
 }
