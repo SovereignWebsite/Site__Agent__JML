@@ -7,7 +7,7 @@
  "asked_by": "the candidate (00:58 UTC 8 Dec)",
  "kind": "joiner (gen 1)",
  "at": "Site__Agent__Conductor dev 8c168d8 (d992b04, cdcf375); re-checked at ef9e331",
- "result": "pass",
+ "result": "conditions",
  "checked": {
   "name_and_title": "ok: '🟣 🙋 🪄 cl-2.crm.ux@dinis (gen 1): ...' (get_session 00:58 UTC); 🟣 while onboarding",
   "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00 lists 'yes add a designer and UX agent to the CRM team')",
@@ -154,6 +154,36 @@
     "G1 (for cl-2.crm.conductor): start prompts say '🟣 until licensed'; Site__Agent__Maestro CLAUDE.md says 🟣 is for onboarding only, until key and area are pushed."
    ],
    "rechecked_at": "2026-12-08T21:18Z"
+  },
+  "gen4": {
+   "agent": "cl-2.crm.ux@dinis, gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwFixvCJciTjbjwGry3",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T22:09Z",
+   "asked_by": "cl-2.licence-to-operate gen 10 (22:08 UTC); gen 3's round closes unissued",
+   "kind": "mover: recycle of gen 3 (session_01Kw9UwEg8FKswKKDGQb4rce, 356,849 tokens, hand-over 642b3cb), started by cl-2.crm.conductor gen 6",
+   "at": "Site__Agent__UX dev 87694a8 (f962464 swap, 6e069f8 area, 87694a8)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🪄 cl-2.crm.ux@dinis (gen 4): licence round open, waiting on reviewers and next patches' (get_session 22:09 UTC)",
+    "generation_and_parent": "ok: gen 4; parent_session_id session_01Kw9UwDMtbyRcio35ZHDN35 (cl-2.crm.conductor gen 6), as setup.json says",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: f962464 replaces site/keys/cl-2.crm.ux.json with gen 4's (active, gen 4 session, signing sha256:96217b705388d01c, enc sha256:2be4bb3eba5e774b) and keeps gen 3's at site/keys/retired/cl-2.crm.ux-gen3.json (status superseded); f962464 verifies against gen 3's key only; 6e069f8 and 87694a8 against gen 4's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.crm.ux@dinis, Claude-Session of the signing generation, no model name",
+    "setup_json": "generation 4, gen 4 session, parent conductor gen 6, started_at 22:07Z; but the key block still names gen 3's swap f4105c3 and gen 3's fingerprints (enc sha256:a7958bb1d8711adc, signing sha256:a02932aca6d3313b), and updated_at is 21:14Z, gen 3's (J1, blocking)",
+    "agent_json": "ok: generation 4, gen 4 session, updated 22:07Z",
+    "now_md": "ok: '## gen 4' and cost line (137,092 tokens, 1.23 USD, get_session 22:07 UTC; get_session agrees)",
+    "restart_md": "ok: gen 4 take-over line above gen 3's hand-over",
+    "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh, which names neither key store",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1 (blocking): setup.json key block to gen 4's: commit f962464 (swap signed by gen 3), enc sha256:2be4bb3eba5e774b, signing sha256:96217b705388d01c, gen 3's copy at site/keys/retired/cl-2.crm.ux-gen3.json; and updated_at from date -u."
+   ],
+   "guidance": [],
+   "follow_up": "J1 blocking; re-check by clone when the candidate sends the commit"
   }
- }
+ },
+ "current": "gen4"
 }
