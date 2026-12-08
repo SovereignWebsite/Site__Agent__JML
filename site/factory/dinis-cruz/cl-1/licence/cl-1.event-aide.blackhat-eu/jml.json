@@ -106,11 +106,20 @@
   {
    "at": "2026-12-08T18:43Z",
    "what": "re-check at cdeec56: E1 to E3 met; result pass"
+  },
+  {
+   "at": "2026-12-08T18:44Z",
+   "what": "re-check at 3166f23: E4 met, E7 partly; pass stands"
   }
  ],
  "follow_up": {
   "checked_at": "2026-12-08T18:43Z",
   "commit": "Site__Agent__Event-Aide cdeec56 (verifies against its key, Agent: trailer)",
   "result": "pass; E1 met (role.md Does, Never with 8.1, no starting or archiving sessions and the memory line, Wrong session with owners, decisions-first to cl-1.decisions); E2 met (agent.json and setup.json name writer-15, session_01Cgtti2EfE4ZFMxiERZYXXV); E3 met (setup.json: basis words with where and when, home then working repositories with checked commits, recycle, 8.1); E6 met (cost line). Open, not blocking: E4 it put ♻️ and a hand-over (written before my correction reached it); under Site__Agent__Maestro CLAUDE.md line 23 a session Dinis works in lets compaction happen, so which applies is for Dinis and cl-1.maestro, and its setup.json should say so; E7 bh-eu.aide in CLAUDE.md (needs the owner's yes under the ABP), site/index.html and the key label; E8 Pages and Signers results not yet read."
+ },
+ "follow_up_2": {
+  "checked_at": "2026-12-08T18:44Z",
+  "commit": "Site__Agent__Event-Aide 3166f23 (verifies against its key, Agent: trailer)",
+  "result": "pass; E4 met: ♻️ removed, setup.json recycle and restart.md record the no-recycle basis (Site__Agent__Maestro CLAUDE.md line 23) and the reread list after compaction; E7 partly met: site/index.html no longer says bh-eu.aide; CLAUDE.md still does (waits on Dinis's yes under the ABP), key label unchanged. Open, not blocking: E7 CLAUDE.md, E8 Pages and Signers results."
  }
 }
