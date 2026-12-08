@@ -87,7 +87,7 @@
     "compact_hook": "none: Site__Factory has no .claude/settings.json at bd2a3dd (J4)"
    },
    "guidance": [
-    "G1 (to b.maestro): add the sessions.json row for gen 2.",
+    "G1: met 2026-12-08T02:00Z: row for gen 2 in Site__Agent__Maestro account-b/sessions.json (5b07bb1, b.maestro gen 12).",
     "G2: 7f02252, a43fd64 (and gen 1's bd2a3dd) carry a co-author trailer naming a model; account rule: no model names in pushed files. Use only Agent: and Claude-Session: from here; leave pushed history as it is.",
     "G3: now.md says the licence round goes to cl-2.licence-to-operate gen 3; the issuer is gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L)."
    ],
