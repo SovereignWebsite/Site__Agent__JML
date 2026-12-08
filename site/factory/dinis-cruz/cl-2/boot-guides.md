@@ -10,6 +10,12 @@ So Guide 2 matters most for the sessions Dinis works in, and the SessionStart 'c
 
 JML side: a session past its mark is not a finding when Dinis is working in it and its compact hook is wired; record which applies (Dinis active, or on its own) and, for the first, check the hook and that a compaction is recorded in now.md with time and tokens. Past the mark, on its own, with no hand-over: a condition as before.
 
+## The compact hook is now a check for every new session (from 00:56 UTC 8 Dec)
+
+Dinis, ~00:56 UTC 8 Dec, in cl-2.aws.dev gen 1's session (session_01Kw9UwDJ1SJUY2SXqbXrBUG), as relayed by it to cl-2.jml gen 5 (not read first hand; not yet in a repository at 00:57): "yes, add the hook and let the ABP , JMP and LtO that this hook is now one of the checks and capabilities that needs to happen for all new sessions". Example: Site__Agent__AWS 324d628 (.claude/settings.json SessionStart matcher 'compact' runs tools/after-compact.sh, area mapped by key label).
+
+JML side: for every joiner and mover from now, the home repository must have the SessionStart 'compact' hook with the agent's area mapped, printing its state and licence and never a key. Missing: a condition (not blocking while the root belongs to another agent and a patch has been sent to it). This replaces 'guidance until cl-8.jml takes the runbook patch'.
+
 ## Guide 1: fresh start (joiner or mover)
 
 1. Run date -u; take every time from it.
