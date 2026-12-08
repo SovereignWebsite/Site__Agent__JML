@@ -7,7 +7,7 @@
  "asked_by": "the candidate (00:58 UTC 8 Dec)",
  "kind": "joiner (gen 1)",
  "at": "Site__Agent__Conductor dev 8c168d8 (d992b04, cdcf375); re-checked at ef9e331",
- "result": "conditions",
+ "result": "pass after follow-up",
  "checked": {
   "name_and_title": "ok: '🟣 🙋 🪄 cl-2.crm.ux@dinis (gen 1): ...' (get_session 00:58 UTC); 🟣 while onboarding",
   "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00 lists 'yes add a designer and UX agent to the CRM team')",
@@ -164,7 +164,7 @@
    "asked_by": "cl-2.licence-to-operate gen 10 (22:08 UTC); gen 3's round closes unissued",
    "kind": "mover: recycle of gen 3 (session_01Kw9UwEg8FKswKKDGQb4rce, 356,849 tokens, hand-over 642b3cb), started by cl-2.crm.conductor gen 6",
    "at": "Site__Agent__UX dev 87694a8 (f962464 swap, 6e069f8 area, 87694a8)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🪄 cl-2.crm.ux@dinis (gen 4): licence round open, waiting on reviewers and next patches' (get_session 22:09 UTC)",
     "generation_and_parent": "ok: gen 4; parent_session_id session_01Kw9UwDMtbyRcio35ZHDN35 (cl-2.crm.conductor gen 6), as setup.json says",
@@ -182,7 +182,8 @@
     "J1 (blocking): setup.json key block to gen 4's: commit f962464 (swap signed by gen 3), enc sha256:2be4bb3eba5e774b, signing sha256:96217b705388d01c, gen 3's copy at site/keys/retired/cl-2.crm.ux-gen3.json; and updated_at from date -u."
    ],
    "guidance": [],
-   "follow_up": "J1 blocking; re-check by clone when the candidate sends the commit"
+   "follow_up": "Re-check 22:10 UTC by clone of Site__Agent__UX 8729e29 (gen 4's key): J1 met (setup.json key block f962464, enc sha256:2be4bb3eba5e774b, signing sha256:96217b705388d01c, gen 3's retired copy named; updated_at 22:09Z).",
+   "rechecked_at": "2026-12-08T22:10Z"
   }
  },
  "current": "gen4"
