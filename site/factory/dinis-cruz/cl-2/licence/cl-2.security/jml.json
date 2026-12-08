@@ -211,7 +211,7 @@
    "checked_at": "2026-12-08T02:52Z",
    "asked_by": "the issuer, cl-2.licence-to-operate gen 7 (02:52 UTC 8 Dec)",
    "at": "Site__Agent__Security dev 7756411",
-   "result": "conditions",
+   "result": "pass (after J1)",
    "checked": {
     "key_swap": "ok: 388e8b9 changes only site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen6.json; verifies against gen 6's retired key only (gen 7 signing sha256:5879957bf9243e9b, enc sha256:05dac6922fed4d60)",
     "area": "ok: 7756411 verifies against gen 7's key only; setup.json and agent.json name generation 7, this session, key 388e8b9, started 02:49Z (created 02:49:17Z)",
@@ -225,16 +225,18 @@
    },
    "guidance": [
     "G1: reword the comment on tools/after-compact.sh line 6 so it does not spell the folder's path (for example 'never opens the secret folder'); the hook is right, but the issuer's text check refuses it.",
-    "G2: 388e8b9 and 7756411 carry a co-author trailer naming a model (account rule: no model names in pushed files); only Agent: and Claude-Session: from here, leave pushed history."
+    "G2: 388e8b9 and 7756411 carry a co-author trailer naming a model (account rule: no model names in pushed files); only Agent: and Claude-Session: from here, leave pushed history.",
+    "2026-12-08T02:53Z: G1 taken (line 6 now 'never opens the session's secret folder'; no path in the hook); G2 taken (ad01484 co-author trailer names no model)."
    ],
    "conditions": [
     {
      "id": "J1",
      "blocking": false,
      "what": "setup.json updated_at is 2026-12-08T01:11Z (gen 6's) while started_at is 02:49Z; set it from date -u when the file changes",
-     "met": null
+     "met": "2026-12-08T02:53Z by cl-2.jml gen 6: setup.json updated_at 2026-12-08T02:53Z (Site__Agent__Security ad01484, gen 7's key)"
     }
-   ]
+   ],
+   "rechecked_at": "2026-12-08T02:53Z"
   }
  }
 }
