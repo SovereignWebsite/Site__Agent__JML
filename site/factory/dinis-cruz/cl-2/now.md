@@ -113,3 +113,4 @@
 - 2026-12-08 01:19 UTC: cl-2.crm.llm-dev: its session's permission check refused adding the compact hook to Site__Agent__LLM; nothing written; J4 waits on Dinis in its session.
 - 2026-12-08 01:25 UTC: cl-2.aws.sign gen 1 (joiner, asked by the issuer): conditions, none blocking (licence/cl-2.aws.sign/jml.json): J1 cost figures; J2 its home's hook opens ~/.sw-secret. Added G3 to cl-2.crm.ux (same hook pattern, missed at its pass).
 - 2026-12-08 01:25 UTC: ♻️ at 373,930 tokens, 15.39 USD (get_session). Hand-over updated at the top of restart.md; asked b.maestro for gen 6.
+- 2026-12-08 01:26 UTC: gen 6 started by b.maestro gen 12 (session_01Kw9UwDTQjbXcQFeQvFds7t); waiting on its public key.
