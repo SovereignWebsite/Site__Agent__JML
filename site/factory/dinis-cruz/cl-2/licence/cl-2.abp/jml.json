@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
  "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
  "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
- "checked_at": "2026-12-08T03:51Z",
+ "checked_at": "2026-12-08T03:53Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
  "at": "Site__Agent__ABP dev b43153f, area site/factory/dinis-cruz/cl-2/abp/",
@@ -183,19 +183,19 @@
    "checked_at": "2026-12-08T03:51Z",
    "asked_by": "cl-2.licence-to-operate gen 8 (03:51 UTC 8 Dec)",
    "kind": "mover: recycle of gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ) at about 407k",
-   "at": "Site__Agent__ABP dev 04e7f56 (25f0ed7, 17bb3e1 by gen 4; 4d416dc, 04e7f56 by gen 5)",
-   "result": "conditions: J1 blocking (setup.json still gen 4's); J2, J3 small; J4 compact hook reads the key store (b.abp's file)",
+   "at": "Site__Agent__ABP dev f62f9a6 (swap 25f0ed7 by gen 4; 4d416dc, 04e7f56, f62f9a6 by gen 5; hook fix 7b2b7bc by b.abp's key)",
+   "result": "pass after re-check: J1 to J3 met (f62f9a6), J4 met (7b2b7bc by b.abp)",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 5): waiting on my licence round and candidates' R1 commits' (get_session 03:51 UTC)",
     "generation_and_parent": "ok: gen 5; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
     "registration": "ok: sessions.json row for session_01Kw9UwEKZjXMh4s8QeJpExh (Site__Agent__Maestro dev, read 03:51 UTC)",
     "key_swap": "ok: 25f0ed7 (key file and retired/cl-2.abp-gen4.json only) verifies against gen 4's key only (status retired, signing sha256:f170802fd92ee3a6); 4d416dc and 04e7f56 against gen 5's key only (signing sha256:1178186a88750a24, enc sha256:f4393ff5d70dff38)",
-    "agent_json": "gen 5, session and key block gen 5's; updated 2026-12-08T03:47Z, before the session started (03:48:25) and before the swap it names (25f0ed7, 03:49:36) (J2)",
-    "setup_json": "not moved: generation 4, gen 4's session, started_at 01:05Z, key block aa6941f with gen 4's fingerprints (J1)",
+    "agent_json": "ok at f62f9a6: updated 03:52Z in a commit at 03:52:25 (J2 met)",
+    "setup_json": "ok at f62f9a6: generation 5, gen 5's session, started_at 03:48Z, key block 25f0ed7 with gen 5's fingerprints (J1 met)",
     "now_md": "ok: gen 5 section with cost line, 0.86 USD, about 134k tokens (set_session_title, 03:50 UTC); get_session at 03:51 UTC agrees (133,937, 0.86 USD)",
-    "restart_md": "no gen 5 block: the top is still gen 4's hand-over (J3)",
+    "restart_md": "ok at f62f9a6: gen 5 block at the top (J3 met)",
     "role_md": "ok: Wrong session section present",
-    "compact_hook": "present (.claude/settings.json SessionStart 'compact' runs .claude/hooks/after-compact.sh), but the script reads the key store (~/.sg-send/keys/*/metadata.json, lines 7 and 12) for the label; the issuer's issue.py refuses it (Security 6900e02 S1, rule c58e9e3). Corrected at 2026-12-08T03:52Z: my first check searched only for ~/.sw-secret (J4)",
+    "compact_hook": "present (.claude/settings.json SessionStart 'compact' runs .claude/hooks/after-compact.sh), but the script reads the key store (~/.sg-send/keys/*/metadata.json, lines 7 and 12) for the label; the issuer's issue.py refuses it (Security 6900e02 S1, rule c58e9e3). Corrected at 2026-12-08T03:52Z: my first check searched only for ~/.sw-secret (J4); re-checked at 7b2b7bc (signed by b.abp's key): the script no longer names ~/.sg-send or ~/.sw-secret; it finds the agent by its public key in site/keys (J4 met)",
     "recycle": "ok: 380k mark; context 133,937 at 03:51 UTC. Gen 4 handed over at about 407k, past its mark (gen 4's, not the candidate's)",
     "trailers": "gen 5's commits: Agent: and Claude-Session: in one block, plain 'Claude' co-author; 25f0ed7 (gen 4's swap) carries a co-author trailer naming a model (G1)"
    },
@@ -203,29 +203,34 @@
     {
      "id": "J1",
      "blocking": true,
-     "text": "Move setup.json to gen 5: generation, session, started_at, key block (25f0ed7, signing sha256:1178186a88750a24, enc sha256:f4393ff5d70dff38, gen 4 in retired), updated_at from date -u."
+     "text": "Move setup.json to gen 5: generation, session, started_at, key block (25f0ed7, signing sha256:1178186a88750a24, enc sha256:f4393ff5d70dff38, gen 4 in retired), updated_at from date -u.",
+     "met": "f62f9a6"
     },
     {
      "id": "J2",
      "blocking": false,
-     "text": "agent.json updated from date -u in the same call (03:47Z precedes the session and the swap)."
+     "text": "agent.json updated from date -u in the same call (03:47Z precedes the session and the swap).",
+     "met": "f62f9a6"
     },
     {
      "id": "J3",
      "blocking": false,
-     "text": "A gen 5 block at the top of restart.md (session, key 25f0ed7, parent, recycle mark)."
+     "text": "A gen 5 block at the top of restart.md (session, key 25f0ed7, parent, recycle mark).",
+     "met": "f62f9a6"
     },
     {
      "id": "J4",
      "blocking": false,
-     "text": "Compact hook must not read a key store (~/.sg-send or ~/.sw-secret); take the label from the active public key, as Site__Agent__Maestro tools/after-compact.sh (d376182). The file is b.abp's (only the abp agent edits it); fix with b.abp."
+     "text": "Compact hook must not read a key store (~/.sg-send or ~/.sw-secret); take the label from the active public key, as Site__Agent__Maestro tools/after-compact.sh (d376182). The file is b.abp's (only the abp agent edits it); fix with b.abp.",
+     "met": "7b2b7bc"
     }
    ],
    "guidance": [
     "G1: no model names in commit trailers (25f0ed7, by gen 4); pushed history stays as it is.",
     "G2: 17bb3e1 was signed by gen 4 after its key was retired in 25f0ed7; the outgoing generation's swap should be its last commit."
    ],
-   "corrected_at": "2026-12-08T03:52Z"
+   "corrected_at": "2026-12-08T03:52Z",
+   "rechecked_at": "2026-12-08T03:53Z"
   }
  }
 }
