@@ -165,3 +165,4 @@
 - 2026-12-08 21:11 UTC: cl-2.crm.conductor gen 5 (mover, asked by the issuer gen 8): conditions (generations.gen5). Swap d1053ed and re-seal 1854277 by gen 4; 66c80ce, fb4ce28, e830c34 by gen 5. J1 setup.json still gen 4's (blocking); J2 agent.json times; J3 cost figures; J4 title 🟣; J5 hook (Dinis).
 - 2026-12-08 21:12 UTC: cl-2.crm.conductor gen 5 re-check (049fb3e, its key): J1 to J4 met; J5 hook open, result stays 'conditions'.
 - 2026-12-08 21:13 UTC: issuer is now cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW); gen 8 inactive. Its JML (mover, asked by itself): conditions, J1 only (setup.json started_at gen 8's). Swap d49ea37 by gen 8; 480717e by gen 9; hook ok.
+- 2026-12-08 21:14 UTC: cl-2.licence-to-operate gen 9 J1 met (4bc8b55, its key): pass after follow-up.
