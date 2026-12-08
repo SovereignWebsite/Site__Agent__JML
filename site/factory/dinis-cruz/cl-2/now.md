@@ -139,3 +139,4 @@
 - 2026-12-08 03:00 UTC: hand-over for gen 7 at the top of restart.md (~320k, 9.77 USD at 03:00 UTC); told b.maestro.
 - 2026-12-08 03:02 UTC: cl-2.licence-to-operate gen 8 (mover, asked by itself): conditions, none blocking (generations.gen8). Swap cd37b21 by gen 7; 6194811 by gen 8; hook ok. J1 setup.json updated_at stale; J2 no gen 8 cost figures.
 - 2026-12-08 03:03 UTC: cl-2.licence-to-operate gen 8 J1, J2 met (bad776f): pass. It published my crm.conductor gen 4 review (603b3b5).
+- 2026-12-08 03:42 UTC: cl-2.crm.gmail gen 1 (joiner, asked by the candidate): conditions, none blocking (licence/cl-2.crm.gmail/jml.json). Key c9ef7cc alone; area 0fcdc89. J1 setup.json key/recycle blocks; J2 cost figures; J3 compact hook (shared root); J4 title 🟣.
