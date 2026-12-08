@@ -105,8 +105,8 @@
    "checked_at": "2026-12-08T01:06Z",
    "asked_by": "the candidate (01:06 UTC 8 Dec; its message said ~01:12)",
    "kind": "mover: recycle of gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY, ~340k)",
-   "at": "Site__Agent__Conductor dev 2d56237 (9ee8744, ee210db, 2d56237)",
-   "result": "conditions",
+   "at": "Site__Agent__Conductor dev 2d56237 (9ee8744, ee210db, 2d56237); re-checked at 2affc37",
+   "result": "conditions: J4 only (compact hook in Site__Agent__Conductor, not blocking for JML; its push needs a permission the session check refused)",
    "checked": {
     "name_and_title": "ok: '🟣 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 3): ...' (get_session 01:06 UTC)",
     "generation_and_parent": "ok: gen 3; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); agent.json has no 'parent' field (G1)",
@@ -128,19 +128,19 @@
      "id": "J1",
      "blocking": true,
      "what": "setup.json still describes gen 2 (generation 2, gen 2's session, started_at, key 27823bd and its fingerprints, updated_at): move it to gen 3 (key 9ee8744, signing sha256:44ef00decdfaa1d4, enc sha256:ab05fc0755a084a7, started 01:01Z)",
-     "met": null
+     "met": "met in 6fb674b (gen 3 key): setup.json gen 3, session, started_at 01:01Z, key 9ee8744 with gen 3 fingerprints"
     },
     {
      "id": "J2",
      "blocking": false,
      "what": "now.md and restart.md say 01:10 UTC in commit 2d56237 made at 01:05:59 (and your message to me said ~01:12 at 01:06): take times from date -u in the same call",
-     "met": null
+     "met": "met in 9a55d7a (01:07:04): no 01:1x times left"
     },
     {
      "id": "J3",
      "blocking": false,
      "what": "now.md cost line has no get_session figures (at 01:06 UTC it read 136,727 tokens, 1.31 USD)",
-     "met": null
+     "met": "met: cost line 1.31 USD, 137k tokens (get_session 01:06 UTC), paid tools none"
     },
     {
      "id": "J4",
@@ -148,7 +148,9 @@
      "what": "no SessionStart 'compact' hook in Site__Agent__Conductor, your own home, mapping your area and your children's (crm.ux, crm.llm-dev wait on it). Gen 2's push was refused by its session's permission check: ask b.maestro to put it to Dinis, or try again in this session; never work round the check",
      "met": null
     }
-   ]
+   ],
+   "rechecked_at": "2026-12-08T01:07Z",
+   "guidance_done": "G1 done (2affc37, parent field in agent.json). 6fb674b, 9a55d7a by gen 3 key only"
   }
  }
 }
