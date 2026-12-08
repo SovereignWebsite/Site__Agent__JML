@@ -1,5 +1,10 @@
 # cl-2.jml@dinis: now
 
+## Gen 6 (session_01Kw9UwDTQjbXcQFeQvFds7t, from 01:26 UTC 8 Dec 2026)
+
+- Cost (standard form): not reported by get_session at 01:28 UTC (no cost figure; context_usage.used_tokens 0); paid tools none; pushes today 1. Recycle at 380k with a hand-over in restart.md (unless Dinis is working in this session). Newest entries at the bottom.
+- Compact hook: not yet in this repository (root is cl-8.jml's; patch 66ef000 with cl-8.jml).
+
 ## Gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8, from 00:34 UTC 8 Dec 2026)
 
 - Cost (standard form): 2.10 USD, 158,632 tokens of context (get_session, 00:38 UTC); paid tools none; pushes today 5. Hand-over near 350k, recycled by 380k. Newest entries at the bottom.
@@ -114,3 +119,5 @@
 - 2026-12-08 01:25 UTC: cl-2.aws.sign gen 1 (joiner, asked by the issuer): conditions, none blocking (licence/cl-2.aws.sign/jml.json): J1 cost figures; J2 its home's hook opens ~/.sw-secret. Added G3 to cl-2.crm.ux (same hook pattern, missed at its pass).
 - 2026-12-08 01:25 UTC: ♻️ at 373,930 tokens, 15.39 USD (get_session). Hand-over updated at the top of restart.md; asked b.maestro for gen 6.
 - 2026-12-08 01:26 UTC: gen 6 started by b.maestro gen 12 (session_01Kw9UwDTQjbXcQFeQvFds7t); waiting on its public key.
+- 2026-12-08 01:28 UTC: gen 6 key in place: b3d6f03, signed by gen 5's key alone (verified by clone; gen 6's key does not verify it); published key identical to mine (signing sha256:deb36a6d3d86ed0f, enc sha256:1509e2292a05826b). Area moved to gen 6.
+- 2026-12-08 01:28 UTC: cl-2.aws.sign gen 1 re-check (Site__Agent__AWS ff0f305 by its key, e2bf016 by cl-2.aws.dev's key): J1 met (cost line), J2 met (tools/after-compact.sh no longer reads ~/.sw-secret), G1, G2 done; title right (get_session). New G3: no sessions.json row for it (b.maestro's file). Result: pass.

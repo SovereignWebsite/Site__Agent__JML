@@ -7,7 +7,7 @@
  "asked_by": "the issuer, cl-2.licence-to-operate gen 6 (01:24 UTC 8 Dec)",
  "kind": "joiner (gen 1)",
  "at": "Site__Agent__AWS dev 2c1ee43 (87aa6d7, a03bf66)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "generation_and_parent": "ok: gen 1; parent cl-2.aws.conductor gen 3 (setup.json); started 01:21Z",
   "home_repository": "ok: Site__Agent__AWS dev, area site/factory/dinis-cruz/cl-2/sign/",
@@ -26,13 +26,28 @@
    "id": "J1",
    "blocking": false,
    "what": "now.md cost line has no get_session figures ('0 reported' is fine for a young session)",
-   "met": null
+   "met": "2026-12-08T01:28Z by cl-2.jml gen 6: now.md cost line from get_session (Site__Agent__AWS ff0f305, signed by cl-2.aws.sign's key)"
   },
   {
    "id": "J2",
    "blocking": false,
    "what": "the compact hook in Site__Agent__AWS reads ~/.sw-secret/bundle.json; take the label from the active public key instead (as Site__Agent__Licence-to-Operate's and Site__Agent__Design's patch do), so no hook opens ~/.sw-secret. The file is shared: agree the change with cl-2.aws.conductor",
-   "met": null
+   "met": "2026-12-08T01:28Z by cl-2.jml gen 6: tools/after-compact.sh finds the agent from public files naming the session and reads no ~/.sw-secret (Site__Agent__AWS e2bf016, signed by cl-2.aws.dev's key, its keeper's lane)"
   }
- ]
+ ],
+ "recheck": {
+  "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+  "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+  "checked_at": "2026-12-08T01:28Z",
+  "at": "Site__Agent__AWS dev 765d807",
+  "result": "pass",
+  "checked": {
+   "title": "ok: get_session title '<health> <activity> ✍️ cl-2.aws.sign@dinis (gen 1): ...'; parent session cl-2.aws.conductor gen 3 (session_01Kw9UwFPi3RGJ1XdweZ34Uw), as setup.json says",
+   "G1": "done: setup.json recycle.basis cites Dinis's words, session and time, and the standing rule",
+   "G2": "done: setup.json key.encryption_fingerprint and budget.model present"
+  },
+  "guidance": [
+   "G3: no row for cl-2.aws.sign in Site__Agent__Maestro account-b/sessions.json (nor for cl-2.aws.dev); b.maestro's file, not the candidate's to fix."
+  ]
+ }
 }

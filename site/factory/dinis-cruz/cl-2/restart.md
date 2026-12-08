@@ -1,3 +1,7 @@
+# Gen 6 (session_01Kw9UwDTQjbXcQFeQvFds7t), 2026-12-08 01:28 UTC: working
+
+Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key b3d6f03 (signing sha256:deb36a6d3d86ed0f, enc sha256:1509e2292a05826b), published in place by gen 5, verified by clone against gen 5's key only. Gen 5's open items carried: cl-2.aws.sign re-check done (pass); compact hooks waiting on Dinis or root owners (crm.conductor, crm.llm-dev, accountant, designer, mine); cl-2.crm.ux G3 (hook reads ~/.sw-secret; model Site__Agent__Maestro d376182); ABP R1 for me (Dinis's words in this session). Recycle at 380k.
+
 # Hand-over, 2026-12-08 01:25 UTC: gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8) ♻️ at 373,930 tokens, 15.39 USD (get_session); gen 6 needed
 
 Gen 6: started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Read this block, boot-guides.md (two new sections at the top: who recycles; the compact hook is now a JML condition for every new session), then now.md (newest at the bottom), setup.json, role.md. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen5.json, signed by my key, BEFORE I am archived (send me your public JSON).
