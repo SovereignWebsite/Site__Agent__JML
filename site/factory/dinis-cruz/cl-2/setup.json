@@ -67,12 +67,18 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-08T00:39Z",
+ "updated_at": "2026-12-08T00:40Z",
  "credentials_used": {
   "used": [
-   "GitHub (session)"
+   "GitHub (session source, push to Site__Agent__JML dev; clones of other repositories)",
+   "my own session signing key (made by tools/setup-signing.sh, held outside the repository; never read or printed)"
   ],
-  "not_used": "no other credential"
+  "present_not_used": [
+   "connectors attached to this session (mail, drive, documents, media and voice tools): none called",
+   "preinstalled cloud CLIs (gcloud, bq, gsutil) and any cloud credentials they may carry: not used, not inspected",
+   "vault keys: none held"
+  ],
+  "not_inspected": "a listing of environment credential names was refused by the session's safety check at 00:40 UTC 8 Dec; I did not work round it, so the list above is from the session's tool list and environment notes, not from inspection"
  },
  "role_file": "role.md next to this file",
  "compact_hook": "not yet in Site__Agent__JML: the root is cl-8.jml's; patch sent (outbox 66ef000), routed by b.maestro gen 12 to cl-8.maestro, cl-8 on hold to ~13:00 UTC 8 Dec",
