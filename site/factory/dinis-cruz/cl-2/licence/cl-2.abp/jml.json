@@ -138,8 +138,8 @@
    "checked_at": "2026-12-08T01:08Z",
    "asked_by": "the candidate (01:07 UTC 8 Dec)",
    "kind": "mover: recycle of gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S)",
-   "at": "Site__Agent__ABP dev 7f26086 (aa6941f, 7f26086)",
-   "result": "conditions",
+   "at": "Site__Agent__ABP dev 7f26086 (aa6941f, 7f26086); re-checked at 4bdb1e2",
+   "result": "pass",
    "checked": {
     "name_and_title": "title '🟢 waiting on an agent 🛡️ cl-2.abp@dinis (gen 4): ...' (get_session 01:07 UTC): the activity is words, not ⏳ (J3)",
     "generation_and_parent": "ok: gen 4; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json says",
@@ -158,21 +158,22 @@
      "id": "J1",
      "blocking": false,
      "what": "setup.json key.commit still names 84f3cd5 (gen 3's swap) and updated_at is 2026-12-07T23:21Z: name aa6941f and set updated_at from date -u",
-     "met": null
+     "met": "met in 4bdb1e2: key.commit aa6941f, updated_at 01:09Z (commit 01:09:19)"
     },
     {
      "id": "J2",
      "blocking": false,
      "what": "now.md gen 4 cost line says 'about 40k tokens'; get_session at 01:07 UTC read 135,655 tokens and 0.87 USD: take the figures from get_session",
-     "met": null
+     "met": "met in 4bdb1e2: cost line 0.87 USD, 135,655 tokens. My reading was partly wrong: the 'about 40k' line I cited is gen 1's, not gen 4's; the gen 4 line was missing"
     },
     {
      "id": "J3",
      "blocking": false,
      "what": "title activity is written 'waiting on an agent' instead of ⏳ (Site__Agent__Maestro CLAUDE.md title format)",
-     "met": null
+     "met": "met: title '🟢 ▶️ 🛡️ cl-2.abp@dinis (gen 4): ...' (get_session 01:09 UTC)"
     }
-   ]
+   ],
+   "rechecked_at": "2026-12-08T01:09Z"
   }
  }
 }
