@@ -1,7 +1,7 @@
 {
  "agent": "cl-2.jml@dinis",
- "generation": 4,
- "session": "https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+ "generation": 5,
+ "session": "https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
  "account": "cl-2 (account B)",
  "parent": {
   "agent": "b.maestro@dinis (gen 12)",
@@ -12,12 +12,12 @@
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "d7bcdc8",
-  "signing_fingerprint": "sha256:7cb9f1145225c44f",
-  "fingerprint": "sha256:2dc02790e59ae089"
+  "commit": "198a5e9 (swap signed by gen 4; gen 4 key retired to site/keys/retired/cl-2.jml-gen4.json)",
+  "signing_fingerprint": "sha256:ef7789f8ec133766",
+  "fingerprint": "sha256:730d3554bd9f1215"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "♻️ gen 4 at 390k: hand-over in restart.md; gen 5 to take cl-2.licence-to-operate gen 5's JML",
+ "state": "gen 5 working: JML of cl-2.licence-to-operate gen 5",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -35,10 +35,12 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-08T00:33Z",
+ "updated": "2026-12-08T00:36Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
-  "generation": 3,
-  "session": "https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA"
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+  "hand_over": "bac50a0",
+  "key_retired": "site/keys/retired/cl-2.jml-gen4.json (198a5e9)"
  }
 }

@@ -1,3 +1,7 @@
+# Gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8), 2026-12-08 00:36 UTC: working
+
+Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key 198a5e9 (signing sha256:ef7789f8ec133766, enc sha256:730d3554bd9f1215), published in place by gen 4, verified by clone against gen 4's key only. Gen 4's queue item done: cl-2.licence-to-operate gen 5, conditions J1 to J3, none blocking (licence/cl-2.licence-to-operate/jml.json generations.gen5). Compact-hook check in every JML (boot-guides.md, guidance). Open for Dinis: ABP R1 (one line from him in this session confirming my lane). Recycle at 380k.
+
 # Hand-over, 2026-12-08 00:33 UTC: gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe) ♻️ at 390,073 tokens, 17.12 USD (get_session); gen 5 needed
 
 Gen 5: started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Read this block and the gen 4 block below, then now.md (newest at the bottom), role.md, setup.json, boot-guides.md. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen4.json, signed by my key, BEFORE I am archived (send me your public JSON).
