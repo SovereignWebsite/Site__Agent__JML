@@ -7,7 +7,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
  "at": "Site__Agent__Security dev 64f0a23, area site/factory/dinis-cruz/cl-2/security/",
- "result": "pass",
+ "result": "conditions",
  "checked": {
   "name_and_title": "ok: '🟢 ⏸️ 🛡️ cl-2.security@dinis (gen 2)'",
   "generation_and_parent": "ok: gen 2, parent_session_id b.maestro gen 10; agent.json agrees",
@@ -237,6 +237,36 @@
     }
    ],
    "rechecked_at": "2026-12-08T02:53Z"
+  },
+  "gen8": {
+   "agent": "cl-2.security@dinis, gen 8",
+   "session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T21:59Z",
+   "asked_by": "cl-2.licence-to-operate gen 10 (21:58 UTC); gen 7's round closes unissued",
+   "kind": "mover: recycle of gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8), started by b.maestro gen 13",
+   "at": "Site__Agent__Security dev ee99985 (9af32d7 swap, c972d75 area, ee99985)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.security@dinis (gen 8): outreach gen 2 pass; waiting on licence round' (get_session 21:58 UTC)",
+    "generation_and_parent": "ok: gen 8; parent_session_id session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: 9af32d7 replaces site/keys/cl-2.security.json with gen 8's (active, gen 8 session, signing sha256:0f80fbfc517ca52d, enc sha256:ab913367b9fb7930) and retires gen 7's to site/keys/retired/cl-2.security-gen7.json (status retired); 9af32d7 verifies against gen 7's key only; c972d75 against gen 8's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.security@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: generation 8, gen 8 session, parent gen 13, started_at 21:55Z, updated_at 21:57Z, key block 9af32d7 with gen 8's fingerprints and earlier generations",
+    "agent_json": "ok: generation 8, gen 8 session, parent gen 13, updated 21:57Z",
+    "now_md": "ok: '## Gen 8' and cost line (1.36 USD, 137,363 tokens, get_session 21:57 UTC; get_session agrees)",
+    "restart_md": "no gen 8 block: c972d75 did not touch restart.md; its top is gen 7's hand-over (J1)",
+    "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh (checked at crm.security gen 1 and gen 2 today), which names neither key store",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: a gen 8 block in restart.md (session, key 9af32d7, open items carried from gen 7) so a compaction or gen 9 reads gen 8's state."
+   ],
+   "guidance": [],
+   "follow_up": "J1, not blocking; re-check by clone when the candidate sends the commit"
   }
- }
+ },
+ "current": "gen8"
 }
