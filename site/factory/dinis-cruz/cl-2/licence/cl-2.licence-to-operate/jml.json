@@ -166,6 +166,33 @@
     "G2: agent.json has no started_at (setup.json does). Done (c8bb564)."
    ],
    "conditions": []
+  },
+  "gen7": {
+   "agent": "cl-2.licence-to-operate@dinis",
+   "session": "https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L",
+   "kind": "mover (gen 6 to gen 7)",
+   "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+   "checked_at": "2026-12-08T01:30Z",
+   "asked_by": "the candidate (01:30 UTC 8 Dec)",
+   "at": "Site__Agent__Licence-to-Operate dev 495309d",
+   "result": "pass",
+   "checked": {
+    "key_swap": "ok: 4635165 changes only site/keys/cl-2.licence-to-operate.json and site/keys/retired/cl-2.licence-to-operate-gen6.json; verifies against gen 6's retired key only, not gen 7's",
+    "area": "ok: 495309d verifies against gen 7's key only (signing sha256:43b378b66c9c8895, enc sha256:40a84bd1bafb7bc8); setup.json and agent.json name generation 7, this session, key 4635165 and both fingerprints",
+    "generation_and_parent": "ok: gen 7, parent b.maestro gen 12; started 01:27Z (get_session created 01:27:04Z)",
+    "title": "ok: get_session '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 7): ...'",
+    "registration": "ok: row for session_01Kw9UwCR3poaRaKQxFAKh4L in Site__Agent__Maestro account-b/sessions.json",
+    "recycle": "ok: 380k, hand-over in restart.md, successor started by b.maestro",
+    "cost_line": "ok: now.md gen 7 section, 135,377 tokens, 1.23 USD at 01:29 UTC (matches get_session)",
+    "role": "ok: 'Wrong session' present",
+    "compact_hook": "ok: .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh; maps the area by the active key file; no ~/.sw-secret read"
+   },
+   "guidance": [
+    "G1: setup.json updated_at 01:30Z sits in a commit made at 01:29:19; within the usual container clock difference, noted only.",
+    "G2: lane confirmation from Dinis is still gen 2's; ABP's matter, not a JML condition."
+   ],
+   "conditions": []
   }
  }
 }
