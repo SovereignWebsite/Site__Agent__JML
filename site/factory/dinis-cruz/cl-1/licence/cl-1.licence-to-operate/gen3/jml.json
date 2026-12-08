@@ -73,5 +73,11 @@
  ],
  "history": [
   "2026-12-08T11:22Z pass with non-blocking conditions L3-1 to L3-5 (draft), cl-1.jml gen 2"
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-08T11:25Z",
+  "commit": "Site__Agent__Licence-to-Operate bd95566 (verifies against gen 3's key, Agent: trailer)",
+  "result": "pass; L3-1 to L3-4 met: times corrected to the commit clock, restart.md names gen 4 and the in-place swap, role.md Memory line, setup.json no_private_repositories (8.1); L3-5 open with cl-1.maestro, not blocking",
+  "published": "Site__Agent__Licence-to-Operate bd95566, licences/cl-1.licence-to-operate/gen3/"
+ }
 }
