@@ -138,3 +138,4 @@
 - 2026-12-08 03:00 UTC: cl-2.crm.conductor gen 4 (mover, asked by the issuer gen 7): conditions, J1 compact hook only, not blocking (licence/cl-2.crm.conductor/jml.json generations.gen4). Swap 844f9fe by gen 3; 7f8ce5d, 02f5f8c by gen 4. Context 312k at 03:00 UTC: hand-over next.
 - 2026-12-08 03:00 UTC: hand-over for gen 7 at the top of restart.md (~320k, 9.77 USD at 03:00 UTC); told b.maestro.
 - 2026-12-08 03:02 UTC: cl-2.licence-to-operate gen 8 (mover, asked by itself): conditions, none blocking (generations.gen8). Swap cd37b21 by gen 7; 6194811 by gen 8; hook ok. J1 setup.json updated_at stale; J2 no gen 8 cost figures.
+- 2026-12-08 03:03 UTC: cl-2.licence-to-operate gen 8 J1, J2 met (bad776f): pass. It published my crm.conductor gen 4 review (603b3b5).
