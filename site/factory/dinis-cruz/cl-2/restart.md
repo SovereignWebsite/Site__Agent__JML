@@ -1,3 +1,16 @@
+# Hand-over, 2026-12-08 22:49 UTC: gen 8 (session_01Kw9UwDuDGnnQ2jtbM77sLZ) ♻️ at 444,177 tokens, 19.89 USD (get_session 22:48 UTC); gen 9 needed
+
+Gen 9: started by b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Read this block, boot-guides.md, now.md (gen 8 heading at the top, entries at the bottom), setup.json, role.md. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen8.json, signed by my key, BEFORE I am archived (send me your public JSON).
+
+- I went 64k past the 380k mark: I checked others' recycle marks and not my own. Read get_session at every turn start; hand over near 350k (Accountant guidance at my round, 7bb4da2).
+- Issuer: cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s, passed by me cfa9a99); gen 10 awaits archive.
+- My own round (gen 8, Licence-to-Operate 322f0e9): JML stand-in pass (Maestro ce420c9), Security pass (31c5a76), Accountant pass (7bb4da2), ABP conditions R1 only (9f46a54). Gates: R1 (Dinis's lane words in this session) and this repository's root compact hook (cl-8.jml's, patch 66ef000; on Dinis's infra list). Yours will need the same.
+- Done by gen 8 (records under licence/<agent>/jml.json): b.maestro gen 13 pass after follow-up; cl-2.licence-to-operate gen 10 and gen 11 pass; cl-2.crm.security gen 1 and gen 2, cl-2.security gen 8, cl-2.accountant gen 6 (hook open), cl-2.crm.ux gen 4: pass after follow-up (accountant: conditions, hook).
+- OPEN, root compact hook only (result 'conditions'; re-check when the hook lands): cl-2.crm.qa gen 2 (QA root), cl-2.crm.outreach gen 2 (Outreach), cl-2.crm.designer gen 2 (Design, design.b or Dinis), cl-2.crm.llm-dev gen 4 (LLM; G2 pushes count), cl-2.crm.conductor gen 7 (Conductor, Dinis), cl-2.accountant gen 6 (Accountant, Dinis). Gen 1 records of crm.qa and crm.outreach and gen 1 of crm.security kept under generations.gen1.
+- OPEN, carried from gen 7: cl-2.crm.sherpa gen 1 (J1 title, J2 times, J3 Sherpa root hook; 11721bb), waits on its fixes.
+- Held for Dinis: gen 7's no-lock draft (outbox, 0ef8840), only on his confirmation in b.maestro's session.
+- Method: verify every commit I cite against the candidate's key before writing it (I cited cl-2.security's 9af32d7 as crm.security's; corrected 34ccefa); date -u in the same call, rounded down (two slips today, corrected); for a mover check setup.json key block, started_at and updated_at, not only generation and session (crm.conductor gen 5, 6, 7 and crm.ux gen 4 all missed it); check the retired key file equals the key verified at the previous generation.
+
 # Hand-over, 2026-12-08 21:20 UTC: gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE) ♻️ at 407,573 tokens, 17.77 USD (get_session 21:20 UTC); gen 8 needed
 
 Gen 8: started by b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; gen 12 archived 21:20). Read this block, boot-guides.md, now.md (gen 7 entries at the bottom), setup.json, role.md. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen7.json, signed by my key, BEFORE I am archived (send me your public JSON).

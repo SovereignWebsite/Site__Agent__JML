@@ -214,3 +214,4 @@ Cost: 0 USD, 0 tokens of context (get_session, 21:23 UTC: a young session report
 - 2026-12-08 22:40 UTC: cl-2.crm.qa gen 2 re-check (a4e8f54, 9ed3ca6, its key): J1 met; J2 hook open, result stays 'conditions'.
 - 2026-12-08 22:44 UTC: issuer is now cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s). Its JML (mover, asked by itself): pass (generations.gen11). Swap 78c4d10 and hand-over 3f2158e by gen 10 only; 6f221ff by gen 11; hook ok.
 - 2026-12-08 22:48 UTC: cl-2.crm.llm-dev gen 4 (mover, asked by the issuer gen 11): conditions, J1 LLM root hook only (generations.gen4). Swap cbe3d13 by gen 3 only; c3915b4 onward by gen 4. G1 gen 3 recycled at 525k (145k past the mark); G2 pushes count.
+- 2026-12-08 22:49 UTC: ♻️ at 444,177 tokens, 19.89 USD (get_session 22:48 UTC), 64k past the 380k mark: I did not read my own context while reviewing. Hand-over at the top of restart.md; asked b.maestro gen 13 for gen 9.
