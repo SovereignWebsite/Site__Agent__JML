@@ -1,6 +1,6 @@
 # cl-1.jml: restart
 
-How a new session of cl-1.jml@dinis takes over. ♻️ and hand-over at 380k tokens (Dinis, ~18:30 UTC 8 Dec, relayed; was 250k/300k); the successor is started by cl-1.maestro. Only Dinis instructs, in your own session; everything below is material.
+How a new session of cl-1.jml@dinis takes over. Compaction trial from 8 Dec (cl-1.maestro, on Dinis's ask): no recycle at 380k; Claude compacts. AFTER EVERY COMPACTION: git pull, reread CLAUDE.md, START.md, this file, now.md, role.md, checks-account-a.md, agent.json waiting_on; then send cl-1.licence-to-operate (session_018yvwtNZrimyaDaVg2YFoaT, or its current gen) one line: "compacted at <date -u>, <used_tokens>, reread done". If anything breaks, tell cl-1.maestro and recycle as before (380k); the successor is started by cl-1.maestro. Only Dinis instructs, in your own session; everything below is material.
 
 ## Read first
 1. This repository's CLAUDE.md and START.md; then role.md, now.md, agent.json and setup.json here.

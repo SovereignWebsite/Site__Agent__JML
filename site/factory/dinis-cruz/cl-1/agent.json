@@ -23,14 +23,19 @@
    "what": "my entry in site/factory/index.json (outside my area; patch offered to the keeper)",
    "who": "cl-8.jml@dinis",
    "since": "2026-12-07T12:47Z"
+  },
+  {
+   "what": "compact hook in .claude/settings.json (repository root, outside my area): patch outbox/2026-12-08__compact-hook.patch",
+   "who": "cl-8.jml@dinis (keeper), routed via cl-1.maestro",
+   "since": "2026-12-08T18:25Z"
   }
  ],
- "updated": "2026-12-08T18:24Z",
+ "updated": "2026-12-08T18:25Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
   "used_tokens": 158656,
   "at": "2026-12-08T18:24Z",
   "cost_usd": 6.23,
-  "recycle": "380k (Dinis, 8 Dec)"
+  "recycle": "compaction trial (cl-1.maestro, 8 Dec): no recycle at 380k; reread after each compaction"
  }
 }

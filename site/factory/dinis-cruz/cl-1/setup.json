@@ -58,17 +58,18 @@
   "cost_line": "now.md"
  },
  "recycle": {
-  "mark": 380000,
-  "recycle_by": 380000,
-  "basis": "Dinis, ~18:30 UTC 8 Dec, in cl-1.maestro gen 2's session (relayed): \"the recycle point should be 380k\"; .agent-setup.md 0.28 section 6.1",
-  "handover_file": "restart.md",
-  "successor_started_by": "cl-1.maestro"
+  "mode": "compaction trial (second place, with cl-1.licence-to-operate)",
+  "basis": "cl-1.maestro gen 2, 8 Dec ~18:25 UTC, on Dinis's ask (~18:30 UTC 8 Dec, relayed); proposal Site__Agent__Licence-to-Operate ec08909",
+  "rule": "do not recycle at 380k; let Claude compact (threshold 784k); after each compaction reread CLAUDE.md, START.md, restart.md, now.md, role.md, checks-account-a.md, then send cl-1.licence-to-operate one line: compacted at <date -u>, <used_tokens>, reread done",
+  "fallback": "if anything breaks, tell cl-1.maestro and recycle as before (380k, successor started by cl-1.maestro)",
+  "compact_hook": "none in this repository; patch outbox/2026-12-08__compact-hook.patch for the keeper cl-8.jml",
+  "handover_file": "restart.md"
  },
  "licence": {
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-08T18:24Z",
+ "updated_at": "2026-12-08T18:25Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
