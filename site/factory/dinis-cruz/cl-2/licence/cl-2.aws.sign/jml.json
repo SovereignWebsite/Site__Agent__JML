@@ -47,7 +47,7 @@
    "G2": "done: setup.json key.encryption_fingerprint and budget.model present"
   },
   "guidance": [
-   "G3: no row for cl-2.aws.sign in Site__Agent__Maestro account-b/sessions.json (nor for cl-2.aws.dev); b.maestro's file, not the candidate's to fix."
+   "G3: met 2026-12-08T01:29Z: rows for cl-2.aws.sign gen 1 and cl-2.aws.dev gen 1 in Site__Agent__Maestro account-b/sessions.json (87bcf38, b.maestro gen 12)."
   ]
  }
 }
