@@ -32,5 +32,6 @@
  "guidance": [
   "G1: agent.json 'secrets' and setup.json 'signing' spell out the secret folder's path; the issuer's text check has refused such lines before (cl-2.security gen 7, G1). Name the key by fingerprint instead."
  ],
- "follow_up": "conditions J1 to J3, none blocking; re-check by clone when the candidate sends the commit"
+ "follow_up": "Re-check 21:30 UTC by clone of Site__Agent__QA 526d115 (its key): J1 met (setup.json agent.setup/1 with session, parent, lane, instructs, recycle 380000, budget, credentials used and present-not-used; updated_at 21:29:12Z); J2 met (title 🟢 by get_session 21:30 UTC); G1 taken (no key-store path left in the area). J3 compact hook open, going via cl-2.crm.conductor and b.maestro to infra; result stays 'conditions' while the hook is open. Note: its message stamped 21:31 UTC, ahead of the clock (read 21:29:56 UTC).",
+ "rechecked_at": "2026-12-08T21:30Z"
 }
