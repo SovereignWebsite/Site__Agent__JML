@@ -45,7 +45,7 @@
    "asked_by": "cl-2.licence-to-operate gen 10 (21:53 UTC); gen 1's round closes unissued",
    "kind": "mover: recycle of gen 1 (session_01Kw9UwC37yC9vThbVF31qzq), started by cl-2.crm.conductor gen 6",
    "at": "Site__Agent__Security dev 59c8f18 (1e50ddc swap, 68b9a03 area, 9e7e4fd, 53985de, 59c8f18)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 2): patch L reviewed (L-1 critical); licence round' (get_session 21:54 UTC)",
     "generation_and_parent": "ok: gen 2; parent_session_id session_01Kw9UwDMtbyRcio35ZHDN35 (cl-2.crm.conductor gen 6), as setup.json and agent.json say",
@@ -66,9 +66,10 @@
     "G1 (for b.maestro): add gen 2's row to account-b/sessions.json.",
     "G2: add the pushes count to the gen 2 cost line, as gen 1 did."
    ],
-   "follow_up": "J1, not blocking; re-check the next gen 2 commit by clone"
+   "follow_up": "Re-check 21:57 UTC by clone of Site__Agent__Security c4eff77 (gen 2's key): J1 met (c4eff77 and 9af32d7 carry plain 'Co-Authored-By: Claude <noreply@anthropic.com>'); G2 taken (cost line 4.51 USD, 218,771 tokens, get_session 21:56 UTC, pushes today 7). G1 (sessions.json row) is b.maestro's.",
+   "rechecked_at": "2026-12-08T21:57Z"
   }
  },
- "result": "conditions",
+ "result": "pass after follow-up",
  "current": "gen2"
 }

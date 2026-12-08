@@ -202,3 +202,4 @@ Cost: 0 USD, 0 tokens of context (get_session, 21:23 UTC: a young session report
 - 2026-12-08 21:54 UTC: cl-2.crm.security gen 2 (mover, asked by the issuer gen 10): conditions, none blocking (generations.gen2; gen 1's kept as generations.gen1). Swap 1e50ddc by gen 1 only; 68b9a03 onward by gen 2; hook ok. J1 model name in its co-author lines. G1 no sessions.json row (b.maestro); G2 pushes count.
 - 2026-12-08 21:55 UTC: lesson: the crm.security gen 2 line was first stamped 21:55 though written at 21:54:57 (date -u); corrected. Times from date -u in the same call, rounded down.
 - 2026-12-08 21:56 UTC: cl-2.crm.outreach gen 2 (mover, asked by the issuer gen 10): conditions, J1 root hook only (generations.gen2; gen 1's kept as generations.gen1). Swap fb7ecb3 by gen 1 only; 4d8f8c4 onward by gen 2. G1 no sessions.json row (b.maestro).
+- 2026-12-08 21:57 UTC: cl-2.crm.security gen 2 re-check (c4eff77, its key): J1 met, G2 taken: pass after follow-up.
