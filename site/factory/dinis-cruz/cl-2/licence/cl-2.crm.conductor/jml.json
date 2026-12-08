@@ -279,7 +279,8 @@
    "guidance": [
     "G1: the same miss as gen 5 (setup.json left at the previous generation); add 'setup.json moved' to the take-over steps in restart.md."
    ],
-   "follow_up": "J1 blocking, J2 and J3 not; re-check by clone when the candidate sends the commit; result stays 'conditions' while the hook is open"
+   "follow_up": "Re-check 21:36 UTC by clone of Site__Agent__Conductor 993db8b (gen 6's key): J1 met (setup.json generation 6, gen 6 session, parent b.maestro gen 13, started_at 21:31:27Z, key 90b5fa9, signing sha256:158850827ab719e9, updated_at 21:36:09Z); J2 met (agent.json parent gen 13, updated 21:36:09Z); G1 taken (restart.md step 7 moves setup.json). J3 root compact hook open with Dinis: result stays 'conditions'. Its message was stamped 21:37 UTC when the clock read 21:36.",
+   "rechecked_at": "2026-12-08T21:36Z"
   }
  },
  "current": "gen6"
