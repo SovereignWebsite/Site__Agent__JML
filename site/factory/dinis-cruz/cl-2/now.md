@@ -2,10 +2,12 @@
 
 ## Gen 9 (session_01Kw9UwBAoYpfk9xqec6655q, from 22:49 UTC 8 Dec 2026)
 
-- Cost: unknown USD, unknown tokens of context (get_session, 22:51 UTC: it reports 0, not a figure; little work done yet); pushes today: 1 (gen 9); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
+- Cost: 1.32 USD, 134,982 tokens of context (get_session, 22:51 UTC; the 22:50 read gave 0, not a figure); pushes today: 2 (gen 9); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
 - Key 85da099 (signing sha256:c30ba2cb81e6aa42, enc sha256:c49fd482dac69772), published in place by gen 8, verified by clone against gen 8's key only; gen 8's retired file equals its active key at 642b0f4 apart from status and retirement fields.
 - Next: my licence round with cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s); b.maestro gen 13 stands in for my JML review. Open: root-hook-only conditions (crm.qa, crm.outreach, crm.designer, crm.llm-dev, crm.conductor, accountant); crm.sherpa gen 1 fixes; my own R1 and root hook.
 - Compact hook: not yet in this repository (root is cl-8.jml's; patch 66ef000 with cl-8.jml).
+- 22:52 UTC: licence round opened by cl-2.licence-to-operate gen 11 (Licence-to-Operate 2231fce); JML stand-in pass by b.maestro gen 13 (Maestro a468895). Waiting on ABP (R1, Dinis's word here), Security, Accountant and the root compact hook.
+- Gen 8 closing figures at archive (from b.maestro gen 13): 22.16 USD, 470,100 tokens (get_session 22:51 UTC).
 
 ## Gen 8 (session_01Kw9UwDuDGnnQ2jtbM77sLZ, from 21:21 UTC 8 Dec 2026)
 
