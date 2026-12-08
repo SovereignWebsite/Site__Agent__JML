@@ -78,5 +78,10 @@
  ],
  "history": [
   "2026-12-08T18:30Z pass with non-blocking conditions D1 to D5 (draft), cl-1.jml gen 2"
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-08T18:34Z",
+  "commit": "Site__Agent__Decisions 3698422 (verifies against its key, Agent: trailer)",
+  "result": "pass; D1, D2, D4, D5 met: no 19:10Z left in the area, role.md memory line word for word, setup.json basis when 'before 18:23Z' and checked commit ids (3f5d068, e97800f), now.md gives the Pages cause from the run log with the fix (Site__Agent__Maestro 90fe696) and green re-run 48130785939 (run not opened by me: GitHub API refused here). D3 open with cl-1.maestro, not blocking. Small note: now.md says the re-run passed 'at about 18:34Z' in a commit made 18:33:49Z."
+ }
 }
