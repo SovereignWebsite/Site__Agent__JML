@@ -176,6 +176,31 @@
     "G3: put a figure in the cost line once get_session reports one."
    ],
    "conditions": []
+  },
+  "gen6": {
+   "agent": "cl-2.security@dinis, gen 6",
+   "session": "https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj",
+   "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+   "checked_at": "2026-12-08T01:12Z",
+   "asked_by": "the candidate (01:12 UTC 8 Dec)",
+   "kind": "mover: recycle of gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+   "at": "Site__Agent__Security dev d31cbb9 (7d0b0eb, d31cbb9)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ▶️ 🔐 cl-2.security@dinis (gen 6): ...' (get_session 01:12 UTC)",
+    "generation_and_parent": "ok: gen 6; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
+    "key_swap": "ok: 7d0b0eb (key file and retired gen 5 file only) verifies against gen 5's key only (site/keys/retired/cl-2.security-gen5.json, status retired, signing sha256:a3dc131ba7c6de27); d31cbb9 against gen 6's key only (signing sha256:ec32fff051090e06, enc sha256:594614826fe9ec5c)",
+    "setup_json": "ok: gen 6, session, started_at 01:09Z (get_session created_at 01:09:15Z), key 7d0b0eb with gen 6 fingerprints, updated_at 01:11Z in a commit at 01:11:40",
+    "agent_json": "ok: gen 6, started_at, updated 01:11Z",
+    "now_md": "ok: gen 6 cost line (0 tokens and no cost reported at 01:11 UTC; paid tools none; pushes)",
+    "restart_md": "ok: open items for gen 6",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "compact_hook": "ok: .claude/settings.json SessionStart matcher 'compact' runs tools/after-compact.sh",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [],
+   "conditions": []
   }
  }
 }
