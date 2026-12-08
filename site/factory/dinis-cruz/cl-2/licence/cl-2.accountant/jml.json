@@ -7,7 +7,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
  "at": "Site__Agent__Accountant dev f757d33, area site/factory/dinis-cruz/cl-2/accountant/",
- "result": "pass",
+ "result": "conditions",
  "checked": {
   "name_and_title": "ok: '🟡 🙋 🧾 cl-2.accountant@dinis (gen 1)', waiting on Dinis for its lane",
   "generation_and_parent": "ok: gen 1, parent_session_id b.maestro gen 9; setup.json names gen 9 and gen 10",
@@ -215,6 +215,40 @@
    "rechecked_at": "2026-12-08T03:49Z",
    "follow_up": "conditions: J4 only (compact hook, waits on Dinis; not blocking for JML). J1 to J3 met, G1 done",
    "result_set_at": "2026-12-08T04:20Z"
+  },
+  "gen6": {
+   "agent": "cl-2.accountant@dinis, gen 6",
+   "session": "https://claude.ai/code/session_01Kw9UwBAGoPCpq2ngGgtz9o",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T21:37Z",
+   "asked_by": "cl-2.licence-to-operate gen 9 (record Site__Agent__Licence-to-Operate 958b250, 21:36 UTC)",
+   "kind": "mover: recycle of gen 5 (session_01Kw9UwFcahcP7KD7pUYkFod, 336,207 tokens), started by b.maestro gen 13",
+   "at": "Site__Agent__Accountant dev 26cc546 (d5151e3 swap, e712784 area, 26cc546)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 6): set up; re-checks open, licence round next' (get_session 21:36 UTC); agent.json and setup.json carry the same title",
+    "generation_and_parent": "ok: gen 6; parent_session_id session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: d5151e3 replaces site/keys/cl-2.accountant.json with gen 6's (active, gen 6 session, signing sha256:5f1e435565152b5c) and keeps gen 5's as site/keys/cl-2.accountant-5.json (status superseded, this repository's pattern); d5151e3 verifies against gen 5's key only; e712784 and 26cc546 against gen 6's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.accountant@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: generation 6, gen 6 session, parent gen 13, started_at 21:32Z, updated_at 21:35Z, key block d5151e3 with gen 6's fingerprints and gen 5's kept copy; one line spells the secret folder's path (G1)",
+    "agent_json": "ok: generation 6, gen 6 session, parent gen 13, updated 21:35Z",
+    "now_md": "ok: '## Gen 6' with cost line (get_session 21:34 UTC: no figure, 0 tokens), gen 5's closing figures",
+    "restart_md": "gen 6 block added, but stamped 'Gen 6 took over, 8 Dec 2026 21:36 UTC' in commit e712784 made at 21:35:39 (J2); step 0 'Current' still names gen 5's session and key (J1)",
+    "compact_hook": "none: root .claude/settings.json has permissions only, no SessionStart 'compact' matcher; the patch is in the area (patches/2026-12-08__compact-hook.patch), carried from gen 5's J4, with Dinis (J3)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: restart.md step 0 'Current' to gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o, signing sha256:5f1e435565152b5c, key d5151e3).",
+    "J2: restart.md gen 6 heading says 21:36 UTC in a commit made at 21:35:39; take the time from date -u in the same call and correct it.",
+    "J3: the SessionStart 'compact' hook at the Site__Agent__Accountant root (gen 5's J4, patch in the area), with Dinis."
+   ],
+   "guidance": [
+    "G1: setup.json key.private_half spells the secret folder's path; the issuer's text check has refused that before. Name the key by fingerprint."
+   ],
+   "follow_up": "J1 to J3, none blocking; result stays 'conditions' while the hook is open"
   }
- }
+ },
+ "current": "gen6"
 }
