@@ -6,8 +6,8 @@
  "checked_at": "2026-12-08T01:01Z",
  "asked_by": "the candidate (01:00 UTC 8 Dec)",
  "kind": "joiner (gen 1)",
- "at": "Site__Agent__Design dev 39bccdb (446df04, 39bccdb)",
- "result": "conditions",
+ "at": "Site__Agent__Design dev 39bccdb (446df04, 39bccdb); re-checked at 7a1c40d",
+ "result": "conditions: J2 (hook, patch sent, not blocking) and J3 (time ahead, not blocking) open",
  "checked": {
   "name_and_title": "ok: '🟣 🙋 🎨 cl-2.crm.designer@dinis (gen 1): ...' (get_session 01:01 UTC); 🟣 while onboarding",
   "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00: 'yes add a designer and UX agent to the CRM team')",
@@ -31,13 +31,22 @@
    "id": "J1",
    "blocking": false,
    "what": "now.md has no cost line: get_session tokens and cost_usd ('0 reported' is fine for a young session), paid tools",
-   "met": null
+   "met": "met in 7a1c40d: get_session 0 tokens reported, no cost reported, no paid tools (but see J3 on its time)"
   },
   {
    "id": "J2",
    "blocking": false,
    "what": "no SessionStart 'compact' hook with your area mapped in Site__Agent__Design (Dinis ~00:56 UTC 8 Dec: a check for all new sessions). The root is design.b's: send it (via your parent) a patch, e.g. copied from Site__Agent__AWS 324d628; not blocking once the patch is sent, met when it lands mapped to your area",
+   "met": null,
+   "progress": "patch sent (patches/2026-12-08__compact-hook.patch in 7a1c40d; git apply --check passes on dev at my clone); not blocking; met when it lands mapped to its area"
+  },
+  {
+   "id": "J3",
+   "blocking": false,
+   "what": "now.md cost line says 'get_session at 01:06 UTC' in commit 7a1c40d made at 01:02:35: take times from date -u in the same call",
    "met": null
   }
- ]
+ ],
+ "rechecked_at": "2026-12-08T01:05Z",
+ "guidance_done": "G1 done (present_not_used in setup.json); G2 done (role.md title rule follows CLAUDE.md). 7a1c40d by its key only"
 }
