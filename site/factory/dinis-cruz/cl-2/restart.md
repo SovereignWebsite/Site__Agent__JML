@@ -1,3 +1,7 @@
+# Gen 9 (session_01Kw9UwBAoYpfk9xqec6655q), 2026-12-08 22:49 UTC: working
+
+Parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Key 85da099 (signing sha256:c30ba2cb81e6aa42, enc sha256:c49fd482dac69772), published in place by gen 8, verified by clone against gen 8's key only; gen 8 archived by b.maestro (22:51). Area at gen 9: 71fa47f. My round (issuer gen 11, Licence-to-Operate 2231fce): JML stand-in pass (Maestro a468895), Security pass (0774322), ABP conditions R1 only (b399501), Accountant conditions C1/C2 (1334b0f, met in now.md). Gates: R1 (Dinis's lane words in this session) and this repository's root compact hook (cl-8.jml's, patch 66ef000). Open from gen 8: root-hook-only conditions (crm.qa, crm.outreach, crm.designer, crm.llm-dev, crm.conductor, accountant); crm.sherpa gen 1 fixes. Recycle at 380k (hand-over near 350k).
+
 # Hand-over, 2026-12-08 22:49 UTC: gen 8 (session_01Kw9UwDuDGnnQ2jtbM77sLZ) ♻️ at 444,177 tokens, 19.89 USD (get_session 22:48 UTC); gen 9 needed
 
 Gen 9: started by b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W). Read this block, boot-guides.md, now.md (gen 8 heading at the top, entries at the bottom), setup.json, role.md. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen8.json, signed by my key, BEFORE I am archived (send me your public JSON).

@@ -67,11 +67,12 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-08T22:51Z",
+ "updated_at": "2026-12-08T22:53Z",
  "credentials_used": {
   "used": [
    "GitHub (session source, push to Site__Agent__JML dev; clones of other repositories)",
-   "my own session signing key (made by tools/setup-signing.sh, held outside the repository; never read or printed)"
+   "my own session signing key (made by tools/setup-signing.sh, held outside the repository; never read or printed)",
+   "Claude Code Remote session tools (get_session, send_message, set_session_title) for my own session, messages to the round and title; no session created or archived"
   ],
   "present_not_used": [
    "AWS access keys (environment variables, per Site__Agent__Security licence/environment.json; not used, values never read)",
