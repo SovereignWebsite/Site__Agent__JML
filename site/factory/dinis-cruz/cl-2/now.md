@@ -110,3 +110,4 @@
 - 2026-12-08 01:16 UTC: cl-2.crm.designer gen 1 J3 met (Design 8c3db6c); J2 hook patch open (design.b or Dinis). No re-checks left except hooks waiting on Dinis or root owners.
 - 2026-12-08 01:18 UTC: cl-2.crm.llm-dev gen 1 moved home to Site__Agent__LLM (key alone 79ba4bc, same key; area 06a6bbc): checked; J4 compact hook now applies there.
 - 2026-12-08 01:18 UTC: cl-2.crm.ux gen 1 moved home to Site__Agent__UX (key 37b5ccb, area d2f1d92) and wired the compact hook (83d892f): J3 met, pass.
+- 2026-12-08 01:19 UTC: cl-2.crm.llm-dev: its session's permission check refused adding the compact hook to Site__Agent__LLM; nothing written; J4 waits on Dinis in its session.
