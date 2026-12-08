@@ -7,7 +7,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "b.maestro gen 9's candidate list (send_message 14:02 UTC)",
  "at": "Site__Agent__Conductor dev 73c3a4d (fixes 061b15c, 4680988)",
- "result": "pass",
+ "result": "conditions",
  "checked": {
   "name_and_title": "wrong: '🟣 🙋 🧭 cl-2.crm.conductor@dinis (gen 1): ...' while its key and area are pushed (J4)",
   "generation_and_parent": "ok: gen 1, parent_session_id is b.maestro gen 9",
@@ -246,6 +246,41 @@
    ],
    "guidance": [],
    "rechecked_at": "2026-12-08T21:12Z"
+  },
+  "gen6": {
+   "agent": "cl-2.crm.conductor@dinis, gen 6",
+   "session": "https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T21:35Z",
+   "asked_by": "cl-2.licence-to-operate gen 9 (record Site__Agent__Licence-to-Operate 411723a, 21:34 UTC)",
+   "kind": "mover: recycle of gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN, 356,393 tokens), started by b.maestro gen 13",
+   "at": "Site__Agent__Conductor dev 03ecd71 (90b5fa9 swap, 19d5bdc re-seal, 070c3ec area, 03ecd71)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 6): key in place, licence round with issuer' (get_session 21:34 UTC)",
+    "generation_and_parent": "parent_session_id session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13); agent.json still names gen 12 (J2)",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: 90b5fa9 replaces site/keys/cl-2.crm.conductor.json with gen 6's (active, gen 6 session, signing sha256:158850827ab719e9) and retires gen 5's to site/keys/retired/cl-2.crm.conductor-gen5.json (status retired); 90b5fa9 and the re-seal 19d5bdc (two vault keys sealed to gen 6) verify against gen 5's key only; 070c3ec and 03ecd71 against gen 6's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "not moved: generation 5, gen 5's session, started_at 21:06:53Z, updated_at 21:12:12Z, key block d1053ed and gen 5's fingerprints (J1, blocking, as at gen 5's J1)",
+    "agent_json": "generation 6 and gen 6 session, but parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) and updated 21:12:12Z, gen 5's (J2)",
+    "now_md": "ok: gen 6 cost line (1.31 USD, 143,858 tokens, get_session 21:33 UTC; get_session agrees at 21:34) and gen 5's closing figures",
+    "restart_md": "ok: gen 6 take-over block",
+    "leaver": "03ecd71 moves llm-dev gen 1's stale key to retired (its Security S1, carried from gen 6's review of llm-dev)",
+    "compact_hook": "none at the Site__Agent__Conductor root (.claude/ holds only commands/); carried from gen 5's J5, with Dinis (J3)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1 (blocking): setup.json moved to gen 6: generation, session, parent (b.maestro gen 13), started_at, updated_at, key block (90b5fa9, enc sha256:91e6bc1febba4c4b, signing sha256:158850827ab719e9, retired copy gen 5's).",
+    "J2: agent.json parent to b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W) and updated from date -u.",
+    "J3: the SessionStart 'compact' hook at the Site__Agent__Conductor root (gen 5's J5), with Dinis."
+   ],
+   "guidance": [
+    "G1: the same miss as gen 5 (setup.json left at the previous generation); add 'setup.json moved' to the take-over steps in restart.md."
+   ],
+   "follow_up": "J1 blocking, J2 and J3 not; re-check by clone when the candidate sends the commit; result stays 'conditions' while the hook is open"
   }
- }
+ },
+ "current": "gen6"
 }
