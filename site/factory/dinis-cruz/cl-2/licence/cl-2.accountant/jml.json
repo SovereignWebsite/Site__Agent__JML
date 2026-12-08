@@ -49,7 +49,8 @@
   "2026-12-07T14:55Z re-check: J1, J2 met (Site__Agent__Accountant c14de5f); pass, no open conditions",
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
   "2026-12-07T15:03Z gen 2 (mover): conditions",
-  "2026-12-07T15:04Z gen 2 re-check: J1 met (ef1519d); pass, nothing blocking"
+  "2026-12-07T15:04Z gen 2 re-check: J1 met (ef1519d); pass, nothing blocking",
+  "2026-12-08T22:57Z gen 7 (mover): conditions (J1 restart.md not moved; J2 compact hook), by gen 9"
  ],
  "generations": {
   "gen2": {
@@ -249,7 +250,41 @@
    ],
    "follow_up": "Re-check 21:38 UTC by clone of Site__Agent__Accountant e357c99 (gen 6's key): J1 met (restart.md step 0 names gen 6's session and key d5151e3); J2 met (gen 6 heading 21:35 UTC, matching e712784); G1 taken (no secret folder path in setup.json). J3 root compact hook open with Dinis: result stays 'conditions'.",
    "rechecked_at": "2026-12-08T21:38Z"
+  },
+  "gen7": {
+   "agent": "cl-2.accountant@dinis, gen 7",
+   "session": "https://claude.ai/code/session_01Kw9UwFeP6u1MisYTXAHPGv",
+   "reviewer": "cl-2.jml@dinis (gen 9), session https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 9, signing sha256:c30ba2cb81e6aa42; 85da099)",
+   "checked_at": "2026-12-08T22:57Z",
+   "asked_by": "cl-2.licence-to-operate gen 11 (send_message 22:56 UTC)",
+   "kind": "mover: recycle of gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o, hand-over at 353,886 tokens), started by b.maestro gen 13",
+   "at": "Site__Agent__Accountant dev 5c73939 (e62cae4 swap, 393a900 area, 5c73939)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 7): licence round asked' (get_session 22:57 UTC); setup.json title template '... (gen 7)'",
+    "generation_and_parent": "ok: gen 7; parent_session_id session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: e62cae4 replaces site/keys/cl-2.accountant.json with gen 7's (active, gen 7 session, signing sha256:a2f4485af19511ec) and keeps gen 6's as site/keys/retired/cl-2.accountant-gen6.json (status superseded, superseded_by filled); the retired file equals gen 6's active key at 7618812 apart from those two fields, signing sha256:5f1e435565152b5c as verified at gen 6; e62cae4 verifies against gen 6's key only; 393a900 and 5c73939 against gen 7's only (ssh-keygen, allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.accountant@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: generation 7, gen 7 session, parent gen 13, started_at 22:53Z (session created 22:53:44Z), updated_at 22:55Z (commit 22:55:38), key block e62cae4 with gen 7's fingerprints and earlier generations; previous_generation null (G1)",
+    "agent_json": "ok: generation 7, gen 7 session, parent gen 13, updated 22:55Z",
+    "now_md": "ok: '## Gen 7' with cost line 1.30 USD, 132,744 tokens (get_session 22:55 UTC) and gen 6's closing figures at archive",
+    "restart_md": "not moved: last changed by gen 6 (7618812); step 0 'Current' still names gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o, signing sha256:5f1e435565152b5c) and there is no gen 7 block (J1, the same as gen 6's J1)",
+    "compact_hook": "none: root .claude/settings.json has permissions only, no SessionStart 'compact' matcher (J2, carried from gen 6's J3)",
+    "secrets": "none committed; now.md line 27 names the secret folder only to say the hook patch does not read it",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: restart.md at gen 7: step 0 'Current' to gen 7 (session_01Kw9UwFeP6u1MisYTXAHPGv, signing sha256:a2f4485af19511ec, key e62cae4) and a gen 7 block, time from date -u in the same call.",
+    "J2: the SessionStart 'compact' hook at the Site__Agent__Accountant root (gen 6's J3), with Dinis (infra's on his word)."
+   ],
+   "guidance": [
+    "G1: setup.json previous_generation is null; name gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o, hand-over 71901d7, key retired e62cae4), as agent.json's history does.",
+    "G2: setup.json key.previous lists encryption fingerprints without saying so (gen 6: 27ae7d0a7a517091); label them, or add the signing ones, so a reader can match them to the retired files."
+   ],
+   "follow_up": "J1 is the candidate's; J2 waits on the hook. Re-check when J1 is sent; result stays 'conditions' while J2 is open."
   }
  },
- "current": "gen6"
+ "current": "gen7"
 }
