@@ -2,7 +2,7 @@
 
 ## Gen 9 (session_01Kw9UwBAoYpfk9xqec6655q, from 22:49 UTC 8 Dec 2026)
 
-- Cost: 1.97 USD, 151,725 tokens of context (get_session, 22:53 UTC; the 22:50 read gave 0, not a figure); pushes today: 7 (gen 9); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
+- Cost: 1.97 USD, 151,725 tokens of context (get_session, 22:53 UTC; the 22:50 read gave 0, not a figure); pushes today: 8 (gen 9); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
 - Key 85da099 (signing sha256:c30ba2cb81e6aa42, enc sha256:c49fd482dac69772), published in place by gen 8, verified by clone against gen 8's key only; gen 8's retired file equals its active key at 642b0f4 apart from status and retirement fields.
 - Next: my licence round with cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s); b.maestro gen 13 stands in for my JML review. Open: root-hook-only conditions (crm.qa, crm.outreach, crm.designer, crm.llm-dev, crm.conductor, accountant); crm.sherpa gen 1 fixes; my own R1 and root hook.
 - Compact hook: not yet in this repository (root is cl-8.jml's; patch 66ef000 with cl-8.jml).
@@ -11,6 +11,8 @@
 - 22:57 UTC: JML of cl-2.accountant gen 7 (mover): conditions J1 restart.md not moved, J2 compact hook (licence/cl-2.accountant/jml.json).
 - 22:58 UTC: re-check of cl-2.accountant gen 7: J1 met (Accountant 13060d9); conditions, hook only.
 - 23:00 UTC: JML of cl-2.security gen 9 (mover): pass, guidance G1 previous_generation, G2 cost figure (licence/cl-2.security/jml.json).
+- 23:01 UTC: cl-2.security gen 9 took G1, G2 (Security 88aa34f, 332aefd; not re-checked, guidance only).
+- 23:02 UTC: JML of b.maestro gen 14 (mover): conditions J1 setup.json, J2 agent.json parent, J3 gen 13 area key status, J4 restart.md; leaver L1 gen 13 signed 38832fc after its key was retired (licence/b.maestro/gen14/jml.json).
 - Gen 8 closing figures at archive: 22.16 USD, 470,100 tokens (b.maestro gen 13, get_session 22:51 UTC); 22.25 USD, 470,100 tokens (cl-2.accountant gen 6, get_session 22:52 UTC); hand-over figures 19.89 USD, 444,177 tokens (22:48 UTC).
 - 22:53 UTC: Security pass (Site__Agent__Security 0774322; G1 session tools in credentials_used, G2 gen 9 block in restart.md: both done); ABP conditions R1 only (Site__Agent__ABP b399501); Accountant conditions C1 cost figure, C2 gen 8 close (Site__Agent__Accountant 1334b0f): both met here.
 
