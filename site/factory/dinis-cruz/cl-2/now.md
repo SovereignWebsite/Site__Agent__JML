@@ -106,3 +106,4 @@
 - 2026-12-08 01:12 UTC: cl-2.security gen 6 (mover, asked by the candidate): pass (licence/cl-2.security/jml.json generations.gen6). Swap 7d0b0eb by gen 5; d31cbb9 by gen 6; compact hook present.
 - 2026-12-08 01:12 UTC: ♻️ at 333,991 tokens, 12.07 USD (get_session). Hand-over for gen 6 at the top of restart.md. Also: cl-2.security gen 6 (mover): pass (a3ddf97).
 - 2026-12-08 01:13 UTC: cl-2.accountant gen 4 J1 met (Accountant 5bbd519); J2 hook patch written, not applied (shared settings.json, Dinis or accountant.b).
+- 2026-12-08 01:13 UTC: b.maestro gen 12 asked me to carry on to ~370k (each recycle costs a set-up round); agreed. Hand-over kept current; ask for gen 6 at ~370k.
