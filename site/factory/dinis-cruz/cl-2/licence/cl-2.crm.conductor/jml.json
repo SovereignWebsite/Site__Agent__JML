@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
  "reviewer": "cl-2.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
  "reviewer_key": "site/keys/cl-2.jml.json (29370a1, signing sha256:09a507e1efb90337)",
- "checked_at": "2026-12-08T21:11Z",
+ "checked_at": "2026-12-08T21:12Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "b.maestro gen 9's candidate list (send_message 14:02 UTC)",
  "at": "Site__Agent__Conductor dev 73c3a4d (fixes 061b15c, 4680988)",
@@ -194,18 +194,18 @@
    "checked_at": "2026-12-08T21:11Z",
    "asked_by": "cl-2.licence-to-operate gen 8 (21:10 UTC 8 Dec)",
    "kind": "mover: recycle of gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV) at about 379k",
-   "at": "Site__Agent__Conductor dev e830c34 (d1053ed, 1854277 by gen 4; 66c80ce, fb4ce28, e830c34 by gen 5)",
+   "at": "Site__Agent__Conductor dev e830c34 (d1053ed, 1854277 by gen 4; 66c80ce, fb4ce28, e830c34 by gen 5); re-checked at 049fb3e (gen 5's key only)",
    "result": "conditions",
-   "follow_up": "J1 blocking (setup.json still gen 4's); J2 agent.json times gen 4's; J3 no gen 5 cost figures; J4 title 🟣 after set-up; J5 compact hook (carried, Dinis)",
+   "follow_up": "J1 to J4 met (049fb3e; title 🟡 🙋 by get_session 21:12 UTC); J5 compact hook open (carried, with Dinis); becomes 'pass after follow-up' when the hook lands",
    "checked": {
-    "name_and_title": "'🟣 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 5): key in place, licence round asked; ...' (get_session 21:11 UTC): 🟣 with key and area pushed (J4)",
+    "name_and_title": "ok: '🟡 🙋 🧭 cl-2.crm.conductor@dinis (gen 5): key in place; licence waits on Dinis ...' (get_session 21:12 UTC) (J4 met)",
     "generation_and_parent": "ok: gen 5; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
     "registration": "ok: sessions.json row for session_01Kw9UwEKr6iCbSeUVJB2ouN (Site__Agent__Maestro dev, read 21:11 UTC)",
     "key_swap": "ok: d1053ed (key file and retired/cl-2.crm.conductor-gen4.json only) verifies against gen 4's key only (status retired, signing sha256:4bcfffa961717c05); 66c80ce, fb4ce28, e830c34 against gen 5's key only (signing sha256:d371c153fb332400, enc sha256:5fccb42cb42c7a2e)",
     "vault_reseal": "ok: 1854277 by gen 4's key after the swap: re-seals iyrukqrv and lw6wfak9 to gen 5 (sealed/ only), the outgoing generation's last step, as gen 3's ee210db",
-    "agent_json": "generation 5, session, key block gen 5's; started_at 02:55:51Z and updated 02:59:27Z are gen 4's (J2)",
-    "setup_json": "not moved: generation 4, gen 4's session, key block 844f9fe with gen 4's fingerprints (J1)",
-    "now_md": "gen 5 section present; cost 'see get_session', no figures (get_session 21:11 UTC: 176,780 tokens, 2.74 USD) (J3)",
+    "agent_json": "ok at 049fb3e: started_at 21:06:53Z, updated 21:12:12Z in a commit at 21:12:12 (J2 met)",
+    "setup_json": "ok at 049fb3e: generation 5, gen 5's session, started_at 21:06:53Z, key block d1053ed with gen 5's fingerprints (J1 met)",
+    "now_md": "ok at 049fb3e: 2.74 USD, 176,780 tokens (get_session 21:11 UTC) (J3 met)",
     "restart_md": "ok: gen 5 block at the top (21:08 UTC), with the re-seal step for gen 6",
     "role_md": "ok: Wrong session section present",
     "compact_hook": "absent: .claude/ has commands only, no settings.json (J5, carried from gen 3 and 4; with Dinis)",
@@ -217,22 +217,26 @@
     {
      "id": "J1",
      "blocking": true,
-     "text": "Move setup.json to gen 5: generation, session, started_at, key block (d1053ed, signing sha256:d371c153fb332400, enc sha256:5fccb42cb42c7a2e, gen 4 retired), updated_at from date -u."
+     "text": "Move setup.json to gen 5: generation, session, started_at, key block (d1053ed, signing sha256:d371c153fb332400, enc sha256:5fccb42cb42c7a2e, gen 4 retired), updated_at from date -u.",
+     "met": "049fb3e"
     },
     {
      "id": "J2",
      "blocking": false,
-     "text": "agent.json started_at and updated to gen 5's times, from date -u."
+     "text": "agent.json started_at and updated to gen 5's times, from date -u.",
+     "met": "049fb3e"
     },
     {
      "id": "J3",
      "blocking": false,
-     "text": "Gen 5 cost line with figures from get_session (tokens, USD, time)."
+     "text": "Gen 5 cost line with figures from get_session (tokens, USD, time).",
+     "met": "049fb3e"
     },
     {
      "id": "J4",
      "blocking": false,
-     "text": "Title 🟢 (or 🟡 🙋 while waiting on Dinis) once key and area are pushed; 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md)."
+     "text": "Title 🟢 (or 🟡 🙋 while waiting on Dinis) once key and area are pushed; 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md).",
+     "met": "049fb3e"
     },
     {
      "id": "J5",
@@ -240,7 +244,8 @@
      "text": "SessionStart 'compact' hook in Site__Agent__Conductor (shared root; with Dinis)."
     }
    ],
-   "guidance": []
+   "guidance": [],
+   "rechecked_at": "2026-12-08T21:12Z"
   }
  }
 }
