@@ -130,3 +130,4 @@
 - 2026-12-08 02:09 UTC: cl-2.services.conductor gen 3 J1 to J3 met (Conductor 09a13a5, 5ade085); J4 hook waits on Dinis (its permission check refused). Padel gen 2 J2 met (Site__Factory d1aaec2); its J1 name is with padel.
 - 2026-12-08 02:10 UTC: cl-2.services.padel gen 2: J1 (name padel-2 in files; title is Dinis's word), J3 (7ca14eb), J4 (waived by Dinis in its session, 4bbc9cd) met: pass. Lesson: my 02:09 message to the services conductor said 02:11 (time written, not taken from date -u); every time from date -u in the same call from here.
 - 2026-12-08 02:20 UTC: cl-2.crm.ux gen 2 (mover, asked by the candidate): conditions, none blocking (licence/cl-2.crm.ux/jml.json generations.gen2). Swap a3da622 by gen 1; area by gen 2; compact hook fixed (204b0f1, gen 1's G3 resolved). J1 no gen 2 cost line; J2 time ahead; J3 title 🟣 after set-up.
+- 2026-12-08 02:21 UTC: cl-2.crm.ux gen 2 J1 to J3 met (Site__Agent__UX 442aa2f; title 🟡 🙋 by get_session): pass.
