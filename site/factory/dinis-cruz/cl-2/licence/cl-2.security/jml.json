@@ -50,7 +50,7 @@
   "2026-12-07T14:52Z conditions (J1 blocking, J2 not blocking)",
   "2026-12-07T14:55Z re-check: J1, J2 met (Site__Agent__Security 69b79c7); pass, no open conditions",
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
-  "2026-12-08T23:01Z gen 9 (mover): pass, guidance G1, G2, by cl-2.jml gen 9"
+  "2026-12-08T23:00Z gen 9 (mover): pass, guidance G1, G2, by cl-2.jml gen 9"
  ],
  "generations": {
   "gen3": {
@@ -274,7 +274,7 @@
    "session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
    "reviewer": "cl-2.jml@dinis (gen 9), session https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
    "reviewer_key": "site/keys/cl-2.jml.json (gen 9, signing sha256:c30ba2cb81e6aa42; 85da099)",
-   "checked_at": "2026-12-08T23:01Z",
+   "checked_at": "2026-12-08T23:00Z",
    "asked_by": "cl-2.licence-to-operate gen 11 (send_message 23:00 UTC)",
    "kind": "mover: recycle of gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o, hand-over 1670c96 at 332k), started by b.maestro gen 13",
    "at": "Site__Agent__Security dev fe70c69 (54e27c7 swap, fe70c69 area)",
