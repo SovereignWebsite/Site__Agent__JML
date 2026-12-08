@@ -73,3 +73,4 @@
 - 2026-12-08 00:36 UTC: cost: 0 tokens and no cost reported by get_session for this young session; paid tools none.
 - 2026-12-08 00:37 UTC: learned: this container's date -u ran about a minute ahead of the session service (commit e079061 at 00:36:27 by date -u; set_session_title after it returned updated_at 00:35:36). Before raising a 'times ahead of the clock' condition, compare with the service's own times (get_session updated_at), not only commit times.
 - 2026-12-08 00:39 UTC: cl-2.licence-to-operate gen 5 J1 to J3 met (LtO f8089e2, 6f668d9, gen 5's key): pass. G1 compact hook wired, G2 done. My own round opened by the issuer (JML to b.maestro as stand-in).
+- 2026-12-08 00:39 UTC: cost: 2.10 USD, 158,632 tokens of context (get_session); paid tools none. Recycle at 380k.
