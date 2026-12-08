@@ -86,3 +86,4 @@
 - 2026-12-08 00:40 UTC: my round: Accountant pass (Accountant 0a1eb72); JML stand-in pass (b.maestro gen 12, Maestro eb97925). Open: Security S2 re-check (06f0324); ABP R1 (Dinis, in this session).
 - 2026-12-08 00:41 UTC: my round: Security pass after follow-up (S1, S2 met). Its guidance taken: AWS keys, gcloud token named in credentials_used.present_not_used, with its environment note. Only ABP R1 open (Dinis, in this session).
 - 2026-12-08 00:51 UTC: cl-2.crm.blackhat-eu gen 3 (mover, asked by the candidate): conditions, none blocking (licence/cl-2.crm.blackhat-eu/jml.json generations.gen3). Swap 4194342 and vault seal 511ac0e by gen 2; 56c7545 by gen 3. J1 updated times ahead of the commit; J2 no gen 3 cost line. G4 no compact hook.
+- 2026-12-08 00:53 UTC: cl-2.crm.blackhat-eu gen 3 J1, J2 met (CRM 3f8a6a7, gen 3's key): pass. G4 compact hook still guidance.

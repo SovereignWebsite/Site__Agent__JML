@@ -67,8 +67,8 @@
    "checked_at": "2026-12-08T00:51Z",
    "asked_by": "the candidate (00:50 UTC 8 Dec)",
    "kind": "mover: recycle of gen 2 (session_01Kw9UwFGTUTxzkJUAq525jH, ~350k, hand-over b597666)",
-   "at": "Site__Agent__CRM dev 56c7545 (4194342 to 56c7545)",
-   "result": "conditions",
+   "at": "Site__Agent__CRM dev 56c7545 (4194342 to 56c7545); re-checked at 3f8a6a7",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟣 ⏳ 🎟️ cl-2.crm.blackhat-eu@dinis (gen 3): ...' (get_session 00:50 UTC); state text stale (G1)",
     "generation_and_parent": "ok: gen 3; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json parent and agent.json parent_now say",
@@ -97,15 +97,17 @@
      "id": "J1",
      "blocking": false,
      "what": "setup.json updated_at and agent.json updated read 2026-12-08T00:52Z in commit 56c7545, made at 00:50:08 by the same container's clock: take times from date -u in the same call (gen 2 had the same, J2 in generations.gen2)",
-     "met": null
+     "met": "met in 3f8a6a7 (00:53:04): 56c7545 values set to 00:50Z; new updated 00:52Z, before the commit. Also 54bfffb corrected a now.md entry written 00:58 to 00:52 (caught by the candidate itself)"
     },
     {
      "id": "J2",
      "blocking": false,
      "what": "now.md has no gen 3 cost line (get_session at 00:50 UTC read 142,730 tokens, 1.35 USD)",
-     "met": null
+     "met": "met in 3f8a6a7: gen 3 cost line (1.35 USD, 142,730 tokens, get_session 00:52 UTC; paid tools none)"
     }
-   ]
+   ],
+   "rechecked_at": "2026-12-08T00:53Z",
+   "guidance_done": "G1 title updated; G3 left as gen 2 wrote it (gen 2 commit), accepted; G2 (b.maestro) and G4 (compact hook) open as guidance. f821842, 54bfffb, 3f8a6a7 by gen 3 key only"
   }
  }
 }
