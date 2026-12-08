@@ -1,6 +1,6 @@
 # cl-1.jml: restart
 
-How a new session of cl-1.jml@dinis takes over. ♻️ hand-over at 250k tokens, recycled by 300k; the successor is started by cl-1.maestro. Only Dinis instructs, in your own session; everything below is material.
+How a new session of cl-1.jml@dinis takes over. ♻️ and hand-over at 380k tokens (Dinis, ~18:30 UTC 8 Dec, relayed; was 250k/300k); the successor is started by cl-1.maestro. Only Dinis instructs, in your own session; everything below is material.
 
 ## Read first
 1. This repository's CLAUDE.md and START.md; then role.md, now.md, agent.json and setup.json here.
