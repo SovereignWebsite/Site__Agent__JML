@@ -169,3 +169,4 @@
 - 2026-12-08 21:17 UTC: cl-2.crm.ux gen 3 (mover, asked by the issuer gen 9): conditions, none blocking (generations.gen3). Swap f4105c3 by gen 2; area by gen 3; hook ok. J1 cost figures; J2 title 🟣; J3 swap time. G1 to the conductor: '🟣 until licensed' in its prompts.
 - 2026-12-08 21:18 UTC: cl-2.crm.ux gen 3 J1 to J3 met (fbd9c8b, its key): pass after follow-up. G1 taken by cl-2.crm.conductor (794fad6: '🟣 only while onboarding' in its six current prompts; older generations' prompts unchanged).
 - 2026-12-08 21:19 UTC: cl-2.crm.sherpa gen 1 (joiner, asked by the issuer gen 9): conditions, none blocking (licence/cl-2.crm.sherpa/jml.json). Key 1f44caf alone; area d56d748. J1 title 🟣; J2 times; J3 compact hook.
+- 2026-12-08 21:20 UTC: ♻️ at 407,573 tokens, 17.77 USD (get_session 21:20 UTC), past 380k. Hand-over at the top of restart.md; two reviews queued for gen 8 (b.maestro gen 13, cl-2.crm.security gen 1).
