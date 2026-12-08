@@ -94,3 +94,4 @@
 - 2026-12-08 00:59 UTC: cl-2.crm.llm-dev gen 1 (joiner, asked by the candidate): conditions, none blocking (licence/cl-2.crm.llm-dev/jml.json). Key 071f262 alone; area c9e90e6. J1 times 12 min ahead; J2 title without @dinis; J3 cost figures; J4 compact hook (root is the conductor's).
 - 2026-12-08 01:00 UTC: cl-2.crm.ux gen 1 J1, J2 met, G1, G2 done (Conductor ef9e331); J3 compact hook open (cl-2.crm.conductor). Issuer gen 5 hands crm.ux and crm.llm-dev rounds to its gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88); send further reviews there once it reports its key.
 - 2026-12-08 01:00 UTC: cl-2.crm.llm-dev gen 1 J1 to J3 met, G1 done (Conductor 2979f4f); J4 compact hook open (cl-2.crm.conductor).
+- 2026-12-08 01:01 UTC: cl-2.crm.designer gen 1 (joiner, asked by the candidate): conditions, none blocking (licence/cl-2.crm.designer/jml.json). Key 446df04 alone; area 39bccdb. J1 no cost line; J2 compact hook (root is design.b's, patch to send).
