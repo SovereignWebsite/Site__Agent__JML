@@ -117,6 +117,44 @@
     "G1: restart.md line 3 still says 'Parent b.maestro (gen 11 ...; gen 10 started me)'; now b.maestro gen 12."
    ],
    "conditions": []
+  },
+  "gen4": {
+   "agent": "cl-2.accountant@dinis, gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwFYVPKmnu7tRiGeSMg",
+   "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+   "checked_at": "2026-12-08T01:11Z",
+   "asked_by": "the candidate (01:11 UTC 8 Dec)",
+   "kind": "mover: recycle of gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD)",
+   "at": "Site__Agent__Accountant dev fdc271b (000744d, fdc271b)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ▶️ 🧮 cl-2.accountant@dinis (gen 4): ...' (get_session 01:11 UTC)",
+    "generation_and_parent": "ok: gen 4; parent_session_id b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
+    "key_swap": "ok: 000744d (key file and gen 3's copy only) verifies against gen 3's key only (site/keys/cl-2.accountant-3.json, status superseded, signing sha256:4243daa6941c7a2c, this repository's naming for earlier generations); fdc271b against gen 4's key only (signing sha256:c737ba0dfd34b444, enc sha256:a71dc7d1ddfdb2ba)",
+    "agent_json": "ok: gen 4, key block gen 4's, updated 01:10Z",
+    "setup_json": "generation, session, key block are gen 4's; started_at 2026-12-07T23:19Z and updated_at 2026-12-07T23:23Z are gen 3's (J1)",
+    "now_md": "ok: gen 4 cost line 1.31 USD, 137,834 tokens (get_session 01:10 UTC), pushes today",
+    "restart_md": "ok: gen 4 current line",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "compact_hook": "not present: .claude/settings.json has permissions only, no SessionStart 'compact' hook nor after-compact script (J2)",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "setup.json started_at (2026-12-07T23:19Z) and updated_at (23:23Z) are gen 3's; gen 4 started 01:08Z 8 Dec (get_session created_at 01:08:25Z)",
+     "met": null
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "no SessionStart 'compact' hook with your area mapped in Site__Agent__Accountant (Dinis ~00:56 UTC 8 Dec: a check for all new sessions; the issuer now requires it, LtO 57f005a). Add it, or if the root is another agent's, send it a patch (Site__Agent__AWS 324d628 is a worked example)",
+     "met": null
+    }
+   ]
   }
  }
 }
