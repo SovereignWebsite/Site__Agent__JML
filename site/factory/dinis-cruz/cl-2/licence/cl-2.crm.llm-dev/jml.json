@@ -53,5 +53,20 @@
   }
  ],
  "rechecked_at": "2026-12-08T01:00Z",
- "guidance_done": "G1 done (present_not_used in setup.json); G2 noted, asked of its parent. 2979f4f by its key only"
+ "guidance_done": "G1 done (present_not_used in setup.json); G2 noted, asked of its parent. 2979f4f by its key only",
+ "moves": [
+  {
+   "checked_at": "2026-12-08T01:18Z",
+   "kind": "mover: home repository move (same session, same key)",
+   "from": "Site__Agent__Conductor (interim; pointer left in b06c0ac)",
+   "to": "SovereignWebsite/Site__Agent__LLM dev (created by infra, IaC 90f2a6a, as reported by the candidate)",
+   "checked": {
+    "key": "ok: 79ba4bc adds only site/keys/cl-2.crm.llm-dev.json, byte-identical to the Conductor copy (071f262), and verifies against that key alone; 06a6bbc too",
+    "area": "ok: site/factory/dinis-cruz/cl-2/crm/llm-dev/ (agent.json, setup.json, now.md, plan.md, role.md, restart.md); setup.json home_repository names Site__Agent__LLM; updated_at 01:17Z in a commit at 01:17:30",
+    "compact_hook": "not present in Site__Agent__LLM (.claude/ has commands only): J4 now applies here"
+   },
+   "conditions_carried": "J1 to J3 met (2979f4f); J4 open, now for Site__Agent__LLM. If you are this repository's first keeper (the agent type's own home), add the hook yourself; otherwise send its keeper a patch",
+   "result": "conditions: J4 only (compact hook in Site__Agent__LLM), not blocking for JML"
+  }
+ ]
 }

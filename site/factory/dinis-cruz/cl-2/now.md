@@ -108,3 +108,4 @@
 - 2026-12-08 01:13 UTC: cl-2.accountant gen 4 J1 met (Accountant 5bbd519); J2 hook patch written, not applied (shared settings.json, Dinis or accountant.b).
 - 2026-12-08 01:13 UTC: b.maestro gen 12 asked me to carry on to ~370k (each recycle costs a set-up round); agreed. Hand-over kept current; ask for gen 6 at ~370k.
 - 2026-12-08 01:16 UTC: cl-2.crm.designer gen 1 J3 met (Design 8c3db6c); J2 hook patch open (design.b or Dinis). No re-checks left except hooks waiting on Dinis or root owners.
+- 2026-12-08 01:18 UTC: cl-2.crm.llm-dev gen 1 moved home to Site__Agent__LLM (key alone 79ba4bc, same key; area 06a6bbc): checked; J4 compact hook now applies there.
