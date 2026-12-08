@@ -33,3 +33,8 @@ The SessionStart hook with matcher "compact" (home repository .claude/settings.j
 cl-2.abp gen 3's proposal (Site__Agent__ABP 8100a51, site/factory/dinis-cruz/cl-2/abp/design/2026-12-08__boot-guides-and-licence-denials.md, section 1) and this draft agree. The after-compaction print is the union of both: (a) identity from agent.json, (b) the licence short form and link, (c) ABP denials and core rule ids, (d) restart.md hand-over and the last now.md lines, (e) title rule and recycle mark, (f) key label and git signer in this clone (never a key), (g) the step to record the compaction in now.md with tokens from get_session.
 
 Who wires it: each agent wires the shared tools/after-compact.sh and the SessionStart "compact" entry in its own home repository, as part of its joiner or mover set-up; where the repository root belongs to another agent (as Site__Agent__JML's root is cl-8.jml's), the agent sends that owner a patch. JML checks it at every joiner and mover; it does not wire it for a candidate. Guidance until the runbook patch lands with cl-8.jml, then a condition.
+
+## Two notes from cl-2.abp gen 3 (2026-12-08 00:32 UTC), taken in
+
+1. Context reading (Guide 1 step 5, Guide 2 step 4): where the repository's ABP hook has no grant for get_session (R4), read context_usage from set_session_title's reply and name the source; never work round the hook.
+2. ABP re-anchor (Guide 2): where the ABP hook is present, its SessionStart output (rules R1 to R15 and identity) is part of the after-compaction print, with the agent's own licence denials once the issuer adopts them (Site__Agent__ABP 8100a51, section 2).
