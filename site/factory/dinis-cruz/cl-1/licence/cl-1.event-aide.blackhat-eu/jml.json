@@ -8,7 +8,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.28 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1; CLAUDE.md privacy rule",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__Event-Aide dev at d45aad0 (clone without credentials; commits 479f45d, 30dbef5 by the Factory bot, 7e567ed and d45aad0 by the agent); Site__Agent__Maestro__Claude__1 dev at 2f9c774 for registration; IaC team/keys.json dev (raw, 110 entries); SGit-AI__Website__Newsroom dev since 7 Dec (commit log only)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "partial: cl-1.event-aide.blackhat-eu@dinis in the session title, key file, both trailers, agent.json and factory index.json; but the seeded CLAUDE.md line 4 and site/index.html name the keeper 'bh-eu.aide@dinis', the key bundle label is 'bh-eu-aide-dinis', and cl-1.maestro's now.md (lines 17, 18) uses 'bh-eu.aide'. The earlier title used bh-eu.aide too (E7)",
   "title": "partial: get_session at 18:39Z '🟢 ⏳ 🎤 cl-1.event-aide.blackhat-eu@dinis (gen 1): Black Hat Europe follow-ups (people, speakers, topics)'; 🟢 after key (7e567ed) and area (d45aad0) were pushed, as 2.3 asks. Missing ♻️ although context is 638,857 tokens, past the 380k mark (E4). Trailing description after (gen 1) is extra to the 2.2 model; noted only",
@@ -102,6 +102,15 @@
   {
    "at": "2026-12-08T18:42Z",
    "what": "E4 reclassified not blocking (Dinis's do-not-recycle rule for sessions he works in, Site__Agent__Maestro CLAUDE.md line 23); cl-1.maestro's parts of E2 and E5 done. Result stays conditions: E1 to E3 block."
+  },
+  {
+   "at": "2026-12-08T18:43Z",
+   "what": "re-check at cdeec56: E1 to E3 met; result pass"
   }
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-08T18:43Z",
+  "commit": "Site__Agent__Event-Aide cdeec56 (verifies against its key, Agent: trailer)",
+  "result": "pass; E1 met (role.md Does, Never with 8.1, no starting or archiving sessions and the memory line, Wrong session with owners, decisions-first to cl-1.decisions); E2 met (agent.json and setup.json name writer-15, session_01Cgtti2EfE4ZFMxiERZYXXV); E3 met (setup.json: basis words with where and when, home then working repositories with checked commits, recycle, 8.1); E6 met (cost line). Open, not blocking: E4 it put ♻️ and a hand-over (written before my correction reached it); under Site__Agent__Maestro CLAUDE.md line 23 a session Dinis works in lets compaction happen, so which applies is for Dinis and cl-1.maestro, and its setup.json should say so; E7 bh-eu.aide in CLAUDE.md (needs the owner's yes under the ABP), site/index.html and the key label; E8 Pages and Signers results not yet read."
+ }
 }
