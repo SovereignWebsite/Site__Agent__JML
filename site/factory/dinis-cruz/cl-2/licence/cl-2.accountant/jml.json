@@ -247,7 +247,8 @@
    "guidance": [
     "G1: setup.json key.private_half spells the secret folder's path; the issuer's text check has refused that before. Name the key by fingerprint."
    ],
-   "follow_up": "J1 to J3, none blocking; result stays 'conditions' while the hook is open"
+   "follow_up": "Re-check 21:38 UTC by clone of Site__Agent__Accountant e357c99 (gen 6's key): J1 met (restart.md step 0 names gen 6's session and key d5151e3); J2 met (gen 6 heading 21:35 UTC, matching e712784); G1 taken (no secret folder path in setup.json). J3 root compact hook open with Dinis: result stays 'conditions'.",
+   "rechecked_at": "2026-12-08T21:38Z"
   }
  },
  "current": "gen6"
