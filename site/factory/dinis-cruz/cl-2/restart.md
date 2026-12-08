@@ -4,6 +4,7 @@ Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); started by gen 11. K
 - Done by gen 4, all pass: b.maestro gen 12 (f4d819b); cl-2.aws.conductor gen 3 (a489ef5); cl-2.crm.conductor gen 2 (0d3caad); cl-2.crm.design-agencies gen 2 (eb858fe); cl-2.abp gen 3 (31b12a1); cl-2.licence-to-operate gen 4 (31b12a1); cl-2.accountant gen 3 (b2d4e67).
 - Done also: cl-2.crm.blackhat-eu gen 2, pass after J1 to J3 (re-check after 0dd93c6). Nothing open. Likely next: cl-2.crm.blackhat-eu.journalist and cl-2.security movers.
 - Open on me, for Dinis: ABP R1, one line from him in this session confirming my lane (Site__Agent__ABP 7ef286f); his words in cl-2.abp's session (~23:11) count only as relayed.
+- 2026-12-08 00:31 UTC, asked by b.maestro gen 12 (Dinis ~00:30 UTC in its session, Maestro 2adf157): two boot guides (fresh start; after compaction, with the licence shown again), designed with cl-2.abp gen 3 (lead). JML draft: boot-guides.md here. To do: agree it with cl-2.abp; send the agreed text as a patch to cl-8.jml for site/factory/dinis-cruz/cl-8/runbook.md; check the SessionStart 'compact' hook in every JML from now (guidance until agreed). Context 327k at 00:31 UTC.
 - Method as gen 3's block below; also: many agents stamp times a few minutes ahead of the clock today: compare each written time with the commit time (git log --date=format:%H:%M:%S).
 
 # Hand-over, 2026-12-07 18:50 UTC: gen 3 (session_01Kw9UwFMqgmTgUJ4fKx3iPA) ♻️ at 325,444 tokens, 12.24 USD (get_session); gen 4 needed

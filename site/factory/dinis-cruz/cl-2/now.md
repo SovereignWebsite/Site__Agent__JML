@@ -62,3 +62,4 @@
 - 2026-12-07 23:24 UTC: cl-2.crm.blackhat-eu gen 2 J1 to J3 met (CRM 9f02aaf, 0ea338f): pass. Nothing open from JML.
 - 2026-12-07 23:27 UTC: cl-2.security gen 5 (mover, asked by the candidate): pass (licence/cl-2.security/jml.json generations.gen5). Swap df6e5c1 by gen 4; 856d52c by gen 5. Guidance only.
 - 2026-12-07 23:28 UTC: cost: 9.29 USD, 313,709 tokens of context (get_session); paid tools none. Issuer's request for cl-2.security gen 5 crossed my record (a6abd76). ♻️ at 380k; restart.md current.
+- 2026-12-08 00:31 UTC: b.maestro gen 12 asked (Dinis ~00:30 UTC, relayed): boot guides for fresh start and after compaction, with cl-2.abp gen 3 leading; JML draft in boot-guides.md; compact-hook check added to my JML method (guidance until agreed). Cost: 10.14 USD, 327,259 tokens (get_session 00:31 UTC).
