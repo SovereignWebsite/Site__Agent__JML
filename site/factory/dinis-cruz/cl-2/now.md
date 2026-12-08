@@ -208,3 +208,4 @@ Cost: 0 USD, 0 tokens of context (get_session, 21:23 UTC: a young session report
 - 2026-12-08 21:59 UTC: cl-2.security gen 8 re-check (21227fb, its key): J1 met: pass after follow-up. Its message said 22:00, ahead of the clock.
 - 2026-12-08 22:09 UTC: cl-2.crm.ux gen 4 (mover, asked by the issuer gen 10): conditions (generations.gen4). Swap f962464 by gen 3 only; 6e069f8, 87694a8 by gen 4; hook ok. J1 (blocking) setup.json key block still gen 3's (f4105c3, gen 3's fingerprints), updated_at 21:14Z.
 - 2026-12-08 22:10 UTC: cl-2.crm.ux gen 4 re-check (8729e29, its key): J1 met: pass after follow-up.
+- 2026-12-08 22:30 UTC: cl-2.crm.qa gen 2 (mover, asked by the issuer gen 10): conditions, none blocking (generations.gen2; gen 1's kept as generations.gen1). Swap af90da4 by gen 1 only; 735d1c3 by gen 2. J1 model name in 735d1c3's co-author line; J2 QA root hook.
