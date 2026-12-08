@@ -201,6 +201,40 @@
    },
    "guidance": [],
    "conditions": []
+  },
+  "gen7": {
+   "agent": "cl-2.security@dinis",
+   "session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+   "kind": "mover (gen 6 to gen 7)",
+   "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+   "checked_at": "2026-12-08T02:52Z",
+   "asked_by": "the issuer, cl-2.licence-to-operate gen 7 (02:52 UTC 8 Dec)",
+   "at": "Site__Agent__Security dev 7756411",
+   "result": "conditions",
+   "checked": {
+    "key_swap": "ok: 388e8b9 changes only site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen6.json; verifies against gen 6's retired key only (gen 7 signing sha256:5879957bf9243e9b, enc sha256:05dac6922fed4d60)",
+    "area": "ok: 7756411 verifies against gen 7's key only; setup.json and agent.json name generation 7, this session, key 388e8b9, started 02:49Z (created 02:49:17Z)",
+    "generation_and_parent": "ok: parent b.maestro gen 12, matching get_session",
+    "title": "ok: '🟢 ⏳ 🔐 cl-2.security@dinis (gen 7): ...'",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "recycle": "ok: 380k, hand-over in restart.md, successor started by b.maestro",
+    "cost_line": "ok: 1.34 USD, 148,818 tokens at 02:51 UTC (matches get_session)",
+    "role": "ok: 'Wrong session' present; R14 and R16 lines",
+    "compact_hook": "ok in behaviour: tools/after-compact.sh reads no home-folder path at all; the only mention of the secret folder is the comment on line 6 saying it never opens it. The issuer's issue.py refuses the hook on that text (G1)"
+   },
+   "guidance": [
+    "G1: reword the comment on tools/after-compact.sh line 6 so it does not spell the folder's path (for example 'never opens the secret folder'); the hook is right, but the issuer's text check refuses it.",
+    "G2: 388e8b9 and 7756411 carry a co-author trailer naming a model (account rule: no model names in pushed files); only Agent: and Claude-Session: from here, leave pushed history."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "setup.json updated_at is 2026-12-08T01:11Z (gen 6's) while started_at is 02:49Z; set it from date -u when the file changes",
+     "met": null
+    }
+   ]
   }
  }
 }

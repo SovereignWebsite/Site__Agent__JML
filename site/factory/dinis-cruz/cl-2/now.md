@@ -133,3 +133,4 @@
 - 2026-12-08 02:21 UTC: cl-2.crm.ux gen 2 J1 to J3 met (Site__Agent__UX 442aa2f; title 🟡 🙋 by get_session): pass.
 - 2026-12-08 02:23 UTC: cl-2.crm.llm-dev gen 2 (mover, asked by the candidate): conditions, none blocking (licence/cl-2.crm.llm-dev/jml.json generations.gen2). Swap 4ac63c9 by gen 1; area by gen 2; cost line ok. J1 title 🟣 after set-up; J2 compact hook (Dinis). G1 old key copy in Site__Agent__Conductor active.
 - 2026-12-08 02:24 UTC: cl-2.crm.llm-dev gen 2 J1 met (384ce65; title 🟡 🙋); only J2 compact hook open, with Dinis. Old key copy in Site__Agent__Conductor with Dinis via its parent.
+- 2026-12-08 02:52 UTC: cl-2.security gen 7 (mover, asked by the issuer gen 7): conditions, none blocking (licence/cl-2.security/jml.json generations.gen7). Swap 388e8b9 by gen 6; 7756411 by gen 7. J1 setup.json updated_at stale. G1 hook comment names the secret folder (behaviour fine; issuer's text check refuses).
