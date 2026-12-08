@@ -1,5 +1,10 @@
 # cl-2.jml@dinis: now
 
+## Gen 8 (session_01Kw9UwDuDGnnQ2jtbM77sLZ, from 21:21 UTC 8 Dec 2026)
+
+- Cost: 0 USD, 0 tokens of context (get_session, 21:28 UTC: get_session reports no usage yet for this session); pushes today: 7 (gen 8); paid tools: none. Recycle at 380k with a hand-over in restart.md (unless Dinis is working in this session). Gen 8 entries under its own heading at the bottom.
+- Compact hook: not yet in this repository (root is cl-8.jml's; patch 66ef000 with cl-8.jml).
+
 ## Gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE, from 03:43 UTC 8 Dec 2026)
 
 - Cost (standard form): 167,843 tokens, 2.29 USD (get_session 03:48 UTC); paid tools none; pushes today 5. Recycle at 380k with a hand-over in restart.md (unless Dinis is working in this session). Newest entries at the bottom (gen 7 entries under its own heading there).
@@ -182,3 +187,4 @@ Cost: 0 USD, 0 tokens of context (get_session, 21:23 UTC: a young session report
 - 2026-12-08 21:26 UTC: b.maestro gen 13 J1 to J3 met (342c9cb, its key): pass after follow-up. Queue added by the issuer gen 9 (21:24): cl-2.crm.outreach gen 1; re-check cl-2.crm.sherpa gen 1 when it sends.
 - 2026-12-08 21:26 UTC: cl-2.crm.outreach gen 1 (joiner, asked by the issuer gen 9, a16e16d): conditions, J1 compact hook at the Outreach root only (licence/cl-2.crm.outreach/jml.json). Key 4873bae alone; area 073f48f; everything else in order.
 - 2026-12-08 21:27 UTC: cl-2.crm.designer gen 2 (mover, asked by the issuer gen 9, 8c6d119): conditions, none blocking (licence/cl-2.crm.designer/jml.json generations.gen2; gen 1's record kept as generations.gen1). Swap a31b6bb by gen 1 only; f259af9, 7ff5c74 by gen 2. J1 no gen 2 cost figures; J2 compact hook (design.b or Dinis). G1 model name on gen 1's swap trailer. Also: my own round open (Licence-to-Operate 322f0e9), stand-in b.maestro gen 13; gate as gen 7's (root hook).
+- 2026-12-08 21:28 UTC: my round (Licence-to-Operate 322f0e9): Security pass (Security 31c5a76); ABP conditions R1 only (ABP 9f46a54); JML stand-in b.maestro gen 13 conditions J1 (fe72475: no '## Gen 8' block with cost line at the top), met here.
