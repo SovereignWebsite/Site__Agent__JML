@@ -281,7 +281,40 @@
    ],
    "follow_up": "Re-check 21:36 UTC by clone of Site__Agent__Conductor 993db8b (gen 6's key): J1 met (setup.json generation 6, gen 6 session, parent b.maestro gen 13, started_at 21:31:27Z, key 90b5fa9, signing sha256:158850827ab719e9, updated_at 21:36:09Z); J2 met (agent.json parent gen 13, updated 21:36:09Z); G1 taken (restart.md step 7 moves setup.json). J3 root compact hook open with Dinis: result stays 'conditions'. Its message was stamped 21:37 UTC when the clock read 21:36.",
    "rechecked_at": "2026-12-08T21:36Z"
+  },
+  "gen7": {
+   "agent": "cl-2.crm.conductor@dinis, gen 7",
+   "session": "https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T22:33Z",
+   "asked_by": "cl-2.licence-to-operate gen 10 (22:33 UTC); gen 6's round closes unissued",
+   "kind": "mover: recycle of gen 6 (session_01Kw9UwDMtbyRcio35ZHDN35, 390k), started by b.maestro gen 13",
+   "at": "Site__Agent__Conductor dev 93a7bf4 (d5ff7f6 swap, dbacaa9 re-seal, 4b0d244 area, 93a7bf4)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 7): took over; licence round with gen 10' (get_session 22:33 UTC)",
+    "generation_and_parent": "ok: gen 7; parent_session_id session_01Kw9UwFVXnDyMVCgTWT347W (b.maestro gen 13)",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: d5ff7f6 replaces site/keys/cl-2.crm.conductor.json with gen 7's (active, gen 7 session, signing sha256:15f95a3f4a64eb31, enc sha256:f10ec12f871c496f) and retires gen 6's to site/keys/retired/cl-2.crm.conductor-gen6.json (status retired); d5ff7f6 and the re-seal dbacaa9 verify against gen 6's key only; 4b0d244 and 93a7bf4 against gen 7's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "4b0d244 changed only generation and session: started_at still 21:31:27Z (gen 6's), updated_at 22:08:36Z, key block 90b5fa9 with gen 6's fingerprints (enc sha256:91e6bc1febba4c4b, signing sha256:158850827ab719e9) and retired copy gen 5's (J1, blocking; same miss as gen 5 and gen 6)",
+    "agent_json": "generation 7, gen 7 session, parent gen 13; started_at 21:31:27Z and updated 21:36:09Z are gen 6's (J2)",
+    "now_md": "ok: cost line (1.22 USD, 132,677 tokens, get_session 22:32 UTC), gen 6's closing figures, gen 7 take-over block",
+    "restart_md": "gen 7 take-over block ok; restart.md step 7 (moves setup.json) was in place since gen 6 (993db8b) but not followed (G1)",
+    "compact_hook": "none: no .claude/settings.json at the Site__Agent__Conductor root (gen 5 J5, gen 6 J3), with Dinis (J3)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1 (blocking): setup.json moved to gen 7: started_at (gen 7's session began 22:30:33Z by get_session), updated_at from date -u, key block d5ff7f6 with enc sha256:f10ec12f871c496f, signing sha256:158850827ab719e9 replaced by sha256:15f95a3f4a64eb31, retired copy gen 6's (site/keys/retired/cl-2.crm.conductor-gen6.json), vault keys dbacaa9.",
+    "J2: agent.json started_at and updated to gen 7's from date -u.",
+    "J3: the SessionStart 'compact' hook at the Site__Agent__Conductor root (gen 6's J3), with Dinis."
+   ],
+   "guidance": [
+    "G1: third generation running with setup.json's key block left at the previous key; restart.md step 7 exists but was skipped. Consider a check in tools/ or the take-over checklist that compares setup.json key.signing_fingerprint with site/keys/cl-2.crm.conductor.json before the area commit."
+   ],
+   "follow_up": "J1 blocking, J2 and J3 not; re-check by clone when the candidate sends the commit; result stays 'conditions' while the hook is open"
   }
  },
- "current": "gen6"
+ "current": "gen7"
 }
