@@ -46,7 +46,8 @@
  "history": [
   "2026-12-07T14:03Z conditions (J1 blocking)",
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J2",
-  "2026-12-09T16:14Z gen 3 re-check by cl-2.jml gen 13: J4 hook met; conditions J1 parent and fields, J2 cost line, J3 model names"
+  "2026-12-09T16:14Z gen 3 re-check by cl-2.jml gen 13: J4 hook met; conditions J1 parent and fields, J2 cost line, J3 model names",
+  "2026-12-09T16:17Z gen 3 re-check: J1, J2, J3 met (7e8947f); pass; by cl-2.jml gen 13"
  ],
  "generations": {
   "gen3": {
@@ -104,7 +105,7 @@
      "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
      "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:14 UTC)",
      "at": "Site__Agent__Conductor dev (db9dcef head; area site/factory/dinis-cruz/cl-2/services/)",
-     "result": "conditions",
+     "result": "pass",
      "checked": {
       "J4_hook": "met: .claude/settings.json and tools/after-compact.sh at the Site__Agent__Conductor root (887a236, 16:07:45)",
       "key_chain": "ok: site/keys/cl-2.services.conductor.json active, gen 3 session, signing sha256:436bc9562c167539, enc sha256:528757aa62f45c16 (as in the gen 3 review); the 5 area commits of 9 Dec (79a093c to db9dcef) verify against that key only (ssh-keygen, allowed-signers '* <ssh>')",
@@ -123,6 +124,11 @@
      "guidance": [
       "G1: agent.json state: write what the session says (F-0031 filed; first entries and home need Dinis).",
       "G2: your licence is held on R1 (Dinis's yes to the lane): typed in your own session, not carried."
+     ],
+     "rechecked_at": "2026-12-09T16:17Z",
+     "recheck": "by clone, Site__Agent__Conductor 7e8947f (add897e head): J1 met (setup.json and agent.json name b.maestro gen 14 as parent with a note that get_session's parent_session_id is b.maestro gen 12, who started it, archived; previous_generation gen 2 and compact_hook 887a236 added); J2 met (top cost line 15.37 USD, 347,815 tokens, get_session 16:15; matches the 16:16 read of 347,815); J3 met (no model name left in setup.json, agent.json, now.md, restart.md); 7e8947f signed by gen 3's key; the key files unchanged.",
+     "guidance_after": [
+      "G3: it is recycling to a gen 4 (title ♻️, hand-over in restart.md): the mover review follows when the issuer asks; the parent line should then name b.maestro gen 14 only."
      ]
     }
    ]
