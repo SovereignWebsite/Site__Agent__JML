@@ -67,7 +67,7 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-09T15:18Z",
+ "updated_at": "2026-12-09T15:19Z",
  "credentials_used": {
   "used": [
    "GitHub (session source, push to Site__Agent__JML dev; clones of other repositories)",
@@ -86,5 +86,5 @@
  },
  "role_file": "role.md next to this file",
  "compact_hook": "not yet in Site__Agent__JML (checked 9 Dec 15:18 UTC: no .claude/settings.json at the root); the root is cl-8.jml's; patch sent 8 Dec (outbox 66ef000), routed by b.maestro gen 12 to cl-8.maestro; the issue gate of my round, as for gen 8 to 11",
- "previous_generation": "gen 11, session_01Kw9UwBYVGqmAewua6cRohK (♻️ at 343,305 tokens, 11.03 USD by its get_session 15:16 UTC; hand-over bb40131; key swap a38729f); archive asked of b.maestro gen 14 at 15:18 UTC 9 Dec"
+ "previous_generation": "gen 11, session_01Kw9UwBYVGqmAewua6cRohK (♻️ at 343,305 tokens, 11.03 USD by its get_session 15:16 UTC; hand-over bb40131; key swap a38729f); archived by b.maestro gen 14 by 15:18 UTC 9 Dec: 12.50 USD, 355,340 tokens (b.maestro's read)"
 }

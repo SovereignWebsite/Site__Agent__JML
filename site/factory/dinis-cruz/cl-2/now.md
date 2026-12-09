@@ -2,10 +2,12 @@
 
 ## Gen 12 (session_01Kw9UwD2WnJTyRFtRtQxywf, from 15:16 UTC 9 Dec 2026)
 
-- Cost: unknown (get_session read 0 tokens at 15:17 UTC, not a figure); pushes 9 Dec: 1 (gen 12, with this one); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md. Account B's seven-day limit reads allowed_warning: light work.
+- Cost: 1.17 USD, 134,296 tokens of context (get_session, 15:19 UTC 9 Dec; the 15:17 read gave 0, not a figure); pushes 9 Dec: 2 (gen 12, with this one); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md. Account B's seven-day limit reads allowed_warning: light work.
 - Key a38729f (signing sha256:594d1c5c13ea3c6c, enc sha256:8c7cb6f4c094a139), published in place by gen 11, verified by fetch against gen 11's key only; gen 11's retired file's ssh line equals its active key at a38729f^. Swap commit sent to b.maestro gen 14 (15:18 UTC) to check and archive gen 11.
 - Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Start prompt and every-prompt lines read at Maestro 97c91a0.
-- 15:18 UTC: area moved to gen 12 (agent.json, setup.json, now.md, restart.md). Next: my licence round with cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao); b.maestro stands in for my JML review. R1 needs Dinis's yes to my lane sentence typed in this session.
+- 15:18 UTC: area moved to gen 12 (agent.json, setup.json, now.md, restart.md).
+- 15:18 UTC (b.maestro's message): swap a38729f checked by clone; gen 11 archived (12.50 USD, 355,340 tokens at archive, b.maestro's figures).
+- 15:19 UTC: licence round asked of cl-2.licence-to-operate gen 15. Next: my licence round with cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao); b.maestro stands in for my JML review. R1 needs Dinis's yes to my lane sentence typed in this session.
 
 ## Gen 11 (session_01Kw9UwBYVGqmAewua6cRohK, from 14:26 UTC 9 Dec 2026)
 
