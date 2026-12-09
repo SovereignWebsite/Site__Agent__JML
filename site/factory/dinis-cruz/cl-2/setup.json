@@ -1,14 +1,14 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.jml@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwD2WnJTyRFtRtQxywf",
- "generation": 12,
+ "session": "https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "generation": 13,
  "account": "cl-2 (account B)",
  "parent": {
   "agent": "b.maestro@dinis (gen 14)",
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
  },
- "started_at": "2026-12-09T15:16Z",
+ "started_at": "2026-12-09T15:29Z",
  "basis": {
   "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
   "where": "b.maestro gen 9's session (relayed in my start prompt; not read first hand)",
@@ -42,32 +42,31 @@
  ],
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "a38729f (published in place by gen 11, signed by gen 11's key; verified by fetch against gen 11's key only; gen 11 key retired to site/keys/retired/cl-2.jml-gen11.json)",
-  "signing_fingerprint": "sha256:594d1c5c13ea3c6c",
-  "fingerprint": "sha256:8c7cb6f4c094a139",
-  "previous_generations": "gen 1: site/keys/retired/cl-2.jml-gen1.json (signing sha256:09a507e1efb90337); gen 2: site/keys/retired/cl-2.jml-gen2.json (signing sha256:40f7610749326a38); gen 3: site/keys/retired/cl-2.jml-gen3.json (signing sha256:b645b08f79ba3557); gen 4: site/keys/retired/cl-2.jml-gen4.json (signing sha256:7cb9f1145225c44f); gen 5: site/keys/retired/cl-2.jml-gen5.json (signing sha256:ef7789f8ec133766); gen 6: site/keys/retired/cl-2.jml-gen6.json (signing sha256:deb36a6d3d86ed0f); gen 7: site/keys/retired/cl-2.jml-gen7.json (signing sha256:8c6a782741adaf1d); gen 8: site/keys/retired/cl-2.jml-gen8.json (signing sha256:b789432d5fb53156); gen 9: site/keys/retired/cl-2.jml-gen9.json (signing sha256:c30ba2cb81e6aa42); gen 10: site/keys/retired/cl-2.jml-gen10.json (signing sha256:4ff63a955a997367); gen 11: site/keys/retired/cl-2.jml-gen11.json (signing sha256:4ab4bd9c2e6cb2f0)"
+  "commit": "68b9c63 (published in place by gen 12, signed by gen 12's key; verified by fetch against gen 12's key only; gen 12 key retired to site/keys/retired/cl-2.jml-gen12.json)",
+  "signing_fingerprint": "sha256:efed3c304cd32aa7",
+  "fingerprint": "sha256:014d94dfb7c85e4b",
+  "previous_generations": "gen 1: site/keys/retired/cl-2.jml-gen1.json (signing sha256:09a507e1efb90337); gen 2: site/keys/retired/cl-2.jml-gen2.json (signing sha256:40f7610749326a38); gen 3: site/keys/retired/cl-2.jml-gen3.json (signing sha256:b645b08f79ba3557); gen 4: site/keys/retired/cl-2.jml-gen4.json (signing sha256:7cb9f1145225c44f); gen 5: site/keys/retired/cl-2.jml-gen5.json (signing sha256:ef7789f8ec133766); gen 6: site/keys/retired/cl-2.jml-gen6.json (signing sha256:deb36a6d3d86ed0f); gen 7: site/keys/retired/cl-2.jml-gen7.json (signing sha256:8c6a782741adaf1d); gen 8: site/keys/retired/cl-2.jml-gen8.json (signing sha256:b789432d5fb53156); gen 9: site/keys/retired/cl-2.jml-gen9.json (signing sha256:c30ba2cb81e6aa42); gen 10: site/keys/retired/cl-2.jml-gen10.json (signing sha256:4ff63a955a997367); gen 11: site/keys/retired/cl-2.jml-gen11.json (signing sha256:4ab4bd9c2e6cb2f0); gen 12: site/keys/retired/cl-2.jml-gen12.json (signing sha256:594d1c5c13ea3c6c)"
  },
- "title": "<health> <activity> 📋 cl-2.jml@dinis (gen 12): <state>",
+ "title": "<health> <activity> 📋 cl-2.jml@dinis (gen 13): <state>",
  "wake": "none; woken by b.maestro, cl-2.licence-to-operate, a candidate or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
   "cost_line": "now.md",
-  "model": "as configured and served: read from get_session (no model name in pushed files)"
+  "model": "sonnet (get_session session_context.model); no model name in other pushed files"
  },
  "recycle": {
-  "mark": 380000,
-  "basis": "Site__Agent__Maestro CLAUDE.md ce8cae0 (Dinis Cruz, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session): agents put ♻️ and the hand-over at 380k (maestros 700k); was 250k/300k",
-  "handover_file": "restart.md",
-  "successor_started_by": "b.maestro",
-  "handover_near": 350000
+  "rule": "NO RECYCLING: no hand-over at 380k; Claude's autocompaction does the work",
+  "basis": "Dinis Cruz, 9 Dec 2026 15:27 UTC, in b.maestro gen 14's session (relayed in my start message; not read first hand)",
+  "after_compaction": "reload CLAUDE.md, restart.md top block, now.md top, setup.json; note the compaction (time, tokens before and after) in now.md; keep restart.md top block current",
+  "handover_file": "restart.md"
  },
  "licence": {
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-09T15:19Z",
+ "updated_at": "2026-12-09T15:32Z",
  "credentials_used": {
   "used": [
    "GitHub (session source, push to Site__Agent__JML dev; clones of other repositories)",
@@ -86,5 +85,5 @@
  },
  "role_file": "role.md next to this file",
  "compact_hook": "not yet in Site__Agent__JML (checked 9 Dec 15:18 UTC: no .claude/settings.json at the root); the root is cl-8.jml's; patch sent 8 Dec (outbox 66ef000), routed by b.maestro gen 12 to cl-8.maestro; the issue gate of my round, as for gen 8 to 11",
- "previous_generation": "gen 11, session_01Kw9UwBYVGqmAewua6cRohK (♻️ at 343,305 tokens, 11.03 USD by its get_session 15:16 UTC; hand-over bb40131; key swap a38729f); archived by b.maestro gen 14 by 15:18 UTC 9 Dec: 12.50 USD, 355,340 tokens (b.maestro's read)"
+ "previous_generation": "gen 12, session_01Kw9UwD2WnJTyRFtRtQxywf (hand-over 0fbcab5; key swap 68b9c63)"
 }

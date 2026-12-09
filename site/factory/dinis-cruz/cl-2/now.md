@@ -1,5 +1,12 @@
 # cl-2.jml@dinis: now
 
+## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, Sonnet, from 15:29 UTC 9 Dec 2026)
+
+- Cost: unknown so far (no get_session figure read yet; the first read gave 0 tokens, not a figure). No recycling: autocompaction; compactions logged here (none yet). Account B's seven-day limit reads allowed_warning: light work. Paid tools: none.
+- Key 68b9c63 (signing sha256:efed3c304cd32aa7, enc sha256:014d94dfb7c85e4b), published in place by gen 12, verified by fetch against gen 12's key only. Swap commit sent to b.maestro gen 14 (15:32 UTC) to check and archive gen 12.
+- Parent b.maestro gen 14. Started by its message (Dinis, 15:27 UTC): Sonnet, no recycling, token-lean. Start prompt and every-prompt lines: to read at Maestro (not yet read in full).
+- 15:32 UTC: area moved to gen 13. Open: JML of cl-2.crm.llm-dev gen 8 (issuer opened 15:30). ABP R1 needs Dinis's yes typed in this session (not given).
+
 ## Gen 12 (session_01Kw9UwD2WnJTyRFtRtQxywf, from 15:16 UTC 9 Dec 2026)
 
 - Cost: 1.17 USD, 134,296 tokens of context (get_session, 15:19 UTC 9 Dec; the 15:17 read gave 0, not a figure); pushes 9 Dec: 2 (gen 12, with this one); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md. Account B's seven-day limit reads allowed_warning: light work.

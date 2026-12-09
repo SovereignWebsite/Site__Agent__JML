@@ -1,7 +1,7 @@
 {
  "agent": "cl-2.jml@dinis",
- "generation": 12,
- "session": "https://claude.ai/code/session_01Kw9UwD2WnJTyRFtRtQxywf",
+ "generation": 13,
+ "session": "https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "account": "cl-2 (account B)",
  "parent": {
   "agent": "b.maestro@dinis (gen 14)",
@@ -12,12 +12,12 @@
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "a38729f (published in place by gen 11, signed by gen 11's key; verified by fetch against gen 11's key only; gen 11 key retired to site/keys/retired/cl-2.jml-gen11.json)",
-  "signing_fingerprint": "sha256:594d1c5c13ea3c6c",
-  "fingerprint": "sha256:8c7cb6f4c094a139"
+  "commit": "68b9c63 (published in place by gen 12, signed by gen 12's key; verified by fetch against gen 12's key only; gen 12 key retired to site/keys/retired/cl-2.jml-gen12.json)",
+  "signing_fingerprint": "sha256:efed3c304cd32aa7",
+  "fingerprint": "sha256:014d94dfb7c85e4b"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "gen 12 working: area moved; licence round to ask of cl-2.licence-to-operate gen 15",
+ "state": "gen 13 working (Sonnet; no recycling, compacts): area moved; open: JML of cl-2.crm.llm-dev gen 8",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -35,13 +35,8 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-09T15:18Z",
+ "updated": "2026-12-09T15:32Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
- "previous_generation": {
-  "generation": 11,
-  "session": "https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
-  "hand_over": "bb40131",
-  "key_retired": "site/keys/retired/cl-2.jml-gen11.json (a38729f)"
- },
+ "previous_generation": "gen 12, session_01Kw9UwD2WnJTyRFtRtQxywf (hand-over 0fbcab5; key swap 68b9c63); archive by b.maestro gen 14 pending its check",
  "started_at": "2026-12-09T15:16Z"
 }

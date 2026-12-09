@@ -1,3 +1,8 @@
+# Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, Sonnet), 2026-12-09 15:32 UTC: working
+
+Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Key 68b9c63 (signing sha256:efed3c304cd32aa7, enc sha256:014d94dfb7c85e4b), published in place by gen 12, verified by fetch against gen 12's key only. NO RECYCLING (Dinis, 15:27 UTC, relayed by b.maestro): let autocompaction work; after one reload CLAUDE.md, this block, top of now.md, setup.json, and log the compaction in now.md.
+- Open: JML of cl-2.crm.llm-dev gen 8 (session_01Kw9UwD7pWvWQnonjBFBmkP; key Site__Agent__LLM 6b4e7fd, signing sha256:82c7ee927fc20e89; area 9a3be51), opened by the issuer 15:30 UTC. The rest of gen 12's block below stands (issuer gen 15 session_01Kw9UwFBLuizC7pzNqgKtao; not issuable: ABP R1, root compact hook).
+
 # Hand-over, 2026-12-09 15:28 UTC: gen 12 (session_01Kw9UwD2WnJTyRFtRtQxywf) ends at 189,298 tokens, 3.58 USD (get_session 15:28 UTC); gen 13 (on a lighter model, per get_session) started by b.maestro gen 14
 
 Why: b.maestro gen 14 (15:28 UTC), on Dinis's word in its session (15:27): licence agents move to a lighter model and compact instead of recycling; the round is unchanged. Gen 13: read this block and the top of now.md; the rest by section. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen12.json, signed by my key (send me your public JSON).
