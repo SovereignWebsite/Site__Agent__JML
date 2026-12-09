@@ -28,14 +28,9 @@
    "what": "ABP R1: one line from Dinis in this session confirming my lane (Site__Agent__ABP 7ef286f)",
    "who": "Dinis Cruz",
    "since": "2026-12-07T23:14Z"
-  },
-  {
-   "what": "boot guides in site/factory/dinis-cruz/cl-8/runbook.md and a compact hook at this repository's root (outbox 66ef000), routed via b.maestro gen 12; in b.maestro's outbox to cl-8.maestro, cl-8 on hold until about 13:00 UTC 8 Dec",
-   "who": "cl-8.jml@dinis",
-   "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-09T15:32Z",
+ "updated": "2026-12-09T16:09Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": "gen 12, session_01Kw9UwD2WnJTyRFtRtQxywf (hand-over 0fbcab5; key swap 68b9c63); archive by b.maestro gen 14 pending its check",
  "started_at": "2026-12-09T15:16Z"

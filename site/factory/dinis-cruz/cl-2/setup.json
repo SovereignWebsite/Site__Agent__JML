@@ -66,7 +66,7 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-09T15:32Z",
+ "updated_at": "2026-12-09T16:09Z",
  "credentials_used": {
   "used": [
    "GitHub (session source, push to Site__Agent__JML dev; clones of other repositories)",
@@ -84,6 +84,6 @@
   "environment_note": "Site__Agent__Security site/factory/dinis-cruz/cl-2/security/licence/environment.json (env_01WxEurXbBqMXHL23HJGgtdv, shared by every cl-2 session; open, owned by b.maestro)"
  },
  "role_file": "role.md next to this file",
- "compact_hook": "not yet in Site__Agent__JML (checked 9 Dec 15:18 UTC: no .claude/settings.json at the root); the root is cl-8.jml's; patch sent 8 Dec (outbox 66ef000), routed by b.maestro gen 12 to cl-8.maestro; the issue gate of my round, as for gen 8 to 11",
+ "compact_hook": "present: .claude/settings.json (SessionStart compact runs tools/after-compact.sh) at this repository's root since ae6b810 (16:06 UTC 9 Dec, by infra); checked 16:09 UTC; the files not run by me; the issue gate of my own round on the hook is met",
  "previous_generation": "gen 12, session_01Kw9UwD2WnJTyRFtRtQxywf (hand-over 0fbcab5; key swap 68b9c63)"
 }
