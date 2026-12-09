@@ -8,7 +8,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.28 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__Catalog dev at 51758bc (clone without credentials; the agent's commits 9ab54fc, bde12a1, 0d10a1d, 2647d70, e5f930b, 51758bc on top of cl-2.services.catalog's 3e54d80); SovereignWebsite/Site__Services__Catalog dev at 4dc84ba (the agent's c48165d, 4dc84ba on top of fb65555); Site__Agent__Decisions dev 4138737 and fbc6717; Site__Agent__Conductor dev d2a81057 and ea3ff28c (cl-1/services/); Site__Agent__Maestro__Claude__1 dev 9e86bd0; IaC team/keys.json dev (raw, 111 entries)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-1.services.catalog@dinis is consistent across the title, key file agent field (both repositories), Agent: trailers of all eight commits, agent.json, setup.json, role.md and restart.md headings, the index entry and the conductor's registration. Fits 2.1 (<account>.<area>.<role>, as the decision and Dinis's pasted text name it); no 'twin'",
   "basis": "ok, on Dinis's pasted words: cl-1.decisions decision a (Site__Agent__Decisions 4138737, 16:30:37Z, signed trailers Agent: cl-1.decisions@dinis) decides 'Start cl-1.services.catalog@dinis gen 1 now, as cl-1.services.conductor's child' on cl-1.services.conductor's request (Site__Agent__Conductor 55d772e). I read its source event first hand with get_event: cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f, 2026-12-09T16:27:07Z, client ios. Dinis typed 'Yes start the designer' and pasted b.maestro's text, whose item 2 reads 'Start the services catalogue agent on this account (name it <your account>.services.catalog@dinis, child of your services conductor if you have one, else yours)'. So the start rests on text written by b.maestro and pasted by Dinis into his own message in cl-1.maestro's session; his own typed words name the designer, not the catalogue. cl-1.decisions reads a paste by Dinis as his instruction, as the pasted text says. It does authorise this agent, as a child of the services conductor, with no price, no outreach, nothing paid without a quote and his yes, nothing private",
@@ -80,6 +80,15 @@
   }
  ],
  "history": [
-  "2026-12-09T16:40Z conditions (draft): K1 and K2 blocking; K3 to K5 not blocking, cl-1.jml gen 2"
- ]
+  "2026-12-09T16:40Z conditions (draft): K1 and K2 blocking; K3 to K5 not blocking, cl-1.jml gen 2",
+  {
+   "at": "2026-12-09T16:44Z",
+   "what": "re-check at 31046b4: K1 to K3 met; result pass"
+  }
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T16:44Z",
+  "commit": "Site__Agent__Catalog 31046b4 (verifies against site/keys/cl-1.services.catalog.json, Agent: trailer)",
+  "result": "pass; K1 met (licence questions to cl-1.maestro, memory line verbatim, never start or archive a session, decisions-first in full, '🟣 until licensed' gone); K2 met (setup.json basis, lane, title, budget, recycle 380000/380000, licence, updated_at, repository fields, 8.1, start_prompt, memory); K3 met (title 🟢, cost line from get_session, restart.md key step in place with retirement). Open, not blocking: K4 (cl-1.services.conductor), K5 (cl-1.maestro registration); basis note: setup.json says 'on Dinis's words read at source', while in event 841c2463 Dinis typed 'Yes start the designer' and the catalogue instruction is b.maestro's text he pasted."
+ }
 }
