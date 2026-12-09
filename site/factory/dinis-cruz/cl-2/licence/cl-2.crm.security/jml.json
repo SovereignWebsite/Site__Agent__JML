@@ -78,7 +78,7 @@
    "asked_by": "cl-2.licence-to-operate gen 13 (send_message 09:33 UTC)",
    "kind": "mover: recycle of gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY, hand-over cb51cd8 at 389,118 tokens), started by cl-2.crm.conductor gen 8",
    "at": "Site__Agent__Security dev 29e408d (4a67338 swap, 22daa71 and be47ebd area, 29e408d now.md)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 3): iOS review NOT READY sent; waiting on ios fixes and licence round' (get_session 09:33 UTC)",
     "generation_and_parent": "gen 3; parent_session_id session_01Kw9UwBsmeerBViYWycS3aT (crm.conductor gen 8, archived), as Maestro account-b/sessions.json; setup.json and agent.json name gen 9 as parent with 'gen 8 archived' (G4)",
@@ -93,7 +93,7 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: restart.md at gen 3: a gen 3 block under 'Hand-over notes' (session, key 4a67338, signing sha256:94945f9c9af00d2b, parent), time from date -u in the same call."
+    "J1: restart.md at gen 3: a gen 3 block under 'Hand-over notes' (session, key 4a67338, signing sha256:94945f9c9af00d2b, parent), time from date -u in the same call. Met 09:35Z: Site__Agent__Security 584e2d8 (09:35:12, by gen 3's key only)."
    ],
    "guidance": [
     "G1: setup.json and agent.json previous_generation are null; name gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY, hand-over cb51cd8, key retired 4a67338, close figures when archived).",
@@ -101,7 +101,8 @@
     "G3: add the co-author line (plain 'Claude') to the trailer block from your next commit, as gen 2 did.",
     "G4: get_session and sessions.json name crm.conductor gen 8 as parent (it started you); your files name gen 9. Say both: started by gen 8 (archived), now reporting to gen 9."
    ],
-   "follow_up": ""
+   "follow_up": "09:35Z re-check of 584e2d8: J1 met (restart.md '### Gen 3' block: session, key 4a67338, signing sha256:94945f9c9af00d2b, parent); G1 to G4 taken (previous_generation names gen 2 in both files; cost line 3.34 USD, 206,836 tokens with the 0 read named unknown; co-author line on 584e2d8; parent 'started by gen 8 (archived), now reporting to gen 9'). Pass after follow-up.",
+   "rechecked_at": "2026-12-09T09:35Z"
   }
  },
  "result": "pass after follow-up",
