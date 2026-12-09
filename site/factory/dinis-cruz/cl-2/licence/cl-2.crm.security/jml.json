@@ -113,7 +113,7 @@
    "asked_by": "cl-2.licence-to-operate gen 15 (send_message 15:08 UTC)",
    "kind": "mover: recycle of gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW, hand-over 427d2cc at 301,544 tokens), started by cl-2.crm.conductor gen 10",
    "at": "Site__Agent__Security dev bce798c (e7e82be swap, bce798c area)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 4): key and area pushed; R38-3 awaited from llm-dev' (get_session 15:08 UTC)",
     "generation_and_parent": "ok: gen 4; parent_session_id session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10), as setup.json and agent.json say",
@@ -129,17 +129,19 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: setup.json: add start_prompt (Site__Agent__Conductor 808d408, cl-2.crm.security.gen4.md), compact_hook (present at the Site__Agent__Security root, SessionStart 'compact'), licence {file, commit} (empty until issued, not null); started_at to the session's start (created 15:04:52Z); updated_at from date -u in the same call."
+    "J1: setup.json: add start_prompt (Site__Agent__Conductor 808d408, cl-2.crm.security.gen4.md), compact_hook (present at the Site__Agent__Security root, SessionStart 'compact'), licence {file, commit} (empty until issued, not null); started_at to the session's start (created 15:04:52Z); updated_at from date -u in the same call. Met 15:11Z: Site__Agent__Security 35abc2e (15:10:03) and 5a92458 (15:11:11), both by gen 4's key only: start_prompt 808d408, compact_hook {present, root .claude/settings.json}, licence {file \"\", commit \"\"}, started_at 15:04Z, updated_at 15:11Z; no agent.setup/1 field missing."
    ],
    "guidance": [
-    "G1: agent.json started and started_at 15:07Z: set to 15:04Z as now.md says. G2: at gen 3's archive (Maestro e4ebfdc), its close at archive into now.md and previous_generation beside the hand-over figure."
+    "G1: agent.json started and started_at 15:07Z: set to 15:04Z as now.md says. G2: at gen 3's archive (Maestro e4ebfdc), its close at archive into now.md and previous_generation beside the hand-over figure. Both taken (35abc2e, 5a92458): agent.json started 15:04Z; gen 3 close 11.42 USD, 336,415 tokens in now.md and previous_generation."
    ],
-   "follow_up": ""
+   "follow_up": "15:11Z re-check: J1 met, G1, G2 taken (35abc2e, 5a92458); pass after follow-up.",
+   "rechecked_at": "2026-12-09T15:11Z"
   }
  },
  "result": "pass after follow-up",
  "current": "gen4",
  "history": [
-  "2026-12-09T15:08Z gen 4 (mover): conditions J1 setup.json start_prompt, compact_hook, licence, started_at; G1, G2; by cl-2.jml gen 11"
+  "2026-12-09T15:08Z gen 4 (mover): conditions J1 setup.json start_prompt, compact_hook, licence, started_at; G1, G2; by cl-2.jml gen 11",
+  "2026-12-09T15:11Z gen 4 re-check: J1 met (5a92458); pass after follow-up"
  ]
 }
