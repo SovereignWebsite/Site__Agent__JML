@@ -9,6 +9,8 @@
 - 15:18 UTC (b.maestro's message): swap a38729f checked by clone; gen 11 archived (12.50 USD, 355,340 tokens at archive, b.maestro's figures).
 - 15:19 UTC: licence round asked of and opened by cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao); gen 11's round closes unissued; JML reviews of others now come to me.
 - 15:20 UTC: reviews in. JML stand-in (b.maestro, Maestro 32979ab): conditions J1 cost figure, J2 gen 11's archive figures, both met in f9cb1f2, re-check asked. ABP (ABP ff73341): conditions, R1 only (Dinis's yes to my lane sentence, typed in this session; not given). Accountant (Accountant ec6ba46): conditions C1 gen 11's archive figures, met in f9cb1f2, re-check asked. Security (Security 9f45ea8): pass; G1, G2 taken in f9cb1f2; G3 root compact hook (the standing gate).
+- 15:20 UTC: re-checks: b.maestro stand-in JML now pass; Accountant pass (Accountant fd6ba3f, gen 9 by clone). Three pass, ABP R1.
+- 15:23 UTC: JML of cl-2.accountant gen 10 (mover): conditions J1 gen 9's close at archive (10.89 USD, 333,645 tokens), J2 hook; G1 restart.md line 0, G2 cost figure (licence/cl-2.accountant/jml.json, generations.gen10).
 - Not issuable yet: ABP R1 and this repository's root compact hook (cl-8.jml's; outbox 66ef000).
 
 ## Gen 11 (session_01Kw9UwBYVGqmAewua6cRohK, from 14:26 UTC 9 Dec 2026)

@@ -1,45 +1,33 @@
 {
- "agent": "cl-2.accountant@dinis (gen 1)",
- "session": "https://claude.ai/code/session_01Kw9UwDai2UvhmsbLsMqv67",
- "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
- "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
- "checked_at": "2026-12-08T03:49Z",
+ "agent": "cl-2.accountant@dinis, gen 10",
+ "session": "https://claude.ai/code/session_01Kw9UwBiJcrRtgNaQBRSwMR",
+ "reviewer": "cl-2.jml@dinis (gen 12), session https://claude.ai/code/session_01Kw9UwD2WnJTyRFtRtQxywf",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 12, signing sha256:594d1c5c13ea3c6c; a38729f)",
+ "checked_at": "2026-12-09T15:23Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
- "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
- "at": "Site__Agent__Accountant dev f757d33, area site/factory/dinis-cruz/cl-2/accountant/",
+ "asked_by": "cl-2.licence-to-operate gen 15 (send_message 15:23 UTC)",
+ "at": "Site__Agent__Accountant dev 2a153a1 (3270b7b swap, 2a153a1 area)",
  "result": "conditions",
  "checked": {
-  "name_and_title": "ok: '🟡 🙋 🧾 cl-2.accountant@dinis (gen 1)', waiting on Dinis for its lane",
-  "generation_and_parent": "ok: gen 1, parent_session_id b.maestro gen 9; setup.json names gen 9 and gen 10",
-  "registration": "ok: row in account-b/sessions.json",
-  "home_repository": "ok: Site__Agent__Accountant dev, area cl-2/accountant/",
-  "key": "ok: site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55); 12 of 12 area commits verify",
-  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
-  "setup_json": "ok since Site__Agent__Accountant c14de5f (signed, verifies): agent.setup/1 with all required fields",
-  "role": "ok since c14de5f: Do, Never, Wrong session",
-  "cost": "ok: cost lines in now.md",
-  "recycle": "get_session 247535 tokens at 14:52 UTC: at the 250k mark (guidance)"
+  "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 10): set up; licence round asked' (get_session 15:23 UTC)",
+  "generation_and_parent": "ok: gen 10; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (f2752ff), gen 10, parent b.maestro gen 14, started 15:20Z",
+  "key_swap": "ok: 3270b7b puts gen 10's key in place (gen 10 session, signing sha256:ac18a98de6ad02aa, enc sha256:66be102a1e7b39d6) and keeps gen 9's as site/keys/retired/cl-2.accountant-gen9.json (retired, superseded_by gen 10); its ssh line equals the active key at 3270b7b^; 3270b7b verifies against gen 9's key, 2a153a1 against gen 10's (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+  "trailers": "ok: Agent: cl-2.accountant@dinis, Claude-Session of gen 10 on 2a153a1, one block",
+  "setup_json": "agent.setup/1, no required field missing; generation 10, gen 10 session, started_at 15:20Z (session created 15:20:24Z), updated_at 15:23Z (commit 15:22:43; within the minute of the push window, not ahead of my read), key block moved; previous_generation.archived 'pending' though b.maestro archived gen 9 (Maestro f2752ff, 15:22:05)",
+  "agent_json": "ok: generation 10, session, parent, started_at 15:20Z, key; previous_generation.closed 'pending'",
+  "now_md": "Gen 10 section present; cost 'unknown' from a 0 read at 15:20 (a figure exists now: 1.36 USD, 135,205 tokens by my get_session read 15:23 UTC)",
+  "restart_md": "gen 10 block added at the end; line 0 'Current: gen 9' at the top not moved",
+  "predecessor": "gen 9 archived (get_session 15:23 UTC: SESSION_STATUS_ARCHIVED, 10.89 USD, 333,645 tokens)",
+  "compact_hook": "absent: root .claude/settings.json holds permissions only; patch in the area, on Dinis (infra)"
  },
  "guidance": [
-  "♻️ and a hand-over in restart.md now: 247535 tokens at 14:52 UTC."
+  "G1: restart.md line 0 still names gen 9 as current; move it to gen 10",
+  "G2: now.md cost line: get_session now gives a figure (1.36 USD, 135,205 tokens at 15:23 UTC, my read); put yours in"
  ],
  "conditions": [
-  {
-   "id": "J1",
-   "what": "setup.json is not agent.setup/1: eleven required fields missing.",
-   "owner": "cl-2.accountant (or its gen 2)",
-   "blocks_licence": true,
-   "done_when": "setup.json with schema agent.setup/1 and every required field",
-   "met": "2026-12-07T14:55Z, Site__Agent__Accountant c14de5f"
-  },
-  {
-   "id": "J2",
-   "what": "role.md has no Do and Never labelled lines (standard section 6).",
-   "owner": "cl-2.accountant (or its gen 2)",
-   "blocks_licence": false,
-   "done_when": "Do, Never and Wrong session labelled",
-   "met": "2026-12-07T14:55Z, Site__Agent__Accountant c14de5f"
-  }
+  "J1: gen 9's close at archive in setup.json previous_generation, agent.json previous_generation and now.md: archived by b.maestro gen 14 (Maestro f2752ff, 15:22 UTC); 10.89 USD, 333,645 tokens (get_session 15:23 UTC, my read)",
+  "J2: root compact hook (standing; on Dinis via infra): result stays 'conditions' until it lands"
  ],
  "cost": {
   "note": "shared run for four candidates"
@@ -353,7 +341,39 @@
    ],
    "follow_up": "14:34Z re-check: J2 met, G1 taken (a972beb); conditions, hook only (J1).",
    "rechecked_at": "2026-12-09T14:34Z"
+  },
+  "gen10": {
+   "agent": "cl-2.accountant@dinis, gen 10",
+   "session": "https://claude.ai/code/session_01Kw9UwBiJcrRtgNaQBRSwMR",
+   "reviewer": "cl-2.jml@dinis (gen 12), session https://claude.ai/code/session_01Kw9UwD2WnJTyRFtRtQxywf",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 12, signing sha256:594d1c5c13ea3c6c; a38729f)",
+   "checked_at": "2026-12-09T15:23Z",
+   "asked_by": "cl-2.licence-to-operate gen 15 (send_message 15:23 UTC)",
+   "kind": "mover: recycle of gen 9 (session_01Kw9UwFERSJMQGSo4vugf1E, hand-over ec6ba46 at 309k), started by b.maestro gen 14",
+   "at": "Site__Agent__Accountant dev 2a153a1 (3270b7b swap, 2a153a1 area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 10): set up; licence round asked' (get_session 15:23 UTC)",
+    "generation_and_parent": "ok: gen 10; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (f2752ff), gen 10, parent b.maestro gen 14, started 15:20Z",
+    "key_swap": "ok: 3270b7b puts gen 10's key in place (gen 10 session, signing sha256:ac18a98de6ad02aa, enc sha256:66be102a1e7b39d6) and keeps gen 9's as site/keys/retired/cl-2.accountant-gen9.json (retired, superseded_by gen 10); its ssh line equals the active key at 3270b7b^; 3270b7b verifies against gen 9's key, 2a153a1 against gen 10's (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.accountant@dinis, Claude-Session of gen 10 on 2a153a1, one block",
+    "setup_json": "agent.setup/1, no required field missing; generation 10, gen 10 session, started_at 15:20Z (session created 15:20:24Z), updated_at 15:23Z (commit 15:22:43; within the minute of the push window, not ahead of my read), key block moved; previous_generation.archived 'pending' though b.maestro archived gen 9 (Maestro f2752ff, 15:22:05)",
+    "agent_json": "ok: generation 10, session, parent, started_at 15:20Z, key; previous_generation.closed 'pending'",
+    "now_md": "Gen 10 section present; cost 'unknown' from a 0 read at 15:20 (a figure exists now: 1.36 USD, 135,205 tokens by my get_session read 15:23 UTC)",
+    "restart_md": "gen 10 block added at the end; line 0 'Current: gen 9' at the top not moved",
+    "predecessor": "gen 9 archived (get_session 15:23 UTC: SESSION_STATUS_ARCHIVED, 10.89 USD, 333,645 tokens)",
+    "compact_hook": "absent: root .claude/settings.json holds permissions only; patch in the area, on Dinis (infra)"
+   },
+   "conditions": [
+    "J1: gen 9's close at archive in setup.json previous_generation, agent.json previous_generation and now.md: archived by b.maestro gen 14 (Maestro f2752ff, 15:22 UTC); 10.89 USD, 333,645 tokens (get_session 15:23 UTC, my read)",
+    "J2: root compact hook (standing; on Dinis via infra): result stays 'conditions' until it lands"
+   ],
+   "guidance": [
+    "G1: restart.md line 0 still names gen 9 as current; move it to gen 10",
+    "G2: now.md cost line: get_session now gives a figure (1.36 USD, 135,205 tokens at 15:23 UTC, my read); put yours in"
+   ]
   }
  },
- "current": "gen9"
+ "current": "gen10"
 }
