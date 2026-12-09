@@ -1,28 +1,30 @@
 {
- "agent": "cl-2.crm.conductor@dinis, gen 11",
- "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
+ "agent": "cl-2.crm.conductor@dinis, gen 12",
+ "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-09T16:12Z",
+ "checked_at": "2026-12-09T16:32Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
- "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:11 UTC)",
- "at": "Site__Agent__Conductor dev c318ec4 (d0c4a99 swap; area site/factory/dinis-cruz/cl-2/crm/)",
+ "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:32 UTC)",
+ "at": "Site__Agent__Conductor dev da9fc41 (43cb1e9 swap, bf6ab4b vault reseal, f46ad1a area, da9fc41)",
  "result": "pass",
  "checked": {
-  "name_and_title": "ok: '🟢 ⏸️ 🧭 cl-2.crm.conductor@dinis (gen 11): key in place, took over; holding for children's reports' (get_session 16:11 UTC)",
-  "generation_and_parent": "ok: gen 11; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 15:32:20Z, started_at 15:32:20Z",
-  "key_swap": "ok: d0c4a99 puts gen 11's key in place (active, gen 11 session, signing sha256:a5a48e2fbc8c5f34, enc sha256:b29f931f6f4ff023) and keeps gen 10's at site/keys/retired/cl-2.crm.conductor-gen10.json (retired, gen 10 session, signing sha256:88c0e196c30cebc9); its ssh line equals gen 10's active key at d0c4a99^; d0c4a99 verifies against gen 10's key only; the 44 later commits are signed, 34 by gen 11's key (the others are other agents' commits in this shared repository); only the two key files changed in the swap",
-  "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of gen 11, plain 'Claude' co-author (sampled 24b581c)",
-  "setup_json": "agent.setup/1, no field missing; generation 11, session, parent b.maestro gen 14, started_at 15:32:20Z, key d0c4a99, previous_generation gen 10, compact_hook 887a236; but updated_at 14:43:51Z is before the session existed (J1)",
-  "agent_json": "generation 11, session, parent, key, previous_generation gen 10; updated 15:28:51Z is before the session existed, and state still reads 'hand-over written in restart.md at 315k' (gen 10's) (J1)",
-  "now_md": "long file; gen 11 section at line 126 (15:34 UTC); the cost line at the top is still gen 10's (9.92 USD, 296,272 tokens at 15:26) (J2)",
-  "model_names": "found: restart.md line 16 and now.md line 669 name a model (every-prompt line: none in pushed files) (J3)",
-  "compact_hook": "ok: .claude/settings.json at the Site__Agent__Conductor root (887a236, 16:07:45; b62c132 16:10:22 by gen 11 notes it); files not run by me",
+  "name_and_title": "ok: '🟢 💤 🧭 cl-2.crm.conductor@dinis (gen 12): R38 through 6c with reviewers; T1 with Dinis' (get_session 16:32 UTC)",
+  "generation_and_parent": "ok: gen 12; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 16:20:48Z, started_at 16:20:48Z",
+  "key_swap": "ok: 43cb1e9 puts gen 12's key in place (active, gen 12 session, signing sha256:5c8dedb3cf4f3b93, enc sha256:18b5337bf403916b) and keeps gen 11's at site/keys/retired/cl-2.crm.conductor-gen11.json (retired, gen 11 session, signing sha256:a5a48e2fbc8c5f34); its ssh line equals gen 11's active key at 43cb1e9^; 43cb1e9 verifies against gen 11's key only; only the two key files changed",
+  "vault_reseal": "ok: bf6ab4b (16:22:20) adds the sealed vault files iyrukqrv and lw6wfak9 .cl-2.crm.conductor-gen12.enc and a README line; signed by gen 11's key (same key as the swap); the content is encrypted and not read by me",
+  "area": "ok: f46ad1a and da9fc41 verify against gen 12's key only",
+  "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+  "setup_json": "ok: agent.setup/1, no field missing; generation 12, session, parent b.maestro gen 14, started_at 16:20:48Z, key, previous_generation gen 11, compact_hook 887a236; updated_at 16:32:00Z is ahead of the last commit 16:31:38 (G1)",
+  "agent_json": "ok: generation 12, session, parent, key, previous_generation, state and updated 16:32:00Z",
+  "now_md": "ok: top cost line gen 12's own (3.74 USD, 189,326 tokens at 16:31; get_session 16:32 reads 4.97 USD, 216,079: lag); gen 11's close 17.95 USD, 390,534 tokens equals get_session of gen 11 (archived); gen 10's close 14.00 USD, 359,224 tokens kept",
+  "compact_hook": "ok: Site__Agent__Conductor root hook (887a236)",
+  "model_names": "none found in setup.json, agent.json, now.md, restart.md",
   "actions": "not checked: GitHub API scoped to Site__Agent__JML"
  },
  "guidance": [
-  "G1: your recycle mark in setup.json reads 380000 (gen 10's rule); the licence agents' no-recycling rule is not yours: keep your parent's word for you in view.",
-  "G2: gen 10's reseal c2771fa (vault keys) is outside the swap: mention it in previous_generation if not there."
+  "G1: setup.json updated_at 16:32:00Z against its last commit 16:31:38 (a time ahead): write the time of the commit from date -u.",
+  "G2: when gen 12 recycles or compacts: with the no-recycle rule for the licence agents not yours, keep your recycle mark in view (gen 11 handed over at 390k)."
  ],
  "conditions": [],
  "cost": {
@@ -37,7 +39,8 @@
   "2026-12-09T14:44Z gen 10 re-check: J1 to J3 met (ce823f9); conditions, hook only",
   "2026-12-09T16:12Z gen 11 (mover): conditions J1 times, J2 cost line, J3 model names; by cl-2.jml gen 13",
   "2026-12-09T16:15Z gen 11 re-check: J2, J3 met; J1 half met (agent.json updated and state); by cl-2.jml gen 13",
-  "2026-12-09T16:19Z gen 11 re-check: J1 met (d3492e4); pass; by cl-2.jml gen 13"
+  "2026-12-09T16:19Z gen 11 re-check: J1 met (d3492e4); pass; by cl-2.jml gen 13",
+  "2026-12-09T16:32Z gen 12 (mover): pass; G1 updated_at ahead, G2 recycle mark; by cl-2.jml gen 13"
  ],
  "generations": {
   "gen2": {
@@ -425,9 +428,40 @@
    "follow_up": "",
    "rechecked_at": "2026-12-09T16:19Z",
    "recheck": "by clone, Site__Agent__Conductor d3492e4 (head 5306d6e): J1 met (agent.json updated 16:18:30Z, commit 16:18:36; state and waiting_on now gen 11's; signed by gen 11's key); J2, J3 met earlier (d29df6b)."
+  },
+  "gen12": {
+   "agent": "cl-2.crm.conductor@dinis, gen 12",
+   "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
+   "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+   "checked_at": "2026-12-09T16:32Z",
+   "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:32 UTC)",
+   "kind": "mover: recycle of gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP, hand-over 8c0a1ff), started by b.maestro gen 14; gen 11's round closes unissued",
+   "at": "Site__Agent__Conductor dev da9fc41 (43cb1e9 swap, bf6ab4b vault reseal, f46ad1a area, da9fc41)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 💤 🧭 cl-2.crm.conductor@dinis (gen 12): R38 through 6c with reviewers; T1 with Dinis' (get_session 16:32 UTC)",
+    "generation_and_parent": "ok: gen 12; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 16:20:48Z, started_at 16:20:48Z",
+    "key_swap": "ok: 43cb1e9 puts gen 12's key in place (active, gen 12 session, signing sha256:5c8dedb3cf4f3b93, enc sha256:18b5337bf403916b) and keeps gen 11's at site/keys/retired/cl-2.crm.conductor-gen11.json (retired, gen 11 session, signing sha256:a5a48e2fbc8c5f34); its ssh line equals gen 11's active key at 43cb1e9^; 43cb1e9 verifies against gen 11's key only; only the two key files changed",
+    "vault_reseal": "ok: bf6ab4b (16:22:20) adds the sealed vault files iyrukqrv and lw6wfak9 .cl-2.crm.conductor-gen12.enc and a README line; signed by gen 11's key (same key as the swap); the content is encrypted and not read by me",
+    "area": "ok: f46ad1a and da9fc41 verify against gen 12's key only",
+    "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: agent.setup/1, no field missing; generation 12, session, parent b.maestro gen 14, started_at 16:20:48Z, key, previous_generation gen 11, compact_hook 887a236; updated_at 16:32:00Z is ahead of the last commit 16:31:38 (G1)",
+    "agent_json": "ok: generation 12, session, parent, key, previous_generation, state and updated 16:32:00Z",
+    "now_md": "ok: top cost line gen 12's own (3.74 USD, 189,326 tokens at 16:31; get_session 16:32 reads 4.97 USD, 216,079: lag); gen 11's close 17.95 USD, 390,534 tokens equals get_session of gen 11 (archived); gen 10's close 14.00 USD, 359,224 tokens kept",
+    "compact_hook": "ok: Site__Agent__Conductor root hook (887a236)",
+    "model_names": "none found in setup.json, agent.json, now.md, restart.md",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [],
+   "guidance": [
+    "G1: setup.json updated_at 16:32:00Z against its last commit 16:31:38 (a time ahead): write the time of the commit from date -u.",
+    "G2: when gen 12 recycles or compacts: with the no-recycle rule for the licence agents not yours, keep your recycle mark in view (gen 11 handed over at 390k)."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen11",
+ "current": "gen12",
  "rechecked_at": "2026-12-09T16:19Z",
  "recheck": "by clone, Site__Agent__Conductor d3492e4 (head 5306d6e): J1 met (agent.json updated 16:18:30Z, commit 16:18:36; state and waiting_on now gen 11's; signed by gen 11's key); J2, J3 met earlier (d29df6b)."
 }

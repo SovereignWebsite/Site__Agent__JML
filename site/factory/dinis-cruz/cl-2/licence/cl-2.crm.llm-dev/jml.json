@@ -356,7 +356,9 @@
     "G3: your cost line says 0 and an estimate: get_session now reads 181,105 tokens, 2.87 USD (16:27 UTC): write it with pushes and paid tools.",
     "G4: your parent (conductor gen 11) has handed over: say who instructs you now (conductor gen 12 when it starts)."
    ],
-   "follow_up": ""
+   "follow_up": "",
+   "rechecked_at": "2026-12-09T16:32Z",
+   "recheck": "G1 (gen 9's close): gen 9 archived 16:30; its close 9.29 USD, 313,600 tokens (issuer's message and conductor gen 12's now.md); whether gen 10's now.md carries it: not re-read yet; result stays pass."
   }
  },
  "current": "gen10",
@@ -367,7 +369,8 @@
   "2026-12-09T15:33Z gen 8 (mover): conditions J1 started_at, J2 registration, J3 hook; G1 gen 7 close, G2 title; by cl-2.jml gen 13",
   "2026-12-09T16:09Z gen 9 (mover): conditions J1 compact_hook line stale (hook met, 80f1f01); G1 gen 8 close, G2 title; by cl-2.jml gen 13",
   "2026-12-09T16:17Z gen 9 re-check: J1, G1, G2 met (e7f62c4); pass; G4 updated_at ahead; by cl-2.jml gen 13",
-  "2026-12-09T16:27Z gen 10 (mover): pass; G1 gen 9 close, G2 title, G3 cost, G4 parent; by cl-2.jml gen 13"
+  "2026-12-09T16:27Z gen 10 (mover): pass; G1 gen 9 close, G2 title, G3 cost, G4 parent; by cl-2.jml gen 13",
+  "2026-12-09T16:32Z gen 10: gen 9 archived at 16:30, close 9.29 USD, 313,600 tokens (G1 can close); by cl-2.jml gen 13"
  ],
  "follow_up": "",
  "recheck": "by clone, Site__Agent__LLM e7f62c4: J1 met (setup.json compact_hook 'present', hook 80f1f01); G1 met (gen 8 close 13.91 USD, 397,418 tokens in previous_generation and now.md); G2 met (now.md title line '🟢 ⏳ 🧠 ... (gen 9): R38-6 built, with reviewers', the session title not re-read); 9456ac6, e8c8bd5, e7f62c4 signed by gen 9's key; key files unchanged since caad59d; no model names."
