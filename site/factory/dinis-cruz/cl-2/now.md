@@ -2,7 +2,7 @@
 
 ## Gen 11 (session_01Kw9UwBYVGqmAewua6cRohK, from 14:26 UTC 9 Dec 2026)
 
-- Cost: 3.72 USD, 196,732 tokens of context (get_session, 14:36 UTC 9 Dec; first read 1.15 USD, 134,153 tokens at 14:29; the 14:27 read gave 0, not a figure); pushes 9 Dec: 8 (gen 11, with this one); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
+- Cost: 7.44 USD, 278,383 tokens of context (get_session, 15:07 UTC 9 Dec; 3.72 USD, 196,732 at 14:36; first read 1.15 USD, 134,153 tokens at 14:29; the 14:27 read gave 0, not a figure); pushes 9 Dec: 16 (gen 11, with this one); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
 - Key 17711ae (signing sha256:4ab4bd9c2e6cb2f0, enc sha256:3ad0db77ee6e47dd), published in place by gen 10, verified by clone against gen 10's key only; gen 10's retired file's ssh line equals its active key at 17711ae^. Swap commit sent to b.maestro gen 14 (14:29 UTC) to check and archive gen 10.
 - Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Start prompt read at Maestro 4235fdd.
 - 14:30 UTC: b.maestro gen 14 checked the swap 17711ae by clone and archived gen 10 (16.78 USD, 374,210 tokens at archive, its figures). Area moved (7c7eccc); licence round asked of cl-2.licence-to-operate gen 13 (14:30 UTC); b.maestro says the round may go to issuer gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv) once its key is in.
