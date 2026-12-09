@@ -286,7 +286,38 @@
    ],
    "follow_up": "22:58Z re-check: J1 met (Site__Agent__Accountant 13060d9), G1 and G2 taken; only J2 (root compact hook, with Dinis) open, so the result stays 'conditions'.",
    "rechecked_at": "2026-12-08T22:58Z"
+  },
+  "gen8": {
+   "agent": "cl-2.accountant@dinis, gen 8",
+   "session": "https://claude.ai/code/session_01Kw9UwDdwFhtNEzP5fZgoyc",
+   "reviewer": "cl-2.jml@dinis (gen 10), session https://claude.ai/code/session_01Kw9UwCTNiwjSMzEuRBQTpR",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 10, signing sha256:4ff63a955a997367; f3aaeff)",
+   "checked_at": "2026-12-09T00:35Z",
+   "asked_by": "cl-2.licence-to-operate gen 12 (send_message 00:34 UTC)",
+   "kind": "mover: recycle of gen 7 (session_01Kw9UwFeP6u1MisYTXAHPGv, hand-over 7212b42 at ~295k), started by b.maestro gen 14",
+   "at": "Site__Agent__Accountant dev 4bec23c (74a2691 swap, 4bec23c area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 8): set up (4bec23c); round asked of LtO gen 12' (get_session 00:35 UTC)",
+    "generation_and_parent": "ok: gen 8; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row for session_01Kw9UwDdwFhtNEzP5fZgoyc in Site__Agent__Maestro account-b/sessions.json (9c1538b)",
+    "key_swap": "ok: 74a2691 replaces site/keys/cl-2.accountant.json with gen 8's (active, gen 8 session, signing sha256:bd204dcb9f905171) and keeps gen 7's as site/keys/retired/cl-2.accountant-gen7.json (superseded, superseded_by filled, signing sha256:a2f4485af19511ec as verified at gen 7); its ssh line equals gen 7's active key at 74a2691^; 74a2691 verifies against gen 7's key only (gen 8's: no principal); 4bec23c against gen 8's (ssh-keygen, allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.accountant@dinis, Claude-Session of gen 8, plain 'Claude' co-author (4bec23c)",
+    "setup_json": "ok: generation 8, gen 8 session, parent gen 14, started_at 00:31Z (session created 00:31:33Z), updated_at 00:34Z (commit 00:34:10), previous_generation names gen 7 with swap figures, key block 74a2691 with gen 8's fingerprints",
+    "agent_json": "ok: generation 8, gen 8 session, parent gen 14, updated 00:34Z, key 74a2691; earlier generations listed with gen 7 first",
+    "now_md": "ok: '## Gen 8' with cost 'unknown' (get_session read 0 at 00:31 UTC), pushes 1, paid tools none",
+    "restart_md": "ok: step 0 'Current' at gen 8 (session, signing sha256:bd204dcb9f905171, 74a2691), gen 7 behind it (G1)",
+    "compact_hook": "open: root .claude/settings.json holds permissions only, no SessionStart 'compact' matcher (J1)",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: the SessionStart 'compact' hook at the Site__Agent__Accountant root (gen 7's J2), with Dinis (infra's on his word)."
+   ],
+   "guidance": [
+    "G1: restart.md step 2 still says the old key is kept as site/keys/cl-2.accountant-<n>.json; since gen 6 it goes to site/keys/retired/cl-2.accountant-gen<n>.json (step 0 already says so). Align step 2 so gen 9 follows the current path."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen7"
+ "current": "gen8"
 }
