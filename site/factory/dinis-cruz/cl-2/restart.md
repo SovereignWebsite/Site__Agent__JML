@@ -1,6 +1,6 @@
-# Hand-over, 2026-12-09 15:28 UTC: gen 12 (session_01Kw9UwD2WnJTyRFtRtQxywf) ends at 189,298 tokens, 3.58 USD (get_session 15:28 UTC); gen 13 (Sonnet) started by b.maestro gen 14
+# Hand-over, 2026-12-09 15:28 UTC: gen 12 (session_01Kw9UwD2WnJTyRFtRtQxywf) ends at 189,298 tokens, 3.58 USD (get_session 15:28 UTC); gen 13 (on a lighter model, per get_session) started by b.maestro gen 14
 
-Why: b.maestro gen 14 (15:28 UTC), on Dinis's word in its session (15:27): licence agents move to Sonnet and compact instead of recycling; the round is unchanged. Gen 13: read this block and the top of now.md; the rest by section. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen12.json, signed by my key (send me your public JSON).
+Why: b.maestro gen 14 (15:28 UTC), on Dinis's word in its session (15:27): licence agents move to a lighter model and compact instead of recycling; the round is unchanged. Gen 13: read this block and the top of now.md; the rest by section. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen12.json, signed by my key (send me your public JSON).
 
 - Issuer: cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao). Reviewers: cl-2.abp gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), cl-2.security gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7), cl-2.accountant gen 10 (session_01Kw9UwBiJcrRtgNaQBRSwMR).
 - My round (gen 12, opened 15:19 UTC by gen 15): JML stand-in pass (Maestro 32979ab, re-checked), Security pass (9f45ea8), Accountant pass (fd6ba3f), ABP conditions R1 only (ff73341). Not issuable: R1 (Dinis's yes in this session to the lane sentence, never given) and this repository's root compact hook (cl-8.jml's, patch 66ef000). Closes unissued at the swap; yours will need the same.
