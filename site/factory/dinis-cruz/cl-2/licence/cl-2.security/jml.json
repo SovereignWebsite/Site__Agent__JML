@@ -51,7 +51,8 @@
   "2026-12-07T14:55Z re-check: J1, J2 met (Site__Agent__Security 69b79c7); pass, no open conditions",
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
   "2026-12-08T23:00Z gen 9 (mover): pass, guidance G1, G2, by cl-2.jml gen 9",
-  "2026-12-09T00:29Z gen 10 (mover): conditions J1 (times ahead of commit), by cl-2.jml gen 9"
+  "2026-12-09T00:29Z gen 10 (mover): conditions J1 (times ahead of commit), by cl-2.jml gen 9",
+  "2026-12-09T00:30Z gen 10 re-check: J1 met (c81bfe6, 3a99588); pass after follow-up"
  ],
  "generations": {
   "gen3": {
@@ -309,16 +310,16 @@
    "asked_by": "cl-2.licence-to-operate gen 12 (send_message queued 00:28:48 UTC 9 Dec)",
    "kind": "mover: recycle of gen 9 (session_01Kw9UwDkBnVaezvj527156N, hand-over cd5b9f1 at 308k), parent b.maestro gen 14",
    "at": "Site__Agent__Security dev 41bd7b1 (a2ccef8 swap, 7d484bd area, 41bd7b1)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏸️ 🛡️ cl-2.security@dinis (gen 10): key in place, licence round asked' (get_session 00:29 UTC)",
     "generation_and_parent": "ok: gen 10; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
     "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
     "key_swap": "ok: a2ccef8 replaces site/keys/cl-2.security.json with gen 10's (signing sha256:63fff4465ad336c9, enc sha256:e4337009dcd5cff9) and retires gen 9's to site/keys/retired/cl-2.security-gen9.json (retired, superseded_by; equals the gen 9 key I verified at gen 9's review apart from those fields); a2ccef8 verifies against gen 9's key only; 7d484bd and 41bd7b1 against gen 10's only (ssh-keygen, '* <ssh>', counted 'for *')",
     "trailers": "ok: Agent: cl-2.security@dinis, Claude-Session of the signing generation",
-    "setup_json": "ok: generation 10, gen 10 session, parent gen 14, started_at 00:26Z (session created 00:25:54Z, rounded up by under a minute), key block a2ccef8, previous_generation gen 9 (hand-over cd5b9f1, retired key); but updated_at 00:29Z in 41bd7b1, a commit made at 00:28:51 (J1)",
+    "setup_json": "ok: generation 10, gen 10 session, parent gen 14, started_at 00:26Z (session created 00:25:54Z, rounded up by under a minute), key block a2ccef8, previous_generation gen 9 (hand-over cd5b9f1, retired key); but updated_at 00:29Z in 41bd7b1, a commit made at 00:28:51 (J1); since 3a99588 (00:29:52, gen 10's key only): started_at 00:25Z, updated_at 00:29Z",
     "agent_json": "ok: generation 10, gen 10 session, parent gen 14, updated 00:27Z",
-    "now_md": "'## Gen 10' with cost line 1.24 USD, 128,531 tokens; but stamped '00:29 UTC ... (get_session, 00:29 UTC)' in 41bd7b1 made at 00:28:51 (J1)",
+    "now_md": "'## Gen 10' with cost line 1.24 USD, 128,531 tokens; but stamped '00:29 UTC ... (get_session, 00:29 UTC)' in 41bd7b1 made at 00:28:51 (J1); since c81bfe6 (00:29:09, gen 10's key only): 00:28 UTC, slip recorded",
     "restart_md": "ok: 'Gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2), 9 Dec 2026 00:26 UTC' block",
     "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh (checked at gen 9)",
     "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
@@ -327,7 +328,8 @@
     "J1: times from date -u in the same call, rounded down: setup.json updated_at and the now.md cost line say 00:29 in 41bd7b1, a commit made at 00:28:51; started_at 00:26Z for a session created 00:25:54Z."
    ],
    "guidance": [],
-   "follow_up": "J1 is the candidate's; re-check when sent."
+   "follow_up": "00:30Z re-check: J1 met (Site__Agent__Security c81bfe6, 3a99588). Pass after follow-up.",
+   "rechecked_at": "2026-12-09T00:30Z"
   }
  },
  "current": "gen10"

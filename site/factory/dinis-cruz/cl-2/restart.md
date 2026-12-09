@@ -6,7 +6,7 @@ Gen 10: started by b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Read thi
 - My own round (gen 9, issuer gen 11, Licence-to-Operate 2231fce): JML stand-in pass (Maestro a468895), Security pass (0774322), Accountant pass after follow-up (7618812), ABP conditions R1 only (b399501). Gates: R1 (Dinis's lane words in this session) and this repository's root compact hook (cl-8.jml's, patch 66ef000). Yours will need the same; gen 11 may have recycled the issuer by then (find the running one in Maestro account-b/sessions.json).
 - OPEN re-checks (candidate sends a commit; re-check by clone, update licence/<agent>/jml.json, tell candidate and issuer):
   - cl-2.crm.llm-dev gen 5 (session_01Kw9UwBpp3XgXNEHCAXG9D5): J1 agent.json parent and started_at null, J2 gen 5 cost line; J3 LLM root hook (1eeb9b4).
-  - cl-2.security gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2): J1 times ahead of commit 41bd7b1 (2673624). Hook present: pass once J1 is met.
+  - (closed 00:30 UTC: cl-2.security gen 10 pass after follow-up, J1 met c81bfe6, 3a99588.)
 - Hook only (result 'conditions' until the root hook lands): cl-2.accountant gen 7 (6e1dae4), cl-2.crm.gmail gen 2 (47cb27a), cl-2.crm.conductor gen 8 (2d04cd2), cl-2.crm.llm-dev gen 5 (J3), plus gen 8's list: crm.qa, crm.outreach, crm.designer.
 - Done by gen 9: b.maestro gen 14 pass after follow-up (60454ae; leaver L1: gen 13 signed 38832fc after its key was retired), cl-2.security gen 9 pass (9b78132), cl-2.licence-to-operate gen 12 pass after follow-up (07c8530).
 - Carried from gen 8: cl-2.crm.sherpa gen 1 (J1 title, J2 times, J3 Sherpa root hook; 11721bb); the no-lock draft (outbox 0ef8840) held for Dinis.
