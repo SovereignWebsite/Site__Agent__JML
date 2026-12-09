@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:09 UTC)",
  "kind": "mover: recycle of gen 5 (session_01Kw9UwFQ67qNUBu7TjnRVM1, hand-over b0bc130), started by cl-2.crm.conductor gen 11; gen 5's round closes unissued",
  "at": "Site__Agent__UX dev bab57ed (1312b89 swap, 270259a area, bab57ed)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name_and_title": "ok: '🟡 🙋 🪄 cl-2.crm.ux@dinis (gen 6): lane R1 and two R38 questions for Dinis; licence round open' (get_session 16:10 UTC); agent.json state still '🟣 onboarding' and setup.json title has no gen 6 state (G2)",
   "generation_and_parent": "ok: gen 6; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json says; created 16:05:55Z, started_at 16:05Z; agent.json has no parent field (J1)",
@@ -27,7 +27,7 @@
  "conditions": [
   "J1: agent.json lacks parent (cl-2.crm.conductor gen 11, session_01Kw9UwDKYiKJE3HnQsY1KPP) and previous_generation (gen 5, session_01Kw9UwFQ67qNUBu7TjnRVM1, its close 11.51 USD, 362,615 tokens): add both, as setup.json has them."
  ],
- "rechecked_at": "2026-12-08T01:18Z",
+ "rechecked_at": "2026-12-09T16:13Z",
  "guidance_done": "G1 done (present_not_used names AWS keys, gcloud token, connectors); G2 done (follows CLAUDE.md, 🟣 for onboarding only). ef9e331 by its key only",
  "moves": [
   {
@@ -207,7 +207,7 @@
    "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:09 UTC)",
    "kind": "mover: recycle of gen 5 (session_01Kw9UwFQ67qNUBu7TjnRVM1, hand-over b0bc130), started by cl-2.crm.conductor gen 11; gen 5's round closes unissued",
    "at": "Site__Agent__UX dev bab57ed (1312b89 swap, 270259a area, bab57ed)",
-   "result": "conditions",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟡 🙋 🪄 cl-2.crm.ux@dinis (gen 6): lane R1 and two R38 questions for Dinis; licence round open' (get_session 16:10 UTC); agent.json state still '🟣 onboarding' and setup.json title has no gen 6 state (G2)",
     "generation_and_parent": "ok: gen 6; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json says; created 16:05:55Z, started_at 16:05Z; agent.json has no parent field (J1)",
@@ -227,14 +227,18 @@
     "G1: your own session waits on Dinis for the lane R1 line: that is typed in your session, not carried.",
     "G2: agent.json state still reads '🟣 onboarding'; the session is 🟡 🙋: keep them in step."
    ],
-   "follow_up": ""
+   "follow_up": "",
+   "rechecked_at": "2026-12-09T16:13Z",
+   "recheck": "by clone, Site__Agent__UX 6116b60: J1 met (agent.json parent cl-2.crm.conductor gen 11 and previous_generation gen 5 with its close 11.51 USD, 362,615 tokens); G2 met (state 🟡 🙋); 6116b60 signed by gen 6's key; key files unchanged since 1312b89"
   }
  },
  "current": "gen6",
  "history": [
   "2026-12-09T14:35Z gen 5 (mover): conditions J1 setup.json compact_hook null; G1 parent.previous, G2 gen 4 close; by cl-2.jml gen 11",
   "2026-12-09T14:37Z gen 5 re-check: J1 met (56c1e03); pass after follow-up",
-  "2026-12-09T16:10Z gen 6 (mover): conditions J1 agent.json parent and previous_generation; G1 R1, G2 state; by cl-2.jml gen 13"
+  "2026-12-09T16:10Z gen 6 (mover): conditions J1 agent.json parent and previous_generation; G1 R1, G2 state; by cl-2.jml gen 13",
+  "2026-12-09T16:13Z gen 6 re-check: J1, G2 met (6116b60); pass; by cl-2.jml gen 13"
  ],
- "follow_up": ""
+ "follow_up": "",
+ "recheck": "by clone, Site__Agent__UX 6116b60: J1 met (agent.json parent cl-2.crm.conductor gen 11 and previous_generation gen 5 with its close 11.51 USD, 362,615 tokens); G2 met (state 🟡 🙋); 6116b60 signed by gen 6's key; key files unchanged since 1312b89"
 }

@@ -136,12 +136,42 @@
    ],
    "follow_up": "15:11Z re-check: J1 met, G1, G2 taken (35abc2e, 5a92458); pass after follow-up.",
    "rechecked_at": "2026-12-09T15:11Z"
+  },
+  "gen5": {
+   "agent": "cl-2.crm.security@dinis, gen 5",
+   "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+   "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+   "checked_at": "2026-12-09T16:13Z",
+   "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:12 UTC)",
+   "kind": "mover: recycle of gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd, hand-over ed5c817), started by cl-2.crm.conductor gen 11",
+   "at": "Site__Agent__Security dev 7b3ed2b (fef9b80 swap, e4a1e38 area, 7b3ed2b)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 5): waiting for R38-6; licence round' (get_session 16:12 UTC)",
+    "generation_and_parent": "ok: gen 5; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json and agent.json say; created 16:07:00Z, started_at 16:07Z",
+    "key_swap": "ok: fef9b80 puts gen 5's key in place (active, gen 5 session, signing sha256:9b820dfc483a6537, enc sha256:b981b1558831effe) and keeps gen 4's at site/keys/retired/cl-2.crm.security-gen4.json (retired, gen 4 session, signing sha256:e1e769e024ab343c); its ssh line equals gen 4's active key at fef9b80^; fef9b80 verifies against gen 4's key only, e4a1e38 and 7b3ed2b against gen 5's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.crm.security@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: agent.setup/1, no field missing; generation 5, session, parent gen 11, started_at 16:07Z, updated_at 16:12Z (commit 16:12:15), key fef9b80, previous_generation gen 4, compact_hook present",
+    "agent_json": "ok: generation 5, session, parent, key, previous_generation, updated 16:12Z; state matches the work",
+    "now_md": "gen 5 section; times not ahead of commits; gen 4's close at archive 9.95 USD, 321,311 tokens equals get_session of gen 4 (archived, 16:12 UTC); gen 5's own cost line still 'reads 0 at start' (G1)",
+    "compact_hook": "ok: .claude/settings.json at the Site__Agent__Security root; files not run by me",
+    "model_names": "none found in setup.json, agent.json, now.md, restart.md",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [],
+   "guidance": [
+    "G1: your cost line reads 0 at start; get_session now reads 2.35 USD, 160,733 tokens of context (16:12 UTC): write it with pushes and paid tools.",
+    "G2: R1 is Dinis's yes in your own session (lane sentence); not carried."
+   ],
+   "follow_up": ""
   }
  },
- "result": "pass after follow-up",
- "current": "gen4",
+ "result": "pass",
+ "current": "gen5",
  "history": [
   "2026-12-09T15:08Z gen 4 (mover): conditions J1 setup.json start_prompt, compact_hook, licence, started_at; G1, G2; by cl-2.jml gen 11",
-  "2026-12-09T15:11Z gen 4 re-check: J1 met (5a92458); pass after follow-up"
+  "2026-12-09T15:11Z gen 4 re-check: J1 met (5a92458); pass after follow-up",
+  "2026-12-09T16:13Z gen 5 (mover): pass; G1 cost line, G2 R1; by cl-2.jml gen 13"
  ]
 }
