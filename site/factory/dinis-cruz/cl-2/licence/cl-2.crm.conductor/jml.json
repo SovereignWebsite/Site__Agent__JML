@@ -63,7 +63,8 @@
  "history": [
   "2026-12-07T14:03Z conditions (J1, J2 blocking)",
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J4",
-  "2026-12-09T00:10Z gen 8 (mover): conditions J1 (setup.json time), J2 hook, by cl-2.jml gen 9"
+  "2026-12-09T00:10Z gen 8 (mover): conditions J1 (setup.json time), J2 hook, by cl-2.jml gen 9",
+  "2026-12-09T00:12Z gen 8 re-check: J1 met (07c8278); conditions, hook only"
  ],
  "generations": {
   "gen2": {
@@ -333,11 +334,11 @@
     "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
     "key_swap": "ok: 1e3c49f replaces site/keys/cl-2.crm.conductor.json with gen 8's (active, gen 8 session, signing sha256:38e5ff5ebe0e5599, enc sha256:4a6efc20aa419c30), retires gen 7's to site/keys/retired/cl-2.crm.conductor-gen7.json (retired, superseded_by; equals gen 7's active key at 1e3c49f~1 apart from those fields) and seals two vault keys to gen 8; 1e3c49f verifies against gen 7's key only; 0f0728f, 816e959, f076fc1 against gen 8's only (ssh-keygen, '* <ssh>', counted 'for *')",
     "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
-    "setup_json": "ok: generation 8, gen 8 session, parent b.maestro gen 14, started_at 00:05:09Z (session created 00:05:09Z), key block 1e3c49f with retired copy, previous_generation gen 7 (session, started 22:30:33Z, recycled 00:04Z, hand-over aedd02a); but updated_at 2026-12-09T00:10:00Z in f076fc1, a commit made at 00:09:49 (J1)",
+    "setup_json": "ok: generation 8, gen 8 session, parent b.maestro gen 14, started_at 00:05:09Z (session created 00:05:09Z), key block 1e3c49f with retired copy, previous_generation gen 7 (session, started 22:30:33Z, recycled 00:04Z, hand-over aedd02a); but updated_at 2026-12-09T00:10:00Z in f076fc1, a commit made at 00:09:49 (J1); since 07c8278 (00:09:56, gen 8's key only): updated_at 00:09:49Z",
     "agent_json": "ok: generation 8, gen 8 session, parent b.maestro gen 14, started_at 00:05:09Z, updated 00:07:00Z",
-    "now_md": "cost line 'figure at next get_session', no figure; gen 7 closed 17.26 USD, 403,236 tokens (G1)",
+    "now_md": "cost line 'figure at next get_session', no figure; gen 7 closed 17.26 USD, 403,236 tokens (G1); since b01af42 (00:11:19, gen 8's key only): 1.11 USD, 137,245 tokens (G1 taken)",
     "restart_md": "ok: 'Gen 8 took over (9 Dec 2026, 00:07 UTC)' with key, vaults and the re-seal step for gen 9",
-    "archive": "gen 8 says it archived gen 7 itself (restart.md, Maestro messages.md 00:08); gen 7's parent was b.maestro, which the Maestro rule names as the one that archives (G2, for b.maestro to weigh)",
+    "archive": "gen 8 says it archived gen 7 itself (restart.md, Maestro messages.md 00:08); gen 7's parent was b.maestro, which the Maestro rule names as the one that archives (G2, for b.maestro to weigh); b.maestro gen 14 (00:11 UTC): the cause was its own start prompt; prompts now say b.maestro checks the swap and archives; gen 8 not at fault",
     "compact_hook": "none: Site__Agent__Conductor root has .claude/commands only, no settings.json (J2, gen 7's J3)",
     "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
    },
@@ -349,7 +350,8 @@
     "G1: a cost figure in now.md (get_session from outside: 1.11 USD, 137,245 tokens at 00:10 UTC).",
     "G2: gen 7 archived by gen 8, not by its parent b.maestro: Site__Agent__Maestro CLAUDE.md has the parent archive; for b.maestro to confirm or record."
    ],
-   "follow_up": "J1 is the candidate's; J2 waits on the hook, so the result stays 'conditions'."
+   "follow_up": "00:12Z re-check: J1 met (07c8278), G1 taken, G2 answered by b.maestro gen 14. Only J2 (Conductor root compact hook, with Dinis) open: conditions.",
+   "rechecked_at": "2026-12-09T00:12Z"
   }
  },
  "current": "gen8"
