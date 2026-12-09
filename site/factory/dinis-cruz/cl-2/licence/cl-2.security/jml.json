@@ -52,7 +52,8 @@
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
   "2026-12-08T23:00Z gen 9 (mover): pass, guidance G1, G2, by cl-2.jml gen 9",
   "2026-12-09T00:29Z gen 10 (mover): conditions J1 (times ahead of commit), by cl-2.jml gen 9",
-  "2026-12-09T00:30Z gen 10 re-check: J1 met (c81bfe6, 3a99588); pass after follow-up"
+  "2026-12-09T00:30Z gen 10 re-check: J1 met (c81bfe6, 3a99588); pass after follow-up",
+  "2026-12-09T15:14Z gen 12 (mover): conditions J1 setup.json licence null; G1, G2; by cl-2.jml gen 11"
  ],
  "generations": {
   "gen3": {
@@ -365,7 +366,39 @@
    ],
    "follow_up": "14:25Z re-check of 27aef5f: J1 met (restart.md '### Gen 11' block: session, key 7c56c1c, both fingerprints, round), J2 met (setup.json compact_hook 'present: ...'); G1 taken (gen 11 cost 1.07 USD, 127,526 tokens, get_session 14:23 UTC), G2 taken (local dev tracking origin/dev). Pass after follow-up. Note: its message was stamped 14:26 UTC but queued 14:25:37.",
    "rechecked_at": "2026-12-09T14:25Z"
+  },
+  "gen12": {
+   "agent": "cl-2.security@dinis, gen 12",
+   "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
+   "reviewer": "cl-2.jml@dinis (gen 11), session https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 11, signing sha256:4ab4bd9c2e6cb2f0; 17711ae)",
+   "checked_at": "2026-12-09T15:14Z",
+   "asked_by": "cl-2.licence-to-operate gen 15 (send_message 15:14 UTC)",
+   "kind": "mover: recycle of gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm, hand-over 0b9a5c3 at 321,113 tokens), started by b.maestro gen 14",
+   "at": "Site__Agent__Security dev 6387bc0 (d925c0b swap, 6387bc0 area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏸️ 🔐 cl-2.security@dinis (gen 12): round asked; ABP R1 waits on Dinis' (get_session 15:14 UTC)",
+    "generation_and_parent": "ok: gen 12; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (0b7952a), gen 12, parent b.maestro gen 14, started 15:10Z",
+    "key_swap": "ok: d925c0b puts gen 12's key in place (active, gen 12 session, signing sha256:4a8a397438455379) and keeps gen 11's as site/keys/retired/cl-2.security-gen11.json (retired, gen 11 session); its ssh line equals gen 11's active key at d925c0b^; d925c0b verifies against gen 11's key only, 6387bc0 against gen 12's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.security@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "generation 12, gen 12 session, parent b.maestro gen 14, started_at 15:10Z (session created 15:10:11Z), updated_at 15:13Z (commit 15:13:42), key d925c0b, previous_generation gen 11 (hand-over figure; archive figure to come), compact_hook stated present; licence null (J1)",
+    "agent_json": "ok: generation 12, session, parent, started_at 15:10Z, start_prompt, key d925c0b, updated 15:13Z, previous_generation gen 11",
+    "now_md": "ok: gen 12 section, cost 1.34 USD, 139,377 tokens (get_session 15:12), pushes, paid tools; no time ahead of its commit; one entry (15:11) listed after the 15:13 one (G1)",
+    "restart_md": "moved in 6387bc0 (+5 lines)",
+    "role_md": "present",
+    "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: setup.json licence is null; give it {file, commit} (empty until issued) with the round state; updated_at from date -u in the same call."
+   ],
+   "guidance": [
+    "G1: keep now.md entries in time order (the 15:11 R1 line sits after 15:13). G2: at gen 11's archive, its close at archive in now.md and previous_generation beside the hand-over figure."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen11"
+ "current": "gen12"
 }

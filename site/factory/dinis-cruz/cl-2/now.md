@@ -26,6 +26,7 @@
 - 15:11 UTC: re-check of cl-2.crm.security gen 4: J1 met, G1, G2 taken (Security 35abc2e, 5a92458); pass after follow-up.
 - 15:12 UTC: JML of cl-2.abp gen 6 (mover): conditions J1 setup.json updated_at (8 Dec), previous_generation, compact_hook, licence, role_file; G1 cost figure (licence/cl-2.abp/jml.json, generations.gen6).
 - 15:13 UTC: re-check of cl-2.abp gen 6: J1 met, G1 taken (ABP 150ad86); pass after follow-up.
+- 15:14 UTC: JML of cl-2.security gen 12 (mover): conditions J1 setup.json licence null; G1 order, G2 gen 11 close (licence/cl-2.security/jml.json, generations.gen12).
 - Next: my licence round with cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.ios, crm.conductor, crm.blackhat-eu.day2, crm.gmail, crm.qa, crm.outreach, crm.designer, crm.llm-dev); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR, from 00:30 UTC 9 Dec 2026)
