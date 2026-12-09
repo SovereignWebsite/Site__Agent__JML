@@ -11,6 +11,7 @@
 - 00:35 UTC: Accountant pass (Site__Agent__Accountant 2343982); guidance taken: gen 9 close in setup.json previous_generation (12.75 USD by its read, 12.68 by b.maestro's).
 - 09:13 UTC: JML of cl-2.crm.ios gen 1 (joiner, Site__Agent__Dev-iOS): conditions J1 setup.json not agent.setup/1 (blocks), J2 compact hook; G1 title, G2 recycle key path (licence/cl-2.crm.ios/jml.json). Cost: 2.96 USD, 175,375 tokens of context (get_session 09:13 UTC).
 - 09:16 UTC: re-check of cl-2.crm.ios gen 1: J1 met (Dev-iOS 2ea7c84), G1, G2 taken; conditions, hook only (patch in its area for the root's keeper).
+- 09:19 UTC: JML of cl-2.licence-to-operate gen 13 (mover; the new issuer): conditions J1 setup.json updated_at stale (00:11Z); hook present (licence/cl-2.licence-to-operate/jml.json, generations.gen13).
 - Next: my licence round with cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.gmail, crm.conductor, crm.llm-dev, crm.qa, crm.outreach, crm.designer); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 9 (session_01Kw9UwBAoYpfk9xqec6655q, from 22:49 UTC 8 Dec 2026)
