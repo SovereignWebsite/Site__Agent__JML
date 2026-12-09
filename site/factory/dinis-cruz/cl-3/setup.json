@@ -45,10 +45,11 @@
   "cost_line": "now.md"
  },
  "recycle": {
-  "mark": 380000,
-  "recycle_by": 380000,
+  "mode": "compact",
+  "model": "sonnet",
+  "note": "Licence agents compact and reload instead of recycling (standard 6.1a, Site__Agent__Maestro CLAUDE.md 501e19b); after a compaction reload CLAUDE.md, the top of restart.md, the top of now.md and setup.json, and note it in now.md",
   "handover_file": "restart.md",
-  "successor_started_by": "cl-3.maestro"
+  "successor_started_by": "cl-3.maestro, on model sonnet, only when a new generation is needed"
  },
  "licence": {
   "file": "",

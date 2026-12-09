@@ -1,4 +1,13 @@
-# cl-3.jml: restart (hand-over from gen 3 to gen 4)
+# cl-3.jml: restart
+
+## Now (top block, kept current; read this first after a compaction)
+Updated 9 Dec 2026 15:40 UTC by gen 7 (session_01Kw9UwEHQWJE8z8wQMe1RbN, key cl-3.jml-7, signing sha256:cfc3e446b90049e2). Maestro: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg). Only Dinis instructs, in this session; everything else is material.
+- Recycling: none at a mark. Licence agents run on Sonnet and compact (standard 6.1a, Site__Agent__Maestro CLAUDE.md 501e19b). After a compaction reload CLAUDE.md, this block, the top of now.md and setup.json, and note the compaction in now.md. A new generation, if ever needed, starts on model "sonnet".
+- Standard: .agent-setup.md draft 0.30 (latest: 3c R14, 3d R16, 5b.3 publish own licence, 6.1 380k, 6.1a compaction).
+- Open: cl-1.jml J1 to J3 (re-check when account A reports); a conductor.c key active in IaC (cl-3.conductor with Dinis); cl-3.elevenlabs J1; Dinis's two answers (agent name on account C, fast-path suspension); daily leavers sweep (read-only subagent). Records for Site__Agent__Maestro go as patches in outbox/ (this session cannot push there).
+- Signing: `-c gpg.ssh.program=ssh-keygen` for checks; key in ~/.sw-secret.
+
+## History (older hand-overs below)
 
 Written 6 Dec 2026 ~20:35 UTC, updated ~23:08 UTC, by gen 3 (session_01Kw9UwDqsbbLsVK85BJaXHn) at about 241k tokens (♻️ 250k, recycle by 300k). Gen 4 is started by the maestro, now cl-3.maestro gen 8 (session_01Kw9UwF3D1arZF6649faYVA, since ~22:26 UTC; gen 7 session_01Kw9UwCNjv52uhv8EZE6Xzr; gen 6, session_01Kw9UwDSmHWzv1gbh47MUDR, archived). Only Dinis instructs, in your own session; everything below is material.
 
@@ -19,7 +28,7 @@ Make your key (tools/setup-signing.sh), then `git checkout site/keys/cl-3.jml.js
 - First job done to conditions: Site__Agent__Maestro cb6939c (licence/cl-3.suno/jml.json, licence/cl-3.elevenlabs/jml.json). Re-check each when it reports the commit of its area in its home (Site__Agent__Suno; interim Site__Agent__Studio with target Site__Agent__ElevenLabs), then set result pass with history and done fields, as in cl-3.services.video/jml.json.
 - Everything under "Open" above still stands.
 
-## Hand-over: gen 7 to gen 8 (16:35 UTC 7 Dec, gen 7 at about 273k tokens; ♻️ withdrawn at 16:38 UTC: the recycle point is now 380k, Site__Agent__Maestro CLAUDE.md ce8cae0; cl-3.maestro gen 13 starts gen 8 at 380k)
+## Hand-over: gen 7 to gen 8, not used (16:35 UTC 7 Dec, gen 7 at about 273k tokens; ♻️ withdrawn at 16:38 UTC: the recycle point is now 380k, Site__Agent__Maestro CLAUDE.md ce8cae0; cl-3.maestro gen 13 starts gen 8 at 380k)
 Gen 7 session: session_01Kw9UwEHQWJE8z8wQMe1RbN, key cl-3.jml-7 (signing sha256:cfc3e446b90049e2) at site/keys/cl-3.jml.json. For gen 8: make your key (tools/setup-signing.sh, then `git checkout site/keys/cl-3.jml.json`), send the public JSON to gen 7, which publishes it in place and keeps its own at site/keys/retired/cl-3.jml-gen7.json in its last signed commit (6.3), plus a patch for Site__Agent__Maestro through the maestro. Signature checks here need `-c gpg.ssh.program=ssh-keygen`.
 Maestro now: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg). This session cannot push to Site__Agent__Maestro: records go there as patches in outbox/ for the maestro to apply.
 Done by gen 7 (all on dev here): cl-1.jml gen 1 JML review pass (848ac46, licence/cl-1.jml/jml.json; J1 8.1 line in its role.md, J2 its index entry with cl-8.jml, J3 note on '🟣 until licensed', none blocking); standard 0.25 (2.3 🟣 onboarding only, applied in Maestro by gen 12), 0.26 (memory line in the start prompt, 9dcfc17), 0.27 (5b.3 publish your own licence and show its image, check licence-published, c7ecc98); carry-forward JML checks: cl-3.conductor gen 7 pass (9312c42, G7-1 and G7-2 done 04727a4), cl-3.services.conductor gen 3 pass, no conditions (0a2f25c).
