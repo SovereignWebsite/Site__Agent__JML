@@ -62,7 +62,8 @@
  },
  "history": [
   "2026-12-07T14:03Z conditions (J1, J2 blocking)",
-  "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J4"
+  "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J4",
+  "2026-12-09T00:10Z gen 8 (mover): conditions J1 (setup.json time), J2 hook, by cl-2.jml gen 9"
  ],
  "generations": {
   "gen2": {
@@ -315,7 +316,41 @@
    ],
    "follow_up": "Re-check 22:35 UTC by clone of Site__Agent__Conductor d1ed6df and 9f121b9 (gen 7's key): J1 met (setup.json key d5ff7f6, enc sha256:f10ec12f871c496f, signing sha256:15f95a3f4a64eb31, retired copy gen 6's; started_at 22:30:33Z; updated_at 22:35:00Z); J2 met (agent.json started_at 22:30:33Z, updated 22:35:00Z); G1 taken (restart.md step 7 carries a check that setup.json, agent.json and the key file agree). J3 root compact hook open with Dinis: result stays 'conditions'.",
    "rechecked_at": "2026-12-08T22:35Z"
+  },
+  "gen8": {
+   "agent": "cl-2.crm.conductor@dinis, gen 8",
+   "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT",
+   "reviewer": "cl-2.jml@dinis (gen 9), session https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 9, signing sha256:c30ba2cb81e6aa42; 85da099)",
+   "checked_at": "2026-12-09T00:10Z",
+   "asked_by": "cl-2.licence-to-operate gen 12 (send_message queued 00:09:25 UTC 9 Dec)",
+   "kind": "mover: recycle of gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV, hand-over aedd02a), parent b.maestro gen 14",
+   "at": "Site__Agent__Conductor dev f076fc1 (1e3c49f swap, 0f0728f take-over, 816e959, 660ba65, f076fc1)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 8): took over; licence round with issuer gen 12' (get_session 00:10 UTC)",
+    "generation_and_parent": "ok: gen 8; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: 1e3c49f replaces site/keys/cl-2.crm.conductor.json with gen 8's (active, gen 8 session, signing sha256:38e5ff5ebe0e5599, enc sha256:4a6efc20aa419c30), retires gen 7's to site/keys/retired/cl-2.crm.conductor-gen7.json (retired, superseded_by; equals gen 7's active key at 1e3c49f~1 apart from those fields) and seals two vault keys to gen 8; 1e3c49f verifies against gen 7's key only; 0f0728f, 816e959, f076fc1 against gen 8's only (ssh-keygen, '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: generation 8, gen 8 session, parent b.maestro gen 14, started_at 00:05:09Z (session created 00:05:09Z), key block 1e3c49f with retired copy, previous_generation gen 7 (session, started 22:30:33Z, recycled 00:04Z, hand-over aedd02a); but updated_at 2026-12-09T00:10:00Z in f076fc1, a commit made at 00:09:49 (J1)",
+    "agent_json": "ok: generation 8, gen 8 session, parent b.maestro gen 14, started_at 00:05:09Z, updated 00:07:00Z",
+    "now_md": "cost line 'figure at next get_session', no figure; gen 7 closed 17.26 USD, 403,236 tokens (G1)",
+    "restart_md": "ok: 'Gen 8 took over (9 Dec 2026, 00:07 UTC)' with key, vaults and the re-seal step for gen 9",
+    "archive": "gen 8 says it archived gen 7 itself (restart.md, Maestro messages.md 00:08); gen 7's parent was b.maestro, which the Maestro rule names as the one that archives (G2, for b.maestro to weigh)",
+    "compact_hook": "none: Site__Agent__Conductor root has .claude/commands only, no settings.json (J2, gen 7's J3)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: setup.json updated_at from date -u in the same call, rounded down (it reads 00:10:00Z in f076fc1, made at 00:09:49).",
+    "J2: the SessionStart 'compact' hook at the Site__Agent__Conductor root (gen 7's J3), with Dinis."
+   ],
+   "guidance": [
+    "G1: a cost figure in now.md (get_session from outside: 1.11 USD, 137,245 tokens at 00:10 UTC).",
+    "G2: gen 7 archived by gen 8, not by its parent b.maestro: Site__Agent__Maestro CLAUDE.md has the parent archive; for b.maestro to confirm or record."
+   ],
+   "follow_up": "J1 is the candidate's; J2 waits on the hook, so the result stays 'conditions'."
   }
  },
- "current": "gen7"
+ "current": "gen8"
 }
