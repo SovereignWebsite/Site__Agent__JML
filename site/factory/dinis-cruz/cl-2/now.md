@@ -6,6 +6,7 @@
 - Key 68b9c63 (signing sha256:efed3c304cd32aa7, enc sha256:014d94dfb7c85e4b), published in place by gen 12, verified by fetch against gen 12's key only. Swap commit sent to b.maestro gen 14 (15:32 UTC) to check and archive gen 12.
 - Parent b.maestro gen 14. Started by its message (Dinis, 15:27 UTC): the model he named, no recycling, token-lean. Start prompt and every-prompt lines: to read at Maestro (not yet read in full).
 - 15:39 UTC: JML of cl-2.licence-to-operate gen 16 (mover, the new issuer; Site__Agent__Licence-to-Operate 53dcaff): conditions J1 model names in setup.json, restart.md, now.md; swap 67db96f and the encrypt-line fix 24aaa51 checked (DER hash equals the fingerprint); root compact hook present; G1 round, G2 title, G3 key-file line.
+- 16:19 UTC: JML of cl-2.devin.research gen 1 (joiner; Site__Agent__Researcher 6357b39): conditions J1 setup.json, J2 agent.json, J3 cost line, J4 role.md, J5 hook; key 3f828e3 ok (self-signed, adds only the key file).
 - 16:17 UTC: re-check of cl-2.crm.llm-dev gen 9 (e7f62c4): J1, G1, G2 met; pass; G4 updated_at 16:20Z ahead of its commit.
 - 16:17 UTC: re-check of cl-2.services.conductor gen 3 (7e8947f): J1, J2, J3 met; pass; it is recycling to a gen 4.
 - 16:15 UTC: re-checks: cl-2.crm.conductor gen 11 (d29df6b): J2, J3 met, J1 half (agent.json updated and state); day2 gen 2 (9a65bc1): J2 stale hook line unchanged.
