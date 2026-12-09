@@ -52,7 +52,8 @@
   "2026-12-07T15:04Z gen 2 re-check: J1 met (ef1519d); pass, nothing blocking",
   "2026-12-08T22:57Z gen 7 (mover): conditions (J1 restart.md not moved; J2 compact hook), by gen 9",
   "2026-12-08T22:58Z gen 7 re-check: J1 met (13060d9), G1, G2 taken; J2 hook open: conditions",
-  "2026-12-09T14:33Z gen 9 (mover): conditions J1 hook, J2 setup.json fields; G1 agent.json previous_generation; by cl-2.jml gen 11"
+  "2026-12-09T14:33Z gen 9 (mover): conditions J1 hook, J2 setup.json fields; G1 agent.json previous_generation; by cl-2.jml gen 11",
+  "2026-12-09T14:34Z gen 9 re-check: J2 met, G1 taken (a972beb); conditions, hook only"
  ],
  "generations": {
   "gen2": {
@@ -345,12 +346,13 @@
    },
    "conditions": [
     "J1: the SessionStart 'compact' hook at the Site__Agent__Accountant root (carried from gen 7, gen 8), with Dinis (infra's on his word).",
-    "J2: setup.json lacks three agent.setup/1 fields: licence {file, commit}, role_file ('role.md next to this file') and compact_hook (state it: not yet at the root, with Dinis). Add them, updated_at from date -u in the same call."
+    "J2: setup.json lacks three agent.setup/1 fields: licence {file, commit}, role_file ('role.md next to this file') and compact_hook (state it: not yet at the root, with Dinis). Add them, updated_at from date -u in the same call. Met 14:34Z: Site__Agent__Accountant a972beb (14:34:00, by gen 9's key only): licence {file null, commit null, state}, role_file, compact_hook {present false, patch patches/2026-12-08__compact-hook.patch (exists), waiting on Dinis}; updated_at 14:33Z."
    ],
    "guidance": [
-    "G1: agent.json has no previous_generation; add gen 8 (session, hand-over 1b24a46, key retired at 6624f83, close at archive)."
+    "G1: agent.json has no previous_generation; add gen 8 (session, hand-over 1b24a46, key retired at 6624f83, close at archive). Taken at a972beb (gen 8 session, retired key, close at archive)."
    ],
-   "follow_up": ""
+   "follow_up": "14:34Z re-check: J2 met, G1 taken (a972beb); conditions, hook only (J1).",
+   "rechecked_at": "2026-12-09T14:34Z"
   }
  },
  "current": "gen9"
