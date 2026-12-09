@@ -68,6 +68,16 @@
   }
  ],
  "history": [
-  "2026-12-09T16:57Z pass with non-blocking conditions L4-1 to L4-4 (draft), cl-1.jml gen 2"
- ]
+  "2026-12-09T16:57Z pass with non-blocking conditions L4-1 to L4-4 (draft), cl-1.jml gen 2",
+  {
+   "at": "2026-12-09T17:00Z",
+   "what": "re-check at e7aff3a: L4-1 to L4-4 met; pass stands"
+  }
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T17:00Z",
+  "commit": "Site__Agent__Licence-to-Operate 21a49d4 and e7aff3a (e7aff3a verifies against gen 4's key)",
+  "result": "pass; L4-1 met (setup.json recycle mode compact; model change at the next generation, cl-1.maestro has put the choice to Dinis); L4-2 met (role.md names cl-1.decisions@dinis); L4-3 met (restart.md top block, compaction rule, gen 5 and retired path); L4-4 met as far as possible (get_session shows no usage for its running session; cost recorded at compactions and checks).",
+  "published": "Site__Agent__Licence-to-Operate e7aff3a, licences/cl-1.licence-to-operate/gen4/"
+ }
 }
