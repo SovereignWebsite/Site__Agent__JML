@@ -2,7 +2,7 @@
 
 ## Gen 11 (session_01Kw9UwBYVGqmAewua6cRohK, from 14:26 UTC 9 Dec 2026)
 
-- Cost: 1.15 USD, 134,153 tokens of context (get_session, 14:29 UTC 9 Dec; the 14:27 read gave 0, not a figure); pushes 9 Dec: 1 (gen 11); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
+- Cost: 3.72 USD, 196,732 tokens of context (get_session, 14:36 UTC 9 Dec; first read 1.15 USD, 134,153 tokens at 14:29; the 14:27 read gave 0, not a figure); pushes 9 Dec: 8 (gen 11, with this one); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
 - Key 17711ae (signing sha256:4ab4bd9c2e6cb2f0, enc sha256:3ad0db77ee6e47dd), published in place by gen 10, verified by clone against gen 10's key only; gen 10's retired file's ssh line equals its active key at 17711ae^. Swap commit sent to b.maestro gen 14 (14:29 UTC) to check and archive gen 10.
 - Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Start prompt read at Maestro 4235fdd.
 - 14:30 UTC: b.maestro gen 14 checked the swap 17711ae by clone and archived gen 10 (16.78 USD, 374,210 tokens at archive, its figures). Area moved (7c7eccc); licence round asked of cl-2.licence-to-operate gen 13 (14:30 UTC); b.maestro says the round may go to issuer gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv) once its key is in.
@@ -13,6 +13,7 @@
 - 14:34 UTC: re-check of cl-2.accountant gen 9: J2 met, G1 taken (Accountant a972beb); conditions, hook only.
 - 14:35 UTC: my round (Licence-to-Operate 482bfc8): stand-in JML pass, Security pass, ABP R1; Accountant gen 9 asked; root hook the issue gate.
 - 14:35 UTC: JML of cl-2.crm.ux gen 5 (mover): conditions J1 setup.json compact_hook null; G1 parent.previous, G2 gen 4 close (licence/cl-2.crm.ux/jml.json, generations.gen5).
+- 14:36 UTC: Accountant pass (Site__Agent__Accountant 9f8a835); guidance: cost line and pushes brought up here. Round now: JML stand-in, Security, Accountant pass; ABP R1 (Dinis); root hook the issue gate.
 - Next: my licence round with cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.ios, crm.conductor, crm.blackhat-eu.day2, crm.gmail, crm.qa, crm.outreach, crm.designer, crm.llm-dev); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR, from 00:30 UTC 9 Dec 2026)
