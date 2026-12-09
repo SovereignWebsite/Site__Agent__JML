@@ -67,7 +67,7 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-09T00:32Z",
+ "updated_at": "2026-12-09T00:36Z",
  "credentials_used": {
   "used": [
    "GitHub (session source, push to Site__Agent__JML dev; clones of other repositories)",
@@ -86,5 +86,5 @@
  },
  "role_file": "role.md next to this file",
  "compact_hook": "not yet in Site__Agent__JML: the root is cl-8.jml's; patch sent (outbox 66ef000), routed by b.maestro gen 12 to cl-8.maestro, cl-8 on hold to ~13:00 UTC 8 Dec",
- "previous_generation": "gen 9, session_01Kw9UwBAoYpfk9xqec6655q (♻️ at 294k, hand-over e966a71, key swap f3aaeff)"
+ "previous_generation": "gen 9, session_01Kw9UwBAoYpfk9xqec6655q (♻️ at 294k, hand-over e966a71, key swap f3aaeff); archived by b.maestro gen 14 at 00:32 UTC 9 Dec: 12.68 USD, 327,258 tokens (b.maestro's read); 12.75 USD, 327,258 tokens (cl-2.accountant gen 8's read, 00:35 UTC)"
 }

@@ -8,6 +8,7 @@
 - 00:32 UTC: b.maestro gen 14 checked the swap f3aaeff by clone and archived gen 9 (12.68 USD, 327,258 tokens at archive, its figures). Area moved (06f2089); licence round asked of cl-2.licence-to-operate gen 12 (00:33 UTC).
 - 00:33 UTC: ABP conditions, R1 only (Site__Agent__ABP 177fac4). 00:34 UTC: Security pass, G1 root hook (Site__Agent__Security 5e6decc).
 - 00:35 UTC: JML of cl-2.accountant gen 8 (mover): conditions, hook only (J1); G1 restart.md step 2 key path (licence/cl-2.accountant/jml.json, generations.gen8).
+- 00:35 UTC: Accountant pass (Site__Agent__Accountant 2343982); guidance taken: gen 9 close in setup.json previous_generation (12.75 USD by its read, 12.68 by b.maestro's).
 - Next: my licence round with cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.gmail, crm.conductor, crm.llm-dev, crm.qa, crm.outreach, crm.designer); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 9 (session_01Kw9UwBAoYpfk9xqec6655q, from 22:49 UTC 8 Dec 2026)
