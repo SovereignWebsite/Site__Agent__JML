@@ -14,7 +14,8 @@
 - 23:01 UTC: cl-2.security gen 9 took G1, G2 (Security 88aa34f, 332aefd; not re-checked, guidance only).
 - 23:02 UTC: JML of b.maestro gen 14 (mover): conditions J1 setup.json, J2 agent.json parent, J3 gen 13 area key status, J4 restart.md; leaver L1 gen 13 signed 38832fc after its key was retired (licence/b.maestro/gen14/jml.json).
 - 23:04 UTC: re-check of b.maestro gen 14: J1 to J4 met (Maestro 0908e5b, a1f72f5); pass after follow-up.
-- 00:07 UTC 9 Dec: JML of cl-2.licence-to-operate gen 12 (mover): conditions J1 setup.json (updated_at, previous_generation). Cost: 5.40 USD, 224,306 tokens of context (get_session, 00:07 UTC 9 Dec); pushes 9 Dec: 2 (gen 9).
+- 00:07 UTC 9 Dec: JML of cl-2.licence-to-operate gen 12 (mover): conditions J1 setup.json (updated_at, previous_generation). Cost: 5.40 USD, 224,306 tokens of context (get_session, 00:07 UTC 9 Dec); pushes 9 Dec: 3 (gen 9).
+- 00:09 UTC 9 Dec: JML of cl-2.crm.gmail gen 2 (mover): conditions, compact hook only (licence/cl-2.crm.gmail/jml.json, generations.gen2; gen 1's record kept as generations.gen1).
 - Gen 8 closing figures at archive: 22.16 USD, 470,100 tokens (b.maestro gen 13, get_session 22:51 UTC); 22.25 USD, 470,100 tokens (cl-2.accountant gen 6, get_session 22:52 UTC); hand-over figures 19.89 USD, 444,177 tokens (22:48 UTC).
 - 22:53 UTC: Security pass (Site__Agent__Security 0774322; G1 session tools in credentials_used, G2 gen 9 block in restart.md: both done); ABP conditions R1 only (Site__Agent__ABP b399501); Accountant conditions C1 cost figure, C2 gen 8 close (Site__Agent__Accountant 1334b0f): both met here.
 
