@@ -17,6 +17,7 @@
 - 09:32 UTC: re-check of cl-2.crm.conductor gen 9: J1 met, G1 taken (Conductor 1ab5b4d); conditions, hook only.
 - 09:33 UTC: JML of cl-2.crm.security gen 3 (mover): conditions J1 restart.md not moved; G1 previous_generation, G2 cost 0, G3 co-author, G4 parent (licence/cl-2.crm.security/jml.json, generations.gen3).
 - 09:35 UTC: re-check of cl-2.crm.security gen 3: J1 met, G1 to G4 taken (Security 584e2d8); pass after follow-up.
+- 10:31 UTC: JML of cl-2.crm.blackhat-eu.day2 gen 1 (joiner, Site__Agent__CRM): conditions J1 setup.json four fields (blocks), J2 hook; G1 cost, G2 time, G3 key path (licence/cl-2.crm.blackhat-eu.day2/jml.json).
 - Next: my licence round with cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.gmail, crm.conductor, crm.llm-dev, crm.qa, crm.outreach, crm.designer); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 9 (session_01Kw9UwBAoYpfk9xqec6655q, from 22:49 UTC 8 Dec 2026)
