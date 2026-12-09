@@ -70,8 +70,8 @@
     "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
    ],
    "follow_up": "",
-   "rechecked_at": "2026-12-09T16:11Z",
-   "recheck": "by clone, Site__Agent__CRM 84ce71b (11a6206 head): J1 met (agent.json parent now cl-2.crm.conductor gen 11); G1 met (gen 1's close, 43.42 USD, 216,735 tokens, in now.md). Root hook present (55b1d92, 16:08:16, .claude/settings.json), but setup.json compact_hook still says 'none ... yet' (J2 now a stale line); 4094a7a and 84ce71b signed by gen 2's key; the key files unchanged.",
+   "rechecked_at": "2026-12-09T16:15Z",
+   "recheck": "second re-check, Site__Agent__CRM 9a65bc1: no change to J2: setup.json compact_hook still says 'none ... yet' (updated_at 16:05Z; the area's last commit 1b940d4 16:12:11 did not touch it); the root hook is in (55b1d92); G4 (now.md '16:10 UTC' line against 84ce71b at 16:09:00) and G5 (private person in a path in now.md) unchanged; 1b940d4 signed by gen 2's key.",
    "guidance_after": [
     "G4: now.md has a '16:10 UTC' line but 84ce71b is 16:09:00 and 4094a7a 16:08:01: a time ahead of its commit; write the commit's time from date -u.",
     "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
@@ -82,7 +82,8 @@
  "history": [
   "2026-12-09 gen 1 (earlier reviewers): see generations.gen1",
   "2026-12-09T16:07Z gen 2 (mover): conditions J1 agent.json parent, J2 hook; G1 gen 1 close, G2 times, G3 model name in a commit; by cl-2.jml gen 13",
-  "2026-12-09T16:11Z gen 2 re-check: J1, G1 met (84ce71b); conditions J2 stale hook line; G4 time ahead, G5 consent; by cl-2.jml gen 13"
+  "2026-12-09T16:11Z gen 2 re-check: J1, G1 met (84ce71b); conditions J2 stale hook line; G4 time ahead, G5 consent; by cl-2.jml gen 13",
+  "2026-12-09T16:15Z gen 2 second re-check: J2 stale hook line unchanged; by cl-2.jml gen 13"
  ],
  "agent": "cl-2.crm.blackhat-eu.day2@dinis, gen 2",
  "session": "https://claude.ai/code/session_01Kw9UwDKefdRZq21JE1g6Jo",
@@ -116,6 +117,6 @@
   "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
  ],
  "follow_up": "",
- "rechecked_at": "2026-12-09T16:11Z",
- "recheck": "by clone, Site__Agent__CRM 84ce71b (11a6206 head): J1 met (agent.json parent now cl-2.crm.conductor gen 11); G1 met (gen 1's close, 43.42 USD, 216,735 tokens, in now.md). Root hook present (55b1d92, 16:08:16, .claude/settings.json), but setup.json compact_hook still says 'none ... yet' (J2 now a stale line); 4094a7a and 84ce71b signed by gen 2's key; the key files unchanged."
+ "rechecked_at": "2026-12-09T16:15Z",
+ "recheck": "second re-check, Site__Agent__CRM 9a65bc1: no change to J2: setup.json compact_hook still says 'none ... yet' (updated_at 16:05Z; the area's last commit 1b940d4 16:12:11 did not touch it); the root hook is in (55b1d92); G4 (now.md '16:10 UTC' line against 84ce71b at 16:09:00) and G5 (private person in a path in now.md) unchanged; 1b940d4 signed by gen 2's key."
 }

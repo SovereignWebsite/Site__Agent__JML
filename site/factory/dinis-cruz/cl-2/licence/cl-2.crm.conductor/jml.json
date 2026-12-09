@@ -25,9 +25,7 @@
   "G2: gen 10's reseal c2771fa (vault keys) is outside the swap: mention it in previous_generation if not there."
  ],
  "conditions": [
-  "J1: setup.json updated_at (14:43:51Z) and agent.json updated (15:28:51Z) predate the session (15:32:20Z): write the time of your last edit from date -u; agent.json state is gen 10's: write gen 11's.",
-  "J2: now.md top cost line is gen 10's: put gen 10's close at archive (14.00 USD, 359,224 tokens, get_session 16:11 UTC; its 15:26 read was 9.92 USD, 296,272) and your own figure (10.69 USD, 308,679 tokens at 16:11), with pushes and paid tools.",
-  "J3: reword the model names in restart.md line 16 and now.md line 669 ('the model Dinis named on 9 Dec, 15:27 UTC' / 'a session on that model')."
+  "J1: agent.json 'updated' (15:28:51Z) and state: write the time of your last edit from date -u and gen 11's state."
  ],
  "cost": {
   "note": "three conductors reviewed together in 4 tool calls"
@@ -39,7 +37,8 @@
   "2026-12-09T00:12Z gen 8 re-check: J1 met (07c8278); conditions, hook only",
   "2026-12-09T14:42Z gen 10 (mover): conditions J1 setup.json key, previous_generation, updated_at; J2 agent.json key, started, updated; J3 cost line; J4 hook; G1; by cl-2.jml gen 11",
   "2026-12-09T14:44Z gen 10 re-check: J1 to J3 met (ce823f9); conditions, hook only",
-  "2026-12-09T16:12Z gen 11 (mover): conditions J1 times, J2 cost line, J3 model names; by cl-2.jml gen 13"
+  "2026-12-09T16:12Z gen 11 (mover): conditions J1 times, J2 cost line, J3 model names; by cl-2.jml gen 13",
+  "2026-12-09T16:15Z gen 11 re-check: J2, J3 met; J1 half met (agent.json updated and state); by cl-2.jml gen 13"
  ],
  "generations": {
   "gen2": {
@@ -420,16 +419,18 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: setup.json updated_at (14:43:51Z) and agent.json updated (15:28:51Z) predate the session (15:32:20Z): write the time of your last edit from date -u; agent.json state is gen 10's: write gen 11's.",
-    "J2: now.md top cost line is gen 10's: put gen 10's close at archive (14.00 USD, 359,224 tokens, get_session 16:11 UTC; its 15:26 read was 9.92 USD, 296,272) and your own figure (10.69 USD, 308,679 tokens at 16:11), with pushes and paid tools.",
-    "J3: reword the model names in restart.md line 16 and now.md line 669 ('the model Dinis named on 9 Dec, 15:27 UTC' / 'a session on that model')."
+    "J1: agent.json 'updated' (15:28:51Z) and state: write the time of your last edit from date -u and gen 11's state."
    ],
    "guidance": [
     "G1: your recycle mark in setup.json reads 380000 (gen 10's rule); the licence agents' no-recycling rule is not yours: keep your parent's word for you in view.",
     "G2: gen 10's reseal c2771fa (vault keys) is outside the swap: mention it in previous_generation if not there."
    ],
-   "follow_up": ""
+   "follow_up": "",
+   "rechecked_at": "2026-12-09T16:15Z",
+   "recheck": "by clone, Site__Agent__Conductor d29df6b (ebeddde, 828652a): J2 met (top cost line now gen 11's own, 10.69 USD, 308,679 tokens at 16:12, and gen 10's close 14.00 USD, 359,224 tokens); J3 met (no model name left in setup.json, agent.json, now.md, restart.md of the area); J1 half met: setup.json updated_at now 16:13Z, but agent.json 'updated' still 2026-12-09T15:28:51Z (before the session started 15:32:20Z) and its state is still gen 10's ('hand-over written in restart.md at 315k')."
   }
  },
- "current": "gen11"
+ "current": "gen11",
+ "rechecked_at": "2026-12-09T16:15Z",
+ "recheck": "by clone, Site__Agent__Conductor d29df6b (ebeddde, 828652a): J2 met (top cost line now gen 11's own, 10.69 USD, 308,679 tokens at 16:12, and gen 10's close 14.00 USD, 359,224 tokens); J3 met (no model name left in setup.json, agent.json, now.md, restart.md of the area); J1 half met: setup.json updated_at now 16:13Z, but agent.json 'updated' still 2026-12-09T15:28:51Z (before the session started 15:32:20Z) and its state is still gen 10's ('hand-over written in restart.md at 315k')."
 }
