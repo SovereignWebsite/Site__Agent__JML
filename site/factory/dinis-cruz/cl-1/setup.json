@@ -63,13 +63,14 @@
   "rule": "do not recycle at 380k; let Claude compact (threshold 784k); after each compaction reread CLAUDE.md, START.md, restart.md, now.md, role.md, checks-account-a.md, then send cl-1.licence-to-operate one line: compacted at <date -u>, <used_tokens>, reread done",
   "fallback": "if anything breaks, tell cl-1.maestro and recycle as before (380k, successor started by cl-1.maestro)",
   "compact_hook": "none in this repository; patch outbox/2026-12-08__compact-hook.patch for the keeper cl-8.jml",
-  "handover_file": "restart.md"
+  "handover_file": "restart.md",
+  "licence_model_rule": "Site__Agent__Maestro CLAUDE.md line 25 (Dinis, ~15:27 UTC 9 Dec): licence issuer and reviewers run on the lighter model Dinis named and compact instead of recycling; a next generation starts on that model"
  },
  "licence": {
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-08T18:25Z",
+ "updated_at": "2026-12-09T16:56Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"

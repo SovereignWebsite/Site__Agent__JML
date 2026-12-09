@@ -30,12 +30,11 @@
    "since": "2026-12-08T18:25Z"
   }
  ],
- "updated": "2026-12-08T18:25Z",
- "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
+ "updated": "2026-12-09T16:56Z",
+ "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
-  "used_tokens": 158656,
-  "at": "2026-12-08T18:24Z",
-  "cost_usd": 6.23,
-  "recycle": "compaction trial (cl-1.maestro, 8 Dec): no recycle at 380k; reread after each compaction"
+  "used_tokens": null,
+  "at": "2026-12-09T16:56Z",
+  "recycle": "compaction (trial since 8 Dec; licence reviewer rule, Site__Agent__Maestro CLAUDE.md line 25, 9 Dec)"
  }
 }
