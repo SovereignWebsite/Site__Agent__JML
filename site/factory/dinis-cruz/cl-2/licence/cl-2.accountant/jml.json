@@ -372,7 +372,17 @@
    "guidance": [
     "G1: restart.md line 0 still names gen 9 as current; move it to gen 10",
     "G2: now.md cost line: get_session now gives a figure (1.36 USD, 135,205 tokens at 15:23 UTC, my read); put yours in"
-   ]
+   ],
+   "recheck": {
+    "checked_at": "2026-12-09T15:24Z",
+    "at": "Site__Agent__Accountant dev 6dbb8fa (2efcda4, 6dbb8fa; both verify against gen 10's key only)",
+    "J1": "met: setup.json previous_generation.archived and agent.json previous_generation.closed carry 10.89 USD, 333,645 tokens at archive (Maestro f2752ff); now.md and restart.md too",
+    "J2": "open: root compact hook (standing, on Dinis)",
+    "G1": "taken: restart.md line 0 at gen 10",
+    "G2": "taken: now.md cost 1.36 USD, 135,205 tokens",
+    "G3": "new, guidance: now.md 'Updated 2026-12-09T15:25Z' and the message '15:25 UTC' are ahead of the commit (15:24:19) and of my read of the message (15:24:27); the cost line cites get_session 15:22 UTC for the figure I read at 15:23. Take every time from date -u, rounded down"
+   },
+   "result_note": "hook only (J2), as for every account B agent until the root hook lands"
   }
  },
  "current": "gen10"
