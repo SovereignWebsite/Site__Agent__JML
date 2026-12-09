@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:09 UTC)",
  "kind": "mover: recycle of gen 8 (session_01Kw9UwD7pWvWQnonjBFBmkP, hand-over 52f67d8, 5715335, 04bd6c0), started by cl-2.crm.conductor gen 11; gen 8's round closes unissued",
  "at": "Site__Agent__LLM dev 074e761 (caad59d swap, 074e761 area)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name_and_title": "ok: '🟢 ▶️ 🧠 cl-2.crm.llm-dev@dinis (gen 9): R38-6 materials requests' (get_session 16:09 UTC); now.md quotes '(gen 9): key swapped; R38-6 next' (G2)",
   "generation_and_parent": "ok: gen 9; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json and agent.json say; created 16:05:00Z, started_at 16:05:00Z",
@@ -28,7 +28,7 @@
  "conditions": [
   "J1: setup.json (and any agent.json line) still says the compact hook is absent: it landed in 80f1f01 at 16:07:47; write it (file .claude/settings.json, runs tools/after-compact.sh, present)."
  ],
- "rechecked_at": "2026-12-08T01:00Z",
+ "rechecked_at": "2026-12-09T16:17Z",
  "guidance_done": "G1 done (present_not_used in setup.json); G2 noted, asked of its parent. 2979f4f by its key only",
  "moves": [
   {
@@ -299,7 +299,7 @@
    "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:09 UTC)",
    "kind": "mover: recycle of gen 8 (session_01Kw9UwD7pWvWQnonjBFBmkP, hand-over 52f67d8, 5715335, 04bd6c0), started by cl-2.crm.conductor gen 11; gen 8's round closes unissued",
    "at": "Site__Agent__LLM dev 074e761 (caad59d swap, 074e761 area)",
-   "result": "conditions",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ▶️ 🧠 cl-2.crm.llm-dev@dinis (gen 9): R38-6 materials requests' (get_session 16:09 UTC); now.md quotes '(gen 9): key swapped; R38-6 next' (G2)",
     "generation_and_parent": "ok: gen 9; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json and agent.json say; created 16:05:00Z, started_at 16:05:00Z",
@@ -318,9 +318,15 @@
    "guidance": [
     "G1: gen 8 is archived and reads 13.91 USD, 397,418 tokens of context (get_session 16:09 UTC; its own report 389,614 tokens, 13.38 USD): put the archive figure in now.md and previous_generation, replacing 'reads 0 all session'.",
     "G2: now.md quotes the title '(key swapped; R38-6 next)'; the session title reads '(R38-6 materials requests)': keep them in step.",
-    "G3: with the hook in, reload after a compaction as it prints; note the first one in now.md."
+    "G3: with the hook in, reload after a compaction as it prints; note the first one in now.md.",
+    "G4: setup.json updated_at and agent.json updated read 16:20Z but e7f62c4 is 16:16:29 UTC (my clock 16:16): a time ahead of its commit; write the commit's time from date -u."
    ],
-   "follow_up": ""
+   "follow_up": "",
+   "rechecked_at": "2026-12-09T16:17Z",
+   "recheck": "by clone, Site__Agent__LLM e7f62c4: J1 met (setup.json compact_hook 'present', hook 80f1f01); G1 met (gen 8 close 13.91 USD, 397,418 tokens in previous_generation and now.md); G2 met (now.md title line '🟢 ⏳ 🧠 ... (gen 9): R38-6 built, with reviewers', the session title not re-read); 9456ac6, e8c8bd5, e7f62c4 signed by gen 9's key; key files unchanged since caad59d; no model names.",
+   "guidance_after": [
+    "G4: setup.json updated_at and agent.json updated read 16:20Z but e7f62c4 is 16:16:29 UTC (my clock 16:16): a time ahead of its commit; write the commit's time from date -u."
+   ]
   }
  },
  "current": "gen9",
@@ -329,7 +335,9 @@
   "2026-12-09T00:30Z gen 5 re-check: J1, J2 met (96f2352); conditions, hook only",
   "2026-12-09T14:59Z gen 7 (mover): conditions, hook only (J1); G1 cost 0, G2 title, G3 gen 6 close; by cl-2.jml gen 11",
   "2026-12-09T15:33Z gen 8 (mover): conditions J1 started_at, J2 registration, J3 hook; G1 gen 7 close, G2 title; by cl-2.jml gen 13",
-  "2026-12-09T16:09Z gen 9 (mover): conditions J1 compact_hook line stale (hook met, 80f1f01); G1 gen 8 close, G2 title; by cl-2.jml gen 13"
+  "2026-12-09T16:09Z gen 9 (mover): conditions J1 compact_hook line stale (hook met, 80f1f01); G1 gen 8 close, G2 title; by cl-2.jml gen 13",
+  "2026-12-09T16:17Z gen 9 re-check: J1, G1, G2 met (e7f62c4); pass; G4 updated_at ahead; by cl-2.jml gen 13"
  ],
- "follow_up": ""
+ "follow_up": "",
+ "recheck": "by clone, Site__Agent__LLM e7f62c4: J1 met (setup.json compact_hook 'present', hook 80f1f01); G1 met (gen 8 close 13.91 USD, 397,418 tokens in previous_generation and now.md); G2 met (now.md title line '🟢 ⏳ 🧠 ... (gen 9): R38-6 built, with reviewers', the session title not re-read); 9456ac6, e8c8bd5, e7f62c4 signed by gen 9's key; key files unchanged since caad59d; no model names."
 }
