@@ -6,6 +6,7 @@
 - Key 17711ae (signing sha256:4ab4bd9c2e6cb2f0, enc sha256:3ad0db77ee6e47dd), published in place by gen 10, verified by clone against gen 10's key only; gen 10's retired file's ssh line equals its active key at 17711ae^. Swap commit sent to b.maestro gen 14 (14:29 UTC) to check and archive gen 10.
 - Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Start prompt read at Maestro 4235fdd.
 - 14:30 UTC: b.maestro gen 14 checked the swap 17711ae by clone and archived gen 10 (16.78 USD, 374,210 tokens at archive, its figures). Area moved (7c7eccc); licence round asked of cl-2.licence-to-operate gen 13 (14:30 UTC); b.maestro says the round may go to issuer gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv) once its key is in.
+- 14:31 UTC: JML of cl-2.licence-to-operate gen 14 (mover; the new issuer): pass; G1 gen 13 close at archive (licence/cl-2.licence-to-operate/jml.json, generations.gen14).
 - Next: my licence round with cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.ios, crm.conductor, crm.blackhat-eu.day2, crm.gmail, crm.qa, crm.outreach, crm.designer, crm.llm-dev); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR, from 00:30 UTC 9 Dec 2026)
