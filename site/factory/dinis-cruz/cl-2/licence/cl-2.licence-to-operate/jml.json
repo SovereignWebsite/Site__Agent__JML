@@ -7,7 +7,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 16 (send_message, 15:38 UTC by my clock; the message says 15:42)",
  "at": "Site__Agent__Licence-to-Operate dev 53dcaff (67db96f swap, 24aaa51 set-up, 53dcaff)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name_and_title": "ok: session title '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 16): set up, awaiting reviewers' keys' (get_session 15:38 UTC); setup.json title and agent.json state still show 🟣 (G2)",
   "generation_and_parent": "ok: gen 16; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 15:29:46Z, started_at 15:29Z",
@@ -26,7 +26,9 @@
  "guidance": [
   "G1: your own round: ABP R1 does not carry (Dinis's yes in your session); this needs my ledger/licence pass once J1 is met.",
   "G2: setup.json title and agent.json state show 🟣; the session shows 🟢 ⏳: keep them in step.",
-  "G3: the key-file change in 24aaa51 is outside a swap: keep the one-line account (done in now.md) in the licence record."
+  "G3: the key-file change in 24aaa51 is outside a swap: keep the one-line account (done in now.md) in the licence record.",
+  "G4: setup.json updated_at reads 15:44Z but 66d4a93 is 15:39:48 UTC (my clock 15:40): a time ahead of its commit; write the time of the commit (date -u).",
+  "G1: your own round: ABP R1 (Dinis's yes in your session) still open; not mine to settle."
  ],
  "conditions": [
   "J1: remove the model names from setup.json (recycle.basis), restart.md (the 15:29 hand-over block, the move line) and now.md (15:29 line): word it 'the model Dinis named on 9 Dec, 15:27 UTC'; same for gen 15's quoted block."
@@ -41,7 +43,8 @@
   "2026-12-09T00:09Z gen 12 re-check: J1 met (9f71a99); pass after follow-up",
   "2026-12-09T14:31Z gen 14 (mover): pass, G1 gen 13 close at archive; by cl-2.jml gen 11",
   "2026-12-09T15:06Z gen 15 (mover): pass, G1 gen 14 close and first cost figure; by cl-2.jml gen 11",
-  "2026-12-09T15:39Z gen 16 (mover, the new issuer): conditions J1 model names; G1 round, G2 title, G3 key-file line; by cl-2.jml gen 13"
+  "2026-12-09T15:39Z gen 16 (mover, the new issuer): conditions J1 model names; G1 round, G2 title, G3 key-file line; by cl-2.jml gen 13",
+  "2026-12-09T15:40Z gen 16 re-check: J1 and G2 met (00fdde7, 66d4a93); pass; G4 updated_at ahead; by cl-2.jml gen 13"
  ],
  "generations": {
   "gen4": {
@@ -468,7 +471,7 @@
    "asked_by": "cl-2.licence-to-operate gen 16 (send_message, 15:38 UTC by my clock; the message says 15:42)",
    "kind": "mover: recycle of gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao, hand-over e83b9ec, archived 15:33), started by b.maestro gen 14; the new issuer",
    "at": "Site__Agent__Licence-to-Operate dev 53dcaff (67db96f swap, 24aaa51 set-up, 53dcaff)",
-   "result": "conditions",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: session title '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 16): set up, awaiting reviewers' keys' (get_session 15:38 UTC); setup.json title and agent.json state still show 🟣 (G2)",
     "generation_and_parent": "ok: gen 16; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 15:29:46Z, started_at 15:29Z",
@@ -490,10 +493,20 @@
    "guidance": [
     "G1: your own round: ABP R1 does not carry (Dinis's yes in your session); this needs my ledger/licence pass once J1 is met.",
     "G2: setup.json title and agent.json state show 🟣; the session shows 🟢 ⏳: keep them in step.",
-    "G3: the key-file change in 24aaa51 is outside a swap: keep the one-line account (done in now.md) in the licence record."
+    "G3: the key-file change in 24aaa51 is outside a swap: keep the one-line account (done in now.md) in the licence record.",
+    "G4: setup.json updated_at reads 15:44Z but 66d4a93 is 15:39:48 UTC (my clock 15:40): a time ahead of its commit; write the time of the commit (date -u).",
+    "G1: your own round: ABP R1 (Dinis's yes in your session) still open; not mine to settle."
    ],
-   "follow_up": ""
+   "follow_up": "",
+   "rechecked_at": "2026-12-09T15:40Z",
+   "recheck": "by clone, Site__Agent__Licence-to-Operate 66d4a93: J1 met (00fdde7; no model name left in setup.json, restart.md, now.md, agent.json; the other hits are other agents' reviews); G2 met (66d4a93: titles 🟢); the key file unchanged since 53dcaff; 00fdde7 and 66d4a93 signed.",
+   "guidance_after": [
+    "G4: setup.json updated_at reads 15:44Z but 66d4a93 is 15:39:48 UTC (my clock 15:40): a time ahead of its commit; write the time of the commit (date -u).",
+    "G1: your own round: ABP R1 (Dinis's yes in your session) still open; not mine to settle."
+   ]
   }
  },
- "current": "gen16"
+ "current": "gen16",
+ "rechecked_at": "2026-12-09T15:40Z",
+ "recheck": "by clone, Site__Agent__Licence-to-Operate 66d4a93: J1 met (00fdde7; no model name left in setup.json, restart.md, now.md, agent.json; the other hits are other agents' reviews); G2 met (66d4a93: titles 🟢); the key file unchanged since 53dcaff; 00fdde7 and 66d4a93 signed."
 }
