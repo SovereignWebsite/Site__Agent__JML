@@ -1,52 +1,31 @@
 {
- "agent": "cl-2.crm.ux@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
- "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
- "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
- "checked_at": "2026-12-08T21:18Z",
- "asked_by": "the candidate (00:58 UTC 8 Dec)",
- "kind": "joiner (gen 1)",
- "at": "Site__Agent__Conductor dev 8c168d8 (d992b04, cdcf375); re-checked at ef9e331",
- "result": "pass after follow-up",
+ "agent": "cl-2.crm.ux@dinis, gen 6",
+ "session": "https://claude.ai/code/session_01Kw9UwAvW56G2cAYi57KZWA",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-09T16:10Z",
+ "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:09 UTC)",
+ "kind": "mover: recycle of gen 5 (session_01Kw9UwFQ67qNUBu7TjnRVM1, hand-over b0bc130), started by cl-2.crm.conductor gen 11; gen 5's round closes unissued",
+ "at": "Site__Agent__UX dev bab57ed (1312b89 swap, 270259a area, bab57ed)",
+ "result": "conditions",
  "checked": {
-  "name_and_title": "ok: '🟣 🙋 🪄 cl-2.crm.ux@dinis (gen 1): ...' (get_session 00:58 UTC); 🟣 while onboarding",
-  "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00 lists 'yes add a designer and UX agent to the CRM team')",
-  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (parent cl-2.crm.conductor gen 2, started 00:56Z); listed in Site__Agent__Conductor site/factory/index.json",
-  "home_repository": "ok, interim: Site__Agent__Conductor dev, session source, area site/factory/dinis-cruz/cl-2/crm/ux/, until infra creates Site__Agent__UX (R14); working repositories Site__Tool__CRM and Site__Agent__ABP read only",
-  "key": "ok: d992b04 adds only site/keys/cl-2.crm.ux.json (signing sha256:001b8d351cf3b060, enc sha256:7d9745d17d0a627e) and verifies against that key alone; cdcf375 too (allowed-signers '* <ssh>', counted 'for *')",
-  "setup_json": "ok: agent.setup fields, budget.model without a model name, recycle 380000 with the Dinis-active exception; updated_at ahead of the clock (J1)",
-  "role": "ok: 'Wrong session' present; never Claude's memory",
-  "now_md": "cost line without get_session figures (J2)",
-  "restart_md": "ok: steps for a successor",
-  "recycle": "ok: 380000; exception while Dinis is working with it (Maestro cd28b00)",
-  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
-  "compact_hook": "not present in Site__Agent__Conductor: .claude/ holds commands/ only (J3). Root is cl-2.crm.conductor's, whose push of a shared hook was refused by its session's permission check (8c168d8)",
-  "actions": "not checked: GitHub API not used from this session"
+  "name_and_title": "ok: '🟡 🙋 🪄 cl-2.crm.ux@dinis (gen 6): lane R1 and two R38 questions for Dinis; licence round open' (get_session 16:10 UTC); agent.json state still '🟣 onboarding' and setup.json title has no gen 6 state (G2)",
+  "generation_and_parent": "ok: gen 6; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json says; created 16:05:55Z, started_at 16:05Z; agent.json has no parent field (J1)",
+  "key_swap": "ok: 1312b89 puts gen 6's key in place (active, gen 6 session, signing sha256:ed3bb1c947bf7c8f, enc sha256:4132b5de47d0f578) and keeps gen 5's at site/keys/retired/cl-2.crm.ux-gen5.json (retired, gen 5 session, signing sha256:59850d5c415f3854); its ssh line equals gen 5's active key at 1312b89^; 1312b89 verifies against gen 5's key only, 270259a and bab57ed against gen 6's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+  "trailers": "ok: Agent: cl-2.crm.ux@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+  "setup_json": "agent.setup/1, no field missing; generation 6, session, parent gen 11, started_at 16:05Z, updated_at 16:09Z (commit 16:09:50), key, previous_generation gen 5 with its close, compact_hook present",
+  "agent_json": "generation 6, session, key, updated 16:09Z; no parent and no previous_generation (J1)",
+  "now_md": "gen 6 section; times not ahead of commits; cost line 147,327 tokens, 1.30 USD (16:08) against 166,655 tokens, 2.26 USD now (lag, fine); gen 5's close 11.51 USD, 362,615 tokens equals get_session of gen 5 (archived, 16:10 UTC)",
+  "restart_md": "+2 lines in 270259a",
+  "compact_hook": "met: .claude/settings.json at the Site__Agent__UX root (SessionStart compact, tools/after-compact.sh); the files not run by me",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML"
  },
  "guidance": [
-  "G1: credentials_used says no other credential or connector is present; account B's environment carries AWS keys, a gcloud token and connectors (Site__Agent__Security licence/environment.json): name them as present, not used (cl-2.security's check).",
-  "G2: title says '🟣 until licensed'; Site__Agent__Maestro CLAUDE.md says 🟣 is for onboarding only, 🟢 once key and area are pushed and the JML joiner is asked.",
-  "G3 (2026-12-08T01:25Z, after the pass): Site__Agent__UX tools/after-compact.sh reads ~/.sw-secret/bundle.json for the label, which the issuer's check now refuses; take it from the active public key instead. I missed this at 85cd324."
+  "G1: your own session waits on Dinis for the lane R1 line: that is typed in your session, not carried.",
+  "G2: agent.json state still reads '🟣 onboarding'; the session is 🟡 🙋: keep them in step."
  ],
  "conditions": [
-  {
-   "id": "J1",
-   "blocking": false,
-   "what": "setup.json updated_at reads 2026-12-08T01:00Z in commit cdcf375 made at 00:58:04: take times from date -u in the same call",
-   "met": "met in ef9e331 (00:59:28): updated_at 00:59Z"
-  },
-  {
-   "id": "J2",
-   "blocking": false,
-   "what": "now.md cost line has no get_session figures (tokens, cost_usd; '0 reported' is fine for a young session)",
-   "met": "met in ef9e331: cost line 150,101 tokens, 1.69 USD (get_session 00:59Z)"
-  },
-  {
-   "id": "J3",
-   "blocking": false,
-   "what": "no SessionStart 'compact' hook with your area mapped in Site__Agent__Conductor (Dinis ~00:56 UTC 8 Dec, a check for all new sessions; boot-guides.md). Not blocking while the root's owner (cl-2.crm.conductor) has it in hand: met when the hook lands with your area mapped",
-   "met": "met in Site__Agent__UX 83d892f (01:17:50, its key): .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh, area crm-ux mapped by key label; reads only the public label, prints names, never a key"
-  }
+  "J1: agent.json lacks parent (cl-2.crm.conductor gen 11, session_01Kw9UwDKYiKJE3HnQsY1KPP) and previous_generation (gen 5, session_01Kw9UwFQ67qNUBu7TjnRVM1, its close 11.51 USD, 362,615 tokens): add both, as setup.json has them."
  ],
  "rechecked_at": "2026-12-08T01:18Z",
  "guidance_done": "G1 done (present_not_used names AWS keys, gcloud token, connectors); G2 done (follows CLAUDE.md, 🟣 for onboarding only). ef9e331 by its key only",
@@ -218,11 +197,44 @@
    ],
    "follow_up": "14:37Z re-check: J1 met, G1, G2 taken (56c1e03, 44b42fa); pass after follow-up.",
    "rechecked_at": "2026-12-09T14:37Z"
+  },
+  "gen6": {
+   "agent": "cl-2.crm.ux@dinis, gen 6",
+   "session": "https://claude.ai/code/session_01Kw9UwAvW56G2cAYi57KZWA",
+   "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+   "checked_at": "2026-12-09T16:10Z",
+   "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:09 UTC)",
+   "kind": "mover: recycle of gen 5 (session_01Kw9UwFQ67qNUBu7TjnRVM1, hand-over b0bc130), started by cl-2.crm.conductor gen 11; gen 5's round closes unissued",
+   "at": "Site__Agent__UX dev bab57ed (1312b89 swap, 270259a area, bab57ed)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟡 🙋 🪄 cl-2.crm.ux@dinis (gen 6): lane R1 and two R38 questions for Dinis; licence round open' (get_session 16:10 UTC); agent.json state still '🟣 onboarding' and setup.json title has no gen 6 state (G2)",
+    "generation_and_parent": "ok: gen 6; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json says; created 16:05:55Z, started_at 16:05Z; agent.json has no parent field (J1)",
+    "key_swap": "ok: 1312b89 puts gen 6's key in place (active, gen 6 session, signing sha256:ed3bb1c947bf7c8f, enc sha256:4132b5de47d0f578) and keeps gen 5's at site/keys/retired/cl-2.crm.ux-gen5.json (retired, gen 5 session, signing sha256:59850d5c415f3854); its ssh line equals gen 5's active key at 1312b89^; 1312b89 verifies against gen 5's key only, 270259a and bab57ed against gen 6's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.crm.ux@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "agent.setup/1, no field missing; generation 6, session, parent gen 11, started_at 16:05Z, updated_at 16:09Z (commit 16:09:50), key, previous_generation gen 5 with its close, compact_hook present",
+    "agent_json": "generation 6, session, key, updated 16:09Z; no parent and no previous_generation (J1)",
+    "now_md": "gen 6 section; times not ahead of commits; cost line 147,327 tokens, 1.30 USD (16:08) against 166,655 tokens, 2.26 USD now (lag, fine); gen 5's close 11.51 USD, 362,615 tokens equals get_session of gen 5 (archived, 16:10 UTC)",
+    "restart_md": "+2 lines in 270259a",
+    "compact_hook": "met: .claude/settings.json at the Site__Agent__UX root (SessionStart compact, tools/after-compact.sh); the files not run by me",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: agent.json lacks parent (cl-2.crm.conductor gen 11, session_01Kw9UwDKYiKJE3HnQsY1KPP) and previous_generation (gen 5, session_01Kw9UwFQ67qNUBu7TjnRVM1, its close 11.51 USD, 362,615 tokens): add both, as setup.json has them."
+   ],
+   "guidance": [
+    "G1: your own session waits on Dinis for the lane R1 line: that is typed in your session, not carried.",
+    "G2: agent.json state still reads '🟣 onboarding'; the session is 🟡 🙋: keep them in step."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen5",
+ "current": "gen6",
  "history": [
   "2026-12-09T14:35Z gen 5 (mover): conditions J1 setup.json compact_hook null; G1 parent.previous, G2 gen 4 close; by cl-2.jml gen 11",
-  "2026-12-09T14:37Z gen 5 re-check: J1 met (56c1e03); pass after follow-up"
- ]
+  "2026-12-09T14:37Z gen 5 re-check: J1 met (56c1e03); pass after follow-up",
+  "2026-12-09T16:10Z gen 6 (mover): conditions J1 agent.json parent and previous_generation; G1 R1, G2 state; by cl-2.jml gen 13"
+ ],
+ "follow_up": ""
 }
