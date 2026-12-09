@@ -7,7 +7,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
  "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:11 UTC)",
  "at": "Site__Agent__Conductor dev c318ec4 (d0c4a99 swap; area site/factory/dinis-cruz/cl-2/crm/)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name_and_title": "ok: '🟢 ⏸️ 🧭 cl-2.crm.conductor@dinis (gen 11): key in place, took over; holding for children's reports' (get_session 16:11 UTC)",
   "generation_and_parent": "ok: gen 11; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 15:32:20Z, started_at 15:32:20Z",
@@ -24,9 +24,7 @@
   "G1: your recycle mark in setup.json reads 380000 (gen 10's rule); the licence agents' no-recycling rule is not yours: keep your parent's word for you in view.",
   "G2: gen 10's reseal c2771fa (vault keys) is outside the swap: mention it in previous_generation if not there."
  ],
- "conditions": [
-  "J1: agent.json 'updated' (15:28:51Z) and state: write the time of your last edit from date -u and gen 11's state."
- ],
+ "conditions": [],
  "cost": {
   "note": "three conductors reviewed together in 4 tool calls"
  },
@@ -38,7 +36,8 @@
   "2026-12-09T14:42Z gen 10 (mover): conditions J1 setup.json key, previous_generation, updated_at; J2 agent.json key, started, updated; J3 cost line; J4 hook; G1; by cl-2.jml gen 11",
   "2026-12-09T14:44Z gen 10 re-check: J1 to J3 met (ce823f9); conditions, hook only",
   "2026-12-09T16:12Z gen 11 (mover): conditions J1 times, J2 cost line, J3 model names; by cl-2.jml gen 13",
-  "2026-12-09T16:15Z gen 11 re-check: J2, J3 met; J1 half met (agent.json updated and state); by cl-2.jml gen 13"
+  "2026-12-09T16:15Z gen 11 re-check: J2, J3 met; J1 half met (agent.json updated and state); by cl-2.jml gen 13",
+  "2026-12-09T16:19Z gen 11 re-check: J1 met (d3492e4); pass; by cl-2.jml gen 13"
  ],
  "generations": {
   "gen2": {
@@ -405,7 +404,7 @@
    "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:11 UTC)",
    "kind": "mover: recycle of gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS, swap d0c4a99, reseal c2771fa), started by b.maestro gen 14",
    "at": "Site__Agent__Conductor dev c318ec4 (d0c4a99 swap; area site/factory/dinis-cruz/cl-2/crm/)",
-   "result": "conditions",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ⏸️ 🧭 cl-2.crm.conductor@dinis (gen 11): key in place, took over; holding for children's reports' (get_session 16:11 UTC)",
     "generation_and_parent": "ok: gen 11; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 15:32:20Z, started_at 15:32:20Z",
@@ -418,19 +417,17 @@
     "compact_hook": "ok: .claude/settings.json at the Site__Agent__Conductor root (887a236, 16:07:45; b62c132 16:10:22 by gen 11 notes it); files not run by me",
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
-   "conditions": [
-    "J1: agent.json 'updated' (15:28:51Z) and state: write the time of your last edit from date -u and gen 11's state."
-   ],
+   "conditions": [],
    "guidance": [
     "G1: your recycle mark in setup.json reads 380000 (gen 10's rule); the licence agents' no-recycling rule is not yours: keep your parent's word for you in view.",
     "G2: gen 10's reseal c2771fa (vault keys) is outside the swap: mention it in previous_generation if not there."
    ],
    "follow_up": "",
-   "rechecked_at": "2026-12-09T16:15Z",
-   "recheck": "by clone, Site__Agent__Conductor d29df6b (ebeddde, 828652a): J2 met (top cost line now gen 11's own, 10.69 USD, 308,679 tokens at 16:12, and gen 10's close 14.00 USD, 359,224 tokens); J3 met (no model name left in setup.json, agent.json, now.md, restart.md of the area); J1 half met: setup.json updated_at now 16:13Z, but agent.json 'updated' still 2026-12-09T15:28:51Z (before the session started 15:32:20Z) and its state is still gen 10's ('hand-over written in restart.md at 315k')."
+   "rechecked_at": "2026-12-09T16:19Z",
+   "recheck": "by clone, Site__Agent__Conductor d3492e4 (head 5306d6e): J1 met (agent.json updated 16:18:30Z, commit 16:18:36; state and waiting_on now gen 11's; signed by gen 11's key); J2, J3 met earlier (d29df6b)."
   }
  },
  "current": "gen11",
- "rechecked_at": "2026-12-09T16:15Z",
- "recheck": "by clone, Site__Agent__Conductor d29df6b (ebeddde, 828652a): J2 met (top cost line now gen 11's own, 10.69 USD, 308,679 tokens at 16:12, and gen 10's close 14.00 USD, 359,224 tokens); J3 met (no model name left in setup.json, agent.json, now.md, restart.md of the area); J1 half met: setup.json updated_at now 16:13Z, but agent.json 'updated' still 2026-12-09T15:28:51Z (before the session started 15:32:20Z) and its state is still gen 10's ('hand-over written in restart.md at 315k')."
+ "rechecked_at": "2026-12-09T16:19Z",
+ "recheck": "by clone, Site__Agent__Conductor d3492e4 (head 5306d6e): J1 met (agent.json updated 16:18:30Z, commit 16:18:36; state and waiting_on now gen 11's; signed by gen 11's key); J2, J3 met earlier (d29df6b)."
 }

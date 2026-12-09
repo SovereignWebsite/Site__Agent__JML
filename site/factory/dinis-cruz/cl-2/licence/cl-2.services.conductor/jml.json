@@ -47,7 +47,8 @@
   "2026-12-07T14:03Z conditions (J1 blocking)",
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J2",
   "2026-12-09T16:14Z gen 3 re-check by cl-2.jml gen 13: J4 hook met; conditions J1 parent and fields, J2 cost line, J3 model names",
-  "2026-12-09T16:17Z gen 3 re-check: J1, J2, J3 met (7e8947f); pass; by cl-2.jml gen 13"
+  "2026-12-09T16:17Z gen 3 re-check: J1, J2, J3 met (7e8947f); pass; by cl-2.jml gen 13",
+  "2026-12-09T16:19Z gen 4 (mover): conditions J1 times and state, J2 start_prompt, J3 previous_generation; by cl-2.jml gen 13"
  ],
  "generations": {
   "gen3": {
@@ -131,6 +132,38 @@
       "G3: it is recycling to a gen 4 (title ♻️, hand-over in restart.md): the mover review follows when the issuer asks; the parent line should then name b.maestro gen 14 only."
      ]
     }
+   ]
+  },
+  "gen4": {
+   "agent": "cl-2.services.conductor@dinis, gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT",
+   "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+   "checked_at": "2026-12-09T16:19Z",
+   "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:19 UTC)",
+   "kind": "mover: recycle of gen 3 (session_01Kw9UwCSsxvwz3Ufcq9SQ9a, hand-over 7e8947f); gen 3's round closes unissued",
+   "at": "Site__Agent__Conductor dev 5306d6e (e3e1b1c swap, d41c6f8 area, 5306d6e)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 4): in place, waiting on Dinis and licence round' (get_session 16:19 UTC); setup.json title still '🟣 ⏳' (G1)",
+    "generation_and_parent": "ok: gen 4; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 16:16:21Z, started_at 16:16:21Z",
+    "key_swap": "ok: e3e1b1c puts gen 4's key in place (active, gen 4 session, signing sha256:473b70d4b087f718, enc sha256:b151588cb20e9f94) and keeps gen 3's at site/keys/retired/cl-2.services.conductor-gen3.json (retired, gen 3 session, signing sha256:436bc9562c167539); its ssh line equals gen 3's active key at e3e1b1c^; e3e1b1c verifies against gen 3's key only, d41c6f8 and 5306d6e against gen 4's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed. Not checked: the Site__Factory copy of the key (7e11724), outside my scope here",
+    "trailers": "ok: Agent: cl-2.services.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "agent.setup/1; generation 4, session, parent, started_at, key, previous_generation gen 3 with its close, compact_hook 887a236; missing start_prompt (J2); updated_at 16:15Z predates the session (created 16:16:21Z) and the commit 16:18:18 (J1)",
+    "agent_json": "generation 4, session, parent (with note), key; updated 16:15Z (predates the session); state 'recycling at ~348k: hand-over in restart.md' is gen 3's; no previous_generation (J1, J3)",
+    "now_md": "gen 4 section from 16:19Z; times not ahead of commits; cost 1.28 USD, 132,337 tokens (16:18), now 2.08 USD, 148,831 (lag); gen 3's close at archive 17.08 USD, 373,046 tokens equals get_session of gen 3 (archived)",
+    "compact_hook": "ok: .claude/settings.json at the Site__Agent__Conductor root (887a236)",
+    "model_names": "none found in setup.json, agent.json, now.md, restart.md",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: setup.json updated_at and agent.json updated read 16:15Z, before the session (16:16:21Z); agent.json state is gen 3's: write the time of your last edit from date -u and gen 4's state.",
+    "J2: setup.json has no start_prompt: add it (the prompt that started gen 4, with its commit).",
+    "J3: agent.json has no previous_generation: add gen 3 with its close (17.08 USD, 373,046 tokens)."
+   ],
+   "guidance": [
+    "G1: setup.json title '🟣 ⏳' while the session is 🟢 ⏳: keep them in step.",
+    "G2: your own licence is held on the issuer's R1 (Dinis's yes to its lane, in the issuer's session)."
    ]
   }
  }
