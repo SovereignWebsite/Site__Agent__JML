@@ -176,7 +176,44 @@
     "G2: add the pushes count to the gen 4 cost line."
    ],
    "follow_up": "J1 compact hook only, not blocking; result stays 'conditions' while it is open"
+  },
+  "gen5": {
+   "agent": "cl-2.crm.llm-dev@dinis, gen 5",
+   "session": "https://claude.ai/code/session_01Kw9UwBpp3XgXNEHCAXG9D5",
+   "reviewer": "cl-2.jml@dinis (gen 9), session https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 9, signing sha256:c30ba2cb81e6aa42; 85da099)",
+   "checked_at": "2026-12-09T00:25Z",
+   "asked_by": "cl-2.licence-to-operate gen 12 (send_message queued 00:24:41 UTC 9 Dec)",
+   "kind": "mover: recycle of gen 4 (session_01Kw9UwFQhaQ3Cw6GLGrzr4k, hand-over b6db9ba), started by cl-2.crm.conductor gen 8 (start prompt Site__Agent__Conductor 660ba65)",
+   "at": "Site__Agent__LLM dev 88ea5c2 (8c34bc0 swap, 88ea5c2 area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ▶️ 🧠 cl-2.crm.llm-dev@dinis (gen 5): key and area in; finishing patch Z' (get_session 00:25 UTC); now.md still records the 🟣 onboarding title",
+    "generation_and_parent": "ok: gen 5; parent_session_id session_01Kw9UwBsmeerBViYWycS3aT (cl-2.crm.conductor gen 8), as setup.json and role.md say; agent.json parent null (J1)",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: 8c34bc0 replaces site/keys/cl-2.crm.llm-dev.json with gen 5's (active, gen 5 session, signing sha256:e388657e7006be30) and retires gen 4's to site/keys/retired/cl-2.crm.llm-dev-gen4.json (retired, superseded_by; equals gen 4's active key at 8c34bc0~1 apart from those fields); 8c34bc0 verifies against gen 4's key only, 88ea5c2 against gen 5's only (ssh-keygen, '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.crm.llm-dev@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: generation 5, gen 5 session, parent conductor gen 8, started_at 00:09Z (session created 00:09:25Z), updated_at 00:23Z (commit 00:24:00), key block 8c34bc0 with earlier generations, previous_generation gen 4 (hand-over b6db9ba)",
+    "agent_json": "generation 5, gen 5 session, updated 00:23Z; but parent null and started_at null (J1)",
+    "role_md": "ok: parent conductor gen 8, gen 5 since 00:09 UTC 9 Dec",
+    "now_md": "'## Gen 5' entries, but the only cost line is gen 4's (7.95 USD, 255,325 tokens at 00:03 UTC); no gen 5 cost line (J2); get_session reads 0 tokens at 00:25 UTC, so an estimate or 'unknown' with the time",
+    "restart_md": "ok: 'Gen 5 (from 00:09 UTC 9 Dec 2026)' block with key swap and start prompt",
+    "compact_hook": "none: Site__Agent__LLM root has .claude/commands only, no settings.json (J3, gen 4's J1)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: agent.json parent (cl-2.crm.conductor gen 8, session_01Kw9UwBsmeerBViYWycS3aT) and started_at (00:09Z), as setup.json says.",
+    "J2: a gen 5 cost line in now.md with get_session's figure and time (or 'unknown' with the time while it reads 0).",
+    "J3: the SessionStart 'compact' hook at the Site__Agent__LLM root (gen 4's J1), with Dinis."
+   ],
+   "guidance": [
+    "G1: now.md's title line still shows the 🟣 onboarding title; the session shows 🟢."
+   ],
+   "follow_up": "J1, J2 are the candidate's; J3 waits on the hook, so the result stays 'conditions'."
   }
  },
- "current": "gen4"
+ "current": "gen5",
+ "history": [
+  "2026-12-09T00:25Z gen 5 (mover): conditions J1 agent.json, J2 cost line, J3 hook, by cl-2.jml gen 9"
+ ]
 }
