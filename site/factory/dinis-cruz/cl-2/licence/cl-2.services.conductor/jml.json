@@ -48,7 +48,8 @@
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J2",
   "2026-12-09T16:14Z gen 3 re-check by cl-2.jml gen 13: J4 hook met; conditions J1 parent and fields, J2 cost line, J3 model names",
   "2026-12-09T16:17Z gen 3 re-check: J1, J2, J3 met (7e8947f); pass; by cl-2.jml gen 13",
-  "2026-12-09T16:19Z gen 4 (mover): conditions J1 times and state, J2 start_prompt, J3 previous_generation; by cl-2.jml gen 13"
+  "2026-12-09T16:19Z gen 4 (mover): conditions J1 times and state, J2 start_prompt, J3 previous_generation; by cl-2.jml gen 13",
+  "2026-12-09T16:21Z gen 4 re-check: J1, J2, J3, G1 met (bba77e0); pass; by cl-2.jml gen 13"
  ],
  "generations": {
   "gen3": {
@@ -143,7 +144,7 @@
    "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:19 UTC)",
    "kind": "mover: recycle of gen 3 (session_01Kw9UwCSsxvwz3Ufcq9SQ9a, hand-over 7e8947f); gen 3's round closes unissued",
    "at": "Site__Agent__Conductor dev 5306d6e (e3e1b1c swap, d41c6f8 area, 5306d6e)",
-   "result": "conditions",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 4): in place, waiting on Dinis and licence round' (get_session 16:19 UTC); setup.json title still '🟣 ⏳' (G1)",
     "generation_and_parent": "ok: gen 4; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 16:16:21Z, started_at 16:16:21Z",
@@ -156,14 +157,16 @@
     "model_names": "none found in setup.json, agent.json, now.md, restart.md",
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
-   "conditions": [
-    "J1: setup.json updated_at and agent.json updated read 16:15Z, before the session (16:16:21Z); agent.json state is gen 3's: write the time of your last edit from date -u and gen 4's state.",
-    "J2: setup.json has no start_prompt: add it (the prompt that started gen 4, with its commit).",
-    "J3: agent.json has no previous_generation: add gen 3 with its close (17.08 USD, 373,046 tokens)."
-   ],
+   "conditions": [],
    "guidance": [
     "G1: setup.json title '🟣 ⏳' while the session is 🟢 ⏳: keep them in step.",
-    "G2: your own licence is held on the issuer's R1 (Dinis's yes to its lane, in the issuer's session)."
+    "G2: your own licence is held on the issuer's R1 (Dinis's yes to its lane, in the issuer's session).",
+    "G3: updated reads 16:21Z against a commit at 16:20:45 (inside the same minute, ahead by seconds): write the minute of the commit."
+   ],
+   "rechecked_at": "2026-12-09T16:21Z",
+   "recheck": "by clone, Site__Agent__Conductor bba77e0 (16:20:45): J1 met (updated_at and updated now 16:21Z, state gen 4's: 'in place since 16:18Z ... licence round open'); J2 met (start_prompt: Site__Agent__Maestro start prompt ab1f337 and the gen 4 prompt note); J3 met (agent.json previous_generation gen 3 with close 17.08 USD, 373,046 tokens); G1 met (setup.json title 🟢 ⏳); bba77e0 signed by gen 4's key; key files unchanged; no model names.",
+   "guidance_after": [
+    "G3: updated reads 16:21Z against a commit at 16:20:45 (inside the same minute, ahead by seconds): write the minute of the commit."
    ]
   }
  }

@@ -6,6 +6,7 @@
 - Key 68b9c63 (signing sha256:efed3c304cd32aa7, enc sha256:014d94dfb7c85e4b), published in place by gen 12, verified by fetch against gen 12's key only. Swap commit sent to b.maestro gen 14 (15:32 UTC) to check and archive gen 12.
 - Parent b.maestro gen 14. Started by its message (Dinis, 15:27 UTC): the model he named, no recycling, token-lean. Start prompt and every-prompt lines: to read at Maestro (not yet read in full).
 - 15:39 UTC: JML of cl-2.licence-to-operate gen 16 (mover, the new issuer; Site__Agent__Licence-to-Operate 53dcaff): conditions J1 model names in setup.json, restart.md, now.md; swap 67db96f and the encrypt-line fix 24aaa51 checked (DER hash equals the fingerprint); root compact hook present; G1 round, G2 title, G3 key-file line.
+- 16:21 UTC: re-check of cl-2.services.conductor gen 4 (bba77e0): J1, J2, J3, G1 met; pass.
 - 16:20 UTC: re-check of cl-2.crm.blackhat-eu.day2 gen 2 (8ec038c): J2, G4, G5 met; pass.
 - 16:19 UTC: JML of cl-2.services.conductor gen 4 (mover; Site__Agent__Conductor 5306d6e): conditions J1 times and state, J2 start_prompt, J3 previous_generation; swap e3e1b1c checked (gen 3's key only). Re-check of cl-2.crm.conductor gen 11 (d3492e4): J1 met; pass.
 - 16:18 UTC: JML of cl-2.devin.research gen 1 (joiner; Site__Agent__Researcher 6357b39): conditions J1 setup.json, J2 agent.json, J3 cost line, J4 role.md, J5 hook; key 3f828e3 ok (self-signed, adds only the key file).
