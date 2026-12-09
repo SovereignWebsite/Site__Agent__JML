@@ -24,11 +24,7 @@
   "actions": "not checked: GitHub API scoped to Site__Agent__JML"
  },
  "conditions": [
-  "J1: setup.json to agent.setup/1: add schema, session, parent (b.maestro gen 14), started_at 16:14Z, updated_at, licence, compact_hook, role_file, start_prompt, title, recycle (the rule of your parent), budget (owner, paid tools none, quote rule), keeping lane and lane_yes_from_dinis.",
-  "J2: agent.json: add state, updated, policy and waiting_on (Dinis's yes to the lane; the every-prompt lines).",
-  "J3: now.md: a cost line from get_session (it reads 0 tokens now: write 'unknown' with the time), pushes and paid tools none.",
-  "J4: role.md: add the 'Never' list (no publish, no outreach, no paid run without a quote, public sources only, no keys) and a 'Wrong session' section.",
-  "J5: the SessionStart 'compact' hook at the Site__Agent__Researcher root, with Dinis (infra)."
+  "J5: the SessionStart 'compact' hook at the Site__Agent__Researcher root, with Dinis (infra): the only one left."
  ],
  "guidance": [
   "G1: the lane sentence needs Dinis's yes typed in your own session (R1): ask him, do not copy another session's.",
@@ -36,6 +32,9 @@
  ],
  "follow_up": "",
  "history": [
-  "2026-12-09T16:18Z joiner review: conditions J1-J5; by cl-2.jml gen 13"
- ]
+  "2026-12-09T16:18Z joiner review: conditions J1-J5; by cl-2.jml gen 13",
+  "2026-12-09T16:22Z re-check: J1-J4 met (12fd0dc); conditions, hook only (J5); by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-09T16:22Z",
+ "recheck": "by clone, Site__Agent__Researcher 12fd0dc (16:21:21): J1 met (setup.json agent.setup/1, no required field missing, parent b.maestro gen 14, started_at 16:14:54Z, updated_at 16:21:00Z); J2 met (agent.json state, updated, policy, waiting_on); J3 met (cost line at the top of now.md: 'unknown (get_session reads 0 ... at 16:21Z)', pushes, paid tools none); J4 met (role.md has '## Never' and '## Wrong session'); J5 open: no .claude/settings.json at the Site__Agent__Researcher root (setup.json says so, asked b.maestro for infra); 12fd0dc signed by the agent's key; key file unchanged since 3f828e3; no model names."
 }
