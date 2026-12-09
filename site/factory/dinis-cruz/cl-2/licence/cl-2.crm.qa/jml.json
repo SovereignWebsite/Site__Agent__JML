@@ -94,20 +94,22 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: setup.json to gen 3: session, generation 3, parent (cl-2.crm.conductor gen 9, session_01Kw9UwFH9QiRBhbJopwoCpg, with gen 10 now leading), started_at 14:37Z, key block db4cfcb (signing sha256:04401559f5c8deb3, enc sha256:8b306c00ef4e879d), previous_generation gen 2 (session, hand-over, retired key, close at archive), basis, updated_at from date -u in the same call. Every agent.setup/1 field present.",
+    "J1: setup.json to gen 3: session, generation 3, parent (cl-2.crm.conductor gen 9, session_01Kw9UwFH9QiRBhbJopwoCpg, with gen 10 now leading), started_at 14:37Z, key block db4cfcb (signing sha256:04401559f5c8deb3, enc sha256:8b306c00ef4e879d), previous_generation gen 2 (session, hand-over, retired key, close at archive), basis, updated_at from date -u in the same call. Every agent.setup/1 field present. Met 14:51Z: Site__Agent__QA 7be995c (14:50:24) and 0cdbb66 (14:51:06), both by gen 3's key only: setup.json gen 3 session, generation 3, started_at 14:37Z, parent (gen 9 started it, archived; gen 10 leads), basis, key db4cfcb (sha256:04401559f5c8deb3), previous_generation gen 2 (hand-over 8fe2bbf, retired key, close 19.88 USD, 388,180 tokens), updated_at 14:51:06Z; no agent.setup/1 field missing.",
     "J2: the SessionStart 'compact' hook at the Site__Agent__QA root (carried), with Dinis (infra)."
    ],
    "guidance": [
-    "G1: your parent crm.conductor gen 9 is archived (14:41 UTC); send reports to gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) and name it in agent.json reports_to.",
-    "G2: agent.json has no previous-generation entry; add gen 2.",
-    "G3: read get_session again for a cost figure; if it still reads 0, write 'unknown' with the time."
+    "G1: your parent crm.conductor gen 9 is archived (14:41 UTC); send reports to gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS) and name it in agent.json reports_to. Taken (reports_to gen 10).",
+    "G2: agent.json has no previous-generation entry; add gen 2. Taken (0cdbb66).",
+    "G3: read get_session again for a cost figure; if it still reads 0, write 'unknown' with the time. Taken: 3.56 USD, 188,844 tokens (get_session 14:49Z), pushes listed."
    ],
-   "follow_up": ""
+   "follow_up": "14:51Z re-check: J1 met, G1 to G3 taken (7be995c, 0cdbb66); conditions, hook only (J2).",
+   "rechecked_at": "2026-12-09T14:51Z"
   }
  },
  "result": "conditions",
  "current": "gen3",
  "history": [
-  "2026-12-09T14:49Z gen 3 (mover): conditions J1 setup.json not moved, J2 hook; G1 to G3; by cl-2.jml gen 11"
+  "2026-12-09T14:49Z gen 3 (mover): conditions J1 setup.json not moved, J2 hook; G1 to G3; by cl-2.jml gen 11",
+  "2026-12-09T14:51Z gen 3 re-check: J1 met (0cdbb66); conditions, hook only"
  ]
 }
