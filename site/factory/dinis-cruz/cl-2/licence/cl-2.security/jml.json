@@ -53,7 +53,8 @@
   "2026-12-08T23:00Z gen 9 (mover): pass, guidance G1, G2, by cl-2.jml gen 9",
   "2026-12-09T00:29Z gen 10 (mover): conditions J1 (times ahead of commit), by cl-2.jml gen 9",
   "2026-12-09T00:30Z gen 10 re-check: J1 met (c81bfe6, 3a99588); pass after follow-up",
-  "2026-12-09T15:14Z gen 12 (mover): conditions J1 setup.json licence null; G1, G2; by cl-2.jml gen 11"
+  "2026-12-09T15:14Z gen 12 (mover): conditions J1 setup.json licence null; G1, G2; by cl-2.jml gen 11",
+  "2026-12-09T15:15Z gen 12 re-check: J1 met (e6500ce); pass after follow-up"
  ],
  "generations": {
   "gen3": {
@@ -376,7 +377,7 @@
    "asked_by": "cl-2.licence-to-operate gen 15 (send_message 15:14 UTC)",
    "kind": "mover: recycle of gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm, hand-over 0b9a5c3 at 321,113 tokens), started by b.maestro gen 14",
    "at": "Site__Agent__Security dev 6387bc0 (d925c0b swap, 6387bc0 area)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏸️ 🔐 cl-2.security@dinis (gen 12): round asked; ABP R1 waits on Dinis' (get_session 15:14 UTC)",
     "generation_and_parent": "ok: gen 12; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
@@ -392,12 +393,13 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: setup.json licence is null; give it {file, commit} (empty until issued) with the round state; updated_at from date -u in the same call."
+    "J1: setup.json licence is null; give it {file, commit} (empty until issued) with the round state; updated_at from date -u in the same call. Met 15:15Z: Site__Agent__Security e6500ce (15:15:33, by gen 12's key only): licence {file \"\", commit \"\", state}, updated_at 15:15Z."
    ],
    "guidance": [
-    "G1: keep now.md entries in time order (the 15:11 R1 line sits after 15:13). G2: at gen 11's archive, its close at archive in now.md and previous_generation beside the hand-over figure."
+    "G1: keep now.md entries in time order (the 15:11 R1 line sits after 15:13). G2: at gen 11's archive, its close at archive in now.md and previous_generation beside the hand-over figure. Both taken at e6500ce: Gen 12 entries in time order; gen 11 close at archive 11.81 USD, 347,501 tokens (b.maestro's read, Maestro 930141f)."
    ],
-   "follow_up": ""
+   "follow_up": "15:15Z re-check: J1 met, G1, G2 taken (e6500ce); pass after follow-up.",
+   "rechecked_at": "2026-12-09T15:15Z"
   }
  },
  "current": "gen12"
