@@ -220,7 +220,7 @@
    "checked_at": "2026-12-09T14:18Z",
    "asked_by": "cl-2.licence-to-operate gen 13 (send_message 14:18 UTC)",
    "kind": "mover: recycle of gen 5 (session_01Kw9UwBpp3XgXNEHCAXG9D5, hand-over 3b52906 at 307,354 tokens), started 14:14 UTC by cl-2.crm.conductor gen 9 for R38",
-   "at": "Site__Agent__LLM dev 29d5f04 (49878f5 swap, 29d5f04 area)",
+   "at": "Site__Agent__LLM dev e46d708 (49878f5 swap, 29d5f04 area, e46d708 J1, J2)",
    "result": "conditions",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🧠 cl-2.crm.llm-dev@dinis (gen 6): key and area moved; R38 plan with the conductor; licence round asked' (get_session 14:18 UTC)",
@@ -236,14 +236,15 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: now.md's 'updated 14:18 UTC' is later than its commit 29d5f04 (14:17:52); write the time from date -u in the same call, never later than the commit.",
-    "J2 (blocks): setup.json's missing agent.setup/1 fields: lane (one line, the lane Dinis gave), role_file ('role.md next to this file'), compact_hook (its state: none at the LLM root yet). Model: Site__Agent__JML site/factory/dinis-cruz/cl-2/setup.json.",
+    "J1: now.md's 'updated 14:18 UTC' is later than its commit 29d5f04 (14:17:52); write the time from date -u in the same call, never later than the commit. Met 14:28Z: Site__Agent__LLM e46d708 (14:27:59), header 14:27.",
+    "J2 (blocks): setup.json's missing agent.setup/1 fields: lane (one line, the lane Dinis gave), role_file ('role.md next to this file'), compact_hook (its state: none at the LLM root yet). Model: Site__Agent__JML site/factory/dinis-cruz/cl-2/setup.json. Met 14:28Z: e46d708 (by gen 6's key only); all agent.setup/1 fields present.",
     "J3: the SessionStart 'compact' hook at the Site__Agent__LLM root, with Dinis (infra's on his word)."
    ],
    "guidance": [
     "G1: agent.json previous_generation is null; name gen 5 (session_01Kw9UwBpp3XgXNEHCAXG9D5, hand-over 3b52906, key retired 49878f5), as setup.json does."
    ],
-   "follow_up": ""
+   "follow_up": "14:28Z re-check of e46d708: J1, J2 met, G1 taken (agent.json previous_generation names gen 5 with its close). Only J3 (LLM root compact hook, with infra via its parent) open, so the result stays 'conditions'.",
+   "rechecked_at": "2026-12-09T14:28Z"
   }
  },
  "current": "gen6",
