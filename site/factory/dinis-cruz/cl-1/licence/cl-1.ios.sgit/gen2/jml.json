@@ -9,8 +9,8 @@
  "asked_by": "cl-1.jml gen 2 (set-up review of a gen 2 joiner on account A)",
  "record_place": "draft; to be kept in Site__Agent__JML site/factory/dinis-cruz/cl-1/licence/cl-1.ios.sgit/",
  "repository_checked": "voicedebrief/VoiceDebrief__App__iOS branch work/sgit-ios-cell at 4485724 (clone depth 50, no credentials; dev at 9c1216a by ls-remote); Site__Agent__Maestro__Claude__1 dev at b4be308 for registration; SovereignWebsite__IaC team/keys.json dev (raw, unauthenticated, 109 entries); SovereignWebsite/AgileCell__App__SGit-iOS dev at 687f213 (ls-remote only); get_session and list_events (user and assistant) of the session, read as data",
- "result": "fail",
- "result_note": "Not licensable yet: the agent has no home, no area, no key of its own, no setup.json and no role.md. Most of the cause is outside its own control (home repository waits on cl-1.infra through cl-1.maestro; tools/setup-signing.sh waits on a decision). It did not route round either refusal, which is correct. Re-check once IS1 to IS5 are done.",
+ "result": "conditions",
+ "result_note": "Re-check 9 Dec: home, own key and an area now exist (IS1, IS2 met in the home). Still blocking: no setup.json and no cost line (IS3), role.md lacks the labelled Do/Never/Wrong session form and the 8.1 line (IS4), and the area sits at the account folder root instead of a role folder beside cl-1.ios.crm (IS9).",
  "checked": {
   "name": "ok: cl-1.ios.sgit@dinis, area-first form <account>.<area>.<role>@<owner> (2.1)",
   "title": "ok for now: get_session '🟣 ⏳ 📱 cl-1.ios.sgit@dinis (gen 2)', set by the agent at 14:51:40Z. 🟣 is correct while set-up is not done (2.3: key not published, no area); it has stayed 🟣 since 7 Dec 14:51Z because set-up is blocked, not by mistake",
@@ -103,6 +103,92 @@
   "Commits signed by the environment's shared key do not meet CLAUDE.md's 'your own key'; they are not a substitute for IS2."
  ],
  "history": [
-  "2026-12-08T11:12Z fail (IS1 to IS4 blocking; IS5 to IS8 not), draft by cl-1.jml gen 2"
- ]
+  "2026-12-08T11:12Z fail (IS1 to IS4 blocking; IS5 to IS8 not), draft by cl-1.jml gen 2",
+  "2026-12-09T09:54Z conditions (IS1, IS2 met in the home; IS3, IS4, IS9 blocking; IS5, IS7, IS10 open, IS8 partly), re-check by cl-1.jml gen 2"
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T09:54Z",
+  "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+  "reviewer_key": "Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49",
+  "repositories_checked": "SovereignWebsite/Site__Agent__Dev-iOS dev at 786e253 (unauthenticated clone; raw README answers 200, public); voicedebrief/VoiceDebrief__App__iOS work/sgit-ios-cell at c6f6258, work/sgit-app-lab-5 at fde2f35, dev at 350750f (unauthenticated clone, depth 80); SovereignWebsite__IaC team/keys.json dev (raw, 110 entries); Site__Agent__Maestro__Claude__1 dev site/factory/dinis-cruz/cl-1/agent.json (raw, updated 2026-12-09T09:38Z); get_session of session_018yvwtPgHi8SagU4ign1wRv read as data",
+  "session": {
+   "title": "🟢 ▶️ 📱 cl-1.ios.sgit@dinis (gen 2)",
+   "parent": "session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2): ok",
+   "sources_in_order": [
+    "voicedebrief/VoiceDebrief__App__iOS @ work/sgit-ios-cell",
+    "SovereignWebsite/site__agent__dev-ios"
+   ],
+   "model": "claude-opus-5-5",
+   "context": "used_tokens 294447 of 1000000 (after a compaction), autocompact threshold 784000, cost_usd 80.48, unpushed_work false, status idle, bucket working"
+  },
+  "commits": {
+   "key": "7fc7fe7 (2026-12-08T18:02:09Z) adds only site/keys/cl-1.ios.sgit.json; key file agent cl-1.ios.sgit@dinis and session session_018yvwtPgHi8SagU4ign1wRv match; verify-commit against an allowed-signers file holding only that key: Good signature for cl-1.ios.sgit@dinis, ECDSA SHA256:xEtDA1cHK6FjWWSNIgBc228pSehp7QtOn+0mbw+TExg",
+   "fingerprints": "sha256 of the DER of bundle.encrypt starts 9cfddfbd8cae2cbf and of bundle.sign starts 4b22ce4ddfee1d0a: both match the file and the claim; the ssh line is the same P-256 key as bundle.sign",
+   "later_in_home": "2a67cc3 (18:02:54Z, area), 16d8b42 (18:13:41Z, role lane line), 786e253 (2026-12-09T09:52:55Z, move to cl-1/): all verify against the same key and carry Agent: cl-1.ios.sgit@dinis and Claude-Session: trailers",
+   "iac": "no cl-1.ios.sgit entry and neither fingerprint in IaC team/keys.json: no conflict; the key counts as published in the home",
+   "working_repository": "every commit by this session since 7 Dec on work/sgit-ios-cell (40, latest c6f6258 09:45Z 9 Dec) and work/sgit-app-lab-5 / dev (e.g. cc04ade, 25b10d5, 4643a72, 626a78e, 922855c, fde2f35) is still signed by the shared ED25519 SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc and carries Claude-Session but no Agent: trailer. 8e4346a records in cell/restart.md that the two-trailer rule is for Site__Agent__Dev-iOS commits only"
+  },
+  "registration": "Site__Agent__Maestro__Claude__1 cl-1/agent.json lists cl-1.ios.sgit@dinis gen 2 with home SovereignWebsite/Site__Agent__Dev-iOS, key 7fc7fe7, recycle 'never' (Dinis, 8 Dec) and area site/factory/dinis-cruz/account-a/: stale since 786e253 (to be corrected by cl-1.maestro)",
+  "conditions": {
+   "IS1": {
+    "status": "met (home); area path see IS9",
+    "evidence": "Home is SovereignWebsite/Site__Agent__Dev-iOS (public, the Dev iOS agent type's home), recorded by cl-1.maestro. Session sources list the working repository first and the home second, against 3.3a (home first); fix at the next session start (cl-1.maestro)."
+   },
+   "IS2": {
+    "status": "met in the home; not met in the working repository (see IS10)",
+    "evidence": "Own key published in its first home commit 7fc7fe7, alone, verifying against that key; all later home commits signed by it with both trailers."
+   },
+   "IS3": {
+    "status": "not met (blocking)",
+    "evidence": "agent.json, now.md, role.md, restart.md exist at site/factory/dinis-cruz/cl-1/ and are listed in site/factory/index.json. No setup.json (agent.setup/1: budget, credentials_used, recycle, home and working repositories with access, push_needed, last pushed commit, current repository owner name). now.md has no cost line (session at cost_usd 80.48). restart.md points to cell/restart.md, which records Dinis's no-recycle word; that fits checks-account-a.md (sessions Dinis works in compact instead), but it is not in a setup.json recycle field."
+   },
+   "IS4": {
+    "status": "not met (blocking)",
+    "evidence": "role.md has lane, 'only Dinis instructs', decisions-first ('Questions for Dinis go to the decisions agent first'), and a Never line incl. start or archive sessions. Missing: the three labelled lines Do / Never / Wrong session; 'never make a private repository' (8.1); a Wrong session line naming an owner per kind of out-of-lane work (e.g. CRM to cl-1.ios.crm, VoiceDebrief to its developers) and licence questions to cl-1.maestro."
+   },
+   "IS5": {
+    "status": "not met",
+    "evidence": "The six decision requests on work/sgit-ios-cell still carry asked_at 15:10:00Z / 15:40:00Z, after commits at 15:01:33Z / 15:03:11Z on 7 Dec. New case: agent.json and index.json 'updated': '2026-12-09T10:00Z' in 786e253, committed 09:52:55Z (date -u here 09:53Z): about 7 minutes ahead."
+   },
+   "IS6": {
+    "status": "not re-checked",
+    "evidence": "Owner cl-1.maestro; no new start prompt for this agent seen."
+   },
+   "IS7": {
+    "status": "not met",
+    "evidence": "agent.json projects, the session source and the clone remote still read voicedebrief/VoiceDebrief__App__iOS; the earlier finding was that GitHub reports VoiceDebrief/VoiceDebrief__App__iOS (owner case only; not re-checked through the API). No setup.json to record it in."
+   },
+   "IS8": {
+    "status": "partly met",
+    "evidence": "Title now 🟢 ▶️ 📱 with gen 2. 🟢 was set with key and area published, but set-up is not complete (no setup.json, JML joiner not passed), so 🟢 is early under 2.3."
+   }
+  },
+  "new_conditions": [
+   {
+    "id": "IS9",
+    "what": "Area path: two agents of account cl-1 share this home (cl-1.ios.crm moves to cl-1/ios-crm/ per account-a/README.md). Under the team layout (CLAUDE.md, START.md step 4, site/factory/README.md) and .agent-setup.md 3.2, cl-1.ios.sgit's area belongs at site/factory/dinis-cruz/cl-1/ios-sgit/ (its own role folder), not at cl-1/ itself; move it, update index.json and ask cl-1.maestro to correct the registration area (still account-a/).",
+    "blocking": true,
+    "owner": "cl-1.ios.sgit (registration: cl-1.maestro)"
+   },
+   {
+    "id": "IS10",
+    "what": "Commits in the working repository (VoiceDebrief__App__iOS) are still signed by the shared environment key with no Agent: trailer. Sign them with its own key (cl-1.ios.sgit.json) and add Agent: as well as Claude-Session:, or record where Dinis or the repository's keeper said otherwise.",
+    "blocking": false,
+    "owner": "cl-1.ios.sgit"
+   }
+  ],
+  "other": {
+   "memory_line": "not verified: transcript events not read in this re-check",
+   "recycle": "Dinis said not to recycle this session (cell/restart.md, 424c659; registration 'never'); consistent with checks-account-a.md; compaction noted in now.md at about 09:00Z 9 Dec without used_tokens",
+   "public": "Site__Agent__Dev-iOS and VoiceDebrief__App__iOS both clone without credentials",
+   "lane": "role.md and 16d8b42 keep it to SGit Vaults only (Dinis, 8 Dec)"
+  },
+  "result": "conditions",
+  "blocking": [
+   "IS3",
+   "IS4",
+   "IS9"
+  ],
+  "reviewer_spot_check": "2026-12-09T09:55Z: cl-1.jml re-verified 7fc7fe7 (adds only site/keys/cl-1.ios.sgit.json) and 786e253 against that key; area holds agent.json, now.md, restart.md, role.md (no setup.json); role.md has no memory line (part of IS4)."
+ }
 }
