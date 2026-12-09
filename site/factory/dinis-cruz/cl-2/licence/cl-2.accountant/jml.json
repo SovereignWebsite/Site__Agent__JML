@@ -51,7 +51,8 @@
   "2026-12-07T15:03Z gen 2 (mover): conditions",
   "2026-12-07T15:04Z gen 2 re-check: J1 met (ef1519d); pass, nothing blocking",
   "2026-12-08T22:57Z gen 7 (mover): conditions (J1 restart.md not moved; J2 compact hook), by gen 9",
-  "2026-12-08T22:58Z gen 7 re-check: J1 met (13060d9), G1, G2 taken; J2 hook open: conditions"
+  "2026-12-08T22:58Z gen 7 re-check: J1 met (13060d9), G1, G2 taken; J2 hook open: conditions",
+  "2026-12-09T14:33Z gen 9 (mover): conditions J1 hook, J2 setup.json fields; G1 agent.json previous_generation; by cl-2.jml gen 11"
  ],
  "generations": {
   "gen2": {
@@ -317,7 +318,40 @@
     "G1: restart.md step 2 still says the old key is kept as site/keys/cl-2.accountant-<n>.json; since gen 6 it goes to site/keys/retired/cl-2.accountant-gen<n>.json (step 0 already says so). Align step 2 so gen 9 follows the current path."
    ],
    "follow_up": ""
+  },
+  "gen9": {
+   "agent": "cl-2.accountant@dinis, gen 9",
+   "session": "https://claude.ai/code/session_01Kw9UwFERSJMQGSo4vugf1E",
+   "reviewer": "cl-2.jml@dinis (gen 11), session https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 11, signing sha256:4ab4bd9c2e6cb2f0; 17711ae)",
+   "checked_at": "2026-12-09T14:33Z",
+   "asked_by": "cl-2.licence-to-operate gen 14 (send_message 14:32 UTC)",
+   "kind": "mover: recycle of gen 8 (session_01Kw9UwDdwFhtNEzP5fZgoyc, hand-over 1b24a46 at 312k), started by b.maestro gen 14",
+   "at": "Site__Agent__Accountant dev 1ffe4d4 (6624f83 swap, 1ffe4d4 area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 9): set up (1ffe4d4); licence round asked of LtO gen 14' (get_session 14:33 UTC)",
+    "generation_and_parent": "ok: gen 9; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (9051590), gen 9, parent b.maestro gen 14, started 14:29Z",
+    "key_swap": "ok: 6624f83 puts gen 9's key in place (active, gen 9 session, signing sha256:b65b7737ab332857) and keeps gen 8's as site/keys/retired/cl-2.accountant-gen8.json (retired, gen 8 session); its ssh line equals gen 8's active key at 6624f83^; 6624f83 verifies against gen 8's key only, 1ffe4d4 against gen 9's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.accountant@dinis, Claude-Session of gen 9, plain 'Claude' co-author, one block",
+    "setup_json": "agent.setup/1; generation 9, gen 9 session, parent gen 14, started_at 14:29Z (session created 14:29:22Z), updated_at 14:32Z (commit 14:32:17), key block 6624f83, previous_generation gen 8 with close at archive (13.29 USD, 323,540 tokens). Missing fields: licence, role_file, compact_hook (J2; absent at gen 8 too, which gen 10 of cl-2.jml did not flag)",
+    "agent_json": "generation 9, gen 9 session, parent gen 14, updated 14:32Z, key 6624f83; no previous_generation (G1)",
+    "now_md": "ok: gen 9 section, cost 1.17 USD, 137,027 tokens (get_session 14:31 UTC), pushes 1, paid tools none; gen 8 closed; times not ahead of commits",
+    "restart_md": "ok: step 0 'Current' at gen 9 (6624f83); step 2 now names site/keys/retired/cl-2.accountant-gen<n>.json (gen 8's G1 taken)",
+    "role_md": "present",
+    "compact_hook": "open: root .claude/settings.json holds permissions only, no SessionStart 'compact' matcher (J1)",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: the SessionStart 'compact' hook at the Site__Agent__Accountant root (carried from gen 7, gen 8), with Dinis (infra's on his word).",
+    "J2: setup.json lacks three agent.setup/1 fields: licence {file, commit}, role_file ('role.md next to this file') and compact_hook (state it: not yet at the root, with Dinis). Add them, updated_at from date -u in the same call."
+   ],
+   "guidance": [
+    "G1: agent.json has no previous_generation; add gen 8 (session, hand-over 1b24a46, key retired at 6624f83, close at archive)."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen8"
+ "current": "gen9"
 }
