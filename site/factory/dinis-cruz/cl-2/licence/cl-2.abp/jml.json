@@ -42,7 +42,8 @@
   "2026-12-07T14:54Z re-check: J1 met (3f7477e); pass, no open conditions",
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
   "2026-12-07T15:03Z gen 2 (mover): pass",
-  "2026-12-09T15:12Z gen 6 (mover): conditions J1 setup.json updated_at, previous_generation, compact_hook, licence, role_file; G1; by cl-2.jml gen 11"
+  "2026-12-09T15:12Z gen 6 (mover): conditions J1 setup.json updated_at, previous_generation, compact_hook, licence, role_file; G1; by cl-2.jml gen 11",
+  "2026-12-09T15:13Z gen 6 re-check: J1 met (150ad86); pass after follow-up"
  ],
  "generations": {
   "gen2": {
@@ -244,7 +245,7 @@
    "asked_by": "cl-2.licence-to-operate gen 15 (send_message 15:12 UTC)",
    "kind": "mover: recycle of gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh, hand-over 3e97754 at about 646k), started by b.maestro gen 14",
    "at": "Site__Agent__ABP dev ad40430 (ca31195 swap, ad40430 area)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 6): licence round asked of the issuer; R1 ruling with Dinis' (get_session 15:12 UTC)",
     "generation_and_parent": "ok: gen 6; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
@@ -260,12 +261,13 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: setup.json: updated_at from date -u (it reads 2026-12-08T03:52Z); previous_generation gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh, hand-over 3e97754, swap ca31195, close at archive); compact_hook stated (present at the root, .claude/hooks/after-compact.sh); licence {file, commit} empty, not null; role_file ('role.md next to this file')."
+    "J1: setup.json: updated_at from date -u (it reads 2026-12-08T03:52Z); previous_generation gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh, hand-over 3e97754, swap ca31195, close at archive); compact_hook stated (present at the root, .claude/hooks/after-compact.sh); licence {file, commit} empty, not null; role_file ('role.md next to this file'). Met 15:13Z: Site__Agent__ABP 150ad86 (15:13:39, by gen 6's key only): updated_at 15:13Z, previous_generation gen 5 (3e97754, ca31195, close at archive 61.23 USD, 671,186 tokens), compact_hook stated, licence {file null, commit null, state}, role_file; no agent.setup/1 field missing."
    ],
    "guidance": [
-    "G1: a cost figure: if get_session stays refused by the hook, ask b.maestro or the Accountant for its read of your session and write it with who read it and when."
+    "G1: a cost figure: if get_session stays refused by the hook, ask b.maestro or the Accountant for its read of your session and write it with who read it and when. Taken: 1.21 USD, 133,083 tokens (its set_session_title reply 15:11, cl-2.accountant read the same 15:12)."
    ],
-   "follow_up": ""
+   "follow_up": "15:13Z re-check: J1 met, G1 taken (150ad86); pass after follow-up.",
+   "rechecked_at": "2026-12-09T15:13Z"
   }
  },
  "current": "gen6"
