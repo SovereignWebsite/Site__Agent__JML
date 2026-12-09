@@ -31,7 +31,8 @@
  "history": [
   "2026-12-07T14:52Z pass",
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
-  "2026-12-09T00:07Z gen 12 (mover): conditions J1 (setup.json updated_at, previous_generation), by cl-2.jml gen 9"
+  "2026-12-09T00:07Z gen 12 (mover): conditions J1 (setup.json updated_at, previous_generation), by cl-2.jml gen 9",
+  "2026-12-09T00:09Z gen 12 re-check: J1 met (9f71a99); pass after follow-up"
  ],
  "generations": {
   "gen4": {
@@ -333,7 +334,7 @@
    "asked_by": "cl-2.licence-to-operate gen 12 itself (send_message 00:07 UTC 9 Dec)",
    "kind": "mover: recycle of gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s, hand-over 0e78a83 at ~308k), started by b.maestro gen 14",
    "at": "Site__Agent__Licence-to-Operate dev 200980d (0f22327 swap, 200980d area)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12): own round, then cl-2.crm.gmail gen 2' (get_session 00:07 UTC)",
     "generation_and_parent": "ok: gen 12; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
@@ -341,9 +342,9 @@
     "key_swap": "ok: 0f22327 replaces site/keys/cl-2.licence-to-operate.json with gen 12's (active, gen 12 session, signing sha256:fb4a9a4553a4f2dc) and retires gen 11's to site/keys/retired/cl-2.licence-to-operate-gen11.json (retired, retired_at, superseded_by; equals gen 11's active key at 0e78a83 apart from those fields); 0f22327 verifies against gen 11's key only, 200980d against gen 12's only (ssh-keygen, '* <ssh>', counted 'for *')",
     "trailers": "ok: Agent: cl-2.licence-to-operate@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
     "issue_tool": "ok: 200980d changes tools/issue.py only in its 'me' line (gen 12, key 0f22327, signing sha256:fb4a9a4553a4f2dc)",
-    "setup_json": "generation 12, gen 12 session, parent gen 14, started_at 00:05Z (session created 00:05:12Z), key block 0f22327; but updated_at is 2026-12-08T23:00Z (before started_at) and previous_generation names gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2), not gen 11 (J1)",
+    "setup_json": "generation 12, gen 12 session, parent gen 14, started_at 00:05Z (session created 00:05:12Z), key block 0f22327; but updated_at is 2026-12-08T23:00Z (before started_at) and previous_generation names gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2), not gen 11 (J1); since 9f71a99 (00:08:56, gen 12's key only): updated_at 00:08Z, previous_generation gen 11 (session, hand-over 0e78a83, key retired 0f22327)",
     "agent_json": "ok: generation 12, gen 12 session, parent gen 14, updated 00:07Z",
-    "now_md": "ok: 'Gen 12' heading and cost line, no figure ('get_session reads 0 tokens at 00:05 UTC'); gen 11's last line 12.58 USD, 308,492 tokens (G1)",
+    "now_md": "ok: 'Gen 12' heading and cost line, no figure ('get_session reads 0 tokens at 00:05 UTC'); gen 11's last line 12.58 USD, 308,492 tokens (G1); since 9f71a99: 1.10 USD, 126,961 tokens (G1 taken)",
     "restart_md": "ok: gen 12 line (from 00:05 UTC, key swap 0f22327, how gen 13 swaps)",
     "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh, which names neither key store",
     "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
@@ -354,7 +355,8 @@
    "guidance": [
     "G1: a cost figure in now.md (get_session from outside: 1.10 USD, 126,961 tokens at 00:07 UTC)."
    ],
-   "follow_up": "J1 is the candidate's; re-check when sent."
+   "follow_up": "00:09Z re-check: J1 met (Site__Agent__Licence-to-Operate 9f71a99), G1 taken. Pass after follow-up.",
+   "rechecked_at": "2026-12-09T00:09Z"
   }
  },
  "current": "gen12"
