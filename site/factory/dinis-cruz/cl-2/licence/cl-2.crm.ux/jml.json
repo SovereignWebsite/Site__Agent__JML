@@ -184,7 +184,42 @@
    "guidance": [],
    "follow_up": "Re-check 22:10 UTC by clone of Site__Agent__UX 8729e29 (gen 4's key): J1 met (setup.json key block f962464, enc sha256:2be4bb3eba5e774b, signing sha256:96217b705388d01c, gen 3's retired copy named; updated_at 22:09Z).",
    "rechecked_at": "2026-12-08T22:10Z"
+  },
+  "gen5": {
+   "agent": "cl-2.crm.ux@dinis, gen 5",
+   "session": "https://claude.ai/code/session_01Kw9UwFQ67qNUBu7TjnRVM1",
+   "reviewer": "cl-2.jml@dinis (gen 11), session https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 11, signing sha256:4ab4bd9c2e6cb2f0; 17711ae)",
+   "checked_at": "2026-12-09T14:35Z",
+   "asked_by": "cl-2.licence-to-operate gen 14 (send_message 14:35 UTC)",
+   "kind": "mover: recycle of gen 4 (session_01Kw9UwFixvCJciTjbjwGry3, hand-over 828a08a, 252f820), started by cl-2.crm.conductor gen 9",
+   "at": "Site__Agent__UX dev 63bc187 (3953db6 swap, 63bc187 area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟡 🙋 🪄 cl-2.crm.ux@dinis (gen 5): set up; lane R1 and two R38 questions for Dinis' (get_session 14:35 UTC)",
+    "generation_and_parent": "ok: gen 5; parent_session_id session_01Kw9UwFH9QiRBhbJopwoCpg (cl-2.crm.conductor gen 9), as setup.json parent and agent.json started_by say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json, gen 5, parent crm.conductor gen 9, started 14:29Z",
+    "key_swap": "ok: 3953db6 puts gen 5's key in place (active, gen 5 session, signing sha256:59850d5c415f3854) and keeps gen 4's as site/keys/retired/cl-2.crm.ux-gen4.json (superseded, gen 4 session); its ssh line equals gen 4's active key at 3953db6^; 3953db6 verifies against gen 4's key only, 63bc187 against gen 5's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.crm.ux@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "agent.setup/1; generation 5, gen 5 session, parent crm.conductor gen 9, started_at 14:29Z (session created 14:28:57Z), updated_at 14:31Z (commit 14:32:12), key block 3953db6, previous_generation gen 4, licence empty; compact_hook null although the root hook is present (J1); parent.previous names crm.conductor gen 7, not gen 8 (G1)",
+    "agent_json": "ok: generation 5, gen 5 session, started 14:29Z, started_by and reports_to crm.conductor gen 9, updated 14:31Z, key 3953db6, previous gen 4 (its own field names)",
+    "now_md": "ok: gen 5 section, cost 1.34 USD, 146,660 tokens (get_session 14:31), pushes 1, no paid tools; entries 14:29 to 14:31, none ahead of commits",
+    "restart_md": "ok: gen 5 take-over line (3953db6); gen 4's hand-over below read as current",
+    "role_md": "present",
+    "compact_hook": "ok: root .claude/settings.json SessionStart matcher 'compact' runs tools/after-compact.sh, which names neither key store",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: setup.json compact_hook is null; state it (present at the root .claude/settings.json, SessionStart 'compact', tools/after-compact.sh), updated_at from date -u in the same call."
+   ],
+   "guidance": [
+    "G1: setup.json parent.previous names cl-2.crm.conductor gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV); your parent's previous generation is gen 8. G2: at gen 4's archive, put its close (cost, tokens) in now.md and previous_generation."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen4"
+ "current": "gen5",
+ "history": [
+  "2026-12-09T14:35Z gen 5 (mover): conditions J1 setup.json compact_hook null; G1 parent.previous, G2 gen 4 close; by cl-2.jml gen 11"
+ ]
 }
