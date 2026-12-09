@@ -352,7 +352,40 @@
    ],
    "follow_up": "00:12Z re-check: J1 met (07c8278), G1 taken, G2 answered by b.maestro gen 14. Only J2 (Conductor root compact hook, with Dinis) open: conditions.",
    "rechecked_at": "2026-12-09T00:12Z"
+  },
+  "gen9": {
+   "agent": "cl-2.crm.conductor@dinis, gen 9",
+   "session": "https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg",
+   "reviewer": "cl-2.jml@dinis (gen 10), session https://claude.ai/code/session_01Kw9UwCTNiwjSMzEuRBQTpR",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 10, signing sha256:4ff63a955a997367; f3aaeff)",
+   "checked_at": "2026-12-09T09:31Z",
+   "asked_by": "cl-2.licence-to-operate gen 13 (send_message 09:30 UTC)",
+   "kind": "mover: recycle of gen 8 (session_01Kw9UwBsmeerBViYWycS3aT, ♻️ at ~357k, hand-over e2b718f), started by b.maestro gen 14",
+   "at": "Site__Agent__Conductor dev c48c07a (d2ec228 swap, 2e79f8b vaults, db8a3d3 take-over)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟡 🙋 🧭 cl-2.crm.conductor@dinis (gen 9): key in place (d2ec228); licence round open, R1 from Dinis' (get_session 09:31 UTC)",
+    "generation_and_parent": "ok: gen 9; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json, gen 9, parent b.maestro gen 14, started 09:26Z",
+    "key_swap": "ok: d2ec228 puts gen 9's key in place (active, gen 9 session, signing sha256:4d49fc498d2097d0, enc sha256:b24745588415f649) and keeps gen 8's as site/keys/retired/cl-2.crm.conductor-gen8.json (retired, superseded_by gen 9, signing sha256:38e5ff5ebe0e5599); its ssh line equals gen 8's active key at d2ec228^; d2ec228 and 2e79f8b verify against gen 8's key only, db8a3d3 against gen 9's only (ssh-keygen, allowed-signers '* <ssh>', counted 'for *')",
+    "vaults": "2e79f8b adds two sealed files for gen 9 (sealed/README.md updated), by gen 8's key; contents not opened",
+    "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: generation 9, gen 9 session, parent gen 14, started_at 09:26:04Z (session created 09:26:04Z), updated_at 09:29:00Z (commit 09:29:53), key d2ec228, previous_generation gen 8 with recycle time and hand-over",
+    "agent_json": "generation 9, gen 9 session, parent gen 14, started_at 09:26:04Z, key d2ec228; updated still 09:13:00Z, before this session began (J1); previous_generation null (G1)",
+    "now_md": "ok: cost 1.09 USD, 132,453 tokens (get_session 09:30 UTC); '## 9 Dec 2026, 09:29 UTC: gen 9 took over'",
+    "restart_md": "ok: top block 'Gen 9 took over (09:29 UTC)' with key, vaults, and gen 8's archive by b.maestro",
+    "compact_hook": "open: no .claude/settings.json at the Site__Agent__Conductor root (.claude/ holds commands only) (J2, as gen 8)",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: agent.json 'updated' to the time of the gen 9 change (09:29Z or later, from date -u in the same call); it reads 09:13:00Z, before this session began.",
+    "J2: the SessionStart 'compact' hook at the Site__Agent__Conductor root (gen 8's J2), with Dinis (infra's on his word)."
+   ],
+   "guidance": [
+    "G1: agent.json previous_generation is null; name gen 8 (session_01Kw9UwBsmeerBViYWycS3aT, hand-over e2b718f, key retired d2ec228), as setup.json does."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen8"
+ "current": "gen9"
 }
