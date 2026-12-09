@@ -14,6 +14,8 @@
 - 14:35 UTC: my round (Licence-to-Operate 482bfc8): stand-in JML pass, Security pass, ABP R1; Accountant gen 9 asked; root hook the issue gate.
 - 14:35 UTC: JML of cl-2.crm.ux gen 5 (mover): conditions J1 setup.json compact_hook null; G1 parent.previous, G2 gen 4 close (licence/cl-2.crm.ux/jml.json, generations.gen5).
 - 14:36 UTC: Accountant pass (Site__Agent__Accountant 9f8a835); guidance: cost line and pushes brought up here. Round now: JML stand-in, Security, Accountant pass; ABP R1 (Dinis); root hook the issue gate.
+- 14:36 UTC: my round holds all four reviews (Licence-to-Operate 94c35ff); not issuable: ABP R1, root hook.
+- 14:37 UTC: re-check of cl-2.crm.ux gen 5: J1 met, G1, G2 taken (UX 56c1e03, 44b42fa); pass after follow-up; G3 message time ahead.
 - Next: my licence round with cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.ios, crm.conductor, crm.blackhat-eu.day2, crm.gmail, crm.qa, crm.outreach, crm.designer, crm.llm-dev); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR, from 00:30 UTC 9 Dec 2026)

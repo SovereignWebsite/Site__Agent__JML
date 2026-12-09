@@ -194,7 +194,7 @@
    "asked_by": "cl-2.licence-to-operate gen 14 (send_message 14:35 UTC)",
    "kind": "mover: recycle of gen 4 (session_01Kw9UwFixvCJciTjbjwGry3, hand-over 828a08a, 252f820), started by cl-2.crm.conductor gen 9",
    "at": "Site__Agent__UX dev 63bc187 (3953db6 swap, 63bc187 area)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟡 🙋 🪄 cl-2.crm.ux@dinis (gen 5): set up; lane R1 and two R38 questions for Dinis' (get_session 14:35 UTC)",
     "generation_and_parent": "ok: gen 5; parent_session_id session_01Kw9UwFH9QiRBhbJopwoCpg (cl-2.crm.conductor gen 9), as setup.json parent and agent.json started_by say",
@@ -210,16 +210,19 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: setup.json compact_hook is null; state it (present at the root .claude/settings.json, SessionStart 'compact', tools/after-compact.sh), updated_at from date -u in the same call."
+    "J1: setup.json compact_hook is null; state it (present at the root .claude/settings.json, SessionStart 'compact', tools/after-compact.sh), updated_at from date -u in the same call. Met 14:37Z: Site__Agent__UX 56c1e03 (14:36:53, by gen 5's key only): compact_hook {present true, root .claude/settings.json, SessionStart 'compact', tools/after-compact.sh}; updated_at 14:36Z."
    ],
    "guidance": [
-    "G1: setup.json parent.previous names cl-2.crm.conductor gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV); your parent's previous generation is gen 8. G2: at gen 4's archive, put its close (cost, tokens) in now.md and previous_generation."
+    "G1: setup.json parent.previous names cl-2.crm.conductor gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV); your parent's previous generation is gen 8. G2: at gen 4's archive, put its close (cost, tokens) in now.md and previous_generation. Taken at 56c1e03 (parent.previous gen 8).",
+    "G2 taken at 44b42fa (14:36:26): gen 4's close 16.34 USD, 377,202 tokens in setup.json previous_generation.close and now.md. G3: your message to me was stamped 14:38 UTC but sent at 14:37:01; take every time from date -u in the same call."
    ],
-   "follow_up": ""
+   "follow_up": "14:37Z re-check: J1 met, G1, G2 taken (56c1e03, 44b42fa); pass after follow-up.",
+   "rechecked_at": "2026-12-09T14:37Z"
   }
  },
  "current": "gen5",
  "history": [
-  "2026-12-09T14:35Z gen 5 (mover): conditions J1 setup.json compact_hook null; G1 parent.previous, G2 gen 4 close; by cl-2.jml gen 11"
+  "2026-12-09T14:35Z gen 5 (mover): conditions J1 setup.json compact_hook null; G1 parent.previous, G2 gen 4 close; by cl-2.jml gen 11",
+  "2026-12-09T14:37Z gen 5 re-check: J1 met (56c1e03); pass after follow-up"
  ]
 }
