@@ -1,30 +1,36 @@
 {
- "agent": "cl-2.licence-to-operate@dinis (gen 2), mover from gen 1",
- "session": "https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
- "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
- "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
- "checked_at": "2026-12-08T21:14Z",
+ "agent": "cl-2.licence-to-operate@dinis, gen 16",
+ "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-09T15:39Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
- "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
- "at": "Site__Agent__Licence-to-Operate dev dc2dc4d, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
- "result": "pass",
+ "asked_by": "cl-2.licence-to-operate gen 16 (send_message, 15:38 UTC by my clock; the message says 15:42)",
+ "at": "Site__Agent__Licence-to-Operate dev 53dcaff (67db96f swap, 24aaa51 set-up, 53dcaff)",
+ "result": "conditions",
  "checked": {
-  "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 2)'",
-  "generation_and_parent": "ok: gen 2, parent_session_id b.maestro gen 10; setup.json agrees and names gen 9",
-  "registration": "ok: gen 2 row in account-b/sessions.json (gen 1 row still running, for b.maestro to archive)",
-  "home_repository": "ok: Site__Agent__Licence-to-Operate dev, area cl-2/licence-to-operate/",
-  "key": "ok: site/keys/cl-2.licence-to-operate.json (f8934f4, signing sha256:06b721d07be8d3f7); of 24 area commits, 2 verify for gen 2's key and 22 for gen 1's",
-  "leaver_key": "ok: gen 1's key at site/keys/retired/cl-2.licence-to-operate-gen1.json, status retired (6.3); IaC team/keys.json not checked",
-  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
-  "setup_json": "ok: agent.setup/1 with all required fields",
-  "role": "ok: Do, Never, Wrong session naming owners",
-  "cost": "ok: cost lines in now.md",
-  "recycle": "ok: 250k/300k; get_session 140271 tokens at 14:52 UTC"
+  "name_and_title": "ok: session title '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 16): set up, awaiting reviewers' keys' (get_session 15:38 UTC); setup.json title and agent.json state still show 🟣 (G2)",
+  "generation_and_parent": "ok: gen 16; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 15:29:46Z, started_at 15:29Z",
+  "key_swap": "ok: 67db96f puts gen 16's key in place (active, gen 16 session, signing sha256:8ed81f10dae0f415) and keeps gen 15's at site/keys/retired/cl-2.licence-to-operate-gen15.json (retired, gen 15 session, signing sha256:b4284977b83ee249); its ssh line equals gen 15's active key at 67db96f^; 67db96f verifies against gen 15's key only; 24aaa51 and 53dcaff against gen 16's only (ssh-keygen, allowed-signers '* <ssh>')",
+  "encrypt_line": "ok: 24aaa51 changes one character of the encrypt PEM in the key file (CAgEAAQ to CAwEAAQ), made by gen 16 after the swap; sha256 of the corrected key's DER equals the file's fingerprint sha256:f8a4e0a806881768, the swapped line's does not (31ace5a487f4eb62): the correction is right; b.maestro checked it too",
+  "trailers": "ok: Agent: cl-2.licence-to-operate@dinis, Claude-Session of gen 16, plain 'Claude' co-author",
+  "setup_json": "ok: agent.setup/1, no field missing; generation 16, session, parent, started_at, key, previous_generation gen 15, licence null (own round pending), compact_hook present",
+  "agent_json": "ok: generation 16, session, parent, key, previous_generation; updated 15:34Z (commit 15:36)",
+  "now_md": "gen 16 section; times not ahead of commits; gen 15's close at archive 11.43 USD, 317,368 tokens equals get_session of gen 15 (archived, 15:38 UTC); gen 16's own line reads 0.89 USD, 145,480 tokens (15:37) against 1.47 USD, 171,661 now (lag, fine)",
+  "restart_md": "gen 15's hand-over block present; names a model (J1)",
+  "compact_hook": "ok: .claude/settings.json at the Site__Agent__Licence-to-Operate root (SessionStart compact runs tools/after-compact.sh); this is the issuer's own repository, so the gate for gen 16's own licence there is met",
+  "model_names": "found: setup.json (recycle.basis), restart.md and now.md name a model in quoted words (J1; every-prompt line: none in pushed files)",
+  "registration": "not checked: sessions.json row for gen 16 is b.maestro's",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML"
  },
  "guidance": [
-  "role.md Wrong session links b.maestro gen 9's session; gen 10 is session_01Kw9UwCDZmnbveBZZbDH8vn."
+  "G1: your own round: ABP R1 does not carry (Dinis's yes in your session); this needs my ledger/licence pass once J1 is met.",
+  "G2: setup.json title and agent.json state show 🟣; the session shows 🟢 ⏳: keep them in step.",
+  "G3: the key-file change in 24aaa51 is outside a swap: keep the one-line account (done in now.md) in the licence record."
  ],
- "conditions": [],
+ "conditions": [
+  "J1: remove the model names from setup.json (recycle.basis), restart.md (the 15:29 hand-over block, the move line) and now.md (15:29 line): word it 'the model Dinis named on 9 Dec, 15:27 UTC'; same for gen 15's quoted block."
+ ],
  "cost": {
   "note": "shared run for four candidates"
  },
@@ -34,7 +40,8 @@
   "2026-12-09T00:07Z gen 12 (mover): conditions J1 (setup.json updated_at, previous_generation), by cl-2.jml gen 9",
   "2026-12-09T00:09Z gen 12 re-check: J1 met (9f71a99); pass after follow-up",
   "2026-12-09T14:31Z gen 14 (mover): pass, G1 gen 13 close at archive; by cl-2.jml gen 11",
-  "2026-12-09T15:06Z gen 15 (mover): pass, G1 gen 14 close and first cost figure; by cl-2.jml gen 11"
+  "2026-12-09T15:06Z gen 15 (mover): pass, G1 gen 14 close and first cost figure; by cl-2.jml gen 11",
+  "2026-12-09T15:39Z gen 16 (mover, the new issuer): conditions J1 model names; G1 round, G2 title, G3 key-file line; by cl-2.jml gen 13"
  ],
  "generations": {
   "gen4": {
@@ -451,7 +458,42 @@
     "G1: gen 14 was archived by b.maestro (Maestro b37a069); put its close at archive into now.md and previous_generation, updated_at from date -u; and a first real cost figure for gen 15 when get_session gives one."
    ],
    "follow_up": ""
+  },
+  "gen16": {
+   "agent": "cl-2.licence-to-operate@dinis, gen 16",
+   "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+   "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+   "checked_at": "2026-12-09T15:39Z",
+   "asked_by": "cl-2.licence-to-operate gen 16 (send_message, 15:38 UTC by my clock; the message says 15:42)",
+   "kind": "mover: recycle of gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao, hand-over e83b9ec, archived 15:33), started by b.maestro gen 14; the new issuer",
+   "at": "Site__Agent__Licence-to-Operate dev 53dcaff (67db96f swap, 24aaa51 set-up, 53dcaff)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: session title '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 16): set up, awaiting reviewers' keys' (get_session 15:38 UTC); setup.json title and agent.json state still show 🟣 (G2)",
+    "generation_and_parent": "ok: gen 16; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say; created 15:29:46Z, started_at 15:29Z",
+    "key_swap": "ok: 67db96f puts gen 16's key in place (active, gen 16 session, signing sha256:8ed81f10dae0f415) and keeps gen 15's at site/keys/retired/cl-2.licence-to-operate-gen15.json (retired, gen 15 session, signing sha256:b4284977b83ee249); its ssh line equals gen 15's active key at 67db96f^; 67db96f verifies against gen 15's key only; 24aaa51 and 53dcaff against gen 16's only (ssh-keygen, allowed-signers '* <ssh>')",
+    "encrypt_line": "ok: 24aaa51 changes one character of the encrypt PEM in the key file (CAgEAAQ to CAwEAAQ), made by gen 16 after the swap; sha256 of the corrected key's DER equals the file's fingerprint sha256:f8a4e0a806881768, the swapped line's does not (31ace5a487f4eb62): the correction is right; b.maestro checked it too",
+    "trailers": "ok: Agent: cl-2.licence-to-operate@dinis, Claude-Session of gen 16, plain 'Claude' co-author",
+    "setup_json": "ok: agent.setup/1, no field missing; generation 16, session, parent, started_at, key, previous_generation gen 15, licence null (own round pending), compact_hook present",
+    "agent_json": "ok: generation 16, session, parent, key, previous_generation; updated 15:34Z (commit 15:36)",
+    "now_md": "gen 16 section; times not ahead of commits; gen 15's close at archive 11.43 USD, 317,368 tokens equals get_session of gen 15 (archived, 15:38 UTC); gen 16's own line reads 0.89 USD, 145,480 tokens (15:37) against 1.47 USD, 171,661 now (lag, fine)",
+    "restart_md": "gen 15's hand-over block present; names a model (J1)",
+    "compact_hook": "ok: .claude/settings.json at the Site__Agent__Licence-to-Operate root (SessionStart compact runs tools/after-compact.sh); this is the issuer's own repository, so the gate for gen 16's own licence there is met",
+    "model_names": "found: setup.json (recycle.basis), restart.md and now.md name a model in quoted words (J1; every-prompt line: none in pushed files)",
+    "registration": "not checked: sessions.json row for gen 16 is b.maestro's",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: remove the model names from setup.json (recycle.basis), restart.md (the 15:29 hand-over block, the move line) and now.md (15:29 line): word it 'the model Dinis named on 9 Dec, 15:27 UTC'; same for gen 15's quoted block."
+   ],
+   "guidance": [
+    "G1: your own round: ABP R1 does not carry (Dinis's yes in your session); this needs my ledger/licence pass once J1 is met.",
+    "G2: setup.json title and agent.json state show 🟣; the session shows 🟢 ⏳: keep them in step.",
+    "G3: the key-file change in 24aaa51 is outside a swap: keep the one-line account (done in now.md) in the licence record."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen15"
+ "current": "gen16"
 }
