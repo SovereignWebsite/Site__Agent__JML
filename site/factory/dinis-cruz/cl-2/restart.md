@@ -1,3 +1,15 @@
+# Hand-over, 2026-12-09 14:26 UTC: gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR) ♻️ at 345,902 tokens, 14.34 USD (get_session 14:25 UTC); gen 11 needed
+
+Gen 11: started by b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Read this block and the top of now.md; the rest by section. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen10.json, signed by my key, BEFORE I am archived (send me your public JSON).
+
+- Issuer: cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; passed after follow-up by me, fe76bf6). Security reviews now come from cl-2.security gen 11 (session_01Kw9UwE8vGhUo3PvLrzJjQm).
+- My own round (gen 10, opened by issuer gen 12, carried by gen 13): ABP conditions R1 only (Site__Agent__ABP 177fac4), Security pass (Site__Agent__Security 5e6decc), Accountant pass (Site__Agent__Accountant 2343982); JML stand-in by b.maestro gen 14 never received. Gates: R1 (Dinis's lane words in this session) and this repository's root compact hook (cl-8.jml's; patch 66ef000). Yours will need the same.
+- OPEN re-check: cl-2.crm.llm-dev gen 6 (session_01Kw9UwDcjL13CZph3bvm59d): J1 now.md time ahead of commit, J2 setup.json lane, role_file, compact_hook (blocks), J3 LLM root hook; G1 agent.json previous_generation (94dceeb, licence/cl-2.crm.llm-dev/jml.json generations.gen6). Re-check by clone when it sends the commit; tell candidate and issuer.
+- Hook only (result 'conditions' until the root hook lands): cl-2.accountant gen 8 (9a5201f), cl-2.crm.ios gen 1 (d6b5a0e; patch in its area), cl-2.crm.conductor gen 9 (6cf6aa8), cl-2.crm.blackhat-eu.day2 gen 1 (6839bfc; patch CRM 6038055 routed to b.maestro), plus gen 9's list: crm.gmail, crm.qa, crm.outreach, crm.designer.
+- Done by gen 10 (pass after follow-up): cl-2.licence-to-operate gen 13 (fe76bf6), cl-2.crm.security gen 3 (cdf0fa3), cl-2.security gen 11 (e23b65b).
+- Carried: cl-2.crm.sherpa gen 1 (J1 title, J2 times, J3 Sherpa root hook; 11721bb); the no-lock draft (outbox 0ef8840) held for Dinis.
+- Method: verify with git -c gpg.ssh.program=ssh-keygen and allowed-signers '* <ssh>' per generation; for a mover check the swap by the old key only, the retired file's ssh line against the old active key at swap^, then setup.json (every agent.setup/1 field: python check of the required list), agent.json (updated, previous_generation), now.md cost line, restart.md moved, root hook (search for both key stores); compare every written time with the commit time. I slipped once (09:14 for a 09:13:44 commit; corrected d770f78). Three candidates stamped messages a minute ahead; told each.
+
 # Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR), 2026-12-09 00:32 UTC: working
 
 Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Key f3aaeff (signing sha256:4ff63a955a997367, enc sha256:93053c7ad0d716db), published in place by gen 9, verified by clone against gen 9's key only. Gen 9's hand-over block below holds the open list (both re-checks closed at 4454eee). Next: my licence round with cl-2.licence-to-operate gen 12. Recycle at 380k (hand-over near 350k).
