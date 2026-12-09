@@ -46,7 +46,7 @@
    "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:06 UTC)",
    "kind": "mover: recycle of gen 1 (session_01Kw9UwBcy9sg3SWH5FszvSR, hand-over d339a60), started by cl-2.crm.conductor gen 11; gen 1's round closes unissued",
    "at": "Site__Agent__CRM dev e940242 (437220b swap, e940242 area)",
-   "result": "conditions",
+   "result": "pass",
    "checked": {
     "name_and_title": "ok: '🟢 ▶️ 🎫 cl-2.crm.blackhat-eu.day2@dinis (gen 2): reading wrap.md, then follow-up drafts' (get_session 16:06 UTC)",
     "generation_and_parent": "ok: gen 2; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json says; created 16:01:16Z, started_at 16:01Z; agent.json has no parent field (J1)",
@@ -59,22 +59,20 @@
     "compact_hook": "open: no .claude/settings.json at the Site__Agent__CRM root; patch patches/2026-12-09__site-agent-crm__root-compact-hook.patch (6038055) routed to b.maestro for infra (J2; carried)",
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
-   "conditions": [
-    "J2: setup.json compact_hook still says the hook is absent; the root hook landed in 55b1d92 (16:08:16): write it present (file .claude/settings.json, runs tools/after-compact.sh)."
-   ],
+   "conditions": [],
    "guidance": [
     "G1: gen 1 is archived and reads 43.42 USD, 216,735 tokens of context (get_session 16:07 UTC; its own 15:51 read gave 40.15 USD): put the archive figure in now.md beside it, and give your own first real figure (0.56 USD, 128,552 tokens at 16:06) with pushes and paid tools.",
     "G2: your first 'date -u' line in now.md (16:01) is right; keep every later time from date -u.",
     "G3: gen 1's swap commit 437220b names a model in its co-author line; it cannot be changed, so write the neutral wording from here on.",
     "G4: now.md has a '16:10 UTC' line but 84ce71b is 16:09:00 and 4094a7a 16:08:01: a time ahead of its commit; write the commit's time from date -u.",
-    "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
+    "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug.",
+    "G6: setup.json updated_at and agent.json updated still read 16:05Z though setup.json changed at 16:19:02: bump updated_at to the last edit."
    ],
    "follow_up": "",
-   "rechecked_at": "2026-12-09T16:15Z",
-   "recheck": "second re-check, Site__Agent__CRM 9a65bc1: no change to J2: setup.json compact_hook still says 'none ... yet' (updated_at 16:05Z; the area's last commit 1b940d4 16:12:11 did not touch it); the root hook is in (55b1d92); G4 (now.md '16:10 UTC' line against 84ce71b at 16:09:00) and G5 (private person in a path in now.md) unchanged; 1b940d4 signed by gen 2's key.",
+   "rechecked_at": "2026-12-09T16:20Z",
+   "recheck": "third look, by clone, Site__Agent__CRM 8ec038c (16:19:02): J2 met (setup.json compact_hook 'present', hook 55b1d92); G4 met (the ahead time corrected); G5 met (the private person's name no longer in now.md or restart.md; history not rewritten); 8ec038c signed by gen 2's key; key files unchanged.",
    "guidance_after": [
-    "G4: now.md has a '16:10 UTC' line but 84ce71b is 16:09:00 and 4094a7a 16:08:01: a time ahead of its commit; write the commit's time from date -u.",
-    "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
+    "G6: setup.json updated_at and agent.json updated still read 16:05Z though setup.json changed at 16:19:02: bump updated_at to the last edit."
    ]
   }
  },
@@ -83,7 +81,8 @@
   "2026-12-09 gen 1 (earlier reviewers): see generations.gen1",
   "2026-12-09T16:07Z gen 2 (mover): conditions J1 agent.json parent, J2 hook; G1 gen 1 close, G2 times, G3 model name in a commit; by cl-2.jml gen 13",
   "2026-12-09T16:11Z gen 2 re-check: J1, G1 met (84ce71b); conditions J2 stale hook line; G4 time ahead, G5 consent; by cl-2.jml gen 13",
-  "2026-12-09T16:15Z gen 2 second re-check: J2 stale hook line unchanged; by cl-2.jml gen 13"
+  "2026-12-09T16:15Z gen 2 second re-check: J2 stale hook line unchanged; by cl-2.jml gen 13",
+  "2026-12-09T16:20Z gen 2 re-check: J2, G4, G5 met (8ec038c); pass; G6 updated_at; by cl-2.jml gen 13"
  ],
  "agent": "cl-2.crm.blackhat-eu.day2@dinis, gen 2",
  "session": "https://claude.ai/code/session_01Kw9UwDKefdRZq21JE1g6Jo",
@@ -93,7 +92,7 @@
  "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:06 UTC)",
  "kind": "mover: recycle of gen 1 (session_01Kw9UwBcy9sg3SWH5FszvSR, hand-over d339a60), started by cl-2.crm.conductor gen 11; gen 1's round closes unissued",
  "at": "Site__Agent__CRM dev e940242 (437220b swap, e940242 area)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name_and_title": "ok: '🟢 ▶️ 🎫 cl-2.crm.blackhat-eu.day2@dinis (gen 2): reading wrap.md, then follow-up drafts' (get_session 16:06 UTC)",
   "generation_and_parent": "ok: gen 2; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json says; created 16:01:16Z, started_at 16:01Z; agent.json has no parent field (J1)",
@@ -106,17 +105,16 @@
   "compact_hook": "open: no .claude/settings.json at the Site__Agent__CRM root; patch patches/2026-12-09__site-agent-crm__root-compact-hook.patch (6038055) routed to b.maestro for infra (J2; carried)",
   "actions": "not checked: GitHub API scoped to Site__Agent__JML"
  },
- "conditions": [
-  "J2: setup.json compact_hook still says the hook is absent; the root hook landed in 55b1d92 (16:08:16): write it present (file .claude/settings.json, runs tools/after-compact.sh)."
- ],
+ "conditions": [],
  "guidance": [
   "G1: gen 1 is archived and reads 43.42 USD, 216,735 tokens of context (get_session 16:07 UTC; its own 15:51 read gave 40.15 USD): put the archive figure in now.md beside it, and give your own first real figure (0.56 USD, 128,552 tokens at 16:06) with pushes and paid tools.",
   "G2: your first 'date -u' line in now.md (16:01) is right; keep every later time from date -u.",
   "G3: gen 1's swap commit 437220b names a model in its co-author line; it cannot be changed, so write the neutral wording from here on.",
   "G4: now.md has a '16:10 UTC' line but 84ce71b is 16:09:00 and 4094a7a 16:08:01: a time ahead of its commit; write the commit's time from date -u.",
-  "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
+  "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug.",
+  "G6: setup.json updated_at and agent.json updated still read 16:05Z though setup.json changed at 16:19:02: bump updated_at to the last edit."
  ],
  "follow_up": "",
- "rechecked_at": "2026-12-09T16:15Z",
- "recheck": "second re-check, Site__Agent__CRM 9a65bc1: no change to J2: setup.json compact_hook still says 'none ... yet' (updated_at 16:05Z; the area's last commit 1b940d4 16:12:11 did not touch it); the root hook is in (55b1d92); G4 (now.md '16:10 UTC' line against 84ce71b at 16:09:00) and G5 (private person in a path in now.md) unchanged; 1b940d4 signed by gen 2's key."
+ "rechecked_at": "2026-12-09T16:20Z",
+ "recheck": "third look, by clone, Site__Agent__CRM 8ec038c (16:19:02): J2 met (setup.json compact_hook 'present', hook 55b1d92); G4 met (the ahead time corrected); G5 met (the private person's name no longer in now.md or restart.md; history not rewritten); 8ec038c signed by gen 2's key; key files unchanged."
 }
