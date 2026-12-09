@@ -60,21 +60,29 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: agent.json has no parent field: add it (cl-2.crm.conductor gen 11, session_01Kw9UwDKYiKJE3HnQsY1KPP), as setup.json has it.",
-    "J2: the SessionStart 'compact' hook at the Site__Agent__CRM root (carried), with Dinis (infra)."
+    "J2: setup.json compact_hook still says the hook is absent; the root hook landed in 55b1d92 (16:08:16): write it present (file .claude/settings.json, runs tools/after-compact.sh)."
    ],
    "guidance": [
     "G1: gen 1 is archived and reads 43.42 USD, 216,735 tokens of context (get_session 16:07 UTC; its own 15:51 read gave 40.15 USD): put the archive figure in now.md beside it, and give your own first real figure (0.56 USD, 128,552 tokens at 16:06) with pushes and paid tools.",
     "G2: your first 'date -u' line in now.md (16:01) is right; keep every later time from date -u.",
-    "G3: gen 1's swap commit 437220b names a model in its co-author line; it cannot be changed, so write the neutral wording from here on."
+    "G3: gen 1's swap commit 437220b names a model in its co-author line; it cannot be changed, so write the neutral wording from here on.",
+    "G4: now.md has a '16:10 UTC' line but 84ce71b is 16:09:00 and 4094a7a 16:08:01: a time ahead of its commit; write the commit's time from date -u.",
+    "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
    ],
-   "follow_up": ""
+   "follow_up": "",
+   "rechecked_at": "2026-12-09T16:11Z",
+   "recheck": "by clone, Site__Agent__CRM 84ce71b (11a6206 head): J1 met (agent.json parent now cl-2.crm.conductor gen 11); G1 met (gen 1's close, 43.42 USD, 216,735 tokens, in now.md). Root hook present (55b1d92, 16:08:16, .claude/settings.json), but setup.json compact_hook still says 'none ... yet' (J2 now a stale line); 4094a7a and 84ce71b signed by gen 2's key; the key files unchanged.",
+   "guidance_after": [
+    "G4: now.md has a '16:10 UTC' line but 84ce71b is 16:09:00 and 4094a7a 16:08:01: a time ahead of its commit; write the commit's time from date -u.",
+    "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
+   ]
   }
  },
  "current": "gen2",
  "history": [
   "2026-12-09 gen 1 (earlier reviewers): see generations.gen1",
-  "2026-12-09T16:07Z gen 2 (mover): conditions J1 agent.json parent, J2 hook; G1 gen 1 close, G2 times, G3 model name in a commit; by cl-2.jml gen 13"
+  "2026-12-09T16:07Z gen 2 (mover): conditions J1 agent.json parent, J2 hook; G1 gen 1 close, G2 times, G3 model name in a commit; by cl-2.jml gen 13",
+  "2026-12-09T16:11Z gen 2 re-check: J1, G1 met (84ce71b); conditions J2 stale hook line; G4 time ahead, G5 consent; by cl-2.jml gen 13"
  ],
  "agent": "cl-2.crm.blackhat-eu.day2@dinis, gen 2",
  "session": "https://claude.ai/code/session_01Kw9UwDKefdRZq21JE1g6Jo",
@@ -98,13 +106,16 @@
   "actions": "not checked: GitHub API scoped to Site__Agent__JML"
  },
  "conditions": [
-  "J1: agent.json has no parent field: add it (cl-2.crm.conductor gen 11, session_01Kw9UwDKYiKJE3HnQsY1KPP), as setup.json has it.",
-  "J2: the SessionStart 'compact' hook at the Site__Agent__CRM root (carried), with Dinis (infra)."
+  "J2: setup.json compact_hook still says the hook is absent; the root hook landed in 55b1d92 (16:08:16): write it present (file .claude/settings.json, runs tools/after-compact.sh)."
  ],
  "guidance": [
   "G1: gen 1 is archived and reads 43.42 USD, 216,735 tokens of context (get_session 16:07 UTC; its own 15:51 read gave 40.15 USD): put the archive figure in now.md beside it, and give your own first real figure (0.56 USD, 128,552 tokens at 16:06) with pushes and paid tools.",
   "G2: your first 'date -u' line in now.md (16:01) is right; keep every later time from date -u.",
-  "G3: gen 1's swap commit 437220b names a model in its co-author line; it cannot be changed, so write the neutral wording from here on."
+  "G3: gen 1's swap commit 437220b names a model in its co-author line; it cannot be changed, so write the neutral wording from here on.",
+  "G4: now.md has a '16:10 UTC' line but 84ce71b is 16:09:00 and 4094a7a 16:08:01: a time ahead of its commit; write the commit's time from date -u.",
+  "G5: now.md names a private person in a path; make sure consent is on record (CLAUDE.md rule) or use a slug."
  ],
- "follow_up": ""
+ "follow_up": "",
+ "rechecked_at": "2026-12-09T16:11Z",
+ "recheck": "by clone, Site__Agent__CRM 84ce71b (11a6206 head): J1 met (agent.json parent now cl-2.crm.conductor gen 11); G1 met (gen 1's close, 43.42 USD, 216,735 tokens, in now.md). Root hook present (55b1d92, 16:08:16, .claude/settings.json), but setup.json compact_hook still says 'none ... yet' (J2 now a stale line); 4094a7a and 84ce71b signed by gen 2's key; the key files unchanged."
 }
