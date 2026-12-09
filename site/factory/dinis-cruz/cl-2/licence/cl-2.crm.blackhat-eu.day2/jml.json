@@ -6,7 +6,7 @@
  "checked_at": "2026-12-09T10:31Z",
  "asked_by": "cl-2.licence-to-operate gen 13 (send_message 10:31 UTC)",
  "kind": "joiner: started 10:28 UTC 9 Dec by cl-2.crm.conductor gen 9 (Dinis's word in b.maestro gen 14's session, 10:26 UTC, as agent.json quotes it)",
- "at": "Site__Agent__CRM dev c7ca96d (4384952 key, c7ca96d area)",
+ "at": "Site__Agent__CRM dev 026de5a (4384952 key, c7ca96d area, 026de5a J1)",
  "result": "conditions",
  "checked": {
   "name_and_title": "ok: '🟡 🙋 🎫 cl-2.crm.blackhat-eu.day2@dinis (gen 1): 3 questions for Dinis; licence round' (get_session 10:31 UTC)",
@@ -24,7 +24,7 @@
   "actions": "not checked: GitHub API scoped to Site__Agent__JML"
  },
  "conditions": [
-  "J1 (blocks): setup.json's four missing agent.setup/1 fields: licence ({file, commit}, empty until issued), role_file ('role.md next to this file'), compact_hook (its state: none at the CRM root yet), previous_generation (null for gen 1). Model: Site__Agent__JML site/factory/dinis-cruz/cl-2/setup.json.",
+  "J1 (blocks): setup.json's four missing agent.setup/1 fields: licence ({file, commit}, empty until issued), role_file ('role.md next to this file'), compact_hook (its state: none at the CRM root yet), previous_generation (null for gen 1). Model: Site__Agent__JML site/factory/dinis-cruz/cl-2/setup.json. Met 10:34Z: Site__Agent__CRM 026de5a (10:33:56, by its key only).",
   "J2: the SessionStart 'compact' hook at the Site__Agent__CRM root, with Dinis (infra's on his word)."
  ],
  "guidance": [
@@ -32,5 +32,6 @@
   "G2: now.md says 10:30 UTC for the key, but 4384952 is 10:29:35; write the time of the event, from date -u, never later than it.",
   "G3: restart.md step 2 has each generation publish its own key alone; for a recycle the outgoing generation publishes the new key in place and retires its own to site/keys/retired/cl-2.crm.blackhat-eu.day2-gen<n>.json, signed by its key, as the other cl-2 agents do."
  ],
- "follow_up": ""
+ "follow_up": "10:34Z re-check of 026de5a: J1 met (all agent.setup/1 fields present: licence empty, role_file, compact_hook names patch 6038055 routed to b.maestro for infra, previous_generation null). G1 to G3 taken (cost line from get_session; key time 10:29 UTC; restart.md step 2 in-place swap and retired path). Note: setup.json updated_at still 10:30Z after the 10:33 change (not ahead; move it at the next change). Only J2 (CRM root compact hook) open, so the result stays 'conditions'.",
+ "rechecked_at": "2026-12-09T10:34Z"
 }
