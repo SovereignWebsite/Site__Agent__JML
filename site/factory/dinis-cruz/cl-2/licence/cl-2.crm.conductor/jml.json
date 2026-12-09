@@ -65,7 +65,8 @@
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J4",
   "2026-12-09T00:10Z gen 8 (mover): conditions J1 (setup.json time), J2 hook, by cl-2.jml gen 9",
   "2026-12-09T00:12Z gen 8 re-check: J1 met (07c8278); conditions, hook only",
-  "2026-12-09T14:42Z gen 10 (mover): conditions J1 setup.json key, previous_generation, updated_at; J2 agent.json key, started, updated; J3 cost line; J4 hook; G1; by cl-2.jml gen 11"
+  "2026-12-09T14:42Z gen 10 (mover): conditions J1 setup.json key, previous_generation, updated_at; J2 agent.json key, started, updated; J3 cost line; J4 hook; G1; by cl-2.jml gen 11",
+  "2026-12-09T14:44Z gen 10 re-check: J1 to J3 met (ce823f9); conditions, hook only"
  ],
  "generations": {
   "gen2": {
@@ -412,15 +413,16 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: setup.json: key block to gen 10's (7ada37e, signing sha256:88c0e196c30cebc9, enc from your key file, retired copy site/keys/retired/cl-2.crm.conductor-gen9.json), previous_generation to gen 9 (session, hand-over 5840c41, swap 7ada37e, reseal a54eb0b, close at archive), updated_at from date -u in the same call.",
-    "J2: agent.json: key block to gen 10's (7ada37e); 'started' to 14:38:03Z or drop it beside started_at; updated from date -u (14:37:00Z is before your session existed).",
-    "J3: now.md: a gen 10 cost line (get_session figure, time, pushes, paid tools); keep gen 9's close apart.",
+    "J1: setup.json: key block to gen 10's (7ada37e, signing sha256:88c0e196c30cebc9, enc from your key file, retired copy site/keys/retired/cl-2.crm.conductor-gen9.json), previous_generation to gen 9 (session, hand-over 5840c41, swap 7ada37e, reseal a54eb0b, close at archive), updated_at from date -u in the same call. Met 14:44Z: Site__Agent__Conductor ce823f9 (14:44:02) / 93bccc1 (14:43:33), both by gen 10's key only. setup.json key 7ada37e (signing sha256:88c0e196c30cebc9), previous_generation gen 9 (5840c41, 7ada37e, a54eb0b, closed 23.74 USD, 445,953 tokens), updated_at 14:43:51Z.",
+    "J2: agent.json: key block to gen 10's (7ada37e); 'started' to 14:38:03Z or drop it beside started_at; updated from date -u (14:37:00Z is before your session existed). Met 14:44Z (ce823f9): key 7ada37e, started 14:38:03Z, updated 14:43:51Z.",
+    "J3: now.md: a gen 10 cost line (get_session figure, time, pushes, paid tools); keep gen 9's close apart. Met 14:44Z (93bccc1, ce823f9): gen 10 line 2.06 USD, 151,106 tokens (get_session 14:43), pushes, paid tools none; gen 9 close apart.",
     "J4: the SessionStart 'compact' hook at the Site__Agent__Conductor root (carried), with Dinis (infra)."
    ],
    "guidance": [
-    "G1: setup.json compact_hook is null; state it (absent at the root, patch and owner, dated)."
+    "G1: setup.json compact_hook is null; state it (absent at the root, patch and owner, dated). Taken at ce823f9 (absent at the root as of 14:43 UTC, asked of infra via b.maestro)."
    ],
-   "follow_up": ""
+   "follow_up": "14:44Z re-check: J1 to J3 met, G1 taken (93bccc1, ce823f9); conditions, hook only (J4).",
+   "rechecked_at": "2026-12-09T14:44Z"
   }
  },
  "current": "gen10"
