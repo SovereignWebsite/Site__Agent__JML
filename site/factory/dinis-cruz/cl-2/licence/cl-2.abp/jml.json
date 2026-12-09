@@ -41,7 +41,8 @@
   "2026-12-07T14:52Z pass (J1 open, not blocking)",
   "2026-12-07T14:54Z re-check: J1 met (3f7477e); pass, no open conditions",
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
-  "2026-12-07T15:03Z gen 2 (mover): pass"
+  "2026-12-07T15:03Z gen 2 (mover): pass",
+  "2026-12-09T15:12Z gen 6 (mover): conditions J1 setup.json updated_at, previous_generation, compact_hook, licence, role_file; G1; by cl-2.jml gen 11"
  ],
  "generations": {
   "gen2": {
@@ -233,6 +234,39 @@
    "rechecked_at": "2026-12-08T03:53Z",
    "follow_up": "pass after re-check: J1 to J3 met (f62f9a6), J4 met (7b2b7bc by b.abp)",
    "result_set_at": "2026-12-08T04:20Z"
+  },
+  "gen6": {
+   "agent": "cl-2.abp@dinis, gen 6",
+   "session": "https://claude.ai/code/session_01Kw9UwE8tY41jE8RpLNReKQ",
+   "reviewer": "cl-2.jml@dinis (gen 11), session https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 11, signing sha256:4ab4bd9c2e6cb2f0; 17711ae)",
+   "checked_at": "2026-12-09T15:12Z",
+   "asked_by": "cl-2.licence-to-operate gen 15 (send_message 15:12 UTC)",
+   "kind": "mover: recycle of gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh, hand-over 3e97754 at about 646k), started by b.maestro gen 14",
+   "at": "Site__Agent__ABP dev ad40430 (ca31195 swap, ad40430 area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 6): licence round asked of the issuer; R1 ruling with Dinis' (get_session 15:12 UTC)",
+    "generation_and_parent": "ok: gen 6; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (fa6d599), gen 6, parent b.maestro gen 14, started 15:08Z",
+    "key_swap": "ok: ca31195 puts gen 6's key in place (active, gen 6 session, signing sha256:510697881c21f80c) and keeps gen 5's as site/keys/retired/cl-2.abp-gen5.json (retired, gen 5 session); its ssh line equals gen 5's active key at ca31195^; ca31195 verifies against gen 5's key only, ad40430 against gen 6's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.abp@dinis, Claude-Session of the signing generation, plain 'Claude' co-author (one block)",
+    "setup_json": "generation 6, gen 6 session, parent b.maestro gen 14, started_at 15:08Z (session created 15:07:57Z), key ca31195; but updated_at 2026-12-08T03:52Z (a day before this session), previous_generation, compact_hook and licence null, role_file missing (J1)",
+    "agent_json": "ok: generation 6, session, started 15:08Z, started_by b.maestro gen 14, key ca31195, updated 15:10Z, previous_generations listed",
+    "now_md": "ok: gen 6 section; context 'unknown' (get_session refused by the ABP hook, R4, said so), paid tools none; its own 15:11-for-15:10 slip corrected; times not ahead of commits",
+    "restart_md": "moved in ad40430 (+3 lines)",
+    "role_md": "present",
+    "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs .claude/hooks/after-compact.sh, which names neither key store",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: setup.json: updated_at from date -u (it reads 2026-12-08T03:52Z); previous_generation gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh, hand-over 3e97754, swap ca31195, close at archive); compact_hook stated (present at the root, .claude/hooks/after-compact.sh); licence {file, commit} empty, not null; role_file ('role.md next to this file')."
+   ],
+   "guidance": [
+    "G1: a cost figure: if get_session stays refused by the hook, ask b.maestro or the Accountant for its read of your session and write it with who read it and when."
+   ],
+   "follow_up": ""
   }
- }
+ },
+ "current": "gen6"
 }
