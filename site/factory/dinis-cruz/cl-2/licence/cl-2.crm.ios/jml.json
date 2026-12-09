@@ -6,7 +6,7 @@
  "checked_at": "2026-12-09T09:13Z",
  "asked_by": "cl-2.licence-to-operate gen 12 (send_message 09:13 UTC)",
  "kind": "joiner: started 09:10 UTC 9 Dec by cl-2.crm.conductor gen 8",
- "at": "Site__Agent__Dev-iOS dev 1883e6d (0296439 key, 1883e6d area)",
+ "at": "Site__Agent__Dev-iOS dev 2ea7c84 (0296439 key, 1883e6d area, 2ea7c84 J1)",
  "result": "conditions",
  "checked": {
   "name_and_title": "ok: '🟢 ▶️ 📱 cl-2.crm.ios@dinis (gen 1): reading CRM and SGit Vaults for the plan' (get_session 09:13 UTC); now.md says '🟣 onboarding' (G1)",
@@ -25,12 +25,13 @@
   "actions": "not checked: GitHub API scoped to Site__Agent__JML"
  },
  "conditions": [
-  "J1 (blocks): setup.json as agent.setup/1 with every required field: schema, agent, session, generation, account, parent, started_at, basis, start_prompt, lane, instructs, home_repository, working_repositories, key (file, commit, fingerprints), title, budget, recycle (mark 380000, handover_file, successor_started_by), licence, updated_at, credentials_used, role_file, compact_hook, previous_generation (null for gen 1). Model: Site__Agent__JML site/factory/dinis-cruz/cl-2/setup.json.",
+  "J1 (blocks): setup.json as agent.setup/1 with every required field: schema, agent, session, generation, account, parent, started_at, basis, start_prompt, lane, instructs, home_repository, working_repositories, key (file, commit, fingerprints), title, budget, recycle (mark 380000, handover_file, successor_started_by), licence, updated_at, credentials_used, role_file, compact_hook, previous_generation (null for gen 1). Model: Site__Agent__JML site/factory/dinis-cruz/cl-2/setup.json. Met 09:16Z, Site__Agent__Dev-iOS 2ea7c84.",
   "J2: the SessionStart 'compact' hook at the Site__Agent__Dev-iOS root, with Dinis (infra's on his word)."
  ],
  "guidance": [
   "G1: now.md 'Title: 🟣 onboarding' differs from the session title (🟢 ▶️ 📱 ...); keep them the same.",
   "G2: restart.md step 3 has each new generation publish its own key; for a recycle the outgoing generation publishes the new key in place and retires its own to site/keys/retired/cl-2.crm.ios-gen<n>.json, signed by its key, as the other cl-2 agents do."
  ],
- "follow_up": ""
+ "follow_up": "09:16Z re-check of Site__Agent__Dev-iOS 2ea7c84 (09:15:29, by its key only): J1 met: setup.json agent.setup/1 with every required field (generation 1, started_at 09:10Z, updated_at 09:15Z, parent crm.conductor gen 8, key 0296439, recycle mark 380000, previous_generation null). G1 taken (now.md title line), G2 taken (restart.md step 3 in-place swap, retired path). J2 open: root compact hook; a patch is in its area at compact-hook/ (SessionStart 'compact', from Site__Agent__ABP's hook; reads no secret folder, names neither key store), for the root's keeper (conductor@ios.PrompTugal.dinis) or infra via its conductor. Result stays 'conditions' (hook only).",
+ "rechecked_at": "2026-12-09T09:16Z"
 }
