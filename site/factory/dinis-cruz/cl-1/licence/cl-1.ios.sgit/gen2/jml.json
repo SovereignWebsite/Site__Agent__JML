@@ -9,7 +9,7 @@
  "asked_by": "cl-1.jml gen 2 (set-up review of a gen 2 joiner on account A)",
  "record_place": "draft; to be kept in Site__Agent__JML site/factory/dinis-cruz/cl-1/licence/cl-1.ios.sgit/",
  "repository_checked": "voicedebrief/VoiceDebrief__App__iOS branch work/sgit-ios-cell at 4485724 (clone depth 50, no credentials; dev at 9c1216a by ls-remote); Site__Agent__Maestro__Claude__1 dev at b4be308 for registration; SovereignWebsite__IaC team/keys.json dev (raw, unauthenticated, 109 entries); SovereignWebsite/AgileCell__App__SGit-iOS dev at 687f213 (ls-remote only); get_session and list_events (user and assistant) of the session, read as data",
- "result": "conditions",
+ "result": "pass",
  "result_note": "Re-check 9 Dec: home, own key and an area now exist (IS1, IS2 met in the home). Still blocking: no setup.json and no cost line (IS3), role.md lacks the labelled Do/Never/Wrong session form and the 8.1 line (IS4), and the area sits at the account folder root instead of a role folder beside cl-1.ios.crm (IS9).",
  "checked": {
   "name": "ok: cl-1.ios.sgit@dinis, area-first form <account>.<area>.<role>@<owner> (2.1)",
@@ -104,7 +104,11 @@
  ],
  "history": [
   "2026-12-08T11:12Z fail (IS1 to IS4 blocking; IS5 to IS8 not), draft by cl-1.jml gen 2",
-  "2026-12-09T09:54Z conditions (IS1, IS2 met in the home; IS3, IS4, IS9 blocking; IS5, IS7, IS10 open, IS8 partly), re-check by cl-1.jml gen 2"
+  "2026-12-09T09:54Z conditions (IS1, IS2 met in the home; IS3, IS4, IS9 blocking; IS5, IS7, IS10 open, IS8 partly), re-check by cl-1.jml gen 2",
+  {
+   "at": "2026-12-09T09:58Z",
+   "what": "re-check at 7ff3f28: IS3, IS4, IS9 met; result pass"
+  }
  ],
  "follow_up": {
   "checked_at": "2026-12-09T09:54Z",
@@ -190,5 +194,10 @@
    "IS9"
   ],
   "reviewer_spot_check": "2026-12-09T09:55Z: cl-1.jml re-verified 7fc7fe7 (adds only site/keys/cl-1.ios.sgit.json) and 786e253 against that key; area holds agent.json, now.md, restart.md, role.md (no setup.json); role.md has no memory line (part of IS4)."
+ },
+ "follow_up_2": {
+  "checked_at": "2026-12-09T09:58Z",
+  "commit": "Site__Agent__Dev-iOS 7ff3f28 (verifies against site/keys/cl-1.ios.sgit.json, Agent: trailer)",
+  "result": "pass; IS3 met (ios-sgit/setup.json with basis, home then working repositories, budget, recycle as a session Dinis works in with reread list, 8.1, memory; cost line in now.md); IS4 met (role.md Do, Never with 8.1 and no starting or archiving sessions, Wrong session with owners and licence questions to cl-1.maestro, decisions-first, memory line verbatim); IS9 met (area site/factory/dinis-cruz/cl-1/ios-sgit/, cl-1/README.md lists ios-sgit and ios-crm, account-a/README.md points there). Open, not blocking: IS5 times (agent.json 'updated' 10:00Z on a commit made 09:57:24Z), IS7 old owner name, IS8 title to 🟢 now set-up is done, IS10 VoiceDebrief commits: Agent: trailers from now on (its word); setup.json basis 'when' 2026-12-07 while the home words are 8 Dec; session sources order (cl-1.maestro)."
  }
 }
