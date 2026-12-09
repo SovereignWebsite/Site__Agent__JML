@@ -17,7 +17,7 @@
   "fingerprint": "sha256:014d94dfb7c85e4b"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "gen 13 working (Sonnet; no recycling, compacts): area moved; open: JML of cl-2.crm.llm-dev gen 8",
+ "state": "gen 13 working (no recycling, compacts): area moved; open: JML of cl-2.crm.llm-dev gen 8",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",

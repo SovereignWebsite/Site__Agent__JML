@@ -54,7 +54,7 @@
   "paid_tools": "none",
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
   "cost_line": "now.md",
-  "model": "sonnet (get_session session_context.model); no model name in other pushed files"
+  "model": "as configured and served: read from get_session (no model name in pushed files)"
  },
  "recycle": {
   "rule": "NO RECYCLING: no hand-over at 380k; Claude's autocompaction does the work",

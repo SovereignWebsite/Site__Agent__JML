@@ -11,7 +11,7 @@
  "checked": {
   "name_and_title": "ok: '🟢 ▶️ 🧠 cl-2.crm.llm-dev@dinis (gen 8): R38-4a (Q17, security link checks)' (get_session 15:32 UTC); now.md quotes '(Q17, review findings)' (G2)",
   "generation_and_parent": "ok: gen 8; parent_session_id session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10), as setup.json and agent.json say",
-  "model": "noted: get_session reads opus (configured and served); the move to Sonnet in b.maestro's word names the licence agents; not a finding",
+  "model": "noted: get_session names a different model from the licence agents' (the 9 Dec 15:27 UTC move covers the licence agents only); not a finding",
   "registration": "not found: no row for gen 8 in Site__Agent__Maestro account-b/sessions.json at 467fc12 (J2, for b.maestro; may be only a lag)",
   "key_swap": "ok: 6b4e7fd puts gen 8's key in place (active, gen 8 session, signing sha256:82c7ee927fc20e89, enc sha256:cbf6df2066d6247f) and keeps gen 7's as site/keys/retired/cl-2.crm.llm-dev-gen7.json (retired, gen 7 session); its ssh line equals gen 7's active key at 6b4e7fd^; 6b4e7fd verifies against gen 7's key only, 9a3be51 against gen 8's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
   "trailers": "ok: Agent: cl-2.crm.llm-dev@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
@@ -271,7 +271,7 @@
    "checked": {
     "name_and_title": "ok: '🟢 ▶️ 🧠 cl-2.crm.llm-dev@dinis (gen 8): R38-4a (Q17, security link checks)' (get_session 15:32 UTC); now.md quotes '(Q17, review findings)' (G2)",
     "generation_and_parent": "ok: gen 8; parent_session_id session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10), as setup.json and agent.json say",
-    "model": "noted: get_session reads opus (configured and served); the move to Sonnet in b.maestro's word names the licence agents; not a finding",
+    "model": "noted: get_session names a different model from the licence agents' (the 9 Dec 15:27 UTC move covers the licence agents only); not a finding",
     "registration": "not found: no row for gen 8 in Site__Agent__Maestro account-b/sessions.json at 467fc12 (J2, for b.maestro; may be only a lag)",
     "key_swap": "ok: 6b4e7fd puts gen 8's key in place (active, gen 8 session, signing sha256:82c7ee927fc20e89, enc sha256:cbf6df2066d6247f) and keeps gen 7's as site/keys/retired/cl-2.crm.llm-dev-gen7.json (retired, gen 7 session); its ssh line equals gen 7's active key at 6b4e7fd^; 6b4e7fd verifies against gen 7's key only, 9a3be51 against gen 8's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
     "trailers": "ok: Agent: cl-2.crm.llm-dev@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
