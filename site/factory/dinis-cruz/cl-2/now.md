@@ -9,6 +9,7 @@
 - 14:31 UTC: JML of cl-2.licence-to-operate gen 14 (mover; the new issuer): pass; G1 gen 13 close at archive (licence/cl-2.licence-to-operate/jml.json, generations.gen14).
 - 14:32 UTC: my round opened by cl-2.licence-to-operate gen 14 (Licence-to-Operate 33b9637); issue gate: root compact hook.
 - 14:33 UTC: JML of cl-2.accountant gen 9 (mover): conditions J1 hook, J2 setup.json licence, role_file, compact_hook; G1 agent.json previous_generation (licence/cl-2.accountant/jml.json, generations.gen9).
+- 14:33 UTC: ABP conditions, R1 only (Site__Agent__ABP 328ba35): Dinis's lane word in this session, asked. Security pass (Site__Agent__Security 3c2b72b); G1 agent.json started_at, G2 setup.json compact_hook dated: both taken here.
 - Next: my licence round with cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.ios, crm.conductor, crm.blackhat-eu.day2, crm.gmail, crm.qa, crm.outreach, crm.designer, crm.llm-dev); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR, from 00:30 UTC 9 Dec 2026)

@@ -35,12 +35,13 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-09T14:29Z",
+ "updated": "2026-12-09T14:33Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
   "generation": 10,
   "session": "https://claude.ai/code/session_01Kw9UwCTNiwjSMzEuRBQTpR",
   "hand_over": "1c4c4ef (corrected a3b7ab1)",
   "key_retired": "site/keys/retired/cl-2.jml-gen10.json (17711ae)"
- }
+ },
+ "started_at": "2026-12-09T14:26Z"
 }

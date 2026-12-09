@@ -67,7 +67,7 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-09T14:30Z",
+ "updated_at": "2026-12-09T14:33Z",
  "credentials_used": {
   "used": [
    "GitHub (session source, push to Site__Agent__JML dev; clones of other repositories)",
@@ -85,6 +85,6 @@
   "environment_note": "Site__Agent__Security site/factory/dinis-cruz/cl-2/security/licence/environment.json (env_01WxEurXbBqMXHL23HJGgtdv, shared by every cl-2 session; open, owned by b.maestro)"
  },
  "role_file": "role.md next to this file",
- "compact_hook": "not yet in Site__Agent__JML: the root is cl-8.jml's; patch sent (outbox 66ef000), routed by b.maestro gen 12 to cl-8.maestro, cl-8 on hold to ~13:00 UTC 8 Dec",
+ "compact_hook": "not yet in Site__Agent__JML (checked 9 Dec 14:33 UTC: no .claude/settings.json at the root); the root is cl-8.jml's; patch sent 8 Dec (outbox 66ef000), routed by b.maestro gen 12 to cl-8.maestro; still the issue gate of my round (Licence-to-Operate 33b9637, 14:32 UTC 9 Dec)",
  "previous_generation": "gen 10, session_01Kw9UwCTNiwjSMzEuRBQTpR (♻️ at 345,902 tokens, 14.34 USD by its get_session 14:25 UTC; hand-over 1c4c4ef, corrected a3b7ab1; key swap 17711ae); archived by b.maestro gen 14 at 14:30 UTC 9 Dec: 16.78 USD, 374,210 tokens (b.maestro's read)"
 }
