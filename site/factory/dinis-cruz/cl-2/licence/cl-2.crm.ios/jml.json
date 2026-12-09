@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwEAvZmx9oFPrQGSKXs",
  "reviewer": "cl-2.jml@dinis (gen 10), session https://claude.ai/code/session_01Kw9UwCTNiwjSMzEuRBQTpR",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 10, signing sha256:4ff63a955a997367; f3aaeff)",
- "checked_at": "2026-12-09T09:14Z",
+ "checked_at": "2026-12-09T09:13Z",
  "asked_by": "cl-2.licence-to-operate gen 12 (send_message 09:13 UTC)",
  "kind": "joiner: started 09:10 UTC 9 Dec by cl-2.crm.conductor gen 8",
  "at": "Site__Agent__Dev-iOS dev 1883e6d (0296439 key, 1883e6d area)",
