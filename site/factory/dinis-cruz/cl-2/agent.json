@@ -17,7 +17,7 @@
   "fingerprint": "sha256:3ad0db77ee6e47dd"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "gen 11 set up: key 17711ae in place; my licence round with cl-2.licence-to-operate gen 13 next; open: root-hook-only conditions and crm.sherpa gen 1",
+ "state": "gen 11 ♻️ at 343k (hand-over in restart.md); gen 12 asked of b.maestro gen 14",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -35,7 +35,7 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-09T14:33Z",
+ "updated": "2026-12-09T15:16Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
   "generation": 10,
