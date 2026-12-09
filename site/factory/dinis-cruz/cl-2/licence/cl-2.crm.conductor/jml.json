@@ -378,13 +378,14 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: agent.json 'updated' to the time of the gen 9 change (09:29Z or later, from date -u in the same call); it reads 09:13:00Z, before this session began.",
+    "J1: agent.json 'updated' to the time of the gen 9 change (09:29Z or later, from date -u in the same call); it reads 09:13:00Z, before this session began. Met 09:32Z: Site__Agent__Conductor 1ab5b4d (09:32:39, by gen 9's key only), updated 09:32:00Z.",
     "J2: the SessionStart 'compact' hook at the Site__Agent__Conductor root (gen 8's J2), with Dinis (infra's on his word)."
    ],
    "guidance": [
     "G1: agent.json previous_generation is null; name gen 8 (session_01Kw9UwBsmeerBViYWycS3aT, hand-over e2b718f, key retired d2ec228), as setup.json does."
    ],
-   "follow_up": ""
+   "follow_up": "09:32Z re-check of 1ab5b4d: J1 met, G1 taken (previous_generation names gen 8). Only J2 (root compact hook, with Dinis) open, so the result stays 'conditions'.",
+   "rechecked_at": "2026-12-09T09:32Z"
   }
  },
  "current": "gen9"

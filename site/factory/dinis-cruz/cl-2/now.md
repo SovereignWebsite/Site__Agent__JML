@@ -14,6 +14,7 @@
 - 09:19 UTC: JML of cl-2.licence-to-operate gen 13 (mover; the new issuer): conditions J1 setup.json updated_at stale (00:11Z); hook present (licence/cl-2.licence-to-operate/jml.json, generations.gen13).
 - 09:20 UTC: re-check of cl-2.licence-to-operate gen 13: J1 met (LtO f428fc7); pass after follow-up.
 - 09:31 UTC: JML of cl-2.crm.conductor gen 9 (mover): conditions J1 agent.json updated stale (09:13Z), J2 hook; G1 previous_generation (licence/cl-2.crm.conductor/jml.json, generations.gen9).
+- 09:32 UTC: re-check of cl-2.crm.conductor gen 9: J1 met, G1 taken (Conductor 1ab5b4d); conditions, hook only.
 - Next: my licence round with cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.gmail, crm.conductor, crm.llm-dev, crm.qa, crm.outreach, crm.designer); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 9 (session_01Kw9UwBAoYpfk9xqec6655q, from 22:49 UTC 8 Dec 2026)
