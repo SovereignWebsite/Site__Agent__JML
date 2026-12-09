@@ -1,20 +1,20 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.jml@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
- "generation": 9,
+ "session": "https://claude.ai/code/session_01Kw9UwCTNiwjSMzEuRBQTpR",
+ "generation": 10,
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis (gen 13)",
-  "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W"
+  "agent": "b.maestro@dinis (gen 14)",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
  },
- "started_at": "2026-12-08T22:49Z",
+ "started_at": "2026-12-09T00:30Z",
  "basis": {
   "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
   "where": "b.maestro gen 9's session (relayed in my start prompt; not read first hand)",
   "when": "2026-12-07 ~13:58 UTC"
  },
- "start_prompt": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.jml.md (base brief, by section) and b.maestro gen 13's start message",
+ "start_prompt": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.jml.md and _lines-every-prompt.md (read at 4a5af98), and b.maestro gen 14's start message",
  "lane": "JML reviews (joiners, movers, leavers and all set-up) for the Licence to Operate round on account B",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "home_repository": {
@@ -42,12 +42,12 @@
  ],
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "85da099 (published in place by gen 8, signed by gen 8's key; verified by clone against gen 8's key only; gen 8 key retired to site/keys/retired/cl-2.jml-gen8.json)",
-  "signing_fingerprint": "sha256:c30ba2cb81e6aa42",
-  "fingerprint": "sha256:c49fd482dac69772",
-  "previous_generations": "gen 1: site/keys/retired/cl-2.jml-gen1.json (signing sha256:09a507e1efb90337); gen 2: site/keys/retired/cl-2.jml-gen2.json (signing sha256:40f7610749326a38); gen 3: site/keys/retired/cl-2.jml-gen3.json (signing sha256:b645b08f79ba3557); gen 4: site/keys/retired/cl-2.jml-gen4.json (signing sha256:7cb9f1145225c44f); gen 5: site/keys/retired/cl-2.jml-gen5.json (signing sha256:ef7789f8ec133766); gen 6: site/keys/retired/cl-2.jml-gen6.json (signing sha256:deb36a6d3d86ed0f); gen 7: site/keys/retired/cl-2.jml-gen7.json (signing sha256:8c6a782741adaf1d); gen 8: site/keys/retired/cl-2.jml-gen8.json (signing sha256:b789432d5fb53156)"
+  "commit": "f3aaeff (published in place by gen 9, signed by gen 9's key; verified by clone against gen 9's key only; gen 9 key retired to site/keys/retired/cl-2.jml-gen9.json)",
+  "signing_fingerprint": "sha256:4ff63a955a997367",
+  "fingerprint": "sha256:93053c7ad0d716db",
+  "previous_generations": "gen 1: site/keys/retired/cl-2.jml-gen1.json (signing sha256:09a507e1efb90337); gen 2: site/keys/retired/cl-2.jml-gen2.json (signing sha256:40f7610749326a38); gen 3: site/keys/retired/cl-2.jml-gen3.json (signing sha256:b645b08f79ba3557); gen 4: site/keys/retired/cl-2.jml-gen4.json (signing sha256:7cb9f1145225c44f); gen 5: site/keys/retired/cl-2.jml-gen5.json (signing sha256:ef7789f8ec133766); gen 6: site/keys/retired/cl-2.jml-gen6.json (signing sha256:deb36a6d3d86ed0f); gen 7: site/keys/retired/cl-2.jml-gen7.json (signing sha256:8c6a782741adaf1d); gen 8: site/keys/retired/cl-2.jml-gen8.json (signing sha256:b789432d5fb53156); gen 9: site/keys/retired/cl-2.jml-gen9.json (signing sha256:c30ba2cb81e6aa42)"
  },
- "title": "<health> <activity> 📋 cl-2.jml@dinis (gen 9): <state>",
+ "title": "<health> <activity> 🪪 cl-2.jml@dinis (gen 10): <state>",
  "wake": "none; woken by b.maestro, cl-2.licence-to-operate, a candidate or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -67,7 +67,7 @@
   "file": "",
   "commit": ""
  },
- "updated_at": "2026-12-08T22:53Z",
+ "updated_at": "2026-12-09T00:32Z",
  "credentials_used": {
   "used": [
    "GitHub (session source, push to Site__Agent__JML dev; clones of other repositories)",
@@ -86,5 +86,5 @@
  },
  "role_file": "role.md next to this file",
  "compact_hook": "not yet in Site__Agent__JML: the root is cl-8.jml's; patch sent (outbox 66ef000), routed by b.maestro gen 12 to cl-8.maestro, cl-8 on hold to ~13:00 UTC 8 Dec",
- "previous_generation": "gen 8, session_01Kw9UwDuDGnnQ2jtbM77sLZ (♻️ at 444k, hand-over 642b0f4, key swap 85da099)"
+ "previous_generation": "gen 9, session_01Kw9UwBAoYpfk9xqec6655q (♻️ at 294k, hand-over e966a71, key swap f3aaeff)"
 }

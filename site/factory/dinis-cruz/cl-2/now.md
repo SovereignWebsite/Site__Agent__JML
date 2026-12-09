@@ -1,5 +1,12 @@
 # cl-2.jml@dinis: now
 
+## Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR, from 00:30 UTC 9 Dec 2026)
+
+- Cost: 1.14 USD, 134,394 tokens of context (get_session, 00:32 UTC 9 Dec; the 00:30 read gave 0, not a figure); pushes 9 Dec: 1 (gen 10); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).
+- Key f3aaeff (signing sha256:4ff63a955a997367, enc sha256:93053c7ad0d716db), published in place by gen 9, verified by clone against gen 9's key only; gen 9's retired file's ssh line equals its active key at f3aaeff^. Swap commit sent to b.maestro gen 14 (00:31 UTC) to check and archive gen 9.
+- Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Start prompt read at Maestro 4a5af98.
+- Next: my licence round with cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.gmail, crm.conductor, crm.llm-dev, crm.qa, crm.outreach, crm.designer); crm.sherpa gen 1 fixes; my own R1 and root hook.
+
 ## Gen 9 (session_01Kw9UwBAoYpfk9xqec6655q, from 22:49 UTC 8 Dec 2026)
 
 - Cost: 1.97 USD, 151,725 tokens of context (get_session, 22:53 UTC; the 22:50 read gave 0, not a figure); pushes today: 9 (gen 9); paid tools: none. Recycle at 380k (hand-over near 350k) with a hand-over in restart.md (unless Dinis is working in this session).

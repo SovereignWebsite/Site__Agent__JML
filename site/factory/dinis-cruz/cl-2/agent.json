@@ -1,23 +1,23 @@
 {
  "agent": "cl-2.jml@dinis",
- "generation": 9,
- "session": "https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
+ "generation": 10,
+ "session": "https://claude.ai/code/session_01Kw9UwCTNiwjSMzEuRBQTpR",
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis (gen 13)",
-  "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W"
+  "agent": "b.maestro@dinis (gen 14)",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
  },
  "reports_to": "b.maestro@dinis",
  "role": "JML reviewer for the Licence to Operate round on account B (one of five sessions: cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues)",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-2.jml.json",
-  "commit": "85da099 (published in place by gen 8, signed by gen 8's key; verified by clone against gen 8's key only; gen 8 key retired to site/keys/retired/cl-2.jml-gen8.json)",
-  "signing_fingerprint": "sha256:c30ba2cb81e6aa42",
-  "fingerprint": "sha256:c49fd482dac69772"
+  "commit": "f3aaeff (published in place by gen 9, signed by gen 9's key; verified by clone against gen 9's key only; gen 9 key retired to site/keys/retired/cl-2.jml-gen9.json)",
+  "signing_fingerprint": "sha256:4ff63a955a997367",
+  "fingerprint": "sha256:93053c7ad0d716db"
  },
  "policy": "I change only this area and site/keys/cl-2.jml.json here; I check and learn, I do not fix or act for a candidate; no broadcasts; never Claude's memory",
- "state": "gen 9 set up: key 85da099 in place; my licence round with cl-2.licence-to-operate gen 11 next; open: root-hook-only conditions and crm.sherpa gen 1",
+ "state": "gen 10 set up: key f3aaeff in place; my licence round with cl-2.licence-to-operate gen 12 next; open: root-hook-only conditions and crm.sherpa gen 1",
  "waiting_on": [
   {
    "what": "my entry in site/factory/index.json (outside my area; patch in outbox/)",
@@ -35,12 +35,12 @@
    "since": "2026-12-08T00:34Z"
   }
  ],
- "updated": "2026-12-08T22:51Z",
+ "updated": "2026-12-09T00:32Z",
  "records": "evidence and decision in licence/<agent>/jml.json here (supporting files in licence/<agent>/evidence/); cl-2.licence-to-operate publishes them, as on account A",
  "previous_generation": {
-  "generation": 8,
-  "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
-  "hand_over": "642b0f4",
-  "key_retired": "site/keys/retired/cl-2.jml-gen8.json (85da099)"
+  "generation": 9,
+  "session": "https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
+  "hand_over": "e966a71",
+  "key_retired": "site/keys/retired/cl-2.jml-gen9.json (f3aaeff)"
  }
 }
