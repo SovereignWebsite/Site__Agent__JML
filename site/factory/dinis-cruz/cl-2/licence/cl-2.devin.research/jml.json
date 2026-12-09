@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwCpTEzPGw73j7NxBaC",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-09T16:19Z",
+ "checked_at": "2026-12-09T16:18Z",
  "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:18 UTC)",
  "kind": "joiner (new agent, gen 1), started by b.maestro gen 14",
  "at": "Site__Agent__Researcher dev 6357b39 (3f828e3 key, 6357b39 area)",
@@ -36,6 +36,6 @@
  ],
  "follow_up": "",
  "history": [
-  "2026-12-09T16:19Z joiner review: conditions J1-J5; by cl-2.jml gen 13"
+  "2026-12-09T16:18Z joiner review: conditions J1-J5; by cl-2.jml gen 13"
  ]
 }
