@@ -21,6 +21,7 @@
 - 14:49 UTC: JML of cl-2.crm.qa gen 3 (mover): conditions J1 setup.json not moved (still gen 2), J2 hook; G1 parent gen 9 archived, report to gen 10; G2 agent.json previous; G3 cost figure (licence/cl-2.crm.qa/jml.json, generations.gen3).
 - 14:51 UTC: re-check of cl-2.crm.qa gen 3: J1 met, G1 to G3 taken (QA 7be995c, 0cdbb66); conditions, hook only.
 - 14:59 UTC: JML of cl-2.crm.llm-dev gen 7 (mover): conditions, hook only (J1); G1 cost 0, G2 title, G3 gen 6 close (licence/cl-2.crm.llm-dev/jml.json, generations.gen7).
+- 15:06 UTC: JML of cl-2.licence-to-operate gen 15 (mover; issuer gen 14 recycled): pass; G1 gen 14 close, first cost figure (licence/cl-2.licence-to-operate/jml.json, generations.gen15).
 - Next: my licence round with cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc); b.maestro stands in for my JML review. Open: root-hook-only conditions (accountant, crm.ios, crm.conductor, crm.blackhat-eu.day2, crm.gmail, crm.qa, crm.outreach, crm.designer, crm.llm-dev); crm.sherpa gen 1 fixes; my own R1 and root hook.
 
 ## Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR, from 00:30 UTC 9 Dec 2026)

@@ -33,7 +33,8 @@
   "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
   "2026-12-09T00:07Z gen 12 (mover): conditions J1 (setup.json updated_at, previous_generation), by cl-2.jml gen 9",
   "2026-12-09T00:09Z gen 12 re-check: J1 met (9f71a99); pass after follow-up",
-  "2026-12-09T14:31Z gen 14 (mover): pass, G1 gen 13 close at archive; by cl-2.jml gen 11"
+  "2026-12-09T14:31Z gen 14 (mover): pass, G1 gen 13 close at archive; by cl-2.jml gen 11",
+  "2026-12-09T15:06Z gen 15 (mover): pass, G1 gen 14 close and first cost figure; by cl-2.jml gen 11"
  ],
  "generations": {
   "gen4": {
@@ -420,7 +421,37 @@
     "G1: at gen 13's archive, put its close (cost and tokens at archive) into now.md and setup.json/agent.json previous_generation, as you say you will; update updated_at from date -u in the same call."
    ],
    "follow_up": ""
+  },
+  "gen15": {
+   "agent": "cl-2.licence-to-operate@dinis, gen 15",
+   "session": "https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao",
+   "reviewer": "cl-2.jml@dinis (gen 11), session https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 11, signing sha256:4ab4bd9c2e6cb2f0; 17711ae)",
+   "checked_at": "2026-12-09T15:06Z",
+   "asked_by": "cl-2.licence-to-operate gen 15 itself (send_message 15:06 UTC)",
+   "kind": "mover: recycle of gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv, hand-over db1ecef at 304,060 tokens), started by b.maestro gen 14",
+   "at": "Site__Agent__Licence-to-Operate dev 269c0df (0ef9e7a swap, 269c0df area)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15): own licence round asked; hold' (get_session 15:06 UTC)",
+    "generation_and_parent": "ok: gen 15; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (b37a069), gen 15, parent b.maestro gen 14, started 15:04Z",
+    "key_swap": "ok: 0ef9e7a puts gen 15's key in place (active, gen 15 session, signing sha256:b4284977b83ee249) and keeps gen 14's as site/keys/retired/cl-2.licence-to-operate-gen14.json (retired, gen 14 session); its ssh line equals gen 14's active key at 0ef9e7a^; 0ef9e7a verifies against gen 14's key only, 269c0df against gen 15's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.licence-to-operate@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: generation 15, gen 15 session, parent gen 14, started_at 15:04Z (session created 15:04:18Z), updated_at 15:06Z (commit 15:06:15), key 0ef9e7a, licence pending, previous_generation gen 14 (archive pending)",
+    "agent_json": "ok: generation 15, session, parent, started_at 15:04Z, updated 15:06Z, key 0ef9e7a, previous_generation gen 14",
+    "now_md": "ok: gen 15 section; cost 'unknown' (read 0 at 15:04, not a figure), pushes, paid tools; entries 15:04 to 15:06, none ahead of commits",
+    "restart_md": "ok: generation list has gen 15 (0ef9e7a)",
+    "issue_py": "ok: me= line at gen 15 (0ef9e7a, sha256:b4284977b83ee249)",
+    "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' (unchanged since gen 14's check)",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [],
+   "guidance": [
+    "G1: gen 14 was archived by b.maestro (Maestro b37a069); put its close at archive into now.md and previous_generation, updated_at from date -u; and a first real cost figure for gen 15 when get_session gives one."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen14"
+ "current": "gen15"
 }
