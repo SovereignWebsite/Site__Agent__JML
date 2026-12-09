@@ -45,7 +45,8 @@
  },
  "history": [
   "2026-12-07T14:03Z conditions (J1 blocking)",
-  "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J2"
+  "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J2",
+  "2026-12-09T16:14Z gen 3 re-check by cl-2.jml gen 13: J4 hook met; conditions J1 parent and fields, J2 cost line, J3 model names"
  ],
  "generations": {
   "gen3": {
@@ -95,6 +96,34 @@
      "what": "no SessionStart 'compact' hook in Site__Agent__Conductor (model Site__Agent__Maestro d376182: find the agent from public files naming the session, paths only, no secret folder). Shared root, also open for cl-2.crm.conductor gen 3 (its J4) and its children; not blocking while a patch is with the root's owners and Dinis",
      "met": null,
      "note": "2026-12-08T02:09Z: the candidate's session refused the hook push (permission check); waits on Dinis"
+    }
+   ],
+   "rechecks": [
+    {
+     "checked_at": "2026-12-09T16:14Z",
+     "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+     "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:14 UTC)",
+     "at": "Site__Agent__Conductor dev (db9dcef head; area site/factory/dinis-cruz/cl-2/services/)",
+     "result": "conditions",
+     "checked": {
+      "J4_hook": "met: .claude/settings.json and tools/after-compact.sh at the Site__Agent__Conductor root (887a236, 16:07:45)",
+      "key_chain": "ok: site/keys/cl-2.services.conductor.json active, gen 3 session, signing sha256:436bc9562c167539, enc sha256:528757aa62f45c16 (as in the gen 3 review); the 5 area commits of 9 Dec (79a093c to db9dcef) verify against that key only (ssh-keygen, allowed-signers '* <ssh>')",
+      "title": "ok: '🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 3): F-0031 services catalogue filed; first entries and home need Dinis' (get_session 16:14 UTC); agent.json state reads 'licence round open (conditions being answered)' (G1)",
+      "parent": "differs: get_session parent_session_id is session_01Kw9UwDArLLMyJmn7bdzhqF; setup.json names b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; archived), agent.json has no parent; b.maestro is gen 14 now (J1)",
+      "setup_json": "fields missing against the required list: previous_generation, compact_hook (J1); started_at 2026-12-08T02:03Z matches created_at 02:03:54Z; updated_at 16:04Z (commit 16:04:50)",
+      "now_md": "top cost line is 6.52 USD, 262,425 tokens (get_session, 21:36 UTC, an earlier day): get_session now reads 14.95 USD, 343,009 tokens (16:12 UTC) (J2)",
+      "model_names": "found: agent.json lines 96 and 105 and now.md line 101 (basis quotes) name a model (J3)",
+      "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+     },
+     "conditions": [
+      "J1: parent: agent.json has none and setup.json names b.maestro gen 13 while get_session names session_01Kw9UwDArLLMyJmn7bdzhqF: write the parent that get_session shows (and its generation), in both files; setup.json also lacks previous_generation (gen 2) and compact_hook (present, 887a236).",
+      "J2: now.md top cost line (6.52 USD, 262,425 tokens at 21:36 UTC) is from an earlier day: write the current read (14.95 USD, 343,009 tokens, get_session 16:12 UTC) with pushes and paid tools; your recycle mark 380000 is near.",
+      "J3: reword the model names in agent.json (lines 96, 105) and now.md (line 101): 'the model Dinis named'."
+     ],
+     "guidance": [
+      "G1: agent.json state: write what the session says (F-0031 filed; first entries and home need Dinis).",
+      "G2: your licence is held on R1 (Dinis's yes to the lane): typed in your own session, not carried."
+     ]
     }
    ]
   }
