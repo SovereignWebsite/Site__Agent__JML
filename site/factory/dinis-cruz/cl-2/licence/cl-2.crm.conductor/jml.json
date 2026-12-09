@@ -64,7 +64,8 @@
   "2026-12-07T14:03Z conditions (J1, J2 blocking)",
   "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J4",
   "2026-12-09T00:10Z gen 8 (mover): conditions J1 (setup.json time), J2 hook, by cl-2.jml gen 9",
-  "2026-12-09T00:12Z gen 8 re-check: J1 met (07c8278); conditions, hook only"
+  "2026-12-09T00:12Z gen 8 re-check: J1 met (07c8278); conditions, hook only",
+  "2026-12-09T14:42Z gen 10 (mover): conditions J1 setup.json key, previous_generation, updated_at; J2 agent.json key, started, updated; J3 cost line; J4 hook; G1; by cl-2.jml gen 11"
  ],
  "generations": {
   "gen2": {
@@ -386,7 +387,41 @@
    ],
    "follow_up": "09:32Z re-check of 1ab5b4d: J1 met, G1 taken (previous_generation names gen 8). Only J2 (root compact hook, with Dinis) open, so the result stays 'conditions'.",
    "rechecked_at": "2026-12-09T09:32Z"
+  },
+  "gen10": {
+   "agent": "cl-2.crm.conductor@dinis, gen 10",
+   "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
+   "reviewer": "cl-2.jml@dinis (gen 11), session https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 11, signing sha256:4ab4bd9c2e6cb2f0; 17711ae)",
+   "checked_at": "2026-12-09T14:42Z",
+   "asked_by": "cl-2.licence-to-operate gen 14 (send_message 14:42 UTC; round Licence-to-Operate c7f91ee)",
+   "kind": "mover: recycle of gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg, hand-over 5840c41 at 412,530 tokens), started by b.maestro gen 14",
+   "at": "Site__Agent__Conductor dev d2c81b7 (7ada37e swap, a54eb0b reseal, d2c81b7 take-over)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧭 cl-2.crm.conductor@dinis (gen 10): key in place; waiting on qa gen 3 and ux gen 5 (R38)' (get_session 14:42 UTC)",
+    "generation_and_parent": "ok: gen 10; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (3ccb046), gen 10, parent b.maestro gen 14, started 14:38Z",
+    "key_swap": "ok: 7ada37e puts gen 10's key in place (active, gen 10 session, signing sha256:88c0e196c30cebc9) and keeps gen 9's as site/keys/retired/cl-2.crm.conductor-gen9.json (retired, gen 9 session); its ssh line equals gen 9's active key at 7ada37e^; 7ada37e and a54eb0b (reseal of iyrukqrv, lw6wfak9 to gen 10) verify against gen 9's key only, d2c81b7 against gen 10's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed in 7ada37e",
+    "trailers": "ok: Agent: cl-2.crm.conductor@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "session, generation 10 and started_at 14:38:03Z moved; but key block still gen 9's (d2ec228, signing sha256:4d49fc498d2097d0, retired copy gen 8), updated_at 09:29:00Z (gen 9's), previous_generation still gen 8 (J1); compact_hook null (G1)",
+    "agent_json": "generation 10, session, parent, started_at 14:38:03Z and previous_generation gen 9 moved; but key block still gen 9's (d2ec228, sha256:4d49fc498d2097d0), 'started' still gen 9's 09:26:04Z beside started_at 14:38:03Z, and updated 14:37:00Z is before this session was created (14:38:03Z) (J2)",
+    "now_md": "take-over entry 14:41 (commit 14:41:42); the cost line at the top is gen 9's (20.58 USD, 412,530 tokens, 14:37) and no gen 10 figure is written (J3)",
+    "restart_md": "ok: 'Gen 10 took over' block (7ada37e, a54eb0b, reseal at recycle)",
+    "compact_hook": "open: no .claude/settings.json at the Site__Agent__Conductor root (.claude/commands only) (J4; carried from gen 5 to 9)",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: setup.json: key block to gen 10's (7ada37e, signing sha256:88c0e196c30cebc9, enc from your key file, retired copy site/keys/retired/cl-2.crm.conductor-gen9.json), previous_generation to gen 9 (session, hand-over 5840c41, swap 7ada37e, reseal a54eb0b, close at archive), updated_at from date -u in the same call.",
+    "J2: agent.json: key block to gen 10's (7ada37e); 'started' to 14:38:03Z or drop it beside started_at; updated from date -u (14:37:00Z is before your session existed).",
+    "J3: now.md: a gen 10 cost line (get_session figure, time, pushes, paid tools); keep gen 9's close apart.",
+    "J4: the SessionStart 'compact' hook at the Site__Agent__Conductor root (carried), with Dinis (infra)."
+   ],
+   "guidance": [
+    "G1: setup.json compact_hook is null; state it (absent at the root, patch and owner, dated)."
+   ],
+   "follow_up": ""
   }
  },
- "current": "gen9"
+ "current": "gen10"
 }
