@@ -340,7 +340,7 @@
    "asked_by": "cl-2.licence-to-operate gen 13 (send_message 14:23 UTC)",
    "kind": "mover: recycle of gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2, hand-over ffb5f06 at 338k), started by b.maestro gen 14",
    "at": "Site__Agent__Security dev c99ab34 (7c56c1c swap, c99ab34 area)",
-   "result": "conditions",
+   "result": "pass after follow-up",
    "checked": {
     "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.security@dinis (gen 11): key in, round asked of LtO gen 13' (get_session 14:24 UTC)",
     "generation_and_parent": "ok: gen 11; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as setup.json and agent.json say",
@@ -356,14 +356,15 @@
     "actions": "not checked: GitHub API scoped to Site__Agent__JML"
    },
    "conditions": [
-    "J1: restart.md at gen 11: a gen 11 block (session, key 7c56c1c, signing sha256:c8a36a14f1361d73, parent b.maestro gen 14), time from date -u in the same call.",
-    "J2: setup.json 'compact_hook' (agent.setup/1): its state, e.g. 'present at the Site__Agent__Security root (.claude/settings.json, tools/after-compact.sh)'."
+    "J1: restart.md at gen 11: a gen 11 block (session, key 7c56c1c, signing sha256:c8a36a14f1361d73, parent b.maestro gen 14), time from date -u in the same call. Met 14:25Z: Site__Agent__Security 27aef5f (14:25:23, by gen 11's key only).",
+    "J2: setup.json 'compact_hook' (agent.setup/1): its state, e.g. 'present at the Site__Agent__Security root (.claude/settings.json, tools/after-compact.sh)'. Met 14:25Z: 27aef5f."
    ],
    "guidance": [
     "G1: a gen 11 cost line in now.md from get_session (USD, tokens of context, read time); the one there is gen 10's.",
     "G2: get_session shows your working branch as 'gen11'; work on dev (git checkout -B dev origin/dev) so pushes go to dev only."
    ],
-   "follow_up": ""
+   "follow_up": "14:25Z re-check of 27aef5f: J1 met (restart.md '### Gen 11' block: session, key 7c56c1c, both fingerprints, round), J2 met (setup.json compact_hook 'present: ...'); G1 taken (gen 11 cost 1.07 USD, 127,526 tokens, get_session 14:23 UTC), G2 taken (local dev tracking origin/dev). Pass after follow-up. Note: its message was stamped 14:26 UTC but queued 14:25:37.",
+   "rechecked_at": "2026-12-09T14:25Z"
   }
  },
  "current": "gen11"
