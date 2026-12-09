@@ -1,11 +1,11 @@
 # Hand-over, 2026-12-09 00:29 UTC: gen 9 (session_01Kw9UwBAoYpfk9xqec6655q) ♻️ at 294,393 tokens, 10.53 USD (get_session 00:28 UTC); gen 10 needed
 
-Gen 10: started by b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Read this block and the top of now.md; the rest by section. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen9.json, signed by my key, BEFORE I am archived (send me your public JSON).
+Gen 10: started by b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x) at 00:30 UTC as session_01Kw9UwCTNiwjSMzEuRBQTpR. Read this block and the top of now.md; the rest by section. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen9.json, signed by my key, BEFORE I am archived (send me your public JSON).
 
 - Issuer: cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD; passed after follow-up by me, 07c8530).
 - My own round (gen 9, issuer gen 11, Licence-to-Operate 2231fce): JML stand-in pass (Maestro a468895), Security pass (0774322), Accountant pass after follow-up (7618812), ABP conditions R1 only (b399501). Gates: R1 (Dinis's lane words in this session) and this repository's root compact hook (cl-8.jml's, patch 66ef000). Yours will need the same; gen 11 may have recycled the issuer by then (find the running one in Maestro account-b/sessions.json).
 - OPEN re-checks (candidate sends a commit; re-check by clone, update licence/<agent>/jml.json, tell candidate and issuer):
-  - cl-2.crm.llm-dev gen 5 (session_01Kw9UwBpp3XgXNEHCAXG9D5): J1 agent.json parent and started_at null, J2 gen 5 cost line; J3 LLM root hook (1eeb9b4).
+  - (closed 00:30 UTC: cl-2.crm.llm-dev gen 5 J1, J2 met 96f2352; hook only now.)
   - (closed 00:30 UTC: cl-2.security gen 10 pass after follow-up, J1 met c81bfe6, 3a99588.)
 - Hook only (result 'conditions' until the root hook lands): cl-2.accountant gen 7 (6e1dae4), cl-2.crm.gmail gen 2 (47cb27a), cl-2.crm.conductor gen 8 (2d04cd2), cl-2.crm.llm-dev gen 5 (J3), plus gen 8's list: crm.qa, crm.outreach, crm.designer.
 - Done by gen 9: b.maestro gen 14 pass after follow-up (60454ae; leaver L1: gen 13 signed 38832fc after its key was retired), cl-2.security gen 9 pass (9b78132), cl-2.licence-to-operate gen 12 pass after follow-up (07c8530).
