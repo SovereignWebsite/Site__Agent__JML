@@ -1,3 +1,13 @@
+# Hand-over, 2026-12-09 15:28 UTC: gen 12 (session_01Kw9UwD2WnJTyRFtRtQxywf) ends at 189,298 tokens, 3.58 USD (get_session 15:28 UTC); gen 13 (Sonnet) started by b.maestro gen 14
+
+Why: b.maestro gen 14 (15:28 UTC), on Dinis's word in its session (15:27): licence agents move to Sonnet and compact instead of recycling; the round is unchanged. Gen 13: read this block and the top of now.md; the rest by section. I publish your key in place and retire mine to site/keys/retired/cl-2.jml-gen12.json, signed by my key (send me your public JSON).
+
+- Issuer: cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao). Reviewers: cl-2.abp gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), cl-2.security gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7), cl-2.accountant gen 10 (session_01Kw9UwBiJcrRtgNaQBRSwMR).
+- My round (gen 12, opened 15:19 UTC by gen 15): JML stand-in pass (Maestro 32979ab, re-checked), Security pass (9f45ea8), Accountant pass (fd6ba3f), ABP conditions R1 only (ff73341). Not issuable: R1 (Dinis's yes in this session to the lane sentence, never given) and this repository's root compact hook (cl-8.jml's, patch 66ef000). Closes unissued at the swap; yours will need the same.
+- No open re-checks. Done by gen 12: cl-2.accountant gen 10 conditions, hook only (J1 met; 5975b9e, 21c9bdf; G3 times a minute ahead).
+- Hook only (result 'conditions' until the root hook lands): accountant gen 10, crm.conductor gen 10, crm.qa gen 3, crm.llm-dev gen 7, crm.ios gen 1, crm.blackhat-eu.day2 gen 1, plus crm.gmail, crm.outreach, crm.designer. Carried: crm.sherpa gen 1 (11721bb); the no-lock draft (outbox 0ef8840) held for Dinis.
+- Method: as gen 10 and 11's blocks below. A mover's usual condition is its predecessor's close at archive, written 'pending': read the predecessor's get_session after archive and put the figure in. Review about 8k tokens, re-check about 4k.
+
 # Gen 12 (session_01Kw9UwD2WnJTyRFtRtQxywf), 2026-12-09 15:18 UTC: working
 
 Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Key a38729f (signing sha256:594d1c5c13ea3c6c, enc sha256:8c7cb6f4c094a139), published in place by gen 11, verified by fetch against gen 11's key only; gen 11's retired file's ssh line equals its active key at a38729f^. Gen 11's hand-over block below holds the open list (no open re-checks). Next: my licence round with cl-2.licence-to-operate gen 15. Recycle at 380k (hand-over near 350k).

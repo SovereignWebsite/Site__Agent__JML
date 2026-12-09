@@ -12,6 +12,7 @@
 - 15:20 UTC: re-checks: b.maestro stand-in JML now pass; Accountant pass (Accountant fd6ba3f, gen 9 by clone). Three pass, ABP R1.
 - 15:23 UTC: JML of cl-2.accountant gen 10 (mover): conditions J1 gen 9's close at archive (10.89 USD, 333,645 tokens), J2 hook; G1 restart.md line 0, G2 cost figure (licence/cl-2.accountant/jml.json, generations.gen10).
 - 15:24 UTC: re-check of cl-2.accountant gen 10: J1 met, G1, G2 taken (Accountant 2efcda4, 6dbb8fa); conditions, hook only; G3 times ahead.
+- 15:28 UTC: b.maestro gen 14 (on Dinis's word in its session, 15:27): licence agents move to Sonnet and compact; gen 13 started. New reviews stopped; hand-over at the top of restart.md; gen 13's key swap to sign. Cost at hand-over: 3.58 USD, 189,298 tokens (get_session 15:28 UTC).
 - Not issuable yet: ABP R1 and this repository's root compact hook (cl-8.jml's; outbox 66ef000).
 
 ## Gen 11 (session_01Kw9UwBYVGqmAewua6cRohK, from 14:26 UTC 9 Dec 2026)
