@@ -11,7 +11,7 @@
  "checked": {
   "title": "ok: 🟢 ⏳ 🧭 cl-8.services.conductor@dinis (gen 5)",
   "parent": "ok: cl-8.maestro gen 14 in setup.json and live",
-  "registration": "missing: not in cl-8.maestro's sessions.json",
+  "registration": "ok after J3: Site__Agent__Maestro 1d15f7ff",
   "key": "ok: site/keys/cl-8.services.conductor-5.json added alone at 7645f83, signing sha256:555876ae4b8ff47d",
   "signatures": "ok: all 6 commits of this session verify, both trailers",
   "setup_json": "good: parent, lane, secrets_incidents, repositories_by_kind, cell_map, budget; no key, title, recycle",
@@ -49,7 +49,8 @@
    "id": "J3",
    "what": "Register gen 5 in cl-8.maestro's sessions.json.",
    "owner": "cl-8.maestro gen 14",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T19:09Z, Site__Agent__Maestro 1d15f7ff: registered in sessions.json (checked by clone)"
   },
   {
    "id": "J4",
