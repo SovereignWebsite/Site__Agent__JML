@@ -6,6 +6,7 @@
 - I run on the lighter model and compact rather than recycle (Dinis, 9 Dec). After compaction run tools/after-compact.sh and reread this block, now.md and role.md.
 - Reviews: write signed review JSON in this area under licence/<candidate>/jml.json and send each to cl-8.licence-to-operate (session_015gaHddqLWG9CBjk4r8CuQU). Order: cl-8.licence-to-operate, cl-8.jml (my review comes from cl-3.jml, via cl-8.maestro), cl-8.maestro gen 14; then cl-8.crm.conductor gen 7 and cells.
 - Clone by default; push to dev only; never use memory; R14, R16.
+- 19:09Z: every review I wrote is under licence/<agent>-gen<N>/jml.json; the issuer keeps the round table. Open re-checks wait on each agent's commit message. Next: send.conductor 5, padel.conductor 11, keeper, vault-share, email when ready.
 
 # cl-8.jml@dinis: restart (handover from generation 2, 2026-12-04T13:05Z)
 

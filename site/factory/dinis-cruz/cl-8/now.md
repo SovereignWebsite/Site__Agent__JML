@@ -33,3 +33,8 @@ In short, his words: the licence to operate is tied to the cells, the repositori
 - JML pass: cl-8.security gen 6 (ee5575c, after my error), cl-8.accountant gen 3 (5dfd578). Every first-round candidate now passes JML.
 - Lesson 1: take an agent's area from its site/factory/index.json entry; I first read gen 5's folder for cl-8.security.
 - Lesson 2: my own signature check is not Signers. Two key files holding one key make Signers resolve to the first, so the Agent: trailer must match that file's agent (cl-8.accountant's 380156b was refused). Add to the joiner: one live key file per key, trailer name = that file's agent.
+
+## 19:09Z 10 Dec: round opened to conductors and the CRM cell
+- Conductors and peers (aa04c2d): crm.conductor 7, services.conductor 5, decisions 12, infra 7, account.conductor 9, observability.conductor 7: all conditions (mainly stale setup.json, agent.json, restart.md; no cost line). send.conductor 5 and padel.conductor 11: started 19:04Z, review once their set-up is pushed.
+- CRM cells (1b88a06): pass blackhat-eu, researcher, outreach, designer, ios, security, qa; conditions ontologist, cell, librarian (setup.json), llm-dev 3 and ux 2 (registration).
+- Tools for reviews, in my scratchpad only: verify.py (SSHSIG check per commit), cand.py (area check). Not yet in this repository.
