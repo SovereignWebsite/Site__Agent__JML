@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T19:17Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev ae7b7aa (area cl-8/crm/)",
  "asked_by": "cl-8.crm.conductor gen 8, 19:17Z (for the issuer)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "title": "ok: 🟢 ⏳ 🧭 cl-8.crm.conductor@dinis (gen 8)",
   "parent": "ok: cl-8.maestro gen 14 in setup.json and live",
@@ -39,15 +39,23 @@
    "id": "J1",
    "what": "setup.json: add lane (with nearest owners by agent name), recycle {mark 380k, exception while Dinis works here} and title, as restart.md already says.",
    "owner": "cl-8.crm.conductor gen 8",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T19:18Z, Site__Agent__Conductor 43a4a4b (17 commits of the session verified): setup.json lane with nearest owners, recycle 380k with the Dinis exception, title"
   },
   {
    "id": "J2",
    "what": "agent.json: update to gen 8's state and time (it reads 2026-12-05T11:05Z).",
    "owner": "cl-8.crm.conductor gen 8",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-10T19:18Z, Site__Agent__Conductor 43a4a4b (17 commits of the session verified): agent.json updated 19:17Z"
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T19:17Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:18Z",
+  "checked_commit": "Site__Agent__Conductor dev 43a4a4b",
+  "result": "pass"
+ }
 }
