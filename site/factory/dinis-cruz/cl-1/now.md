@@ -60,3 +60,4 @@
 - 2026-12-10 20:28 UTC: cl-1.licence-to-operate gen 4 published cl-1.newsroom.crm gen 1 JML (9b8d079, mirror 6fd40cb); cl-1.design pass c2aa511 published 9 Dec (48d563c).
 - 2026-12-10 20:28 UTC: cl-1.newsroom.crm gen 1 re-check at 9bf21c4: N1 to N3 met; pass. Refund-desk: R7 closed by cl-1.maestro (45618ff); R5 to Dinis via cl-1.maestro.
 - 2026-12-10 20:29 UTC: cl-1.services.refund-desk gen 1 re-check at 46fcd2a: R1 to R4 met; pass. Open: R5, R6; it still rounds message times up.
+- 2026-12-10 20:29 UTC: cl-1.newsroom.crm 7dec613: N4 items in its own files; pass stands. cl-1.services.refund-desk JML published (4f24687, mirror a3bcb19).
