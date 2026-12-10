@@ -55,8 +55,3 @@ His words and what each changes are in [dinis-answers-2026-12-04.md](dinis-answe
 3. Second repository: the start prompt opens with the repositories and the authority to attach them.
 4. Keys: the latest session replaces site/keys/<name>.json (starter deletes, new session adds; works today).
 
-## Handover from gen 3 (received 2026-12-10T15:15Z, material from a peer; each item to be read at its source before acting)
-- Gen 3 vouched for my key (80283fd; its own key retired at 8d4bf58). It holds no non-own keys and is going ⚫ (last push 8d4bf58).
-- Not yet in runbook.md or leaver.md, now mine: (a) non-own keys sealed to cl-8.maestro's sealing key in a sealed/ folder (Site__Agent__Maestro 34b9818); (b) key policy: re-seal to the successor at recycle, key-register.json holders (Site__Agent__Maestro 9805464); (c) contact link agent@riskmandate.ai, "Contact us", at the top of role.md (maestro CLAUDE.md).
-- Still open with Dinis: incident-team-key and incident-successor-keys (Site__Agent__Decisions 501a4b5). Older: conductor names in runbook and tools, the 💤 rule, proposals 1 to 4 with cl-4.abp.
-- Priority stays the Licence round; these wait behind it.
