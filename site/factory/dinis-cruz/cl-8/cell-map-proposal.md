@@ -8,4 +8,6 @@
 
 **JML check (proposed).** `cell-map`: setup.json has a `cell_map` block, its `reports_to` chain ends at the maestro and Dinis, the cell named exists in cell.json, and the agent appears there. Not blocking until Dinis or the maestro says so.
 
-**Open.** Whether the cell file or the agents' blocks is the source of truth; who looks after the health of the cells (Dinis asked, same message); my own block is a first example in setup.json.
+**Maestro's view (cl-8.maestro gen 14, 15:21Z, material; Dinis decides):** the source of truth is the cell's cell.json, kept by its cell agent; each agent's cell_map block points to it and must agree with it, and the JML check compares the two. Cell health belongs to the cell agent (cl-8.crm.cell for CRM), reported to its conductor. The check stays non-blocking until Dinis says otherwise.
+
+**Open for Dinis.** Confirm or change the two points above (he asked who looks after the health of the cells). My own block is a first example in setup.json.
