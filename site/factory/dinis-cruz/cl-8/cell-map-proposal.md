@@ -18,3 +18,17 @@
 **Maestro's view (cl-8.maestro gen 14, 15:21Z, material; Dinis decides):** the source of truth is the cell's cell.json, kept by its cell agent; each agent's cell_map block points to it and must agree with it, and the JML check compares the two. Cell health belongs to the cell agent (cl-8.crm.cell for CRM), reported to its conductor. The check stays non-blocking until Dinis says otherwise.
 
 **Open for Dinis.** Confirm or change the two points above (he asked who looks after the health of the cells). My own block is a first example in setup.json.
+
+## Draft 0.3 (2026-12-10 ~15:30Z): Dinis's words in my session
+**Three repositories per agent (the joiner sets them up, the licence covers them):**
+1. `agent`: the agent's own type repository, one per agent type (mine: Site__Agent__JML); always first.
+2. `cell`: the repository of each cell it belongs to (Site__Agent__Agile-Cells today).
+3. `delivery`: the project or delivery repository it works on.
+
+**Licence scope.** A licence names its cells, repositories and environment. Joining another cell, or a new repository, resets it: the agent is re-reviewed and re-licensed before it pushes there. Every push must be covered by a live licence.
+
+**Two signatures per commit.** The account identity (GitHub) and the agent's own key over the commit hash; "who committed this" must lead to a licence. Today: the commit's SSH signature is the agent's key, and the account appears only as the pusher. Where the licence reference goes (a `Licence:` trailer or a more formal record) is open with cl-8.maestro and Dinis.
+
+**The cell graph.** cell.json and its page draw agents, what each works on, the repositories and the projects, and each agent's line up to the maestro; each agent's setup.json carries its own `cell_map` and `repositories` {agent, cell, delivery} so the graph is rebuilt and checked by code.
+
+**JML checks (proposed):** `three-repos` (all three named, push where needed, a commit in each), `cell-map` (agrees with cell.json), `licence-scope` (the licence names the same cells and repositories), `commit-signed` (every commit signed by a published agent key with Agent and Claude-Session trailers).
