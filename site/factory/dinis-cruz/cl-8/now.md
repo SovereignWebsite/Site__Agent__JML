@@ -25,3 +25,6 @@ In short, his words: the licence to operate is tied to the cells, the repositori
 ## 18:23Z 10 Dec: reviews
 - cl-8.maestro gen 14: pass (9387ae2). cl-8.soundcloud gen 1 and cl-8.elevenlabs gen 1: conditions (f81d05c), sent to the issuer and cl-8.account.conductor gen 9. cl-8.licence-to-operate: waits on its push.
 - My own: cl-8.accountant pass; cl-3.jml gen 7 conditions (ea9f905), J1 and J2 fixed at c7d542c, re-check asked through cl-8.maestro and cl-3.maestro.
+
+## 18:58Z 10 Dec: all first candidates reviewed
+- JML pass: cl-8.licence-to-operate gen 1 (dddd275), cl-8.maestro gen 14, cl-8.soundcloud gen 1, cl-8.elevenlabs gen 1 (the last two with J3b, the root compact hook, open with Dinis). Mine: accountant pass; cl-3.jml re-check pending. Next on the list: cl-8.crm.conductor gen 7 and its cells.
