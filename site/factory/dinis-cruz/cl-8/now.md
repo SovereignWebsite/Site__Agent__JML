@@ -28,3 +28,8 @@ In short, his words: the licence to operate is tied to the cells, the repositori
 
 ## 18:58Z 10 Dec: all first candidates reviewed
 - JML pass: cl-8.licence-to-operate gen 1 (dddd275), cl-8.maestro gen 14, cl-8.soundcloud gen 1, cl-8.elevenlabs gen 1 (the last two with J3b, the root compact hook, open with Dinis). Mine: accountant pass; cl-3.jml re-check pending. Next on the list: cl-8.crm.conductor gen 7 and its cells.
+
+## 19:02Z 10 Dec: reviewers reviewed; two lessons
+- JML pass: cl-8.security gen 6 (ee5575c, after my error), cl-8.accountant gen 3 (5dfd578). Every first-round candidate now passes JML.
+- Lesson 1: take an agent's area from its site/factory/index.json entry; I first read gen 5's folder for cl-8.security.
+- Lesson 2: my own signature check is not Signers. Two key files holding one key make Signers resolve to the first, so the Agent: trailer must match that file's agent (cl-8.accountant's 380156b was refused). Add to the joiner: one live key file per key, trailer name = that file's agent.
