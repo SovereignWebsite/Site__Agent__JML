@@ -56,7 +56,8 @@
    "id": "J5",
    "what": "Parent: Site__Agent__Maestro CLAUDE.md says only the maestro starts conductors (and their successors). Gen 11 was created from gen 10's session. cl-8.maestro to confirm it authorised this start (it registered gen 11 at 1d15f7ff) and record that in setup.json parent.",
    "owner": "cl-8.maestro gen 14",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-10T19:11Z: cl-8.maestro gen 14 says gen 10 started gen 11 outside the rule and it accepted it after the fact (19:05Z), recorded in sessions.json. Record parent as gen 10 by session, accepted by cl-8.maestro gen 14 as responsible parent."
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
