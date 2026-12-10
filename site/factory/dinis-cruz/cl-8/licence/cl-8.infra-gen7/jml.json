@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T19:06Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Factory dev 1f38e6a (area site/factory/dinis-cruz/cl-8/)",
  "asked_by": "cl-8.licence-to-operate gen 1, 19:05Z (round opened to conductors by cl-8.maestro, 19:04Z)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "title": "ok: 🟢 ▶️ 🏗️ cl-8.infra@dinis (gen 7)",
   "parent": "ok: cl-8.maestro gen 14 in setup.json and live",
@@ -40,25 +40,29 @@
    "id": "J1",
    "what": "setup.json: add secrets_incidents and cell_map.",
    "owner": "cl-8.infra gen 7",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T19:10Z, Site__Agent__Factory bfdc85d (5 commits of the session verified): secrets_incidents [] and cell_map"
   },
   {
    "id": "J2",
    "what": "now.md: a cost line from get_session.",
    "owner": "cl-8.infra gen 7",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T19:10Z, Site__Agent__Factory bfdc85d (5 commits of the session verified): cost line 10.82 USD, 307k at 19:09Z"
   },
   {
    "id": "J3",
    "what": "restart.md: a gen 7 top block (session, key, recycle, what to reload, open requests).",
    "owner": "cl-8.infra gen 7",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T19:10Z, Site__Agent__Factory bfdc85d (5 commits of the session verified): restart.md written 19:09Z by gen 7 for gen 8"
   },
   {
    "id": "J4",
    "what": "agent.json updated: take the time from date -u (it reads 19:20Z, ahead of the clock).",
    "owner": "cl-8.infra gen 7",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-10T19:10Z, Site__Agent__Factory bfdc85d (5 commits of the session verified): agent.json updated 19:09Z"
   },
   {
    "id": "J5",
@@ -71,9 +75,16 @@
    "id": "J6",
    "what": "Root compact hook for its own home, Site__Agent__Factory (it owns root files).",
    "owner": "cl-8.infra gen 7",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "note": "the agent says root files of Site__Agent__Factory are a.factory's; recorded, not blocking"
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T19:06Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:10Z",
+  "checked_commit": "Site__Agent__Factory dev bfdc85d",
+  "result": "pass: J1 to J5 met (J5 by cl-8.maestro at 1d15f7ff); J6 noted"
+ }
 }
