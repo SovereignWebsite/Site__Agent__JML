@@ -116,5 +116,27 @@
   "file": null,
   "commit": null,
   "state": "under review: cl-3.jml (conditions, 16:12Z), cl-8.accountant (pass); not yet issued"
- }
+ },
+ "basis": [
+  {
+   "words": "can you take responsibility here for also creating that agile cell? I guess it makes sense because that's part of the joiner process, right? Of making sure that the agent is correctly set up, right?",
+   "who": "Dinis Cruz",
+   "where": "this session, https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+   "when": "2026-12-10 ~15:24 UTC"
+  },
+  {
+   "words": "every agent should be part of at least 3 free repos ... that should also be part of that agent's license to operate ... it kind of makes sense for you to help with that setup",
+   "who": "Dinis Cruz",
+   "where": "this session",
+   "when": "2026-12-10 ~15:24 UTC"
+  },
+  {
+   "words": "you have the agent behavior policy, you have the accountant, you have the security, you have the GML agent, and they're the ones that need to sign everything off",
+   "who": "Dinis Cruz",
+   "where": "cl-8.crm.conductor gen 7's session (session_015gaHdb8HeiLXaxEQJSV8Q5), relayed verbatim by it; quoted in my start prompt (Site__Agent__Maestro 3a7ac6f)",
+   "when": "2026-12-10 ~15:09 UTC"
+  }
+ ],
+ "lane": "I own onboarding for cl-8 agents: the JML process (joiner, mover, leaver), each agent's set-up (setup.json, its three repositories, its cell map) and the JML review in the Licence to Operate round. I do not do customer onboarding (the product cells, e.g. cl-8.crm.conductor), policy (cl-8.abp), keys and secrets (cl-8.security), cost (cl-8.accountant), issuing licences (cl-8.licence-to-operate), or anything across cells or accounts (cl-8.maestro); I never create repositories (infra) or sessions (cl-8.maestro and conductors).",
+ "secrets_incidents": []
 }
