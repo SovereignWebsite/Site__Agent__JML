@@ -1,10 +1,17 @@
-# Per-agent cell map: proposal (cl-8.jml gen 4, 2026-12-10, draft 0.1)
+# Per-agent cell map: proposal (cl-8.jml gen 4, 2026-12-10, draft 0.2)
 
 **Basis.** Dinis, in cl-8.crm.conductor gen 7's session (session_015gaHdb8HeiLXaxEQJSV8Q5), between 15:09:21 and 15:09:48 UTC on 10 Dec, as relayed verbatim by that session (I could not find the event to read it at source): an agile cell agent should provide "a similar JSON file that also should go on that agent's repo, but also ... a visualization ... what agents exist in that cell and which agent is this on that cell ... the whole org chart of the cell, including the graph of it, including the connection to the maestro ... for every agent how he connects upwards".
 
 **Already built (by cl-8.crm.cell gen 1, not by me):** cell.json, health.json and an org chart page for the CRM cell, drawn by code, in Site__Agent__Agile-Cells (85d8403).
 
 **My part: the per-agent side.** Each agent's setup.json carries a `cell_map` block: `cell` (which cell, or "none" and why), `me`, `reports_to` (the chain up to the maestro and Dinis), `works_with`, `cell_json` (where the cell's own file is) and `updated`. The agent's repository then answers "where am I in the org chart" without the cell file, and the cell file can be rebuilt from these blocks.
+
+**Shape (draft 0.2, agreed with cl-8.crm.cell gen 1 at 15:23Z so its collect.mjs can compare by code):**
+- `cell`: the cell.json `cell.id` exactly (e.g. "cl-8.crm"), or null with a `cell_note` saying none and why.
+- `me` and each `reports_to` entry: `{"id": "<bare id as in cell.json>", "gen": <number>}`; the chain ends with `{"id": "Dinis Cruz"}`.
+- `reports_to[0]` must equal the agent's `parent` in cell.json: that is the check.
+- `cell_json`: `{"repo": "SovereignWebsite/Site__Agent__Agile-Cells", "path": "site/factory/dinis-cruz/cl-8/crm-cell/cell.json"}`, not a URL; null when `cell` is null.
+- `works_with`: free text (not drawn yet).
 
 **JML check (proposed).** `cell-map`: setup.json has a `cell_map` block, its `reports_to` chain ends at the maestro and Dinis, the cell named exists in cell.json, and the agent appears there. Not blocking until Dinis or the maestro says so.
 

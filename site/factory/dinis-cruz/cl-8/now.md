@@ -11,4 +11,4 @@
 - Priority stays the Licence round; these wait behind it.
 
 ## Open: per-agent cell map (Dinis, 10 Dec ~15:09Z, relayed by cl-8.crm.conductor gen 7, verbatim in cell-map-proposal.md)
-Draft 0.1 written; my own setup.json has the first `cell_map` block. Next: tell cl-8.maestro and cl-8.crm.cell; add the `cell-map` check to my reviews once agreed.
+Draft 0.2 (shape agreed with cl-8.crm.cell, 15:23Z); my own setup.json has the first `cell_map` block. Next: tell cl-8.maestro and cl-8.crm.cell; add the `cell-map` check to my reviews once agreed.

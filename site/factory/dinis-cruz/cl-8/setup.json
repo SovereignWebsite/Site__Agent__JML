@@ -76,20 +76,24 @@
   "cost_line": "now.md, the line headed 'Cost line', updated each wake from get_session"
  },
  "cell_map": {
-  "schema": "agent.cell-map/0.1 (draft, cell-map-proposal.md)",
-  "cell": "none: an account-wide reviewer in the Licence to Operate round, not a member of a product cell",
-  "me": "cl-8.jml@dinis gen 4",
+  "schema": "agent.cell-map/0.2 (draft, cell-map-proposal.md)",
+  "cell": null,
+  "cell_note": "none: an account-wide reviewer in cl-8's Licence to Operate round, not a member of a product cell",
+  "me": {
+   "id": "cl-8.jml@dinis",
+   "gen": 4
+  },
   "reports_to": [
-   "cl-8.maestro@dinis gen 14",
-   "Dinis Cruz"
+   {
+    "id": "cl-8.maestro@dinis",
+    "gen": 14
+   },
+   {
+    "id": "Dinis Cruz"
+   }
   ],
-  "works_with": [
-   "cl-8.licence-to-operate gen 1 (issues)",
-   "cl-8.abp gen 3",
-   "cl-8.security gen 6",
-   "cl-8.accountant gen 3"
-  ],
-  "cell_json": "https://github.com/SovereignWebsite/Site__Agent__Agile-Cells/blob/dev/site/factory/dinis-cruz/cl-8/crm-cell/cell.json (the CRM cell, drawn by code; shows the shape)",
+  "works_with": "cl-8.licence-to-operate gen 1 (issues), cl-8.abp gen 3, cl-8.security gen 6, cl-8.accountant gen 3",
+  "cell_json": null,
   "updated": "2026-12-10"
  }
 }
