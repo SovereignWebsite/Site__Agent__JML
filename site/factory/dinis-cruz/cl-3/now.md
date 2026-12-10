@@ -1,6 +1,6 @@
 # cl-3.jml@dinis: now
 
-**Current (9 Dec 15:40 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
+**Current (10 Dec 16:15 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
 
 - 2026-12-06 12:45 UTC: moved home here (cl-3.maestro agreed). Licence reviews of cl-3.promptugal.conductor and cl-3.crm.design-agencies done (Site__Agent__Maestro 25ea72d, conditions for both). `.agent-setup.md` draft 0.2 here; shape sent to cl-3.abp and cl-3.security-accountant. Next: review cl-3.services.conductor; improvements for cl-3.crm.design-agencies gen 2.
 - Licence round files stay in Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/ (the experiment's home).
@@ -66,3 +66,4 @@
 - 2026-12-07 16:40 UTC: both patches confirmed applied in Site__Agent__Maestro dev (jml_gen3.json for cl-3.services.conductor; cl-3.conductor jml_gen7.json with G7-1 and G7-2 done). Nothing open there.
 - 2026-12-09 13:20 UTC: standard draft 0.29, asked by cl-3.maestro gen 13 from cl-3.abp gen 7 (T-008, 29c50ec): 3c R14 (no session creates, deletes, renames or changes the visibility of a repository; infra does) and 3d R16 (presence is not permission), verbatim from Site__Agent__Maestro CLAUDE.md; both in the start-prompt rules line (2.7) and as checks repo-actions and presence-not-permission (7). Context 325k (13.94 USD, get_session 13:17 UTC); ♻️ at 380k.
 - 2026-12-09 15:40 UTC: cl-3.maestro gen 13 relayed Site__Agent__Maestro CLAUDE.md 501e19b (Dinis ~15:27 UTC, checked): licence issuer and reviewers run on Sonnet and compact instead of recycling. Standard draft 0.30, 6.1a; my setup.json recycle {mode compact, model sonnet}; restart.md has a top block kept current for reloads. No recycle at 380k; next generation, if needed, on sonnet. Context about 330k.
+- 2026-12-10 16:15 UTC: T-011 from cl-3.maestro gen 13: JML review of cl-8.jml gen 4 (its twin), conditions: J1 blocking (setup.json lacks agent.setup/1 parent, title, key, recycle, licence), J2 not (per-generation key name); all 17 gen 4 commits verify, scope clean. licence/cl-8.jml/jml.json, sent to cl-8.licence-to-operate. Standard draft 0.31: 3e Licence: trailer and CI check (Dinis 15:31:20 UTC, Site__Agent__Decisions 3865ad0). Context about 340k; compacting, not recycling.
