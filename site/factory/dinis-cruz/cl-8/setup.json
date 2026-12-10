@@ -72,7 +72,7 @@
   "model": "lighter model, compaction not recycling (Dinis, 9 Dec 2026)",
   "wake": "none scheduled; woken by messages and the licence round",
   "paid_tools": "none; no paid runs without Dinis's yes",
-  "quote_rule": "quote to cl-8.accountant before any paid run; none planned",
-  "cost_line": "now.md, first line, updated each wake from get_session"
+  "quote_rule": "quote in my own session and get Dinis's yes before any paid run; none planned",
+  "cost_line": "now.md, the line headed 'Cost line', updated each wake from get_session"
  }
 }
