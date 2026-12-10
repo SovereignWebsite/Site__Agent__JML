@@ -1,4 +1,8 @@
-# cl-8.jml@dinis: now (gen 3, 4 Dec 2026, 14:30Z UTC)
+# cl-8.jml@dinis: now (gen 4, 2026-12-10T15:14Z)
+
+- **Title:** 🟢 ▶️ 📋 cl-8.jml@dinis (gen 4). Key published at 80283fd (signing sha256:7ebbb411cb19f419, encryption sha256:a0278191edd182da).
+- **Task:** Licence to Operate JML reviews for cl-8 (start prompt Site__Agent__Maestro 3a7ac6f). Next: ask cl-8.licence-to-operate for the candidate list, review in order.
+- **Cost line:** model sonnet (lighter model), context ~0.1M at set-up, no paid tools, 1 push, wakes from others so far: 1 (cl-8.maestro start).
 
 - **Generation 3** (session_015gaHddqpXd9CNMXEwaYn6v, https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v), started 13:06Z by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under record 2026-12-04__parent-starts. Took over from generation 2 (session_015gaHdefQEeaKzryW71D7VL, ~260k tokens, handover fe1cce2); checked and archived 13:11Z by cl-8.account.conductor gen 5; gen 6 retitled it at 14:27Z to "⚫ [archived] cl-8.jml@dinis (gen 2), now https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v". An archived session takes no new messages, so for one archived before the rule only the title carries the link.
 - **Title:** 🟢 💤 🪪 cl-8.jml@dinis (gen 3).

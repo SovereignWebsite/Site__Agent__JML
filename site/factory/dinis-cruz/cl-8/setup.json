@@ -1,21 +1,70 @@
 {
-  "schema": "agent.setup/1 (proposal: onboarding-advice-2026-12-03.md section 3)",
-  "agent": "cl-8.jml@dinis",
-  "session": "session_015gaHddTnU9KgfprcGnoNLs",
-  "agent_repo": { "repo": "SovereignWebsite/Site__Agent__JML", "access": "push", "area": "site/factory/dinis-cruz/cl-8/", "why": "my own role repository: everything I do is pushed here" },
-  "needs": [
-    { "repo": "SovereignWebsite/Site__Agent__ABP", "access": "read", "why": "the agent.jml/1 standard and verify.mjs, kept by cl-4.abp" },
-    { "repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read", "why": "maestros' areas, setup maps, learnings, jml-ascii.mjs" },
-    { "repo": "SovereignWebsite/SovereignWebsite__IaC", "access": "read", "why": "policy/abp.json and team/keys.json, for pre-flight and leaver checks" },
-    { "repo": "SovereignWebsite/Site__Agent__Decisions", "access": "read", "why": "decision records that instruct or affect onboarding" }
-  ],
-  "cell": "none (account-wide)",
-  "environment": "Default (personal, cl-8): variable names only, none needed by me",
-  "reads": ["HOLD.md (first)", "my area (now, restart, role, setup.json)", "CLAUDE.md and site/policy/abp.json of this repository", "every cl-8 setup.json against setup-map.json", "every cl-8 jml.json (read only)", "maestros' and factories' learnings for new onboarding failures", "newsroom.sgit.ai governance articles"],
-  "gates": [
-    { "what": "attach Site__Agent__JML with push", "decides": "Dinis", "state": "yes, 2026-12-03T15:36:10Z (cl-8.decisions record 2026-12-03__jml-push-agent-jml); attached" },
-    { "what": "keeper of Site__Agent__JML", "decides": "Dinis", "state": "named in CLAUDE.md as first keeper (seed); the ABP keeper role names no agent" }
-  ],
-  "setup": ["attach agent_repo with push (done)", "setup-signing.sh cl-8.jml@dinis <session> (done)", "first commit: site/keys/cl-8.jml.json only (120b2b9)", "area and index entry", "JML joiner: jml.json and jml.txt"],
-  "status": "set up"
+ "schema": "agent.setup/1 (proposal: onboarding-advice-2026-12-03.md section 3)",
+ "agent": "cl-8.jml-4@dinis",
+ "session": "https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "agent_repo": {
+  "repo": "SovereignWebsite/Site__Agent__JML",
+  "access": "push",
+  "area": "site/factory/dinis-cruz/cl-8/",
+  "why": "my own role repository: everything I do is pushed here"
+ },
+ "needs": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__ABP",
+   "access": "read",
+   "why": "the agent.jml/1 standard and verify.mjs, kept by cl-4.abp"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "access": "read",
+   "why": "maestros' areas, setup maps, learnings, jml-ascii.mjs"
+  },
+  {
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "access": "read",
+   "why": "policy/abp.json and team/keys.json, for pre-flight and leaver checks"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Decisions",
+   "access": "read",
+   "why": "decision records that instruct or affect onboarding"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "access": "read",
+   "why": "licence round: start prompt, candidates' areas, twins' records"
+  }
+ ],
+ "cell": "none (account-wide)",
+ "environment": "Default (personal, cl-8): variable names only, none needed by me",
+ "reads": [
+  "HOLD.md (first)",
+  "my area (now, restart, role, setup.json)",
+  "CLAUDE.md and site/policy/abp.json of this repository",
+  "every cl-8 setup.json against setup-map.json",
+  "every cl-8 jml.json (read only)",
+  "maestros' and factories' learnings for new onboarding failures",
+  "newsroom.sgit.ai governance articles"
+ ],
+ "gates": [
+  {
+   "what": "attach Site__Agent__JML with push",
+   "decides": "Dinis",
+   "state": "yes, 2026-12-03T15:36:10Z (cl-8.decisions record 2026-12-03__jml-push-agent-jml); attached"
+  },
+  {
+   "what": "keeper of Site__Agent__JML",
+   "decides": "Dinis",
+   "state": "named in CLAUDE.md as first keeper (seed); the ABP keeper role names no agent"
+  }
+ ],
+ "setup": [
+  "attach agent_repo with push (done)",
+  "setup-signing.sh cl-8.jml@dinis <session> (done)",
+  "first commit: site/keys/cl-8.jml.json only (120b2b9)",
+  "area and index entry",
+  "JML joiner: jml.json and jml.txt"
+ ],
+ "status": "set up",
+ "generation": 4
 }

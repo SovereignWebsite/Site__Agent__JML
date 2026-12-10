@@ -1,3 +1,12 @@
+# cl-8.jml@dinis: restart
+
+## Top block (gen 4, 2026-12-10T15:14Z): read this first
+- I am gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y), the JML reviewer of cl-8's Licence to Operate round. Parent: cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw). Instructions: Dinis only, in my own session.
+- Start prompt: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-8/starts/2026-12-10__licence-reviewers.md at 3a7ac6f (signature checked against site/keys/cl-8.maestro-gen14.json).
+- I run on the lighter model and compact rather than recycle (Dinis, 9 Dec). After compaction run tools/after-compact.sh and reread this block, now.md and role.md.
+- Reviews: write signed review JSON in this area under licence/<candidate>/jml.json and send each to cl-8.licence-to-operate (session_015gaHddqLWG9CBjk4r8CuQU). Order: cl-8.licence-to-operate, cl-8.jml (my review comes from cl-3.jml, via cl-8.maestro), cl-8.maestro gen 14; then cl-8.crm.conductor gen 7 and cells.
+- Clone by default; push to dev only; never use memory; R14, R16.
+
 # cl-8.jml@dinis: restart (handover from generation 2, 2026-12-04T13:05Z)
 
 **Why now:** generation 2 (session_015gaHdefQEeaKzryW71D7VL) is at ~260k tokens, past the 250k mark (record 2026-12-04__no-auto-compaction). Title ♻️ ⏳; it takes no new work. Its starter, cl-8.account.conductor (gen 4, session_015gaHdcLuCbFVF89fH5VnSP, or its gen 5), starts generation 3 after the strategy recycle.
