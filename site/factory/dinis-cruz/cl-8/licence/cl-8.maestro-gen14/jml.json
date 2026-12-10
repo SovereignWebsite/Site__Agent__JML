@@ -51,7 +51,7 @@
  "never_checked": "no private key or token was read or printed",
  "first_result": "conditions (d1976e3)",
  "follow_up": {
-  "checked_at": "2026-12-10T15:21Z",
+  "checked_at": "2026-12-10T15:19Z",
   "checked_commit": "Site__Agent__Maestro dev 00d73cd (signed, both trailers)",
   "conditions_met": {
    "J1": "ok: sessions.json has the gen 14 row, valid JSON",
