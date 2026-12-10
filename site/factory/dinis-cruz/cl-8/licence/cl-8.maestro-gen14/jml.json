@@ -4,7 +4,7 @@
  "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
  "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
  "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
- "checked_at": "2026-12-10T15:21Z",
+ "checked_at": "2026-12-10T15:18Z",
  "checked_commit": "Site__Agent__Maestro dev f29e4db",
  "asked_by": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), 15:17Z",
  "result": "conditions",
