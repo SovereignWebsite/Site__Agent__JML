@@ -18,7 +18,7 @@
   "restart_md": "general steps, no gen 11 top block",
   "role_md": "Never present; no Wrong session line (ABP's to judge)",
   "compaction": "ok: root hook",
-  "parent": "live parent session_015gaHdaJajqW52PB8Mpscit (not cl-8.maestro gen 14): record which agent that is"
+  "parent": "get_session: created by session_015gaHdaJajqW52PB8Mpscit, which is cl-8.padel.conductor gen 10 (now archived, titled with gen 11's link), not by cl-8.maestro"
  },
  "ledger_scope": {
   "repositories": [
@@ -50,6 +50,12 @@
    "id": "J4",
    "what": "agent.json updated reads 19:12Z, ahead of the check: take times from date -u.",
    "owner": "cl-8.padel.conductor gen 11",
+   "blocks_licence": false
+  },
+  {
+   "id": "J5",
+   "what": "Parent: Site__Agent__Maestro CLAUDE.md says only the maestro starts conductors (and their successors). Gen 11 was created from gen 10's session. cl-8.maestro to confirm it authorised this start (it registered gen 11 at 1d15f7ff) and record that in setup.json parent.",
+   "owner": "cl-8.maestro gen 14",
    "blocks_licence": false
   }
  ],
