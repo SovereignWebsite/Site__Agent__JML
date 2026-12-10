@@ -81,5 +81,6 @@
   "checked_at": "2026-12-10T22:23Z",
   "checked_commit": "Site__Agent__Conductor dev 82658bc",
   "result": "pass: J1 to J5 met; J6 not blocking"
- }
+ },
+ "superseded": "2026-12-10T22:30Z: gen 7 archived; gen 8 (session_015gaHde3YENTWuRnYtNdNM2) reviewed in licence/cl-8.observability.conductor-gen8/"
 }
