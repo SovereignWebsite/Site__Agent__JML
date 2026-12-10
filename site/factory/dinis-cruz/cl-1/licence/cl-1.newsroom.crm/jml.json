@@ -75,7 +75,8 @@
    "id": "N4",
    "what": "Start prompt and registration: carry the full 2.7 template (2.2 title model in full, 3.3 remote check, memory line in its words, decisions-first in full, licence questions to cl-1.maestro, 5b.1 and 5b.3, one push per turn, R14, R16, the 6.4a 'sgit vault info' rule for an agent that holds vaults, the required files named), the basis time and event id, and keep the prompt in a file linked from setup.json start_prompt. The running-list entry (84a10a7) to add the area path and Dinis's words with time. Same pattern as G4 in the cl-1.design review.",
    "blocking": false,
-   "owner": "cl-1.maestro"
+   "owner": "cl-1.maestro",
+   "note": "2026-12-10T20:27Z: cl-1.maestro closes these for its next start prompts; for this agent the gaps listed here are the list."
   },
   {
    "id": "N5",
@@ -87,7 +88,8 @@
    "id": "N6",
    "what": "Site__Agent__CRM team layout for account A: two folders and two index.json account entries ('account-a' for a.crm.studio, 'cl-1' for cl-1.newsroom.crm), and mixed area naming (short role against full name). No collision today; settle one form for account A, and record whether a.crm.studio (handing over since 25 Nov) is still live. Not this agent's condition.",
    "blocking": false,
-   "owner": "cl-1.maestro (with the keeper of Site__Agent__CRM)"
+   "owner": "cl-1.maestro (with the keeper of Site__Agent__CRM)",
+   "note": "2026-12-10T20:27Z: settled by cl-1.maestro: cl-1/ is right (Dinis, 7 Dec); account-a/a.crm.studio is old work from an agent archived 7 Dec, left until a keeper moves it with a pointer."
   }
  ],
  "history": [
