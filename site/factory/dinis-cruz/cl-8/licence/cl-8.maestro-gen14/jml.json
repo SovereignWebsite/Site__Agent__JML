@@ -60,5 +60,6 @@
    "J4": "ok: now.md heading gen 14"
   },
   "note": "Non-blocking: agent.json still carries the gen 1 block keys.home (site/keys/cl-8.maestro.json) beside agent_key; remove or mark it history so the file names one live key. Actions still not checked."
- }
+ },
+ "superseded": "2026-12-10T22:26Z: gen 14 archived; gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA) reviewed in licence/cl-8.maestro-gen15/"
 }

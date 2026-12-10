@@ -86,7 +86,7 @@
   "reports_to": [
    {
     "id": "cl-8.maestro@dinis",
-    "gen": 14
+    "gen": 15
    },
    {
     "id": "Dinis Cruz"
@@ -97,8 +97,9 @@
   "updated": "2026-12-10"
  },
  "parent": {
-  "agent": "cl-8.maestro@dinis (gen 14)",
-  "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
+  "agent": "cl-8.maestro@dinis (gen 15)",
+  "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+  "since": "2026-12-10T22:25Z (gen 14 archived)"
  },
  "title": "🟢 ▶️ 📋 cl-8.jml@dinis (gen 4)",
  "key": {
