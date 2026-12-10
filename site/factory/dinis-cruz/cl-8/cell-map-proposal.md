@@ -32,3 +32,12 @@
 **The cell graph.** cell.json and its page draw agents, what each works on, the repositories and the projects, and each agent's line up to the maestro; each agent's setup.json carries its own `cell_map` and `repositories` {agent, cell, delivery} so the graph is rebuilt and checked by code.
 
 **JML checks (proposed):** `three-repos` (all three named, push where needed, a commit in each), `cell-map` (agrees with cell.json), `licence-scope` (the licence names the same cells and repositories), `commit-signed` (every commit signed by a published agent key with Agent and Claude-Session trailers).
+
+## Decided (Dinis Cruz, 10 Dec 2026 15:31:20 UTC, in cl-8.maestro gen 14's session, event d0ddd94b, read at source by cl-8.jml gen 4): "yes, go with the Licence trailer and CI check"
+The design he answered, as cl-8.maestro set it out (its wording, not his):
+1. **commit-signed:** the agent's signature is the commit's own SSH signature, verified against the agent's published key (as signers.mjs does today).
+2. **Licence trailer:** beside `Agent:` and `Claude-Session:`, one `Licence: <account>/<agent>/gen<N>@<ledger commit>`, e.g. `Licence: cl-8/cl-8.maestro/gen14@<commit>`.
+3. The account's side is GitHub's push record, not a second signature.
+4. **licence-scope:** the signers CI check grows to require, for every agent commit, a valid agent signature, a `Licence:` trailer that resolves to an active ledger entry, and this repository, cell and environment within that entry's scope; a cell move is out of scope until re-licensed.
+
+**Draft CI change:** [licence-ci/licence-check.mjs](licence-ci/licence-check.mjs) with [tests](licence-ci/licence-check.test.mjs) (7 cases pass, `node licence-check.test.mjs`). Not merged into .github/ci/signers.mjs: that file is managed by the IaC (seed/managed-history.json), so a local edit would break the home's trust in its own runs. It goes to infra and security to merge, and switches on once licences can be issued (the issuer's push is still blocked). The ledger entry shape it assumes (agent, generation, account, status, issued_at, valid_until, scope {repositories, cells, environment}) is to be agreed with cl-8.licence-to-operate. Until then, commits without a `Licence:` trailer still pass; no agent can carry one before its licence exists.
