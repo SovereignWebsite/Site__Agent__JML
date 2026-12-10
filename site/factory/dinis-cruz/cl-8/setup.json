@@ -66,5 +66,13 @@
   "JML joiner: jml.json and jml.txt"
  ],
  "status": "set up",
- "generation": 4
+ "generation": 4,
+ "budget": {
+  "owner": "Dinis Cruz (instructs); cl-8.maestro gen 14 (parent)",
+  "model": "lighter model, compaction not recycling (Dinis, 9 Dec 2026)",
+  "wake": "none scheduled; woken by messages and the licence round",
+  "paid_tools": "none; no paid runs without Dinis's yes",
+  "quote_rule": "quote to cl-8.accountant before any paid run; none planned",
+  "cost_line": "now.md, first line, updated each wake from get_session"
+ }
 }
