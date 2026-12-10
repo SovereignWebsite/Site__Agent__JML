@@ -107,5 +107,6 @@
   "checked_at": "2026-12-10T20:28Z",
   "commit": "Site__Agent__CRM 9bf21c4 (verifies against site/keys/cl-1.newsroom.crm.json, Agent: trailer); times corrected in 6471657",
   "result": "pass; N1 met (role.md memory line, decisions-first via cl-1.decisions with request site/decisions/requests/2026-12-10__newsroom-newsletter-workflow.json, 8.1, no unfiltered sgit vault info); N2 met (setup.json basis 'yes start newsroom.crm', event 611259dd, 2026-12-10T20:16:46Z; recycle 380000/380000; licence; start_prompt; 8.1; times now within the commit minute); N3 met (restart.md key step). Open, not blocking: N5 title trailing text (it says it will drop it); N4 cl-1.maestro next start prompts; N6 settled by cl-1.maestro. Security review of the licence round is separate."
- }
+ },
+ "observation_for_security_review": "2026-12-10T20:29Z: Site__Agent__CRM 6471657 commits site/factory/dinis-cruz/cl-1/newsroom-crm/sealed/newsroom-picks.read.cl-1.newsroom.writer-15.enc (1344 bytes): a vault read key sealed to writer-15, in a public repository. Not opened by cl-1.jml. For the licence round's security review: is the recipient key verified and published, and is the sharing on Dinis's request (the usual vault-key rule)? Not a JML condition."
 }
