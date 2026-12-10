@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T19:06Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev e27ac9e (area site/factory/dinis-cruz/cl-8/services/)",
  "asked_by": "cl-8.licence-to-operate gen 1, 19:05Z (round opened to conductors by cl-8.maestro, 19:04Z)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "title": "ok: 🟢 ⏳ 🧭 cl-8.services.conductor@dinis (gen 5)",
   "parent": "ok: cl-8.maestro gen 14 in setup.json and live",
@@ -37,13 +37,15 @@
    "id": "J1",
    "what": "setup.json: add key {file cl-8.services.conductor-5.json, commit 7645f83, signing_fingerprint}, title, recycle {mark 380k}.",
    "owner": "cl-8.services.conductor gen 5",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T19:09Z, Site__Agent__Conductor 6a4f686 (7 commits of the session verified): setup.json key (7645f83, signing fingerprint), title, recycle 380k with the Dinis exception"
   },
   {
    "id": "J2",
    "what": "restart.md: a gen 5 top block (session, parent, key, recycle, open items).",
    "owner": "cl-8.services.conductor gen 5",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T19:09Z, Site__Agent__Conductor 6a4f686 (7 commits of the session verified): restart.md gen 5 top block"
   },
   {
    "id": "J3",
@@ -56,9 +58,16 @@
    "id": "J4",
    "what": "now.md cost line: refresh from get_session once the session reports usage.",
    "owner": "cl-8.services.conductor gen 5",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-10T19:09Z, Site__Agent__Conductor 6a4f686 (7 commits of the session verified): cost line 3.68 USD, 209k at 19:08Z (now.md line 26)"
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T19:06Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:09Z",
+  "checked_commit": "Site__Agent__Conductor dev 6a4f686",
+  "result": "pass: J1 to J4 met (J3 by cl-8.maestro at 1d15f7ff)"
+ }
 }
