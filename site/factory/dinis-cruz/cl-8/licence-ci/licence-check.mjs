@@ -19,20 +19,26 @@ export function parseLicence(values) {
   return { account: m[1], agent: m[2], gen: Number(m[3]), at: m[4] };
 }
 
-// entry shape assumed (to be agreed with cl-8.licence-to-operate): {agent, generation, account, status: active|revoked|superseded,
-// issued_at, valid_until?, scope: {repositories: ["owner/name"], cells: ["cl-8.crm"], environment: "env_..."}}
+// Ledger schema licence-ledger/0.1 (as every twin's: cl-1, cl-2, cl-3; confirmed by cl-8.licence-to-operate gen 1, 15:32Z):
+// top level {schema, halt, switch_over, states, standing_conditions, round_order, reviewers, licences[]};
+// each entry {agent: "cl-8.maestro@dinis", generation, session, state: issued|suspended|revoked|expired, state_at, by,
+// folder, licence, issued_at?, reason?} plus, for cl-8, account, valid_until?, scope {repositories, cells, environment}.
+// issued = covered; suspended, revoked = refused; expired = superseded (newer generation or archived session).
 export function checkLicence({ principal, trailers, repo, env = null, when, ledgerAt }) {
   const l = parseLicence(trailers);
   if (l.error) return l.error;
-  if (principal.split('@')[0] !== l.agent && principal.split('@')[0] !== `${l.agent}-${l.gen}` && !principal.startsWith(`${l.agent}-gen${l.gen}@`)) return `Licence: names ${l.agent}, but ${principal} signed`;
+  const signer = principal.split('@')[0];
+  if (![l.agent, `${l.agent}-${l.gen}`, `${l.agent}-gen${l.gen}`].includes(signer)) return `Licence: names ${l.agent} gen ${l.gen}, but ${principal} signed`;
   const ledger = ledgerAt(l.at);
   if (!ledger) return `Licence: ledger commit ${l.at} not found`;
-  const e = (ledger.licences || []).find((x) => x.account === l.account && x.agent?.split('@')[0] === l.agent && x.generation === l.gen);
+  if (ledger.halt) return `Licence: the ledger is halted at ${l.at}; nothing is active`;
+  const e = (ledger.licences || []).find((x) => x.agent?.split('@')[0] === l.agent && x.generation === l.gen && (!x.account || x.account === l.account));
   if (!e) return `Licence: no ledger entry ${l.account}/${l.agent}/gen${l.gen} at ${l.at}`;
-  if (e.status !== 'active') return `Licence: ${l.agent} gen ${l.gen} is ${e.status}`;
+  if (e.state !== 'issued') return `Licence: ${l.agent} gen ${l.gen} is ${e.state}`;
   if (e.issued_at && when < e.issued_at) return `Licence: commit dated ${when}, before the licence was issued (${e.issued_at})`;
   if (e.valid_until && when > e.valid_until) return `Licence: expired ${e.valid_until}`;
-  const s = e.scope || {};
+  const s = e.scope;
+  if (!s) return `Licence: the entry names no scope, so ${repo} cannot be shown to be covered`;
   if (!(s.repositories || []).includes(repo)) return `Licence: ${repo} is outside its scope (re-licence before pushing here)`;
   if (env && s.environment && s.environment !== env) return `Licence: environment ${env} is outside its scope`;
   return null; // covered

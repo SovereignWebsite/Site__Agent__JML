@@ -1,6 +1,6 @@
 import { checkLicence, parseLicence } from './licence-check.mjs';
 import assert from 'node:assert/strict';
-const ledger = { licences: [{ account: 'cl-8', agent: 'cl-8.maestro@dinis', generation: 14, status: 'active', issued_at: '2026-12-10T16:00Z', scope: { repositories: ['SovereignWebsite/Site__Agent__Maestro'], cells: [], environment: 'env_x' } }] };
+const ledger = { schema: 'licence-ledger/0.1', halt: null, licences: [{ account: 'cl-8', agent: 'cl-8.maestro@dinis', generation: 14, state: 'issued', issued_at: '2026-12-10T16:00Z', scope: { repositories: ['SovereignWebsite/Site__Agent__Maestro'], cells: [], environment: 'env_x' } }] };
 const ledgerAt = (c) => (c === 'abc1234' ? ledger : null);
 const base = { principal: 'cl-8.maestro-gen14@dinis', repo: 'SovereignWebsite/Site__Agent__Maestro', env: 'env_x', when: '2026-12-10T17:00Z', ledgerAt };
 assert.equal(checkLicence({ ...base, trailers: ['cl-8/cl-8.maestro/gen14@abc1234'] }), null);
@@ -10,4 +10,10 @@ assert.match(checkLicence({ ...base, trailers: ['cl-8/cl-8.maestro/gen14@abc1234
 assert.match(checkLicence({ ...base, trailers: ['cl-8/cl-8.maestro/gen14@fff9999'] }), /not found/);
 assert.match(checkLicence({ ...base, trailers: ['cl-8/cl-8.jml/gen4@abc1234'] }), /but cl-8.maestro-gen14@dinis signed/);
 assert.equal(parseLicence(['bad']).error.includes('not <account>'), true);
-console.log('licence-check: 7 cases pass');
+const halted = { ...ledger, halt: 'signed halt line' };
+assert.match(checkLicence({ ...base, trailers: ['cl-8/cl-8.maestro/gen14@abc1234'], ledgerAt: () => halted }), /halted/);
+const susp = { ...ledger, licences: [{ ...ledger.licences[0], state: 'suspended' }] };
+assert.match(checkLicence({ ...base, trailers: ['cl-8/cl-8.maestro/gen14@abc1234'], ledgerAt: () => susp }), /suspended/);
+const noScope = { ...ledger, licences: [{ ...ledger.licences[0], scope: undefined }] };
+assert.match(checkLicence({ ...base, trailers: ['cl-8/cl-8.maestro/gen14@abc1234'], ledgerAt: () => noScope }), /no scope/);
+console.log('licence-check: 10 cases pass');
