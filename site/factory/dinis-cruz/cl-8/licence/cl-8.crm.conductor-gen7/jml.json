@@ -60,5 +60,6 @@
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "superseded": "2026-12-10T19:17Z: gen 7 recycled; gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m) took over at 19:07Z and is reviewed in licence/cl-8.crm.conductor-gen8/. J3 (recycle) met by the recycle itself."
 }
