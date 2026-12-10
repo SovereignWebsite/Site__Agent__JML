@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.jml@dinis",
   "session": "https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:8c4255991d88e5e8",
   "signing_fingerprint": "sha256:b18a50fa893358d2",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMaFYsBGF7chh8AogasbS22Xm+L4r1SJbM/Q6q8OngURYx2/bUvl8C57BFy8xHGRPriOszg0H23h9Yk563EZqHE=",
@@ -13,5 +13,7 @@
     "fingerprint": "sha256:8c4255991d88e5e8",
     "signing_fingerprint": "sha256:b18a50fa893358d2"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-10",
+  "retired_reason": "cl-8.jml gen 3 (session_015gaHddqpXd9CNMXEwaYn6v) leaves; successor gen 4 (https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y) signs with its own key, site/keys/cl-8.jml-4.json (80283fd), vouched by gen 3"
 }
