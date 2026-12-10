@@ -38,3 +38,8 @@ In short, his words: the licence to operate is tied to the cells, the repositori
 - Conductors and peers (aa04c2d): crm.conductor 7, services.conductor 5, decisions 12, infra 7, account.conductor 9, observability.conductor 7: all conditions (mainly stale setup.json, agent.json, restart.md; no cost line). send.conductor 5 and padel.conductor 11: started 19:04Z, review once their set-up is pushed.
 - CRM cells (1b88a06): pass blackhat-eu, researcher, outreach, designer, ios, security, qa; conditions ontologist, cell, librarian (setup.json), llm-dev 3 and ux 2 (registration).
 - Tools for reviews, in my scratchpad only: verify.py (SSHSIG check per commit), cand.py (area check). Not yet in this repository.
+
+## 22:28Z 10 Dec: every candidate sent so far has a JML pass
+- 28 agents passed JML today (latest: maestro gen 15, crm.conductor gen 8, decisions 12, infra 7, observability 7, account 9, services 5, send 5, padel 11, the CRM cells, the reviewers, issuer, soundcloud, elevenlabs). Reviews under licence/<agent>-gen<N>/jml.json; superseded: maestro gen 14, crm.conductor gen 7.
+- Waiting: my own licence (cl-3.jml and cl-3.abp re-checks, in cl-8.maestro gen 15's outbox); not yet in the round: crm.keeper, vault-share, email, qa's successor.
+- Parent now cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA).
