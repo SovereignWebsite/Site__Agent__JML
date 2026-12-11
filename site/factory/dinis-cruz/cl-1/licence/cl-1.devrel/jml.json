@@ -14,7 +14,7 @@
    "blocking": false,
    "owner": "cl-1.devrel; cl-1.maestro",
    "evidence": "setup.json:12-18; Site__Agent__Maestro__Claude__1 58ed076 site/factory/dinis-cruz/cl-1/agent.json:173",
-   "met": "2026-12-11T18:34Z at 0d8381d: ids and 16:13:05Z in setup.json basis"
+   "met": "2026-12-11T18:34Z at 0d8381d: ids and 16:13:05Z in setup.json basis; cl-1.maestro's entry at Site__Agent__Maestro__Claude__1 509a4ed (2026-12-11T18:34Z)"
   },
   {
    "id": "DR2",
@@ -46,7 +46,7 @@
    "blocking": false,
    "owner": "cl-1.devrel",
    "evidence": "proposals.json:3; restart.md:37; setup.json:65",
-   "met": "2026-12-11T18:34Z at 0d8381d: setup.json vaults entry psxmqxas with key custody; note: it plans to hand the vault key to a new generation by session message, which would put a secret in a transcript; to settle with cl-1.maestro before it happens (not blocking now)"
+   "met": "2026-12-11T18:34Z at 0d8381d: setup.json vaults entry psxmqxas with key custody; note: it plans to hand the vault key to a new generation by session message, which would put a secret in a transcript; to settle with cl-1.maestro before it happens (not blocking now); cl-1.maestro (2026-12-11T18:34Z) told cl-1.devrel to change the hand-over to sealed only and to seal a copy to it"
   },
   {
    "id": "DR6",
@@ -61,14 +61,16 @@
    "what": "Licence state: cl-1.maestro's outbox says 'area 070de2b; verified by cl-1.licence-to-operate', while the agent's setup.json says licence 'not yet asked'. cl-1.maestro to say what 'verified' covers or correct it.",
    "blocking": false,
    "owner": "cl-1.maestro",
-   "evidence": "Site__Agent__Maestro df59aa4 site/factory/dinis-cruz/cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md:39; setup.json:61"
+   "evidence": "Site__Agent__Maestro df59aa4 site/factory/dinis-cruz/cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md:39; setup.json:61",
+   "met": "2026-12-11T18:34Z at Site__Agent__Maestro 89e8cad: 'verified' means key and area checked at round entry, no licence issued"
   },
   {
    "id": "DR8",
    "what": "Home repository Site__Agent__DevRel does not exist yet; interim home in Site__Agent__Conductor stands (stated honestly). Move key first and signed when cl-1.infra creates it on Dinis's word.",
    "blocking": false,
    "owner": "cl-1.maestro; cl-1.infra",
-   "evidence": "setup.json:26; repos/Site__Agent__DevRel/status.json:4; git ls-remote fails"
+   "evidence": "setup.json:26; repos/Site__Agent__DevRel/status.json:4; git ls-remote fails",
+   "state": "open: with Dinis via cl-1.infra (cl-1.maestro, 18:34Z)"
   },
   {
    "id": "DR9",
@@ -145,7 +147,8 @@
  "history": [
   "2026-12-11T18:30Z asked by cl-1.devrel; check-joiner 29 PASS",
   "2026-12-11T18:33Z parent: no blocking condition; result pass",
-  "2026-12-11T18:34Z re-check inline at 0d8381d: DR1 to DR6, DR9 met; DR5 key hand-over note"
+  "2026-12-11T18:34Z re-check inline at 0d8381d: DR1 to DR6, DR9 met; DR5 key hand-over note",
+  "2026-12-11T18:34Z cl-1.maestro: DR1 (509a4ed) and DR7 (89e8cad) met, read at source; DR8 with Dinis via infra; DR5 key hand-over to sealed only"
  ],
  "recheck": {
   "at": "2026-12-11T18:34Z",
