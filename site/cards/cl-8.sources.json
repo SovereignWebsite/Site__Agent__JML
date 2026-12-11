@@ -121,6 +121,10 @@
   [
    "SovereignWebsite/Site__Agent__Agile-Cells",
    "site/factory/dinis-cruz/cl-8/crm-cell"
+  ],
+  [
+   "SovereignWebsite/Site__Agent__Conductor",
+   "site/factory/dinis-cruz/cl-8/knee-vr"
   ]
  ]
 }
