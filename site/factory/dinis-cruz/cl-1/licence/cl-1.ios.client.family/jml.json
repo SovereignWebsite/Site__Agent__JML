@@ -73,5 +73,31 @@
  "history": [
   "2026-12-11T22:37Z asked; check-joiner 29 PASS",
   "2026-12-11T22:40Z parent: conditions, CF6 blocking"
- ]
+ ],
+ "cost": {
+  "parent": {
+   "model": "opus (claude-opus-5-5)",
+   "before": {
+    "at": "2026-12-11T22:37Z",
+    "context_tokens": 177903,
+    "cost_usd": 5.24
+   },
+   "after": {
+    "at": "2026-12-11T22:41Z",
+    "context_tokens": 193191,
+    "cost_usd": 6.94
+   },
+   "note": "1.70 USD for the three first passes together (family, journalist, small-business), sub-agent included; not separable per joiner; about 0.57 USD each; the record-writing turn not counted"
+  },
+  "subagents": [
+   {
+    "what": "evidence, read-only, general-purpose, one sub-agent for all three (family first, then the siblings by continuation)",
+    "tokens": 150470,
+    "tool_uses": "17 then 22 cumulative",
+    "duration_s": "104 then 155 cumulative",
+    "note": "133,956 tokens after the family leg; siblings reused its basis, home and registration findings"
+   }
+  ],
+  "compare": "cl-1.gcp first pass 6.26 USD; cl-1.promptugal.editor 2.49 USD"
+ }
 }
