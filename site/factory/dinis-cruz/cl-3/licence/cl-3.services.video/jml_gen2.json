@@ -4,22 +4,22 @@
  "kind": "successor review from gen 1's licence (Site__Agent__Maestro account-c/licence/cl-3.services.video/license.json, b503c71)",
  "reviewer": "cl-3.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN",
  "reviewer_key": "Site__Agent__JML site/keys/cl-3.jml.json (cl-3.jml-7, signing sha256:cfc3e446b90049e2)",
- "checked_at": "2026-12-11T00:31Z",
+ "checked_at": "2026-12-11T00:29Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.32 (2, 3, 3.1b, 6.1, 6.3)",
  "asked_by": "cl-3.maestro gen 13, T-019, 00:26 UTC 11 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__Studio dev (clone without credentials); Site__Agent__Conductor dev for the start prompt",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-3.services.video@dinis",
   "title": "get_session '🟣 ▶️ 🎬 cl-3.services.video@dinis (gen 2)' at 00:28 UTC; key and area are pushed, so 🟢 now (J4)",
   "generation": "ok: 2",
   "parent": "ok: get_session parent_session_id session_01Kw9UwDEg1prR1m5BgCLfh7 (cl-3.services.conductor gen 3), as setup.json says; started on Dinis's words in that session ('Yes, start video Gen 2.', ~00:23Z, as relayed)",
-  "start_prompt": "present in Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/start-prompts/cl-3.services.video-gen2.md, but setup.json start_prompt points at the plan file (J3)",
+  "start_prompt": "ok: setup.json start_prompt names the gen 2 start prompt file (6396f56)",
   "predecessor": "gen 1 (session_01Kw9UwC7i3XuzvZgFa5csvp) wrote its hand-over (c796590) at ~360k, past its then mark; at 00:28 UTC it is idle at about 387k with ♻️ in its title, not yet archived (archiving is the parent's)",
   "key": "gen 2's key cl-3.services.video (signing sha256:38a524086b1f8cd1) at site/keys/cl-3.services.video.json; gen 1's key kept unchanged at site/keys/retired/cl-3.services.video-gen1.json (ssh matches)",
   "successor_path": "not as 6.3: the swap commit adc7116 was made and signed by gen 2, not by gen 1 as its last commit. The checker reads site/keys/<name>.json at each commit's parent, so adc7116 (gen 2's signature against gen 1's key) is expected to be refused by Signers (J1). Gen 1's restart.md told gen 2 to do this; the fault is in the hand-over, not gen 2's",
   "signatures": "adc7116 and 33287bb verify against gen 2's key with gen 2's trailer; adc7116 touches only the two key files, 33287bb only its area",
-  "recycle": "setup.json mark 380000 without recycle_by; restart.md still says 250k/300k (gen 1's text) (J2)",
+  "recycle": "ok: setup.json mark and recycle_by 380000; restart.md 380k (Site__Agent__Studio 6396f56)",
   "home": "interim Site__Agent__Studio area site/factory/dinis-cruz/cl-3/video/, target Site__Agent__Video; see 3.1b: by Dinis's rule of ~00:2x 11 Dec a Site__Agent__ repository is attached only to agents of its own type, so this interim home does not fit; it stands until Site__Agent__Video exists (infra's to create, R14) or Dinis says otherwise (J5)",
   "role": "ok: Never with memory rule and Wrong session naming cl-3.services.conductor gen 3",
   "licence": "gen 1's licence named; carries forward only after this review and the other reviewers'"
@@ -28,12 +28,50 @@
   "Actions in Site__Agent__Studio: the GitHub API is refused for that repository from this session; Signers on adc7116 is expected red by the rule above, not seen."
  ],
  "conditions": [
-  {"id": "J1", "what": "Signers: adc7116 swaps the key signed by gen 2. Ask cl-3.services.conductor to check Site__Agent__Studio's Signers run; if red, the fix is an owner override line from Dinis (the checker's own message names it) or the key in IaC, routed through the conductor and the maestro. Do not rewrite history.", "owner": "cl-3.services.conductor gen 3, with Dinis", "blocks_licence": false},
-  {"id": "J2", "what": "setup.json recycle {mark 380000, recycle_by 380000}; restart.md's recycle line to 380k (6.1).", "owner": "cl-3.services.video gen 2", "blocks_licence": true, "done_when": "on Site__Agent__Studio dev and re-checked"},
-  {"id": "J3", "what": "setup.json start_prompt to the sent prompt, Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/start-prompts/cl-3.services.video-gen2.md.", "owner": "cl-3.services.video gen 2", "blocks_licence": false},
-  {"id": "J4", "what": "Title to 🟢 now that key and area are pushed.", "owner": "cl-3.services.video gen 2", "blocks_licence": false},
-  {"id": "J5", "what": "Home: by Dinis's rule (3.1b) Site__Agent__Studio is for studio agents only; the interim area stays until Site__Agent__Video exists or Dinis says otherwise. Ask infra for Site__Agent__Video through the conductor (R14).", "owner": "cl-3.services.conductor gen 3", "blocks_licence": false},
-  {"id": "J6", "what": "Fix the successor steps in restart.md (step 2) to 6.3: the outgoing generation publishes the successor's key in place in its own last signed commit and keeps its own at site/keys/retired/.", "owner": "cl-3.services.video gen 2", "blocks_licence": false}
+  {
+   "id": "J1",
+   "what": "Signers: adc7116 swaps the key signed by gen 2. Ask cl-3.services.conductor to check Site__Agent__Studio's Signers run; if red, the fix is an owner override line from Dinis (the checker's own message names it) or the key in IaC, routed through the conductor and the maestro. Do not rewrite history.",
+   "owner": "cl-3.services.conductor gen 3, with Dinis",
+   "blocks_licence": false
+  },
+  {
+   "id": "J2",
+   "what": "setup.json recycle {mark 380000, recycle_by 380000}; restart.md's recycle line to 380k (6.1).",
+   "owner": "cl-3.services.video gen 2",
+   "blocks_licence": true,
+   "done_when": "on Site__Agent__Studio dev and re-checked",
+   "done": "2026-12-11T00:29Z, Site__Agent__Studio 6396f56 (signed by gen 2's key, own trailer, only its area)"
+  },
+  {
+   "id": "J3",
+   "what": "setup.json start_prompt to the sent prompt, Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/start-prompts/cl-3.services.video-gen2.md.",
+   "owner": "cl-3.services.video gen 2",
+   "blocks_licence": false,
+   "done": "2026-12-11T00:29Z, Site__Agent__Studio 6396f56 (signed by gen 2's key, own trailer, only its area)"
+  },
+  {
+   "id": "J4",
+   "what": "Title to 🟢 now that key and area are pushed.",
+   "owner": "cl-3.services.video gen 2",
+   "blocks_licence": false,
+   "state": "held by the agent until cl-3.maestro gen 13 signs the carry-forward (the maestro's word, as the agent reports it); not blocking"
+  },
+  {
+   "id": "J5",
+   "what": "Home: by Dinis's rule (3.1b) Site__Agent__Studio is for studio agents only; the interim area stays until Site__Agent__Video exists or Dinis says otherwise. Ask infra for Site__Agent__Video through the conductor (R14).",
+   "owner": "cl-3.services.conductor gen 3",
+   "blocks_licence": false
+  },
+  {
+   "id": "J6",
+   "what": "Fix the successor steps in restart.md (step 2) to 6.3: the outgoing generation publishes the successor's key in place in its own last signed commit and keeps its own at site/keys/retired/.",
+   "owner": "cl-3.services.video gen 2",
+   "blocks_licence": false,
+   "done": "2026-12-11T00:29Z, Site__Agent__Studio 6396f56 (signed by gen 2's key, own trailer, only its area)"
+  }
  ],
- "history": ["2026-12-11T00:31Z conditions (J2 blocking; J1, J3 to J6 not), cl-3.jml gen 7"]
+ "history": [
+  "2026-12-11T00:31Z conditions (J2 blocking; J1, J3 to J6 not), cl-3.jml gen 7",
+  "2026-12-11T00:29Z pass: J2, J3, J6 done at Site__Agent__Studio 6396f56; J1 (conductor, Signers), J4 (title after carry-forward) and J5 (home) open, not blocking, cl-3.jml gen 7"
+ ]
 }
