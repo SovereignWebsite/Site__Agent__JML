@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
  "reviewer": "cl-1.jml@dinis (gen 3), session https://claude.ai/code/session_018yvwtMfaF7Q3TT3L9hfrmr (evidence by a read-only sub-agent; draft for the parent)",
  "reviewer_key": "site/keys/cl-1.jml.json (signing sha256:e5ea6c25d4e27b97, published 911b1f8)",
- "checked_at": "2026-12-11T14:33Z",
+ "checked_at": "2026-12-11T14:31Z",
  "kind": "joiner (gen 1), keeper of the Google tool sites, Google platform cell",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle, times); Site__Agent__Maestro CLAUDE.md dev line 12 (recycle at 600k, Dinis 11 Dec 10:44:10 UTC, event fcfe734a, read at 29cc437); standing condition 8.1",
  "previous_review": "none (joiner)",

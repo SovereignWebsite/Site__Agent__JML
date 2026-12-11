@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
  "reviewer": "cl-1.jml@dinis (gen 3), session https://claude.ai/code/session_018yvwtMfaF7Q3TT3L9hfrmr (evidence by a read-only sub-agent)",
  "reviewer_key": "site/keys/cl-1.jml.json (signing sha256:e5ea6c25d4e27b97, published 911b1f8)",
- "checked_at": "2026-12-11T14:33Z",
+ "checked_at": "2026-12-11T14:31Z",
  "kind": "joiner (gen 1), conductor of the Google platform cell",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle, licence-model, carry-forward, times); Site__Agent__Maestro CLAUDE.md dev at 29cc437 lines 8 (maestro starts conductors), 12 (recycle at 600k, event fcfe734a), 18 (conductor names put the area first), 22 (R14), 23 (R16), 25 (memory); licence/README.md (record format, A1 to A9)",
  "previous_review": "none (joiner)",
