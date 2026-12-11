@@ -3,8 +3,8 @@
  "schema": "jml.tools-manifest/0.1",
  "files": {
   "agent-card.mjs": {
-   "sha256": "603785ffe4de8227762ea73f6b8ecff39fea4dd0df65e508368976aff6ee47bc",
-   "bytes": 8653
+   "sha256": "665e9859677c4fb8d718a3d9f32c549868a21a589bf16c2e7bfc33380ecbf07a",
+   "bytes": 8986
   },
   "build-cards.mjs": {
    "sha256": "3277fb66557df089e84a4946a3d1ada2c4ba916d7d5a16244cdcf23f00ef1636",

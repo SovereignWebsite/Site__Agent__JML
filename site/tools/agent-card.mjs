@@ -5,8 +5,9 @@
 // blockers, dependencies, decisions), on a site too; JML defines the schemas and visualisations; the scripts live on the JML site.
 //
 // Usage (Node 18+, no dependencies, reads local clones only, no network):
-//   node agent-card.mjs --root <dir of clones> --repo SovereignWebsite/Site__Agent__X --area site/factory/dinis-cruz/cl-8/x [--ledger <ledger.json>] [--json]
-// <root>/<repo name> must be a clone of the repository. Prints plain text by default, the card JSON with --json.
+//   node agent-card.mjs --root <dir of clones> --repo SovereignWebsite/Site__Agent__X --area site/factory/dinis-cruz/cl-8/x [--ledger <ledger.json>] [--reviews <dir>] [--json]
+// <root>/<repo name> (no owner level, e.g. <root>/Site__Agent__X) must be a clone of the repository.
+// now and blockers are scraped from now.md prose in 0.1 and can be stale; 0.2 reads small JSON blocks instead. Prints plain text by default, the card JSON with --json.
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -96,7 +97,7 @@ export function makeCard({ root, repo, area, ledger = null, reviewsDir = null })
 }
 
 export function cardText(c) {
-  const r = c.repositories, mark = (s) => ({ named: 'ok', none: 'none', missing: 'MISSING' }[s.state]) + (s.value ? `: ${s.value}` : '');
+  const r = c.repositories, mark = (s) => { const w = { named: 'ok', none: 'none', missing: 'MISSING' }[s.state]; const v = (s.value || '').replace(/^\s*none\s*:\s*/i, ''); return w + (v ? `: ${v}` : ''); };
   return [
     `${c.agent} (gen ${c.generation ?? '?'})  ${c.title || ''}`,
     `  session   ${c.session}`,
@@ -106,16 +107,16 @@ export function cardText(c) {
     `  repos     agent ${mark(r.agent)}`, `            cell  ${mark(r.cell)}`, `            delivery ${mark(r.delivery)}`,
     `  cell      ${str(c.cell).slice(0, 160)}`,
     `  ABP       ${c.abp ? `agents may change ${c.abp.may_change.join(', ')}` : 'no site/policy/abp.json'}`,
-    `  now       ${c.now.heading}`, ...c.now.top.map((l) => `            - ${l}`),
+    `  now       (from now.md prose, may be stale) ${c.now.heading}`, ...c.now.top.map((l) => `            - ${l}`),
     `  cost      ${c.now.cost || '(none)'}`,
-    `  blockers  ${c.now.blockers.length ? '' : '(none found)'}`, ...c.now.blockers.map((l) => `            - ${l}`),
+    `  blockers  (from prose) ${c.now.blockers.length ? '' : '(none found)'}`, ...c.now.blockers.map((l) => `            - ${l}`),
     `  gaps      ${c.gaps.length ? c.gaps.join('; ') : 'none'}`,
   ].join('\n');
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const a = process.argv.slice(2), get = (k) => { const i = a.indexOf(k); return i >= 0 ? a[i + 1] : null; };
-  if (!get('--root') || !get('--repo') || !get('--area')) { console.error('usage: node agent-card.mjs --root <clones> --repo <owner/name> --area <path> [--ledger <file>] [--reviews <dir>] [--json]'); process.exit(2); }
+  if (!get('--root') || !get('--repo') || !get('--area')) { console.error('usage: node agent-card.mjs --root <dir holding <repo name>/ clones, no owner level> --repo <owner/name> --area <path> [--ledger <file>] [--reviews <dir>] [--json]'); process.exit(2); }
   const card = makeCard({ root: get('--root'), repo: get('--repo'), area: get('--area'), ledger: get('--ledger') ? readJson(get('--ledger')) : null, reviewsDir: get('--reviews') });
   console.log(a.includes('--json') ? JSON.stringify(card, null, 1) : cardText(card));
 }
