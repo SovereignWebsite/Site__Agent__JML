@@ -1,18 +1,18 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-1.jml@dinis",
- "session": "https://claude.ai/code/session_018yvwtQruxK95SaJFLZEPty",
- "generation": 4,
+ "session": "https://claude.ai/code/session_018yvwtLwsFUy17VDdMSkYuJ",
+ "generation": 5,
  "account": "cl-1 (account A)",
  "parent": {
   "agent": "cl-1.maestro@dinis (gen 2)",
   "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
  },
- "started_at": "2026-12-11T14:37Z",
+ "started_at": "2026-12-11T16:54Z",
  "basis": {
-  "words": "recycle by cl-1.maestro gen 2 at the 250k trial mark (gen 3 at 213,446 tokens), continuing reviewer trial option 1 under Dinis's 'yes to a, b and d' on item 11 b",
+  "words": "recycle by cl-1.maestro gen 2 at the 250k trial mark (gen 4 at 202,385 tokens), continuing reviewer trial option 1 under Dinis's 'yes to a, b and d' on item 11 b",
   "where": "Dinis's words: Site__Agent__Licence-to-Operate 41549c7, site/factory/dinis-cruz/cl-1/licence-to-operate/proposals/2026-12-11__licence-round-cost.answer.md (read at source by gen 3); the recycle and this start relayed in my start prompt from cl-1.maestro gen 2",
-  "when": "Dinis ~14:14 UTC 11 Dec; this session created 2026-12-11T14:37:53Z (get_session)",
+  "when": "Dinis ~14:14 UTC 11 Dec; this session created 2026-12-11T16:54:07Z (get_session)",
   "event": "start prompt is the first message of this session, from cl-1.maestro gen 2; Dinis's words read at source in the commit above"
  },
  "start_prompt": "first message of this session, from cl-1.maestro gen 2",
@@ -44,11 +44,11 @@
  ],
  "key": {
   "file": "site/keys/cl-1.jml.json",
-  "commit": "12e5c80 (published in place by gen 3; gen 3 key retired to site/keys/retired/cl-1.jml-gen3.json)",
-  "signing_fingerprint": "sha256:069eaac5ba57cf40",
-  "previous_generations": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); all superseded"
+  "commit": "132d5ad (published in place by gen 4; gen 4 key retired to site/keys/retired/cl-1.jml-gen4.json)",
+  "signing_fingerprint": "sha256:ccd496dacd6222e7",
+  "previous_generations": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); all superseded"
  },
- "title": "🟢 ▶️ 🛂 cl-1.jml@dinis (gen 4)",
+ "title": "🟢 ▶️ 🛂 cl-1.jml@dinis (gen 5)",
  "wake": "none; woken by cl-1.maestro or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -71,18 +71,18 @@
   "commit": "",
   "state": "none issued; account A licences wait on account C ABP and security reviews (cl-1.licence-to-operate)"
  },
- "updated_at": "2026-12-11T14:39Z",
+ "updated_at": "2026-12-11T16:55Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
   ],
-  "present_not_used": "names only, never values: environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN; proxy credentials for api.mistral.ai and dev.send.sgraph.ai; Google Drive and Claude Docs connectors (R16: presence is not permission)"
+  "present_not_used": "names only, never values: environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (GH_TOKEN and GITHUB_TOKEN carry the session's GitHub access); proxy credentials for api.mistral.ai and dev.send.sgraph.ai; Google Drive and Claude Docs connectors (R16: presence is not permission)"
  },
  "role_file": "role.md next to this file",
  "predecessor": {
-  "generation": 3,
-  "session": "https://claude.ai/code/session_018yvwtMfaF7Q3TT3L9hfrmr",
-  "handover": "restart.md (81a3e07)"
+  "generation": 4,
+  "session": "https://claude.ai/code/session_018yvwtQruxK95SaJFLZEPty",
+  "handover": "restart.md (c1f9ccb)"
  },
  "repositories_policy": "all repositories public; I never make a private one (8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools); state lives in this repository"
