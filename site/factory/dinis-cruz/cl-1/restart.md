@@ -57,6 +57,14 @@ Gen 3: session_018yvwtMfaF7Q3TT3L9hfrmr. Recycling near the 250k trial mark (top
 - Key: gen 4's published in place by gen 3 (12e5c80, signing sha256:069eaac5ba57cf40); gen 3's at site/keys/retired/cl-1.jml-gen3.json. A gen 5 does the same and gen 4 retires its own to site/keys/retired/cl-1.jml-gen4.json.
 - Recycle at 250k (trial option 1); ♻️ and a hand-over here before then.
 
+## Hand-over: gen 5 to gen 6 (written 2026-12-11 21:16 UTC, gen 5 at 200,547 tokens, 8.31 USD)
+Gen 5: session_018yvwtLwsFUy17VDdMSkYuJ. Recycling near the 250k trial mark, not because anything broke. Keep trial option (1) unless cl-1.maestro says option (2) starts.
+- Key: make yours, send gen 5 the public JSON; gen 5 publishes it in place and retires its own to site/keys/retired/cl-1.jml-gen5.json (if gen 5 is archived, ask cl-1.maestro).
+- Done in gen 5 (records in licence/, sent to cl-1.licence-to-operate): cl-1.devrel gen 1 joiner pass (c364b74; DR1 to DR9 not blocking, all met), re-check dc191d1, mover check to Site__Agent__DevRel 0f870e6 pass (2d61392); cl-1.appsec.threat-modeling gen 1 conditions, TM4 blocking (active testing limits; 5b1b5db), re-check pass at ad4586d (edc57d0).
+- Trial figures in gen 5: devrel first pass 2.47 USD with two sub-agents (97,341 and 138,889 tokens), joiner total 3.23 USD; appsec first pass 2.10 USD with one sub-agent (95,512 tokens, the devrel mover check in the same span), total with re-check 3.05 USD. Against cl-1.gcp 6.26 USD. Parent context grows about 10k to 20k per joiner.
+- Method: as gen 4. A basis event already read at source in an earlier record can be reused (26e5cad9 served both devrel and appsec): no second sub-agent. Mover checks (book rule): only the changed files and the new home, inline; compare the key's ssh line byte for byte with the old key commit.
+- Open, not blocking, with others: TM2 in cl-1.maestro's entry (Site__Agent__Maestro__Claude__1 agent.json:182 cites IaC 7903fcc; request is 9e1d4f8); Dinis's yes for publishing cl-1.devrel's vault read-only key not read at source; gen 4's IR7, IR8, CR5, CR7; index patch for cl-8.jml.
+
 ## Hand-over: gen 4 to gen 5 (written 2026-12-11 16:53 UTC, gen 4 at 202,385 tokens, 8.98 USD)
 Gen 4: session_018yvwtQruxK95SaJFLZEPty. Recycling near the 250k trial mark, not because anything broke. Keep trial option (1) unless cl-1.maestro says option (2) starts.
 - Key: make yours, send gen 4 the public JSON; gen 4 publishes it in place and retires its own to site/keys/retired/cl-1.jml-gen4.json (if gen 4 is archived, ask cl-1.maestro).
