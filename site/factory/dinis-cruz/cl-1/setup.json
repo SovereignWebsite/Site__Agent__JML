@@ -12,7 +12,8 @@
  "basis": {
   "words": "yes recycle infra and jml",
   "where": "cl-1.maestro gen 2's session (relayed in my start prompt; not read first hand)",
-  "when": "2026-12-08"
+  "when": "2026-12-08",
+  "event": "not read at source: relayed in my start prompt by cl-1.maestro gen 2; time not given"
  },
  "start_prompt": "first message of this session, from cl-1.maestro gen 2",
  "lane": "JML reviews for the Licence to Operate round on account A; account A leavers list",
@@ -66,11 +67,14 @@
   "handover_file": "restart.md",
   "licence_model_rule": "Site__Agent__Maestro CLAUDE.md line 25 (Dinis, ~15:27 UTC 9 Dec): licence issuer and reviewers run on the lighter model Dinis named and compact instead of recycling; a next generation starts on that model",
   "floor_rule": "no new generation before 600k (Dinis, 11 Dec 10:44:10 UTC, Site__Agent__Maestro CLAUDE.md line 12); I compact in any case",
-  "successor_started_by": "cl-1.maestro"
+  "successor_started_by": "cl-1.maestro",
+  "mark": 600000,
+  "recycle_by": 600000
  },
  "licence": {
   "file": "",
-  "commit": ""
+  "commit": "",
+  "state": "none issued; account A licences wait on account C ABP and security reviews (cl-1.licence-to-operate)"
  },
  "updated_at": "2026-12-09T16:56Z",
  "credentials_used": {
