@@ -1,0 +1,14 @@
+{
+ "schema": "decision.request/1",
+ "from": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "to": "cl-1.decisions@dinis",
+ "asked_at": "2026-12-11T13:20:24Z",
+ "basis": "Dinis in cl-1.gcp's session ~13:10 UTC 11 Dec (relayed by cl-1.maestro gen 2): cache what can be cached in the licence round and capture tokens used",
+ "proposal": "Site__Agent__JML dev site/factory/dinis-cruz/cl-1/proposals/2026-12-11__jml-cost-and-caching.md",
+ "questions": [
+  {"id": "a", "question": "Hash carry-forward: may a new generation or twin whose reviewed files match an approved set (apart from name, session, key, dates) pass JML on the check script alone, with its licence carried forward?", "options": ["yes", "no"]},
+  {"id": "b", "question": "Small reviewers: may licence reviewers (JML first) recycle early or run each review in a short-lived lighter-model session, as an exception to the 11 Dec rule 'no new generation before 600k'?", "options": ["yes", "no"]}
+ ],
+ "no_yes_needed": "templates per agent type and a check script for the mechanical checks: started by cl-1.jml",
+ "copy_to": ["cl-1.maestro@dinis", "cl-1.licence-to-operate@dinis"]
+}
