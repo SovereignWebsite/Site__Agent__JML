@@ -5,7 +5,8 @@ Updated 9 Dec 2026 15:40 UTC by gen 7 (session_01Kw9UwEHQWJE8z8wQMe1RbN, key cl-
 - Recycling: none at a mark. Licence agents run on Sonnet and compact (standard 6.1a, Site__Agent__Maestro CLAUDE.md 501e19b). After a compaction reload CLAUDE.md, this block, the top of now.md and setup.json, and note the compaction in now.md. A new generation, if ever needed, starts on model "sonnet".
 - Standard: .agent-setup.md draft 0.30 (latest: 3c R14, 3d R16, 5b.3 publish own licence, 6.1 380k, 6.1a compaction).
 - Done 10 Dec 19:10 UTC: cl-8.jml gen 4 pass (licence/cl-8.jml/jml.json; cl-8 sessions are not reachable from here, go through cl-3.maestro).
-- Open: cl-3.services.video-analysis gen 1 J1 (blocking) and J2: re-check in Site__Agent__Studio when it reports (licence/cl-3.services.video-analysis/jml.json). Standard now draft 0.31 (3e Licence: trailer). cl-1.jml J1 to J3 (re-check when account A reports); a conductor.c key active in IaC (cl-3.conductor with Dinis); cl-3.elevenlabs J1; Dinis's two answers (agent name on account C, fast-path suspension); daily leavers sweep (read-only subagent). Records for Site__Agent__Maestro go as patches in outbox/ (this session cannot push there).
+- Done 11 Dec 00:20 UTC: cl-3.services.video-analysis gen 1 pass (licence/cl-3.services.video-analysis/jml.json).
+- Open: Standard now draft 0.31 (3e Licence: trailer). cl-1.jml J1 to J3 (re-check when account A reports); a conductor.c key active in IaC (cl-3.conductor with Dinis); cl-3.elevenlabs J1; Dinis's two answers (agent name on account C, fast-path suspension); daily leavers sweep (read-only subagent). Records for Site__Agent__Maestro go as patches in outbox/ (this session cannot push there).
 - Signing: `-c gpg.ssh.program=ssh-keygen` for checks; key in ~/.sw-secret.
 
 ## History (older hand-overs below)

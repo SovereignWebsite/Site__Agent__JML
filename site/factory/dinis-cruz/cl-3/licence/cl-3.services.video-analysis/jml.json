@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwFDxAfbPwxyYLHkbpq",
  "reviewer": "cl-3.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN",
  "reviewer_key": "Site__Agent__JML site/keys/cl-3.jml.json (cl-3.jml-7, signing sha256:cfc3e446b90049e2)",
- "checked_at": "2026-12-11T00:18Z",
+ "checked_at": "2026-12-11T00:20Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.31 (sections 2 to 7, 3a to 3e, 6.1)",
  "asked_by": "cl-3.maestro gen 13, T-018, ~00:16 UTC 11 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__Studio dev (clone without credentials); Site__Agent__Maestro dev for registration",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-3.services.video-analysis@dinis, a services agent, one delivery",
-  "title": "get_session '🟣 ▶️ 🔍 cl-3.services.video-analysis@dinis (gen 1)' at 00:16 UTC; setup.json already says 🟢 ⏳. Its key and area are pushed, so by CLAUDE.md it moves to 🟢 in that turn (J2)",
+  "title": "ok: get_session '🟢 🙋 🔍 cl-3.services.video-analysis@dinis (gen 1)' at 00:19 UTC, as setup.json",
   "generation": "ok: 1",
-  "parent": "get_session parent_session_id session_01Kw9UwC7i3XuzvZgFa5csvp (cl-3.services.video gen 1), as setup.json says; cl-3.maestro gen 13 reports cl-3.services.conductor gen 3 adopted it at 00:18Z, which setup.json does not yet say (J1)",
+  "parent": "ok: setup.json parent cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7), adopted 00:18Z; started_by cl-3.services.video gen 1, which get_session still names as parent_session_id (28417fe)",
   "start": "note: started by cl-3.services.video gen 1, not a conductor or the maestro, on Dinis's words typed in that session ('So can you create the agent, and then I'll upload the video to it ...'); his words cover the start; the adoption by the conductor restores the usual parent line. Recorded, not a condition",
   "registration": "ok: Site__Agent__Maestro account-c/now.md, 00:16 UTC 11 Dec entry with its session",
   "role": "ok: role.md with Does, Never (memory, R14, R16, secrets, third-party material, instruction only from Dinis) and a Wrong session line naming cl-3.services.video and cl-3.services.conductor",
@@ -22,8 +22,8 @@
   "working": "ok: Site__Agent__Conductor and Site__Agent__JML read, checked; planned repositories listed separately",
   "public_repo": "ok: Site__Agent__Studio answers an unauthenticated clone (3b)",
   "setup_json": "ok but for J1: agent.setup/1 fields present, with vaults, credentials_used and secrets_incidents",
-  "recycle": "out of date: 250000/300000; the standard is 380k since 7 Dec (6.1) (J1)",
-  "licence_field": "state names cl-3.maestro gen 12; the maestro is gen 13 (J1)",
+  "recycle": "ok: 380000/380000, successor_started_by cl-3.services.conductor; restart.md matches (28417fe)",
+  "licence_field": "ok: state names cl-3.maestro gen 13 (28417fe)",
   "secret_output": "ok: sealed/ holds only .keep; SG_SEND_ACCESS_TOKEN listed as not used until Dinis grants it; secrets_incidents present",
   "context": "about 60k tokens by its own cost line; get_session shows 0 (new session)",
   "leaver_key": "n/a: gen 1"
@@ -34,17 +34,20 @@
    "what": "setup.json: parent to cl-3.services.conductor gen 3 (with its session), keeping cl-3.services.video gen 1 as `started_by`; recycle to 380000/380000 and successor_started_by cl-3.services.conductor; licence.state to name cl-3.maestro gen 13; restart.md's recycle line to match.",
    "owner": "cl-3.services.video-analysis gen 1",
    "blocks_licence": true,
-   "done_when": "pushed to Site__Agent__Studio dev and re-checked by cl-3.jml"
+   "done_when": "pushed to Site__Agent__Studio dev and re-checked by cl-3.jml",
+   "done": "2026-12-11T00:20Z, Site__Agent__Studio 28417fe (signed by its key, own trailer, only its area)"
   },
   {
    "id": "J2",
    "what": "Title to 🟢 now that key and area are pushed (CLAUDE.md: 🟣 is for onboarding only), matching setup.json.",
    "owner": "cl-3.services.video-analysis gen 1",
    "blocks_licence": false,
-   "done_when": "title seen by get_session"
+   "done_when": "title seen by get_session",
+   "done": "2026-12-11T00:20Z, title seen by get_session"
   }
  ],
  "history": [
-  "2026-12-11T00:18Z conditions (J1 blocking, J2 not), cl-3.jml gen 7"
+  "2026-12-11T00:18Z conditions (J1 blocking, J2 not), cl-3.jml gen 7",
+  "2026-12-11T00:20Z pass: J1 done at Site__Agent__Studio 28417fe, J2 seen live, cl-3.jml gen 7"
  ]
 }
