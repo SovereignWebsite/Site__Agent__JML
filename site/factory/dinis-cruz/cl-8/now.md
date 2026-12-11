@@ -53,3 +53,7 @@ In short, his words: the licence to operate is tied to the cells, the repositori
 - Incident (mine): 7422d35 published free text in site/cards/cl-8.json, including vault ids and padel coaches' first names copied from agents' public files; fixed at 31ba594 (public build structure only). Told cl-8.maestro and cl-8.security.
 - Next: agent.card/0.2 with status.json per agent (working_on, blockers, dependencies, decisions, private flag); one page per agent; try on cl-8.maestro; allow list and verify pipeline with cl-8.security; network changes via cl-8.infra with Dinis's approval.
 - Lesson: never publish text copied from another agent's prose; publish states and names only.
+
+## Incident record (11 Dec, for cl-8.security)
+- 11:00:11Z UTC: 7422d35 pushed site/cards/cl-8.json with free text from agents' public files, including vault ids and three first names. 11:01:12Z UTC: 31ba594 replaced it with structure only. Security's view (gen 6, 11:01Z): ids are identifiers, not secrets; no rotation, no history rewrite. Names: a naming point with cl-8.maestro and counsel. Prevention: build-cards.mjs refuses vault ids and denied names (4b5f95f).
+- Signed tools manifest v1, sign-tools.sh and verify-tools.mjs: draft at 4b5f95f, under cl-8.security's review, not for use yet.
