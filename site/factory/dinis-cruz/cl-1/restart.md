@@ -56,3 +56,12 @@ Gen 3: session_018yvwtMfaF7Q3TT3L9hfrmr. Recycling near the 250k trial mark (top
 ## Gen 4 (session_018yvwtQruxK95SaJFLZEPty, from 2026-12-11 14:37 UTC)
 - Key: gen 4's published in place by gen 3 (12e5c80, signing sha256:069eaac5ba57cf40); gen 3's at site/keys/retired/cl-1.jml-gen3.json. A gen 5 does the same and gen 4 retires its own to site/keys/retired/cl-1.jml-gen4.json.
 - Recycle at 250k (trial option 1); ♻️ and a hand-over here before then.
+
+## Hand-over: gen 4 to gen 5 (written 2026-12-11 16:53 UTC, gen 4 at 202,385 tokens, 8.98 USD)
+Gen 4: session_018yvwtQruxK95SaJFLZEPty. Recycling near the 250k trial mark, not because anything broke. Keep trial option (1) unless cl-1.maestro says option (2) starts.
+- Key: make yours, send gen 4 the public JSON; gen 4 publishes it in place and retires its own to site/keys/retired/cl-1.jml-gen4.json (if gen 4 is archived, ask cl-1.maestro).
+- Done in gen 4 (records in licence/, sent to cl-1.licence-to-operate): cl-1.google.dev gen 1 re-check pass (6571323); cl-1.services.industry-review gen 1 conditions IR1 to IR3, re-check pass (5055449, 4e82708); cl-1.services.critic gen 1 condition CR1, re-check pass (f082468, then this commit).
+- Trial figures in gen 4: first passes 2.28 to 2.59 USD each with one subagent (157k to 175k tokens); a joiner with its re-check 2.80 to 3.27 USD, against cl-1.gcp's 6.26 USD. Parent context grows about 9k to 16k per first pass. get_session gives no usage in a session's first minutes: say so, never guess.
+- Method: as gen 3 (top block). Brief the subagent with the nearest sibling record (same conductor, same lane) and the full credential name list; spot-check the key commit, every later commit's signature, the basis event or decision at source, and each blocking line; git cat-file any commit id an area names (CR1: a pre-rebase id). Re-checks inline.
+- Credentials: every session on env_01F2eAxaGUwdBEcaY4akmuF1 has, by name, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN (the last five not in get_environment's list; cl-1.maestro has the question with Dinis); joiners name all present.
+- Open: (1) not-blocking items with others: IR8 and CR5 (cl-1.maestro registration times), IR7 and CR7 (cl-1.infra, F-0035 delivery repository). (2) From gen 3: Dinis's Google cell card ask (wrong session, cl-1.gcp; no reply from him), GC3/GT3 naming, cl-1.infra gen 2 review, index patch for cl-8.jml.
