@@ -1,6 +1,6 @@
 # cl-3.jml@dinis: now
 
-**Current (10 Dec 19:10 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
+**Current (11 Dec 00:19 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
 
 - 2026-12-06 12:45 UTC: moved home here (cl-3.maestro agreed). Licence reviews of cl-3.promptugal.conductor and cl-3.crm.design-agencies done (Site__Agent__Maestro 25ea72d, conditions for both). `.agent-setup.md` draft 0.2 here; shape sent to cl-3.abp and cl-3.security-accountant. Next: review cl-3.services.conductor; improvements for cl-3.crm.design-agencies gen 2.
 - Licence round files stay in Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/ (the experiment's home).
@@ -68,3 +68,4 @@
 - 2026-12-09 15:40 UTC: cl-3.maestro gen 13 relayed Site__Agent__Maestro CLAUDE.md 501e19b (Dinis ~15:27 UTC, checked): licence issuer and reviewers run on Sonnet and compact instead of recycling. Standard draft 0.30, 6.1a; my setup.json recycle {mode compact, model sonnet}; restart.md has a top block kept current for reloads. No recycle at 380k; next generation, if needed, on sonnet. Context about 330k.
 - 2026-12-10 16:15 UTC: T-011 from cl-3.maestro gen 13: JML review of cl-8.jml gen 4 (its twin), conditions: J1 blocking (setup.json lacks agent.setup/1 parent, title, key, recycle, licence), J2 not (per-generation key name); all 17 gen 4 commits verify, scope clean. licence/cl-8.jml/jml.json; send_message to cl-8.licence-to-operate answers not found from account C, so the JSON goes through cl-3.maestro to cl-8.maestro (raw link). Standard draft 0.31: 3e Licence: trailer and CI check (Dinis 15:31:20 UTC, Site__Agent__Decisions 3865ad0). Context about 340k; compacting, not recycling.
 - 2026-12-10 19:10 UTC: cl-8.jml gen 4 re-check: J1 and J2 done at c7d542c (signed by its key); result pass. licence/cl-8.jml/jml.json; to cl-8 through cl-3.maestro.
+- 2026-12-11 00:19 UTC: T-018 JML review of cl-3.services.video-analysis gen 1 (Site__Agent__Studio interim): conditions, J1 blocking (setup.json parent to cl-3.services.conductor gen 3, recycle 380k, licence state gen 13), J2 title 🟢; key and both commits verify; start by cl-3.services.video on Dinis's words noted. licence/cl-3.services.video-analysis/jml.json.
