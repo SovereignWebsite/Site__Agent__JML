@@ -1,0 +1,18 @@
+{
+  "agent": "cl-1.jml@dinis",
+  "session": "https://claude.ai/code/session_018yvwtQruxK95SaJFLZEPty",
+  "status": "retired",
+  "retired": "superseded by gen 5 (session_018yvwtLwsFUy17VDdMSkYuJ) on 2026-12-11; gen 4's last commit",
+  "fingerprint": "sha256:a106ae28009e6841",
+  "signing_fingerprint": "sha256:069eaac5ba57cf40",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBK6lPLEFQUKvbADNWN9IkzOYuvYcL/nTuP3rAl//UPc0IGY23+djPixoYegsj/970M4+Aeb8kNbmXVq2l38p4OY=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAwT30bocT1H6MmzdMAXDS\nq2ahaZpILDE4uR4YlL2Fed4p3RdfQgKMfFEYmtQufrUGJcr3uDly/m4WWp8nIOJt\nVSNq7jZrjOAo3mQGqQxD5UJohh7e7LiolKdmIKiAasbpZUjRh4ivuLz2WWvj8dWC\nAlk3PYqXY0ea2mN3sBq0WjTXMx4Yz35d7toJ7lcWDrzfgSRSmvuoYK25bzR73qD5\nBt1vjj24o1QPzckcgPVsAnjw4dnMH7CiTFkyuxx2mnH74pAX7LXEUlg7VDu+mpWi\n1F2vV+D3XNzVPAjKtCvBjXWkkHZL4l9sM06r2C6icIkXwXcTdJlFxes+d/JqZMXb\nNPITk2g1fJaVHTzCzF8Nk9j3YU32jMuSA6k8d462GsQ+Nj3DhkEZPwsgHiyYD67I\nb3bv2XkCbidWRv45vr3TepLITwnmuHbddEmZIyhkyzmiNb6sTBueByDh84euf7A5\nLqcvJxEcCfOlwR3IViXL11z8DU2iwj/hqGJQZen7ID17Ymh/9EVnDck3Atmt/OaS\nGOjg88azkZ6CspZ5Ij5SRp8ravVwwp2eb4WKmU9+hzVjXPyEYavmu4ouYL9rwWhk\nXHAP3IOVaD6WRW9C2Ty46a7+t6y8K2Nh6lsZs8VfVWlQ6YMCg1CZIWPQjamaTABC\n9GPuwWyj5HdvDgNei1Es/f0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAErqU8sQVBQq9sAM1Y30iTM5i69hwv\n+dO4/esCX/9Q9zQgZjbf52M+LGhh6CyP/3vQzj4B5vyQ1uZdWraXfyng5g==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-1-jml-sovereignwebsite",
+    "fingerprint": "sha256:a106ae28009e6841",
+    "signing_fingerprint": "sha256:069eaac5ba57cf40"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
