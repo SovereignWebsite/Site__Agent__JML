@@ -1,6 +1,11 @@
 // verify-tools.mjs: check JML's tools before running any of them. Fail closed: exit 1 on any doubt.
 // Owner: cl-8.jml@dinis. Design: cl-8.security gen 6, 11 Dec 2026 (material; Dinis decides); draft, under security's review,
 // not for use until that review passes.
+// RUN THE COPY FROM A GIT CLONE OF SovereignWebsite/Site__Agent__JML YOU ALREADY TRUST, never the downloaded one: the
+// manifest lists this file so you can see it changed, but a downloaded verifier cannot vouch for itself.
+// Keep the pin (signing fingerprint) and the last accepted manifest version in your setup.json, as
+// jml_tools: {pin, min_version}; raise min_version to the manifest's version after each manifest you accept.
+// Run only the files the manifest lists.
 //
 //   node verify-tools.mjs --key <site/keys/cl-8.jml-<gen>.json from a git clone you already trust>
 //                         --pin sha256:<signing fingerprint pinned in your setup.json>
@@ -57,11 +62,15 @@ let manifest; try { manifest = JSON.parse(manifestBytes.toString('utf8')); } cat
 if (!Number.isInteger(manifest.version)) fail('manifest has no integer version');
 const min = Number(get('--min-version') || 0); if (manifest.version < min) fail(`manifest version ${manifest.version} is below ${min} (downgrade)`);
 
-// 4. every file and its hash
-for (const [name, f] of Object.entries(manifest.files || {})) {
-  if (name !== basename(name)) fail(`file name ${name} has a path in it`);
+// 4. every file, its name, size and hash
+const files = manifest.files && typeof manifest.files === 'object' ? Object.entries(manifest.files) : [];
+if (!files.length) fail('manifest lists no files');
+for (const [name, f] of files) {
+  if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(name) || name === '.' || name === '..' || name !== basename(name)) fail(`file name "${name}" is not allowed`);
   const path = join(dir, name); if (!existsSync(path)) fail(`missing ${name}`);
-  const h = createHash('sha256').update(readFileSync(path)).digest('hex');
+  const bytes = readFileSync(path);
+  if (!Number.isInteger(f.bytes) || bytes.length !== f.bytes) fail(`${name}: ${bytes.length} bytes, the manifest says ${f.bytes}`);
+  const h = createHash('sha256').update(bytes).digest('hex');
   if (h !== f.sha256) fail(`${name}: sha256 ${h} is not the manifest's ${f.sha256}`);
 }
-console.log(`verify-tools: OK: manifest version ${manifest.version}, ${Object.keys(manifest.files || {}).length} files, signed by ${keyJson.agent} (${fp})`);
+console.log(`verify-tools: OK: manifest version ${manifest.version}, ${files.length} files (run only these: ${files.map(([n]) => n).join(', ')}), signed by ${keyJson.agent} (${fp})`);

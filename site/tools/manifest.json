@@ -11,9 +11,9 @@
    "bytes": 3937
   },
   "verify-tools.mjs": {
-   "sha256": "026436843283636d0c0665cd989845af8806470998479b7bb040b60f0f8ef4e7",
-   "bytes": 5354
+   "sha256": "ea0b71a5ae98587f05949b8f7f3937a4a78ca05859daccb29d3f6e9bd2c72882",
+   "bytes": 6230
   }
  },
- "version": 1
+ "version": 2
 }
