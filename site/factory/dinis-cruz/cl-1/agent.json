@@ -30,7 +30,7 @@
    "since": "2026-12-11T14:17Z"
   },
   {
-   "what": "index entry and compact hook patches (outbox/)",
+   "what": "index entry patch (outbox/2026-12-07__index-entry-cl-1.jml.patch); compact hook patch withdrawn (hook added by cl-2.infra, ae6b810)",
    "who": "cl-8.jml@dinis via cl-1.maestro",
    "since": "2026-12-07T12:47Z"
   }
