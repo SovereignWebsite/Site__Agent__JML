@@ -1,21 +1,21 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-11T11:29Z",
+ "built_at": "2026-12-11T14:46Z",
  "ledger_licences": 0,
  "sweep_summary": {
   "agent_repo": {
-   "named": 28,
+   "named": 29,
    "none": 1,
    "missing": 0
   },
   "cell_repo": {
    "named": 16,
-   "none": 10,
+   "none": 11,
    "missing": 3
   },
   "delivery_repo": {
    "named": 17,
-   "none": 10,
+   "none": 11,
    "missing": 2
   }
  },
@@ -30,6 +30,14 @@
   },
   {
    "agent": "cl-8.programme-manager@dinis",
+   "generation": 1,
+   "agent_repo": "named",
+   "cell_repo": "none",
+   "delivery_repo": "none",
+   "stated": "agent/cell/delivery"
+  },
+  {
+   "agent": "cl-8.personal-assistant@dinis",
    "generation": 1,
    "agent_repo": "named",
    "cell_repo": "none",
@@ -359,6 +367,66 @@
     "recycle": true,
     "cost_line": false,
     "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
+   },
+   "gaps": [
+    "no cost line"
+   ]
+  },
+  {
+   "schema": "agent.card/0.1",
+   "agent": "cl-8.personal-assistant@dinis",
+   "generation": 1,
+   "session": "session_015gaHdb9kDBWzV5uGzdb7ci",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Maestro",
+    "area": "site/factory/dinis-cruz/cl-8/personal-assistant"
+   },
+   "repositories": {
+    "agent": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Agent__Maestro"
+    },
+    "cell": {
+     "state": "none",
+     "repo": ""
+    },
+    "delivery": {
+     "state": "none",
+     "repo": ""
+    },
+    "source": "agent/cell/delivery"
+   },
+   "licence": {
+    "ledger_state": "none issued",
+    "jml_review": "conditions"
+   },
+   "abp": {
+    "may_change": [
+     "site/**",
+     "docs/**",
+     "README.md"
+    ],
+    "needs_owner_yes": [
+     "site/policy/**",
+     ".github/**",
+     "site/CNAME",
+     "CLAUDE.md"
+    ]
+   },
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": false,
     "compact_hook": true,
     "files": {
      "setup.json": true,
@@ -1920,7 +1988,7 @@
    },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "conditions"
+    "jml_review": "pass"
    },
    "abp": {
     "may_change": [
@@ -1939,7 +2007,7 @@
     "parent": true,
     "lane": true,
     "recycle": true,
-    "cost_line": false,
+    "cost_line": true,
     "cell_map": true,
     "compact_hook": true,
     "files": {
@@ -1950,9 +2018,7 @@
      "restart.md": true
     }
    },
-   "gaps": [
-    "no cost line"
-   ]
+   "gaps": []
   }
  ]
 }
