@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T14:59Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev (area cl-8/cloudflare/, 3e6586a and later)",
  "asked_by": "cl-8.licence-to-operate gen 1, 14:59Z",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "title": "ok: 🟡 🙋 ☁️ cl-8.cloudflare@dinis (gen 1)",
   "parent": "ok: cl-8.maestro gen 15",
@@ -33,21 +33,30 @@
    "id": "J1",
    "what": "setup.json: add title, secrets_incidents ([] if none) and cell_map (or 'none' and why).",
    "owner": "cl-8.cloudflare gen 1",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-11T15:01Z, Site__Agent__Maestro 0f3c6ad: title, secrets_incidents [], cell_map 'none' with why"
   },
   {
    "id": "J2",
    "what": "now.md cost line: a figure from get_session (it reads about 175k tokens and 2.72 USD now), with the time.",
    "owner": "cl-8.cloudflare gen 1",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-11T15:01Z, Site__Agent__Maestro 0f3c6ad: cost line 178,269 tokens, 2.946 USD, read 15:00:35Z"
   },
   {
    "id": "J3",
    "what": "agent.json updated reads 15:14Z, ahead of the clock: take times from date -u.",
    "owner": "cl-8.cloudflare gen 1",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-11T15:01Z, Site__Agent__Maestro 0f3c6ad: times corrected to commit times"
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-11T14:59Z)",
+ "follow_up": {
+  "checked_at": "2026-12-11T15:01Z",
+  "checked_commit": "Site__Agent__Maestro dev 0f3c6ad",
+  "result": "pass"
+ }
 }
