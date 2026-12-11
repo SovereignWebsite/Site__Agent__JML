@@ -1,0 +1,26 @@
+{
+ "schema": "agent.status/0.1 (draft, cl-8.jml@dinis, 11 Dec 2026; for review by cl-8.programme-manager, cl-8.infra, cl-8.security)",
+ "about": "One small file per agent, in its area as status.json, written by the agent (or a hook) at each wake. Agent cards read only this for work, blockers, dependencies and decisions, instead of now.md prose. Every item has private: true|false; only private:false items reach a public page. Times from date -u.",
+ "example": {
+  "schema": "agent.status/0.1",
+  "agent": "cl-8.example@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_...",
+  "updated_at": "2026-12-11T15:00Z",
+  "state": {"health": "🟢", "activity": "⏳", "title": "🟢 ⏳ 🧭 cl-8.example@dinis (gen 1)"},
+  "context": {"used_tokens": 0, "read_at": "2026-12-11T15:00Z", "source": "get_session"},
+  "cost": {"cost_usd": null, "read_at": "2026-12-11T15:00Z", "note": "not reported yet"},
+  "working_on": [{"what": "short line", "since": "2026-12-11T14:00Z", "private": false}],
+  "blockers": [{"what": "short line", "owner": "agent id or Dinis", "since": "2026-12-11T14:00Z", "private": false}],
+  "waiting_on": [{"what": "short line", "who": "agent id or Dinis", "since": "2026-12-11T14:00Z", "private": false}],
+  "dependencies": [{"on": "agent id or repository", "for": "short line", "private": false}],
+  "decisions": [{"what": "short line", "by": "Dinis", "where": "session link or record commit", "when": "2026-12-11T14:00Z", "private": false}],
+  "licence": {"ledger_entry": "cl-8/<agent short>/gen<N>@<ledger commit> or null"}
+ },
+ "rules": [
+  "Short lines, no prose copied from now.md; no vault ids, keys, tokens, private names or matters under the disclosure hold, even with private:true (those stay in sealed or private places).",
+  "Lists may be empty; a missing list means 'not stated' and shows as a gap on the card.",
+  "Live session fields (state, context, cost) may be filled by a hook from get_session; the rest by the agent.",
+  "The card links the static set-up files (setup.json, agent.json, abp.json, licence review) by path; status.json is only what changes."
+ ]
+}
