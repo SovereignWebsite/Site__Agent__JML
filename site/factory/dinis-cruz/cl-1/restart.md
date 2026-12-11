@@ -73,3 +73,7 @@ Gen 4: session_018yvwtQruxK95SaJFLZEPty. Recycling near the 250k trial mark, not
 - Method: as gen 3 (top block). Brief the subagent with the nearest sibling record (same conductor, same lane) and the full credential name list; spot-check the key commit, every later commit's signature, the basis event or decision at source, and each blocking line; git cat-file any commit id an area names (CR1: a pre-rebase id). Re-checks inline.
 - Credentials: every session on env_01F2eAxaGUwdBEcaY4akmuF1 has, by name, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN (the last five not in get_environment's list; cl-1.maestro has the question with Dinis); joiners name all present.
 - Open: (1) not-blocking items with others: IR8 and CR5 (cl-1.maestro registration times), IR7 and CR7 (cl-1.infra, F-0035 delivery repository). (2) From gen 3: Dinis's Google cell card ask (wrong session, cl-1.gcp; no reply from him), GC3/GT3 naming, cl-1.infra gen 2 review, index patch for cl-8.jml.
+
+## Gen 6 (session_018yvwtNiRfNk9qsneysg6Xr, from 2026-12-11 21:17 UTC)
+- Key: gen 6's published in place by gen 5 (e18d6ab, signing sha256:280752ca0dd34f00); gen 5's at site/keys/retired/cl-1.jml-gen5.json. A gen 7 does the same and gen 6 retires its own to site/keys/retired/cl-1.jml-gen6.json.
+- Recycle at 250k (trial option 1); ♻️ and a hand-over here before then.
