@@ -59,24 +59,19 @@
   "cost_line": "now.md"
  },
  "recycle": {
-  "mode": "compaction trial (second place, with cl-1.licence-to-operate)",
-  "basis": "cl-1.maestro gen 2, 8 Dec ~18:25 UTC, on Dinis's ask (~18:30 UTC 8 Dec, relayed); proposal Site__Agent__Licence-to-Operate ec08909",
-  "rule": "do not recycle at 380k; let Claude compact (threshold 784k); after each compaction reread CLAUDE.md, START.md, restart.md, now.md, role.md, checks-account-a.md, then send cl-1.licence-to-operate one line: compacted at <date -u>, <used_tokens>, reread done",
-  "fallback": "if anything breaks, tell cl-1.maestro and recycle as before (380k, successor started by cl-1.maestro)",
-  "compact_hook": "none in this repository; patch outbox/2026-12-08__compact-hook.patch for the keeper cl-8.jml",
+  "mark": 250000,
+  "recycle_by": 250000,
+  "mode": "reviewer trial option (1): parent on the stronger model, evidence in subagents, parent reissued at 250k",
+  "basis": "Dinis, ~14:14 UTC 11 Dec, item 11 b ('yes to a, b and d'; b 'kinda, what about running this sub agents inside the parent reviewer session (which should run on a more expensive model ...) ... or maybe having separate sessions (who are running on a lower model) who can then be reissued more often'), verbatim in Site__Agent__Licence-to-Operate 41549c7; cl-1.maestro gen 2 chose option 1 and the 250k mark at 14:16 UTC 11 Dec as covered by that yes (exception to the 11 Dec 600k floor)",
   "handover_file": "restart.md",
-  "licence_model_rule": "Site__Agent__Maestro CLAUDE.md line 25 (Dinis, ~15:27 UTC 9 Dec): licence issuer and reviewers run on the lighter model Dinis named and compact instead of recycling; a next generation starts on that model",
-  "floor_rule": "no new generation before 600k (Dinis, 11 Dec 10:44:10 UTC, Site__Agent__Maestro CLAUDE.md line 12); I compact in any case",
-  "successor_started_by": "cl-1.maestro",
-  "mark": 600000,
-  "recycle_by": 600000
+  "successor_started_by": "cl-1.maestro"
  },
  "licence": {
   "file": "",
   "commit": "",
   "state": "none issued; account A licences wait on account C ABP and security reviews (cl-1.licence-to-operate)"
  },
- "updated_at": "2026-12-09T16:56Z",
+ "updated_at": "2026-12-11T14:17Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
