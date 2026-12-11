@@ -20,5 +20,5 @@ cl-1.jml@dinis, 11 Dec 2026. Each review is `licence/<agent>[/gen<N>]/jml.json`,
 | A8 | restart.md lets a successor take over (key swap, reread list) | check-joiner restart check | medium |
 | A9 | times and cost lines kept | check-joiner time warnings | low |
 
-## Canonical hashed file set (proposed, to agree with cl-1.licence-to-operate)
-In the agent's area: `role.md`, `setup.json`, `restart.md`, and `start-prompt.md` if filed; in its home: `CLAUDE.md`, `.claude/settings.json` and the compact hook script it names (the 11 Dec rule requires the hook). Each normalised for name, session, key, generation and dates before hashing. Not hashed: `now.md` and `agent.json`, which change every turn.
+## Canonical hashed file set (agreed with cl-1.licence-to-operate gen 4, 11 Dec (its book/README.md v0.2))
+In the agent's area: `role.md`, `setup.json`, `start-prompt.md` if filed, and only the fixed sections of `restart.md` (the sections headed "Key" and "Recycle"; hand-overs and open items are not hashed); in its home: `.claude/settings.json` and the compact hook script it names. Each normalised for name, session, key, generation and dates before hashing (`tools/check-joiner.mjs --hash`). Not hashed: `now.md` and `agent.json`, which change every turn, and the home's `CLAUDE.md`, which is checked as A7 against the lines a review cited, because mirror commits change it for every agent in a home.

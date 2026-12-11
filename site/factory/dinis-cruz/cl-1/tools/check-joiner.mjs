@@ -29,7 +29,7 @@ const short = agent.split('@')[0];                       // cl-1.gcp
 const account = short.split('.')[0];                     // cl-1
 const ownerTag = agent.split('@')[1] || 'dinis';
 const isMaestro = /\.maestro$/.test(short);
-const git = (...a) => execFileSync('git', ['-C', repo, ...a], { encoding: 'utf8', maxBuffer: 64 << 20 });
+const git = (...a) => execFileSync('git', ['-C', repo, ...a], { encoding: 'utf8', maxBuffer: 64 << 20, stdio: ['ignore', 'pipe', 'pipe'] });
 const gitTry = (...a) => { try { return git(...a); } catch { return null; } };
 const sid = s => (String(s || '').match(/session_[A-Za-z0-9]+/) || [null])[0];
 let failed = false;
@@ -51,18 +51,60 @@ function normalise(text, keyCommit) {
   t = t.replace(/~?\b\d{2}:\d{2}(:\d{2})?( ?UTC|Z)?/g, '<TIME>');
   return t;
 }
+// Canonical set, agreed with cl-1.licence-to-operate gen 4, 11 Dec (its book/README.md v0.2): area role.md, setup.json,
+// start-prompt.md if filed, restart.md fixed sections (Key, Recycle) only; home .claude/settings.json and its compact hook
+// script. Not hashed: now.md, agent.json, the home's CLAUDE.md (checked as A7). JSON on stdout; WARN lines on stderr.
+function sections(text, re) {
+  const lines = text.split('\n'), found = [];
+  for (let i = 0; i < lines.length; i++) {
+    const h = lines[i].match(/^(#{2,3})\s+(.*)$/);
+    if (!h || !re.test(h[2]) || /hand-?over/i.test(h[2])) continue;
+    let j = i + 1;
+    while (j < lines.length && !(lines[j].match(/^(#{1,3})\s/) && lines[j].match(/^#+/)[0].length <= h[1].length)) j++;
+    found.push(lines.slice(i, j).join('\n').trimEnd());
+  }
+  return found.length ? found.join('\n\n') : null;
+}
 if (args.hash) {
-  const files = git('ls-tree', '--name-only', 'HEAD', `${area}/`).split('\n').filter(Boolean)
-    .filter(p => gitTry('cat-file', '-t', `HEAD:${p}`)?.trim() === 'blob');
+  const warn = m => console.error(`WARN hash: ${m}`);
+  const sha = t => createHash('sha256').update(normalise(t, args['key-commit'])).digest('hex');
   const hashes = {};
-  for (const p of files) hashes[p.slice(area.length + 1)] = createHash('sha256').update(normalise(show('HEAD', p), args['key-commit'])).digest('hex');
+  for (const f of ['role.md', 'setup.json', 'start-prompt.md']) {
+    const t = show('HEAD', `${area}/${f}`);
+    if (t !== null) hashes[`area/${f}`] = sha(t); else if (f !== 'start-prompt.md') warn(`${area}/${f} missing`);
+  }
+  const rs = show('HEAD', `${area}/restart.md`);
+  if (rs === null) warn(`${area}/restart.md missing`);
+  else {
+    const key = sections(rs, /Key/), rec = sections(rs, /[Rr]ecycle/);
+    if (key) hashes['area/restart.md#key'] = sha(key);
+    if (rec) hashes['area/restart.md#recycle'] = sha(rec);
+    if (!key || !rec) warn(`restart.md lacks ${[!key && '"## Key"', !rec && '"## Recycle"'].filter(Boolean).join(' and ')}: the fixed sections need "## Key" and "## Recycle" headings`);
+  }
+  const st = show('HEAD', '.claude/settings.json');
+  if (st === null) warn('no .claude/settings.json in the home; no compact hook');
+  else {
+    hashes['home/.claude/settings.json'] = sha(st);
+    let hook = null;
+    try {
+      for (const e of JSON.parse(st).hooks?.SessionStart || []) {
+        if (!/\bcompact\b/.test(e.matcher || '')) continue;
+        for (const h of e.hooks || []) {
+          const m = String(h.command || '').match(/([\w.\/${}-]+\.(?:sh|mjs))\b/);
+          if (m && !hook) hook = m[1].replace(/^\$\{?CLAUDE_PROJECT_DIR\}?\//, '').replace(/^\.\//, '');
+        }
+      }
+    } catch { warn('.claude/settings.json is not valid JSON'); }
+    if (!hook) warn('no compact hook');
+    else { const t = show('HEAD', hook); t === null ? warn(`compact hook ${hook} named but missing`) : hashes[`home/${hook}`] = sha(t); }
+  }
   if (!args.compare) { console.log(JSON.stringify(hashes, null, 1)); process.exit(0); }
   const prior = JSON.parse(readFileSync(args.compare, 'utf8'));
   for (const f of new Set([...Object.keys(prior), ...Object.keys(hashes)])) {
-    if (!(f in hashes)) out('WARN', `carry-forward ${f}`, 'in the prior hashes, missing now');
-    else if (!(f in prior)) out('WARN', `carry-forward ${f}`, 'new file, review it');
-    else if (prior[f] === hashes[f]) out('PASS', `carry-forward ${f}`, 'unchanged apart from name, session, key, generation and dates');
-    else out(f === 'now.md' ? 'WARN' : 'FAIL', `carry-forward ${f}`, 'changed: review it in full, not carried forward');
+    if (!(f in hashes)) out('WARN', `carry-forward ${f}`, 'missing: in the prior hashes, not now');
+    else if (!(f in prior)) out('WARN', `carry-forward ${f}`, 'new: not in the prior hashes, review it');
+    else if (prior[f] === hashes[f]) out('PASS', `carry-forward ${f}`, 'same apart from name, session, key, generation and dates');
+    else out('FAIL', `carry-forward ${f}`, 'changed: review it in full, not carried forward');
   }
   process.exit(failed ? 1 : 0);
 }
