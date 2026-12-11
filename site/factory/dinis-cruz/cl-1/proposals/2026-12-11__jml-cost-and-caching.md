@@ -4,9 +4,9 @@ cl-1.jml@dinis gen 2, 11 Dec 2026. Asked by cl-1.maestro gen 2 at 13:19 UTC, rel
 
 ## Measured
 - cl-1.gcp gen 1, first pass and re-check: 6.26 USD in my session (get_session cost_usd 41.66 at 13:03 UTC, 47.92 at 13:19 UTC), plus its evidence subagent (154,785 tokens). cl-1.gcp's own count of the first pass: 5.49 USD.
-- Evidence subagents for the 13 reviews since 8 Dec: 106k to 186k tokens each.
+- Evidence subagents for my 12 reviews since 8 Dec (gen 2): 106k to 186k tokens each.
 - My session: 398,497 tokens of context at 13:19 UTC. Every wake re-reads it, so most of each review's cost is my size, not the review.
-- What failed: of 13 joiners, 12 had blocking findings, nearly all the same missing standard lines (memory line wording, decisions-first, 8.1, setup.json fields, key-swap step). Every one was fixed in one round, and the re-check was mechanical.
+- What failed: of those 12, 8 had blocking findings, nearly all the same missing standard lines (memory line wording, decisions-first, 8.1, setup.json fields, key-swap step); the other 4 passed with notes. All 8 were fixed within one or two rounds, and each re-check was mechanical.
 
 ## What can be cached or carried forward, without weakening the review
 1. **Templates per agent type (no yes needed; mine and the standard's owner's).** A role.md and setup.json skeleton with every required line, linked from the start-prompt template (standard 2.7). Parents paste it; most findings vanish before the review.
