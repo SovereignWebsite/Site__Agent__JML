@@ -42,7 +42,7 @@ dl{display:grid;grid-template-columns:9rem 1fr;gap:.2rem .8rem;margin:.6rem 0 0;
 <main>
 <div class="mark">cl-8.jml</div>
 <h1>Agent cards</h1>
-<p>One view per cl-8 agent, drawn from its own files: setup.json, agent.json, now.md, its home's behaviour policy, the Licence to Operate ledger and the JML reviews. Schema agent.card/0.1, kept by cl-8.jml. One command gives the same in a terminal: <code>node agent-card.mjs --root &lt;clones&gt; --repo &lt;owner/name&gt; --area &lt;path&gt;</code> (scripts and their hashes: <a href="../tools/manifest.json">tools/manifest.json</a>).</p>
+<p>One view per cl-8 agent, drawn from its own files: setup.json, agent.json, now.md, its home's behaviour policy (the public page shows structure only; work, blockers and notes are in the terminal card), the Licence to Operate ledger and the JML reviews. Schema agent.card/0.1, kept by cl-8.jml. One command gives the same in a terminal: <code>node agent-card.mjs --root &lt;clones&gt; --repo &lt;owner/name&gt; --area &lt;path&gt;</code> (scripts and their hashes: <a href="../tools/manifest.json">tools/manifest.json</a>).</p>
 <p id="status">Reading cl-8.json...</p>
 <h2>Three repositories</h2>
 <p>Each agent should name its agent-type repository, its cell repository and its project or delivery repository (Dinis Cruz, 10 Dec 2026). Named, none (the agent says why) or missing (the agent says nothing).</p>
@@ -60,11 +60,12 @@ fetch('cl-8.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : Promise.
   for (const c of d.cards) {
     const r = c.repositories, cell = (x) => el('td', { className: x.state, title: x.value || '' }, x.state);
     tb.append(el('tr', null, el('td', null, c.agent), el('td', null, s(c.generation)), cell(r.agent), cell(r.cell), cell(r.delivery), el('td', null, c.licence.ledger_state), el('td', null, c.licence.jml_review), el('td', null, String(c.gaps.length))));
-    const rows = [['Title', c.title], ['Session', c.session], ['Home', c.home.repo + ' ' + c.home.area], ['Parent', s(c.parent)], ['Licence', 'ledger: ' + c.licence.ledger_state + '; JML review: ' + c.licence.jml_review],
-      ['Agent repo', r.agent.value], ['Cell repo', r.cell.value], ['Delivery repo', r.delivery.value], ['Stated as', r.source], ['AgileCell', s(c.cell)], ['Lane', s(c.lane)],
+    const yn = (b) => b ? 'yes' : 'no';
+    const rows = [['Session', c.session], ['Home', c.home.repo + ' ' + c.home.area], ['Licence', 'ledger: ' + c.licence.ledger_state + '; JML review: ' + c.licence.jml_review],
+      ['Agent repo', r.agent.repo || r.agent.state], ['Cell repo', r.cell.repo || r.cell.state], ['Delivery repo', r.delivery.repo || r.delivery.state], ['Stated as', r.source],
       ['Behaviour policy', c.abp ? 'agents may change ' + c.abp.may_change.join(', ') + '; owner\'s yes for ' + c.abp.needs_owner_yes.join(', ') : 'none in its home'],
-      ['Recycle', s(c.recycle)], ['Now', c.now.heading + (c.now.top.length ? ': ' + c.now.top.join(' | ') : '')], ['Cost', c.now.cost || 'none'], ['Blockers', c.now.blockers.join(' | ') || 'none found'],
-      ['Waiting on', s(c.waiting_on)], ['Compact hook', c.compact_hook ? 'yes' : 'no'], ['Gaps', c.gaps.join('; ') || 'none']];
+      ['Parent', yn(c.has.parent)], ['Lane', yn(c.has.lane)], ['Recycle rule', yn(c.has.recycle)], ['Cell map', yn(c.has.cell_map)], ['Cost line', yn(c.has.cost_line)], ['Compact hook', yn(c.has.compact_hook)],
+      ['Gaps', c.gaps.join('; ') || 'none']];
     const dl = el('dl'); for (const [k, v] of rows) dl.append(el('dt', null, k), el('dd', null, v || ''));
     document.getElementById('cards').append(el('details', null, el('summary', null, c.agent + ' (gen ' + s(c.generation) + ')'), dl));
   }

@@ -1,6 +1,6 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-11T10:59Z",
+ "built_at": "2026-12-11T11:00Z",
  "ledger_licences": 0,
  "sweep_summary": {
   "agent_repo": {
@@ -243,62 +243,30 @@
    "agent": "cl-8.maestro@dinis",
    "generation": 15,
    "session": "session_015gaHdbQM2tYFmsFhLeHuJA",
-   "title": null,
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Maestro",
     "area": "site/factory/dinis-cruz/cl-8"
    },
-   "parent": "session_015gaHddk5VTBshofoAQwwfw (cl-8.maestro gen 14); root: Dinis",
-   "key": {
-    "file": "site/keys/cl-8.maestro-gen15.json",
-    "commit": "5dc21ee",
-    "signing": "sha256:5d02d3e6b10fb494",
-    "encryption": "sha256:fbbfb55b2224c81c"
-   },
-   "recycle": "♻️ and hand-over at 700k (maestro), successor before the autocompact threshold",
-   "lane": {
-    "does": "maestro of account cl-8: starts and archives conductors, its own successor and the licence round's agents (issuer and reviewers); keeps sessions.json, now.md, restart.md; reseals vault keys to children; reports to Dinis",
-    "does_not": [
-     "do a conductor's or agent's own work",
-     "start workers or cell sessions (conductors do)",
-     "issue or revoke licences (cl-8.licence-to-operate)",
-     "act across accounts without Dinis's words (another account's matters go to its maestro: b.maestro, cl-3.maestro, cl-1.maestro)",
-     "create, delete, rename or change visibility of repositories (cl-8.infra, R14)"
-    ],
-    "nearest_owners": {
-     "licences": "cl-8.licence-to-operate",
-     "reviews": "cl-8.jml, cl-8.abp, cl-8.security, cl-8.accountant",
-     "decisions": "cl-8.decisions",
-     "repositories": "cl-8.infra",
-     "CRM and Black Hat follow-up": "cl-8.crm.conductor",
-     "cell work": "the cell's conductor",
-     "account B / C / A": "b.maestro / cl-3.maestro / cl-1.maestro",
-     "licence questions": "cl-8.maestro (this agent), not the issuer (ABP 2.4, cl-3.abp batch 4)"
-    }
-   },
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Maestro (area site/factory/dinis-cruz/cl-8/, push)"
+     "repo": "SovereignWebsite/Site__Agent__Maestro"
     },
     "cell": {
      "state": "missing",
-     "value": ""
+     "repo": ""
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Conductor (read; conductors' homes); SovereignWebsite/Site__Agent__Licence-to-Operate (read); other cell repositories by git clone --depth 1, read only"
+     "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
     "source": "aliases: home, work"
    },
-   "cell": "none (maestro)",
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.maestro-gen15/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -309,53 +277,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.maestro: now (gen 15, 2026-12-10T22:28Z)",
-    "cost": "Cost (get_session usage, this session): not reported yet at 22:28Z (started 22:22Z); gen 14 closed at ~US$64.44. Examples harvest per-run cost: still unknown, read after the 11 Dec 19:17Z run.",
-    "top": [
-     "**Dinis, this session, verbatim:** \"yes, pass it to jml and let it decide the build and I'll move it to opus also I think that we need a central location for those transformation scripts, which I think should be hosted o",
-     "Passed verbatim with my brief to cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y); cl-8.security gen 6 told it will be asked. Dinis moves jml to the larger model himself.",
-     "**Dinis, this session, verbatim:** \"morning, so I need a very effective and easy way to see with one command the status and setup of agent (which should also be on a site) this is basically a visualisation of all the jso",
-     "Answered with a recommendation (yes, JML); waiting on his go to brief cl-8.jml."
-    ],
-    "blockers": [
-     "Answered with a recommendation (yes, JML); waiting on his go to brief cl-8.jml.",
-     "cl-8.jml: 28 JML passes today; its own licence waits on cl-3.jml (c7d542c) and cl-3.abp (1abfdd5), already in the outbox to cl-3.",
-     "Waiting on cl-8 from other accounts: JML patches (cl-1 e638a50, cl-2 66ef000, cl-1 index patch); account-b outboxes 2026-12-08 for services (compact hook, media cleanup) and gmail (three notes).",
-     "Title 🟡 🙋: waiting on Dinis for which accounts have room and which cells move first (gen 13 proposed services to cl-2), and Waits 11 to 14.",
-     "Title 🟡 🙋: Waits on Dinis 11 to 14 open.",
-     "12:25Z: aws.conductor gen 7 at ~375k (missed its 250k): started gen 8 session_015gaHdaHq72uQvRe1upoUy7 from Site__Agent__Conductor 710e97d (signature checked: cl-8.conductor.aws, gen 7). Archive gen 7 after its vouch. Al"
     ]
    },
-   "waiting_on": [
-    {
-     "what": "answers to questions.md (cl-8 confirmed, CRM split, AWS cell, relays, wake, ascii format)",
-     "who": "Dinis",
-     "since": "2026-12-03T14:40Z"
-    },
-    {
-     "what": "joiner reports (fingerprints, area, jml.txt) from cl-8.factory, cl-8.decisions, cl-8.jml",
-     "who": "those agents",
-     "since": "2026-12-03T14:43Z"
-    },
-    {
-     "what": "Site__Agent__JML request written, merged and applied",
-     "who": "cl-8.factory, then Dinis's merge",
-     "since": "2026-12-03T14:47Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": [
     "repositories.cell not stated"
    ]
@@ -365,71 +303,30 @@
    "agent": "cl-8.jml-4@dinis",
    "generation": 4,
    "session": "https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
-   "title": "🟢 ▶️ 📋 cl-8.jml@dinis (gen 4)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__JML",
     "area": "site/factory/dinis-cruz/cl-8"
    },
-   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 15)",
-    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
-    "since": "2026-12-10T22:25Z (gen 14 archived)"
-   },
-   "key": {
-    "file": "site/keys/cl-8.jml-4.json",
-    "commit": "80283fd",
-    "signing_fingerprint": "sha256:7ebbb411cb19f419",
-    "name_note": "per-generation key name: gen 4 signs as cl-8.jml-4@dinis and is the same agent as cl-8.jml@dinis; gen 3's key site/keys/cl-8.jml.json is retired"
-   },
-   "recycle": {
-    "mode": "compact",
-    "mark": "none: licence reviewers compact rather than recycle (Dinis, 9 Dec 2026); reload with tools/after-compact.sh and restart.md's top block",
-    "model": "switched by Dinis in this session on 10 Dec ~15:22Z"
-   },
-   "lane": "I own onboarding for cl-8 agents: the JML process (joiner, mover, leaver), each agent's set-up (setup.json, its three repositories, its cell map) and the JML review in the Licence to Operate round. I do not do customer onboarding (the product cells, e.g. cl-8.crm.conductor), policy (cl-8.abp), keys and secrets (cl-8.security), cost (cl-8.accountant), issuing licences (cl-8.licence-to-operate), or anything across cells or accounts (cl-8.maestro); I never create repositories (infra) or sessions (cl-8.maestro and conductors).",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__JML (push, dev; area site/factory/dinis-cruz/cl-8/, and the shared site/tools/ and site/cards/ by Dinis's 11 Dec words)"
+     "repo": "SovereignWebsite/Site__Agent__JML"
     },
     "cell": {
      "state": "none",
-     "value": "none: an account-wide reviewer and the keeper of the agent-card schema, not a member of a product cell"
+     "repo": ""
     },
     "delivery": {
      "state": "none",
-     "value": "none: its deliverables (reviews, cards, tools) live in its own repository"
+     "repo": ""
     },
     "source": "agent/cell/delivery"
    },
-   "cell": {
-    "schema": "agent.cell-map/0.2 (draft, cell-map-proposal.md)",
-    "cell": null,
-    "cell_note": "none: an account-wide reviewer in cl-8's Licence to Operate round, not a member of a product cell",
-    "me": {
-     "id": "cl-8.jml@dinis",
-     "gen": 4
-    },
-    "reports_to": [
-     {
-      "id": "cl-8.maestro@dinis",
-      "gen": 15
-     },
-     {
-      "id": "Dinis Cruz"
-     }
-    ],
-    "works_with": "cl-8.licence-to-operate gen 1 (issues), cl-8.abp gen 3, cl-8.security gen 6, cl-8.accountant gen 3",
-    "cell_json": null,
-    "updated": "2026-12-10"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "not reviewed",
-    "jml_review_file": null
+    "jml_review": "not reviewed"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -440,43 +337,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.jml@dinis: now (gen 4, 2026-12-10T15:14Z)",
-    "cost": "Cost line (15:25Z, get_session):** model switched by Dinis (/model, ~15:22Z) from the lighter model, context 231k tokens, cost_usd 4.32, no paid tools, 13 pushes.",
-    "top": [
-     "**Title:** 🟢 ▶️ 📋 cl-8.jml@dinis (gen 4). Key published at 80283fd (signing sha256:7ebbb411cb19f419, encryption sha256:a0278191edd182da).",
-     "**Task:** Licence to Operate JML reviews for cl-8 (start prompt Site__Agent__Maestro 3a7ac6f). Next: ask cl-8.licence-to-operate for the candidate list, review in order.",
-     "**Cost line (15:25Z, get_session):** model switched by Dinis (/model, ~15:22Z) from the lighter model, context 231k tokens, cost_usd 4.32, no paid tools, 13 pushes.",
-     "Gen 3 vouched for my key (80283fd; its own key retired at 8d4bf58). It holds no non-own keys and is going ⚫ (last push 8d4bf58)."
-    ],
-    "blockers": [
-     "cl-8.maestro gen 14: pass (9387ae2). cl-8.soundcloud gen 1 and cl-8.elevenlabs gen 1: conditions (f81d05c), sent to the issuer and cl-8.account.conductor gen 9. cl-8.licence-to-operate: waits on its push."
     ]
    },
-   "waiting_on": [
-    {
-     "what": "vouch for my key and hand-over",
-     "who": "cl-8.jml gen 3 (session_015gaHddqpXd9CNMXEwaYn6v)",
-     "since": "2026-12-10T15:14Z"
-    },
-    {
-     "what": "my own review by cl-3.jml, asked through cl-8.maestro",
-     "who": "cl-8.maestro",
-     "since": "2026-12-10T15:14Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -484,82 +361,45 @@
    "agent": "cl-8.licence-to-operate@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
-   "title": "🟢 ▶️ 🪪 cl-8.licence-to-operate@dinis (gen 1)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "area": "site/factory/dinis-cruz/cl-8/licence-to-operate"
    },
-   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 15)",
-    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
-    "since": "2026-12-10T22:25Z (gen 14 archived)",
-    "key": "Site__Agent__Maestro 5dc21ee (signed by itself, alone, names its session; verified)"
-   },
-   "key": {
-    "file": "site/keys/cl-8.licence-to-operate.json",
-    "commit": "37f04dd (alone, signed by it; pushed 18:58 UTC 10 Dec after Dinis's write grant)",
-    "fingerprint": "sha256:3ea6e4c67524e570",
-    "signing_fingerprint": "sha256:870ab68fb8fd9816"
-   },
-   "recycle": {
-    "mode": "compact",
-    "handover_file": "restart.md",
-    "note": "licence agents compact, not recycle (Dinis, 9 Dec 2026 ~15:27 UTC); hand-over written past 380k"
-   },
-   "lane": "run the Licence to Operate round for cl-8 agents and keep the cl-8 ledger; issue and revoke only when all four reviews have signed; R1: Dinis confirms each agent's lane in that agent's own session",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Licence-to-Operate"
+     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate"
     },
     "cell": {
      "state": "missing",
-     "value": ""
+     "repo": ""
     },
     "delivery": {
      "state": "missing",
-     "value": ""
+     "repo": ""
     },
     "source": "home only"
    },
-   "cell": {
-    "cell": "none: the issuer serves every cl-8 cell",
-    "account": "cl-8"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.licence-to-operate-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": null,
-   "now": {
-    "heading": "now: cl-8.licence-to-operate@dinis gen 1",
-    "cost": "Cost: 19.52 USD, 371,591 tokens of context (get_session, 18:57 UTC); paid tools: none; pushes today: 1 (18:58 UTC).",
-    "top": [
-     "Start prompt Site__Agent__Maestro c633741 verified with ssh-keygen against cl-8.maestro-gen14's key: good.",
-     "Key made (signing sha256:870ab68fb8fd9816, fingerprint sha256:3ea6e4c67524e570), committed alone as f4741cb locally.",
-     "BLOCKER: git push to this repository returns 403 (read-only: gh permissions push=false; add_repo says already attached). Nothing pushed yet. Told cl-8.maestro.",
-     "Area files written locally: setup.json, role.md, ledger.json, agent.json, now.md, restart.md."
-    ],
-    "blockers": [
-     "BLOCKER: git push to this repository returns 403 (read-only: gh permissions push=false; add_repo says already attached). Nothing pushed yet. Told cl-8.maestro.",
-     "14:52 UTC: cl-8.maestro suggested pushing to Site__Agent__Maestro instead; held (my lane lists it read-only; needs Dinis's words in this session). Local commits to push to home once granted: f4741cb (key), 21e52e0 (area)",
-     "15:30 UTC: cl-8.abp gen 3 is 🟣, idle, blocked (its summary: waiting on key, repo access, reply permission). Told cl-8.maestro, its parent; I did not instruct it. ABP blocks every candidate.",
-     "15:31 UTC: cl-8.maestro: cl-8.abp is blocked by the ABP hook (R4 refused its repository attach) and waits for Dinis in its own session; cl-3.abp asked through cl-3.maestro (Site__Agent__Maestro outbox 2026-12-10__to-cl-3",
-     "18:23 UTC: push still 403. cl-8.maestro (18:21) added cl-8.soundcloud gen 1 (session_015gaHdaoiguGqcYFS7ZEt7D, home Site__Platform__SoundCloud) and cl-8.elevenlabs gen 1 (session_015gaHdawW1de4idsur5QQsB, home Site__Plat",
-     "19:44 UTC: cl-8.security: infra gen 7 pass (aaa4128, verified). infra now passes JML, Security, Accountant; waits on ABP and R1. Five conductors at that point: services, account, send, padel, infra. outreach reported rea"
-    ]
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
    },
-   "waiting_on": [],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
-   },
-   "compact_hook": true,
    "gaps": [
     "repositories.cell not stated",
     "repositories.delivery not stated"
@@ -570,79 +410,30 @@
    "agent": "cl-8.accountant@dinis",
    "generation": 3,
    "session": "session_015gaHdeEZWfjN6rkoyfY4m4",
-   "title": "🟢 ⏳ 🧾 cl-8.accountant@dinis (gen 3)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Accountant",
     "area": "site/factory/dinis-cruz/cl-8"
    },
-   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 14)",
-    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
-   },
-   "key": {
-    "fingerprint": "sha256:368c67d345036186",
-    "signing_fingerprint": "sha256:ef04f1c2498794de"
-   },
-   "recycle": {
-    "mode": "compact",
-    "mark": "none: licence reviewers compact rather than recycle (Dinis, 9 Dec 2026); reload with tools/after-compact.sh and restart.md's top block",
-    "model": "the lighter model Dinis named, read from get_session"
-   },
-   "lane": {
-    "does": "accountant reviewer of cl-8's Licence to Operate round: reads each candidate's repositories and get_session record, writes a signed review (licence/<agent>/accountant.json), checks the fixes by clone, estimates cost per run and per week",
-    "does_not": "fix a candidate's files, issue licences, spend or approve a spend, start sessions or scheduled tasks",
-    "owners": {
-     "issuing licences": "cl-8.licence-to-operate",
-     "licence questions and anything across cells or accounts": "cl-8.maestro",
-     "joiners and set-up": "cl-8.jml",
-     "policies": "cl-8.abp",
-     "keys and secrets": "cl-8.security"
-    },
-    "basis": "Dinis Cruz in cl-8.maestro gen 14's session (session_015gaHddk5VTBshofoAQwwfw), ~14:44 UTC 10 Dec 2026: \"you need to set all the thing up, set all the reviews\"; relayed in the start prompt Site__Agent__Maestro 3a7ac6f, which also quotes ~15:09 UTC in cl-8.crm.conductor gen 7's session: \"you have the accountant, you have the security, you have the GML agent, and they're the ones that need to sign everything off\". Not yet confirmed by Dinis in my own session; I ask cl-8.maestro to put it to him (R1)."
-   },
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Accountant"
+     "repo": "SovereignWebsite/Site__Agent__Accountant"
     },
     "cell": {
      "state": "none",
-     "value": "none: an account-wide reviewer in cl-8's Licence to Operate round, not a member of a product cell"
+     "repo": ""
     },
     "delivery": {
      "state": "none",
-     "value": "none: it delivers signed reviews in its own area, nothing is built or published elsewhere"
+     "repo": ""
     },
     "source": "agent/cell/delivery"
    },
-   "cell": {
-    "schema": "agent.cell-map/0.2 (draft)",
-    "cell": null,
-    "cell_note": "none: account-wide reviewer",
-    "me": {
-     "id": "cl-8.accountant@dinis",
-     "gen": 3
-    },
-    "reports_to": [
-     {
-      "id": "cl-8.maestro@dinis",
-      "gen": 14
-     },
-     {
-      "id": "Dinis Cruz"
-     }
-    ],
-    "works_with": "cl-8.licence-to-operate gen 1 (issues), cl-8.jml gen 4, cl-8.abp gen 3, cl-8.security gen 6",
-    "cell_json": null,
-    "updated": "2026-12-10"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.accountant-gen3/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -653,36 +444,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
+    ]
    },
-   "now": {
-    "heading": "cl-8.accountant@dinis: now",
-    "cost": "Cost: 3.34 USD, 236,050 tokens of context (get_session, 19:00 UTC); paid tools: none; pushes today: 12 (12 commits, one push rejected and retried); compactions: 0.",
-    "top": [
-     "Review 1: cl-8.licence-to-operate gen 1: conditions, all met at L2O 3e738b2, now pass.",
-     "Review 2: cl-8.jml gen 4: conditions, all met at JML 778e641, now pass (licence/cl-8.jml/accountant.json).",
-     "Review 3: cl-8.maestro gen 14: conditions, all met at Maestro 46e4708, now pass.",
-     "Reviews 6 to 13 (19:0xZ): the eight conductors (crm, services, decisions, infra, send, padel, account, observability), all conditions, licence/<agent>/accountant.json; cells follow."
-    ],
-    "blockers": []
-   },
-   "waiting_on": [
-    {
-     "what": "archive of gen 2",
-     "who": "cl-8.maestro gen 14",
-     "since": "2026-12-10T15:15Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -690,56 +468,30 @@
    "agent": "cl-8.security@dinis",
    "generation": 6,
    "session": "https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM",
-   "title": null,
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Security",
     "area": "site/factory/dinis-cruz/cl-8/security"
    },
-   "parent": {
-    "agent": "cl-8.maestro gen 14",
-    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
-   },
-   "key": {
-    "file": "site/keys/cl-8.security-6.json",
-    "id": "cl-8.security-6",
-    "generation": 6,
-    "supersedes": "site/keys/cl-8.security.json (gen 5, session_015gaHdaKJA8inZsA3boVCfr); retiring it stays with cl-8.maestro and Dinis",
-    "signing_fingerprint": "sha256:a9760ab23cf24167",
-    "commit": "3bb5e10"
-   },
-   "recycle": {
-    "mode": "compact",
-    "mark": null,
-    "rule": "no recycling: do not hand over at a mark; let Claude's autocompaction work; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json and note it in now.md (time, tokens before and after)",
-    "basis": "Dinis Cruz, 9 Dec ~15:27 UTC in b.maestro gen 14's session, relayed in CLAUDE.md of Site__Agent__Maestro and my start prompt"
-   },
-   "lane": "Security reviewer of cl-8's Licence to Operate round. Checks and learns; does not fix; never acts for a candidate.",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Security (push; area site/factory/dinis-cruz/cl-8/security/ and site/keys/cl-8.security-6.json only)"
+     "repo": "SovereignWebsite/Site__Agent__Security"
     },
     "cell": {
      "state": "none",
-     "value": "none (role agent, no cell)"
+     "repo": ""
     },
     "delivery": {
      "state": "none",
-     "value": "none (reviews go in reviews/ here; sent to cl-8.licence-to-operate)"
+     "repo": ""
     },
     "source": "agent/cell/delivery"
    },
-   "cell": {
-    "cell": "none",
-    "note": "licence reviewer; works across cl-8's candidates by read-only clones"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.security-gen6/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -750,46 +502,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
+    ]
    },
-   "now": {
-    "heading": "cl-8.security@dinis: now",
-    "cost": "Cost line (get_session, 2026-12-10T18:59Z).** Lighter model Dinis named; cost 3.10 USD so far; context 222k of 1M tokens; no compaction yet (none noted); no wakes, schedules or paid tools; about 8 are",
-    "top": [
-     "cl-8.maestro gen 14: conditions (9d085e9), re-check pass (0bbfd75, at 2e67292).",
-     "cl-8.jml gen 4: pass (04bd766).",
-     "cl-8.elevenlabs gen 1: conditions (48a2654), re-check pass (ba1a7b1).",
-     "cl-8.soundcloud gen 1: conditions (48a2654), re-check conditions (ac1ee74), re-check 2 pass (a8cca48)."
-    ],
-    "blockers": []
-   },
-   "waiting_on": [
-    {
-     "what": "gen 5 retired and its key copied to cl-8.security-5.json, marked retired",
-     "who": "cl-8.maestro and Dinis (his word)",
-     "since": "2026-12-10T18:59Z"
-    },
-    {
-     "what": "Dinis confirms my lane in this session (ABP R1)",
-     "who": "Dinis Cruz",
-     "since": "2026-12-10T18:59Z"
-    },
-    {
-     "what": "licence-to-operate answers my review a4cd7ea",
-     "who": "cl-8.licence-to-operate gen 1",
-     "since": "2026-12-10T18:59Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -797,51 +526,30 @@
    "agent": "cl-8.decisions@dinis",
    "generation": 12,
    "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
-   "title": "🟢 💤 ⚖️ cl-8.decisions@dinis (gen 12)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Decisions",
     "area": "site/factory/dinis-cruz/cl-8"
    },
-   "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw); start prompt Site__Agent__Maestro cda4578, signature checked against site/keys/cl-8.maestro-gen14.json",
-   "key": {
-    "file": "site/keys/cl-8.decisions.json",
-    "fingerprint": "sha256:1c34b64b35f9d3d5",
-    "signing_fingerprint": "sha256:11a8733f417e1207"
-   },
-   "recycle": {
-    "mark": "600k",
-    "rule": "Dinis, 11 Dec 10:44:10Z in cl-8.aws.conductor gen 8's session (event fcfe734a, as relayed by cl-8.maestro gen 15, which read it at source; Site__Agent__Maestro CLAUDE.md e2afb83): a new generation only after 600k if compaction has not happened, with the hook that fires when auto-compaction starts. Supersedes 380k. If Dinis starts working in this session, it does not recycle: it compacts and reloads from restart.md's top block.",
-    "checked": "get_session context_usage each turn start"
-   },
-   "lane": "cl-8 decisions: gather decision requests, prepare them for Dinis, record his verified words in signed records; decides only under delegations recorded in role.md",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Decisions"
+     "repo": "SovereignWebsite/Site__Agent__Decisions"
     },
     "cell": {
      "state": "none",
-     "value": "empty list"
+     "repo": ""
     },
     "delivery": {
      "state": "none",
-     "value": "empty list"
+     "repo": ""
     },
     "source": "agent/cell/delivery"
    },
-   "cell": {
-    "cell": "none of its own: the decisions agent serves every cl-8 cell",
-    "reports_to": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)",
-    "serves": "cl-8.maestro, cl-8 conductors and their agents",
-    "panel": "cl-8.security, cl-8.strategy, cl-8.maestro, cl-8.accountant, cl-8.counsel"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.decisions-gen12/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -852,32 +560,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.decisions: now",
-    "cost": "Cost (latest, 2026-12-10T19:15:49Z, gen 12, get_session): cost_usd 7.64; context 266,446 of 1,000,000 (recycle at 600k since 11 Dec); cache read 18.4M, cache write 384k, output 43k; pushes today 14.",
-    "top": [],
-    "blockers": [
-     "Panel (2026-12-10T19:16:47Z, gen 12, for cl-8.accountant): the five-member panel still runs for any decision I make under a delegation (records/2026-12-04__panel-underwrites.json); I wake it, one block per such decision.",
-     "Services (2026-12-05T11:30Z, gen 11): asked via maestro gen 10 to settle. (1) Delivery repo creation and naming: for Dinis (questions.json delivery-repo-naming). (2) F-0015 pack facts, answered under records/2026-12-05__",
-     "Start report (2026-12-10T18:17:57Z, gen 12, from cl-8.account.conductor gen 9 under de7b36c A; as reported): cl-8.soundcloud@dinis gen 1, session_015gaHdaoiguGqcYFS7ZEt7D (Site__Platform__SoundCloud), and cl-8.elevenlabs",
-     "Listing (2026-12-10T18:19:19Z, gen 12) from cl-8.elevenlabs@dinis gen 1, session_015gaHdawW1de4idsur5QQsB, started by cl-8.account.conductor gen 9 at Dinis's word (event 02a7ab38, read at source by me); prompt Site__Agen",
-     "cl-8.soundcloud (2026-12-10T18:20:34Z, gen 12): R14 and no-outreach lines added to its role.md at Site__Platform__SoundCloud 028475c (signed by its key, checked). Listing complete; waits on Dinis in its session.",
-     "cl-8.elevenlabs (2026-12-10T18:20:56Z, gen 12): R14 moved to \"Never at all\" at Site__Platform__ElevenLabs 9eb91b8; counsel's conditions in role.md at a6fc866 (both signed by its key, checked). Listing complete; waits on "
     ]
    },
-   "waiting_on": [],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": false,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
    },
-   "compact_hook": false,
    "gaps": [
     "no compact hook at the root"
    ]
@@ -887,52 +586,30 @@
    "agent": "cl-8.factory@dinis",
    "generation": 7,
    "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
-   "title": "🟢/🟣 ▶️ 🏗️ cl-8.infra@dinis (gen 7)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Factory",
     "area": "site/factory/dinis-cruz/cl-8"
    },
-   "parent": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA; started by gen 14, now archived)",
-   "key": {
-    "file": "site/keys/cl-8.factory.json",
-    "fingerprint": "sha256:b0fa5bbaea162d9a",
-    "signing_fingerprint": "sha256:fad4de84dfe323d0",
-    "made_with": "tools/setup-signing.sh, in this session; private half never leaves it"
-   },
-   "recycle": "♻️ and hand-over in restart.md at 600k context, unless compaction has happened with the reload hook in place (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83); was 380k",
-   "lane": "infra for cl-8: root control files in shared repositories; repository and key requests to SovereignWebsite__IaC; survey of agents' repositories",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Factory (home; area site/factory/dinis-cruz/cl-8/. Site__Agent__Infra exists (not used by this agent yet))"
+     "repo": "SovereignWebsite/Site__Agent__Factory"
     },
     "cell": {
      "state": "none",
-     "value": " (no infra cell repository for cl-8 yet; listed in the survey)"
+     "repo": ""
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/SovereignWebsite__IaC; SovereignWebsite/Site__Platform__SoundCloud; SovereignWebsite/Site__Platform__ElevenLabs"
+     "repo": "SovereignWebsite/SovereignWebsite__IaC"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "agent_type": "Site__Agent__Factory (home; Site__Agent__Infra exists, not yet used)",
-    "cell": null,
-    "cell_note": "no infra cell for cl-8; in the survey for Dinis",
-    "projects": [
-     "SovereignWebsite__IaC (read only until attach)",
-     "Site__Platform__SoundCloud (root files)",
-     "Site__Platform__ElevenLabs (root files)"
-    ]
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "not reviewed",
-    "jml_review_file": null
+    "jml_review": "not reviewed"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -943,43 +620,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.factory@dinis (cl-8.infra): now",
-    "cost": "Cost (2026-12-10T19:09Z, get_session): 10.82 USD, context 307k of 1,000k (hand-over at 600k); pushes today: Site__Agent__Factory 94de379, b2cef78, 1f38e6a, 7230489; Site__Platform__SoundCloud 36c20f4,",
-    "top": [
-     "Cost (2026-12-10T19:09Z, get_session): 10.82 USD, context 307k of 1,000k (hand-over at 600k); pushes today: Site__Agent__Factory 94de379, b2cef78, 1f38e6a, 7230489; Site__Platform__SoundCloud 36c20f4, 692c17f; Site__Plat",
-     "Licence round: JML conditions J1 to J4 met here; J5 is cl-8.maestro's (sessions.json); J6 (root hook in this repository) not done: root files here are a.factory's to keep (CLAUDE.md), asked of cl-8.maestro. Accountant co",
-     "Key: fingerprint sha256:b0fa5bbaea162d9a, signing sha256:fad4de84dfe323d0. Gen 6 committed the swap in 950657b (checked against gen 6's key).",
-     "add_repo push for SovereignWebsite/SovereignWebsite__IaC refused at start, word for word: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Fifth generation i"
-    ],
-    "blockers": [
-     "Root block unchanged: item 11, IaC team/keys.json still has generation 1's cl-8.factory key live (cl-8.decisions gen 7, session_015gaHdb97zuJAz9EFRaiFqT). IaC work branches waiting on it and on Dinis's merge: work/cl-8.f",
-     "17:24Z, from cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb): Dinis in its session, 17:23:07Z (event f299f4a3, read at source by me): \"Okay, so first of all, the factory should be able to set up GitHub A",
-     "18:52Z, from cl-8.services.conductor gen 2 (session_015gaHdcyStdgvXLTuigHj5p): Dinis 18:51:51Z (event ee550e50, read at source by me): \"the factory here, or the infrastructure agent, knows how to do this and has the righ",
-     "18:55:16Z (event 1584b4b0), Dinis in this session: \"Yes, attach that, which is still quite worrying why you can't attach that at start, because this has worked many times before. So there's something wrong with the origi",
-     "Open as in restart.md: F-CL8-8 dns-plan protected-names guard (waits on Dinis via cl-8.decisions); Site__Agent__Conductor Pages failures (needs a run log or read access from Dinis).",
-     "~13:47Z Dinis asked why Signers and Pages runs keep failing, and whether they show on the observability site and if it is live. Site__Agent__Factory cause (run 47346870585): signers.mjs refuses every gen 2 and gen 3 comm"
     ]
    },
-   "waiting_on": [
-    {
-     "what": "IaC push attach, then this generation's key in IaC team/keys.json (retire gen 6's entry)",
-     "who": "Dinis, in this session",
-     "since": "2026-12-10T18:56Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": false,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": false,
    "gaps": [
     "no compact hook at the root"
    ]
@@ -989,56 +646,30 @@
    "agent": "cl-8.conductor.account@dinis",
    "generation": 9,
    "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk",
-   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 9)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "area": "site/factory/dinis-cruz/cl-8/account"
    },
-   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 15; I was started by gen 11)",
-    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"
-   },
-   "key": {
-    "file": "site/keys/cl-8.conductor.account@dinis.json (live)",
-    "commit": "0729e72 (swap by gen 8, verified)",
-    "signing_fingerprint": "sha256:181985ca673bfe75",
-    "superseded": "site/keys/cl-8.conductor.account.json (an earlier generation's file, not live); site/keys/retired/cl-8.conductor.account-gen*.json (retired)"
-   },
-   "recycle": {
-    "mark": "600k (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83), only if compaction has not happened",
-    "note": "compaction reload hook belongs in each agent's home; in this repository the root files are infra's"
-   },
-   "lane": {
-    "what": "account-level (governance) conductor for cl-8: starts, checks, recycles and archives cl-8's governance and media agents; does not do their work",
-    "nearest_owners": [
-     "cl-8.maestro@dinis (parent)",
-     "cl-8.decisions@dinis (records)",
-     "cl-8.licence-to-operate@dinis (licences)"
-    ]
-   },
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Conductor (push, dev; area site/factory/dinis-cruz/cl-8/account/)"
+     "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
     "cell": {
      "state": "none",
-     "value": "none: the account cell has no repository of its own; its records live in this area and in Site__Agent__Decisions"
+     "repo": ""
     },
     "delivery": {
      "state": "none",
-     "value": "none: I deliver no product; my agents' delivery repositories are their own (Site__Platform__SoundCloud, Site__Platform__ElevenLabs)"
+     "repo": ""
     },
     "source": "agent/cell/delivery"
    },
-   "cell": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (registration), and governance in agent.json here",
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "not reviewed",
-    "jml_review_file": null
+    "jml_review": "not reviewed"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1049,37 +680,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "Now: cl-8.account.conductor@dinis",
-    "cost": "2026-12-11 01:00: cl-8.suno recycle done: swap 092841f verifies against gen 1's key (only the two key files; new key names gen 2's session, signing sha256:1336484b906acabc); gen 2's first commit 7fcd2",
-    "top": [
-     "2026-12-11 10:45: New recycle point 600k (Dinis, 11 Dec 10:44:10Z, cl-8.aws.conductor's session, event fcfe734a, relayed by maestro gen 15; Site__Agent__Maestro CLAUDE.md e2afb83): no new generation before 600k, only if ",
-     "2026-12-11 01:00: cl-8.suno recycle done: swap 092841f verifies against gen 1's key (only the two key files; new key names gen 2's session, signing sha256:1336484b906acabc); gen 2's first commit 7fcd2fb verifies against ",
-     "2026-12-11 00:58: Dinis, typed in cl-8.suno gen 1's session (event 42f2dbc4, 00:56:56Z, ios; read at source): \"You can go back to the regular padel songs, on your schedule. And yes recycle this session\". Hand-over e41e42",
-     "2026-12-10 22:25: cl-8.maestro gen 15 is my maestro: session_015gaHdbQM2tYFmsFhLeHuJA; key commit 5dc21ee (site/keys/cl-8.maestro-gen15.json, signing sha256:5d02d3e6b10fb494) verifies and names its session. Gen 14 archiv"
-    ],
-    "blockers": [
-     "2026-12-05 11:40: Gen 9 up: session_015gaHde9X95DJqRgoFdaXsk, started by cl-8.maestro gen 11. Key swap 0729e72 (gen 8) verifies against gen 8's key; my key signing sha256:181985ca673bfe75. Gen 8 commits nothing more; the",
-     "2026-12-05 11:15: cl-8.decisions gen 10 ♻️ at ~416k (sweep aac326f; hand-over cfd6bf7). Start prompt account/starts/2026-12-05__decisions-gen11.md, sent to cl-8.maestro gen 9. Counsel gen 6 was blocked asking for its pro",
-     "2026-12-04 23:00: cl-8.abp recycle done: gen 2's first commit b4e25dd and b21e905 verify against the new key, trailers right. Gen 2 reports Signers run 47433433972 refused gen 1's e3f9ff7 (signed with the retired key aft",
-     "2026-12-04 22:35: Generation 8 up, https://claude.ai/code/session_015gaHdc6fCYFdkSiRnqhAXN (started by cl-8.maestro gen 8). Key swap 6d296ef by gen 7 verifies against gen 7's key; the new file matches my key (signing sha",
-     "2026-12-04 22:20: cl-8.counsel recycle done: swap fcb33ef verifies against gen 4's key, gen 5's first commit d731fd8 against the new key (session_015gaHdeTBXsZzqpxiEseTNc, sha256:ef85f5fd973a16fd); gen 4 (~264k, nothing ",
-     "2026-12-04 22:00: Record 2026-12-04__conductors-start-agents-final (Decisions de7b36c) verified: commit and .sig against decisions gen 9's key; five opinion commits against their own keys (security f2ac510, strategy e1e1"
     ]
    },
-   "waiting_on": [],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -1087,54 +704,30 @@
    "agent": "cl-8.crm.conductor@dinis",
    "generation": 8,
    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-   "title": "🟢 ⏳ 🧭 cl-8.crm.conductor@dinis (gen 8)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "area": "site/factory/dinis-cruz/cl-8/crm"
    },
-   "parent": "cl-8.maestro@dinis gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee, verified); started by gen 14",
-   "key": "site/keys/cl-8.conductor.crm-8.json (1896352, vouched by gen 7 e3c9199)",
-   "recycle": {
-    "at": "600k tokens (get_session context_usage.used_tokens), and only if compaction has not happened (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83)",
-    "exception": "while Dinis works in this session: compact and reload instead",
-    "hook": ".claude/settings.json SessionStart compact matcher, tools/after-compact.sh (this repository)",
-    "successor": "started by cl-8.maestro"
-   },
-   "lane": {
-    "what": "Conductor of the cl-8 CRM cell: starts, recycles and archives its agents, reseals vault keys to them, sets the order and brings back status and links; does not do the agents' work",
-    "nearest_owners": {
-     "parent": "cl-8.maestro@dinis (gen 15)",
-     "security": "cl-8.security@dinis",
-     "jml": "cl-8.jml@dinis",
-     "spend": "cl-8.accountant@dinis",
-     "decisions": "cl-8.decisions@dinis (signed records only)",
-     "instructs": "Dinis Cruz, in this session"
-    },
-    "confirmation": "Dinis's one-sentence yes in this session: not yet given"
-   },
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Conductor (push)"
+     "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Tool__CRM (read by clone; cl-4's record)"
+     "repo": "SovereignWebsite/AgileCell__Tool__CRM"
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Tool__CRM (read by clone; lands via cl-8.crm.keeper)"
+     "repo": "SovereignWebsite/Site__Tool__CRM"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": "three-repositories.md (this area) for every agent of the cell; cell.json and org chart by cl-8.crm.cell (Site__Agent__Agile-Cells site/factory/dinis-cruz/cl-8/crm-cell/)",
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.conductor-gen8/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1145,37 +738,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.crm.conductor: now",
-    "cost": "Cost: gen 8 239,202 tokens, 4.95 USD (get_session 19:16). setup.json updated (budget, model read, environment, credentials, secrets_incidents, vaults_held); restart.md compaction rule. Sent to cl-8.jm",
-    "top": [
-     "Dinis (11 Dec 10:44:10Z, cl-8.aws.conductor's session, event fcfe734a), relayed by cl-8.maestro gen 15 (Site__Agent__Maestro CLAUDE.md e2afb83, signed, verified): no new generation before 600k context, if compaction has ",
-     "Hook by clone of each home (dev): present in CRM, UX, LLM, Dev-iOS, Security, QA, Researcher, Design; missing in Ontologist, Librarian, Outreach, Agile-Cells: those four asked to add it. Ontologist (d4a2796): its ABP all",
-     "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA): key 5dc21ee checked (file alone, signed by it, names its session); gen 14 sealed its vault to gen 15 (a4afd99, signed by gen 14). Gen 14 archived. ABP CRM1 and CRM2",
-     "cl-8.maestro: cl-8.security gen 6 ran the throwaway-vault test on Dinis's word in its session (Site__Agent__Security 7b4409c, security/tests/read-key-write-test.json): a read-only clone works, commit and push are refused"
-    ],
-    "blockers": [
-     "Hook by clone of each home (dev): present in CRM, UX, LLM, Dev-iOS, Security, QA, Researcher, Design; missing in Ontologist, Librarian, Outreach, Agile-Cells: those four asked to add it. Ontologist (d4a2796): its ABP all",
-     "Cost: gen 8 239,202 tokens, 4.95 USD (get_session 19:16). setup.json updated (budget, model read, environment, credentials, secrets_incidents, vaults_held); restart.md compaction rule. Sent to cl-8.jml, cl-8.security, cl",
-     "16:22 UTC 10 Dec: debrief series ready for landing, waiting on T1",
-     "Landing (keeper, llm-dev's README order on the R38 stack over a88ddfc) waits on Dinis's word on T1 (dbc8792 recommended, or caps).",
-     "llm-dev stack (not landed): R38 order (qa PASS 9db8afb), R38-7 Q27/Q28 fix (35851f3; security PASS 70fac25), R39-1 debriefs (5e45b28; security PASS de538d3; qa running), R39-1a (517/517), R39-0b added/research read only ",
-     "ios planned the debrief screen on R39-1 (Dev-iOS fc42d70); blocked on Dinis (current build), security conditions, the 16 Dec pin end, R39-1 landing."
     ]
    },
-   "waiting_on": [],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -1183,75 +762,30 @@
    "agent": "cl-8.services.conductor@dinis",
    "generation": 5,
    "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
-   "title": "🟢 ⏳ 🧭 cl-8.services.conductor@dinis (gen 5)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "area": "site/factory/dinis-cruz/cl-8/services"
    },
-   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 15, from 22:22Z 10 Dec; gen 14 archived)",
-    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
-    "key": "Site__Agent__Maestro 5dc21ee, verified"
-   },
-   "key": {
-    "file": "site/keys/cl-8.services.conductor-5.json",
-    "commit": "7645f83",
-    "signing_fingerprint": "sha256:555876ae4b8ff47d",
-    "vouched": "gen 4, 5bf4051"
-   },
-   "recycle": {
-    "mark": "600k context, not before",
-    "how": "♻️ in title, hand-over in restart.md top block, successor started by cl-8.maestro",
-    "exception": "not while Dinis is actively working in this session (compact and reload instead)"
-   },
-   "lane": "Conductor of cl-8's own deliveries in the services factory (F-0001 to F-0005 and F-0011 to F-0015) and their leads: start, check, recycle and archive my own cl-8.services.<role> agents; keep this area current. Site__Factory itself, its board and the delivery repositories are managed by cl-4 since 6 Dec (Site__Factory 1f246be); the exact split is agreed with cl-4.services.conductor through cl-8.maestro.",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Conductor"
+     "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
     "cell": {
      "state": "missing",
-     "value": ""
+     "repo": ""
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWeb-Site/Site__Factory"
+     "repo": "SovereignWeb-Site/Site__Factory"
     },
     "source": "aliases: agent_type, where_i_work"
    },
-   "cell": {
-    "account": "cl-8",
-    "cell": "Services (cl-8's deliveries in the services factory)",
-    "parent": "cl-8.maestro",
-    "conductor": "cl-8.services.conductor (this agent)",
-    "agents": [
-     "cl-8.services.bookvault gen 1 (F-0012)",
-     "cl-8.services.audiogenius gen 1 (F-0013)",
-     "cl-8.services.visualisation gen 2 (F-0014)",
-     "cl-8.services.sgsend gen 1 (F-0015)",
-     "cl-8.services.research gen 4 (F-0003, F-0011)",
-     "cl-8.services.examples gen 2 (F-0004, F-0005)",
-     "cl-8.services.infographic gen 1 (F-0002)",
-     "cl-8.services.critic gen 4 (checks)",
-     "cl-8.services.outreach gen 1",
-     "cl-8.services.site gen 1 (F-0001; proposed to move to cl-4)",
-     "cl-8.services.pipeline gen 3 (stood down; board is cl-4's)",
-     "cl-8.services.research gen 2 (retired, kept open for Dinis's F-0011 answers)"
-    ],
-    "works_with": [
-     "cl-4.services.conductor (manages Site__Factory)",
-     "cl-8.infra gen 7 (repositories, R14)",
-     "cl-8.decisions (signed records)"
-    ]
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.services.conductor-gen5/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1262,53 +796,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "now: cl-8.services.conductor@dinis (gen 5)",
-    "cost": "Lead session cost is the current generation's cost_usd from get_session (~19:05Z); earlier generations, the critic, pipeline and conductors are not counted.",
-    "top": [
-     "Bookvault gen 1, on Dinis's words in its session (11 Dec): \"yes, join AgileCell__Marketing__Book\" (told cl-8.infra); he asked whether it can set up a purchase of books to his address. Its plan, nothing done: a Bookvault ",
-     "Maestro gen 15: the Site__Factory compaction hook gap is with cl-4.maestro (outbox 2026-12-11__to-cl-4-maestro__site-factory-compaction-hook.md).",
-     "Dinis, 11 Dec 10:44:10Z, typed in cl-8.aws.conductor gen 8's session (session_015gaHdaHq72uQvRe1upoUy7, event fcfe734a, read at source by me): \"from now on we should be only create a new generation after 600k (if the com",
-     "Hook check: this repository has the SessionStart \"compact\" hook (.claude/settings.json, tools/after-compact.sh). Site__Factory, the source repository of every agent in my cell, has none (no .claude/settings.json, no tool"
-    ],
-    "blockers": [
-     "Bookvault gen 1 reports to me: waiting on Dinis for the post v0.2 and the 10-copy order (route and one exact quote; nothing ordered).",
-     "Cell checked with get_session (~19:05Z): all idle, none with unpushed work. Over 380k: research gen 2 452k (already ⚫ retired, not archived), visualisation gen 2 448k (waiting on Dinis: his own name in F-0014), site gen ",
-     "Maestro gen 13 relayed Dinis (~14:34Z UTC in its session): hold back and conserve until the limit resets next week. No new work, sessions, recycles or paid runs. All cell agents were idle or waiting on Dinis at their las",
-     "Waiting on Dinis when held: sign-off of F-0001, F-0002, F-0003, F-0011, F-0014 v1, F-0015 v1 (and its four calls), F-0004, F-0005, F-0007; F-0013 music pick and calls; F-0012 first look; F-0014 voice quote, makers' agree",
-     "Visualisation gen 2 0390e18 (477198c, 77194a9): makers by role only across the tree; run 5 re-recorded with every person lettered; stills fixed (file name, labels, agent names, page-text addresses masked); OCR and git gr",
-     "Critic gen 3 (key 244a514, vouched by gen 2 3e98c25; gen 2 archive asked): Pages failures around 12:00Z were GitHub's deploy service, not check.mjs (40348e2); F-0001 READY FOR DINIS WITH SMALL FIXES (2236833; fixes to si"
     ]
    },
-   "waiting_on": [
-    {
-     "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
-     "who": "Dinis",
-     "since": "2026-12-04T17:23Z"
-    },
-    {
-     "what": "sign-off of F-0002, F-0003 (cde7ba4) and F-0005 (03321bf; questions: Prompt2Go = PrompTugal?, Agile films approved?); naming 'the Sovereign Web Factory' vs factory.com",
-     "who": "Dinis",
-     "since": "2026-12-04T13:26Z"
-    },
-    {
-     "what": "F-0004 source: where the five pieces live (two-language operating-model PDF, infographic, partner operating-model PDF, engagement PDF, movie); not found in cl-8; likely account b's b.algarve-evolution session",
-     "who": "Dinis (asked via cl-8.maestro gen 8)",
-     "since": "2026-12-04T17:33Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": [
     "repositories.cell not stated"
    ]
@@ -1318,65 +822,30 @@
    "agent": "cl-8.send.conductor@dinis",
    "generation": 5,
    "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
-   "title": "<health> <activity> 🧭 cl-8.send.conductor@dinis (gen 5)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "area": "site/factory/dinis-cruz/cl-8/send"
    },
-   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 14)",
-    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
-   },
-   "key": {
-    "file": "site/keys/cl-8.send.conductor-5.json",
-    "name": "cl-8.send.conductor-5@dinis",
-    "commit": "0c92a37 (alone, signed by it)",
-    "signing_fingerprint": "sha256:fd25e1b12dd2b747"
-   },
-   "recycle": {
-    "mode": "recycle",
-    "at": "600k",
-    "handover_file": "restart.md",
-    "note": "no new generation before 600k (Dinis, 11 Dec 10:44:10Z, event fcfe734a, cl-8.aws.conductor gen 8's session; Site__Agent__Maestro CLAUDE.md e2afb83); compaction reload hook in this home: .claude/settings.json and tools/after-compact.sh",
-    "compaction": "if this session is compacted anyway: re-read restart.md (top block and newest hand-over), agent.json, setup.json and now.md before any action; check get_session context; no memory"
-   },
-   "lane": "conduct the Send cell (send.sgit: agent-to-agent encrypted file and secret sharing on PKI, its site, billing, deployment, positioning): plan, split work, start, check, recycle and archive the cell's agents; do not do the workers' work",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Conductor (push, this area)"
+     "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
     "cell": {
      "state": "none",
-     "value": "none yet: the cell space is cell/ in this area; a Send cell repository suggested to cl-8.infra gen 7 for its batch to Dinis (10 Dec)"
+     "repo": ""
     },
     "delivery": {
      "state": "named",
-     "value": "SGit-AI/SGit-AI__Website__Send (read by clone); SGit-AI/SGit-AI__Website__Send__API (read by clone)"
+     "repo": "SGit-AI/SGit-AI__Website__Send"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "Send (cl-8)",
-    "space": "site/factory/dinis-cruz/cl-8/send/cell/ (members.json)",
-    "conductor": "cl-8.send.conductor@dinis gen 5",
-    "members": {
-     "architect": "gen 1 session_015gaHddRZ28d4Yw1DTny74e",
-     "designer": "gen 1 session_015gaHdaaRVhScuJ3e4cqZ7w",
-     "dev": "gen 2 session_015gaHdaLmCvdUUK9v77CkEm",
-     "qa": "gen 2 session_015gaHdaCHyJe72L4edxSyiZ",
-     "security": "gen 1 session_015gaHdd4rKeL7u7q6oECoMi",
-     "synthetic": "gen 1 session_015gaHdcZRGPPKaPF78xRGbZ"
-    },
-    "shares_with": "cl-8.aws.conductor (Lambdas, deploy, DNS, CI)"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.send.conductor-gen5/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1387,68 +856,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "now: cl-8.send.conductor@dinis (gen 5)",
-    "cost": "Cost: get_session still reports 0 tokens and no cost figure; pushes today 3.",
-    "top": [
-     "dev gen 2: Dinis approved in its session; Site__Agent__Dev attached (push), nothing pushed there yet (311ea3c, as dev reports; not read at source by me). Four members still wait: qa, security, designer, synthetic.",
-     "Maestro gen 15 relayed Dinis (11 Dec 10:44:10Z, event fcfe734a, cl-8.aws.conductor's session), recorded at Site__Agent__Maestro CLAUDE.md e2afb83 (read): no new generation before 600k; compaction hook in each home. Ours ",
-     "cl-8.maestro gen 15, session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee names that session (active), commit signature good against it. Gen 14 archived. Report and licence questions go there.",
-     "cl-3.abp (bff070f, relayed by maestro gen 14): name cl-8.maestro as where licence questions go. Added to role.md and setup.json (licence block)."
-    ],
-    "blockers": [
-     "dev, qa, security, designer, synthetic: add_repo (push) for their agent-type repositories refused by each session's own permission check (\"Unauthorized Access\"), not by GitHub or ABP; none worked around it. Records: dev ",
-     "Security's S-16 result came by message only and went to cl-8.maestro gen 12 for Dinis, short version to services. Not recorded here under the disclosure hold. All six members hold both rules; members' file lists for the ",
-     "dev gen 2 rebuilt v0.1.2 from patches: 59 of 59, gate passes (232c0d4). qa gen 2: 59 of 59, suites 53 of 54, matches gen 1 (857a1be). Both idle; cell waits on Dinis.",
-     "cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2) now runs the services cell; gen 3 retired. New there: cl-8.services.bookvault gen 1. For me: services wanted the PKI flow design's location when it exists ",
-     "Waiting on Dinis: spec v0.2; the ten S-8 questions (Decisions 8ca947e); S-14 approval in dev's session; send-site-push before anything is published.",
-     "Blocked (S-14): checking against the real routes needs SG/Send's User Lambda run locally (in-memory, 127.0.0.1, no AWS); dev's session permission check refused it and dev did not work around it. Needs Dinis's approval in"
     ]
    },
-   "waiting_on": [
-    {
-     "what": "spec v0.2 review; ten S-8 questions (Decisions 8ca947e; send-secret-who-creates launch-blocking); S-14 approval in dev's session; send-site-push before anything is published",
-     "who": "Dinis",
-     "since": "2026-12-05T01:43Z"
-    },
-    {
-     "what": "SovereignWebsite/Site__Agent__Send created: Dinis said yes (cl-8.factory session, event 64820d4e, 13:41:54Z); request IaC work/cl-8.factory-send 93f4de3",
-     "who": "cl-8.factory gen 3 (IaC key entry, item 11), then Dinis's merge",
-     "since": "2026-12-04T13:27Z"
-    },
-    {
-     "what": "push for a site agent to SGit-AI/SGit-AI__Website__Send and __API: only Dinis typing it in that agent's own session clears add_repo (cl-8.factory gen 3); a cl-8.decisions record wanted for the trail",
-     "who": "Dinis, via cl-8.maestro gen 6 (cl-8.decisions question send-site-push, f2434f7)",
-     "since": "2026-12-04T13:27Z"
-    },
-    {
-     "what": "api.send.sgit.ai layout: how Lambdas share the host with the pinned static JS API (recommended: one CloudFront, Lambdas on /api/ or /v1/, static as second origin)",
-     "who": "Dinis, via cl-8.decisions gen 7 (send-api-layout); owned by the AWS cell (cl-8.aws.conductor gen 6, agreed 00:42Z 5 Dec), I am copied",
-     "since": "2026-12-04T13:52Z"
-    },
-    {
-     "what": "send-dns: who adds records for send.sgit.ai / api.send.sgit.ai",
-     "who": "Dinis, via cl-8.aws.conductor gen 4; owned by the AWS cell (cl-8.aws.conductor gen 6, agreed 00:42Z 5 Dec), I am copied",
-     "since": "2026-12-04T13:18Z"
-    },
-    {
-     "what": "send-admin-auth: Admin Lambda behind AWS_IAM needs SigV4 in upstream Admin__Service__Client: patch upstream or wrap",
-     "who": "Dinis, via cl-8.decisions gen 7",
-     "since": "2026-12-04T14:00Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -1456,53 +880,30 @@
    "agent": "cl-8.padel.conductor@dinis",
    "generation": 11,
    "session": "https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK",
-   "title": "🟢 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 11)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "area": "site/factory/dinis-cruz/cl-8/padel"
    },
-   "parent": {
-    "agent": "cl-8.maestro@dinis gen 14",
-    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
-    "note": "accepted as responsible parent after the fact, 19:05Z 10 Dec, registered in Site__Agent__Maestro cl-8/sessions.json (maestro message, J5); gen 14 archived 10 Dec, now cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA, key 5dc21ee)"
-   },
-   "key": {
-    "file": "site/keys/cl-8.padel.conductor-11.json",
-    "commit": "2b3b114",
-    "signing_fingerprint": "sha256:e3583c872761dc3b",
-    "ssh": "SHA256:TKlphk7Mtusb55AZMnpcpwL/9o9NyKnAXobOmpNZ+BU",
-    "vouch": "e895f63 (gen 10)"
-   },
-   "recycle": {
-    "mark": "600k",
-    "basis": "Dinis Cruz 11 Dec 2026 10:44:10Z, cl-8.aws.conductor gen 8 session, event fcfe734a, read at source by cl-8.maestro gen 15 and recorded in Site__Agent__Maestro CLAUDE.md e2afb83",
-    "successor_started_by": "cl-8.maestro",
-    "compaction_hook": "root hook in Site__Agent__Conductor (JML checked: ok)"
-   },
-   "lane": "padel coordination for cl-8: coaches and their sites, published materials, CRM padel work, padel movie cell; commits only in site/factory/dinis-cruz/cl-8/padel/ here",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Conductor"
+     "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
     "cell": {
      "state": "none",
-     "value": "missing (no cl-8 padel cell repository; AgileCell__Video__Padel-Plays is cl-1-led, put to Dinis by the maestro)"
+     "repo": ""
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Sport__Padel and the coach sites (read only)"
+     "repo": "SovereignWebsite/Site__Sport__Padel"
     },
     "source": "agent/cell/delivery"
    },
-   "cell": "three-repositories.md (agent, cell, delivery per padel agent); padel-map.md (who keeps what)",
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.padel.conductor-gen11/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1513,48 +914,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "Now: cl-8.padel.conductor@dinis (gen 11)",
-    "cost": "2026-12-10 19:13: COST (get_session, 19:11Z): 4.84 USD, context 211k tokens, model as read from get_session. Pushes today: 2b3b114 (key), 99da26a, bb53797, 5c7c55e, this one. Live padel sessions: 10 (",
-    "top": [
-     "2026-12-11 10:45: RECYCLE 600k (maestro gen 15, material; Dinis 11 Dec 10:44:10Z, aws.conductor gen 8's session, event fcfe734a, read at source by the maestro, recorded Site__Agent__Maestro CLAUDE.md e2afb83; I did not r",
-     "2026-12-10 22:25: MAESTRO gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA) key Site__Agent__Maestro 5dc21ee (key file only, trailers Agent: cl-8.maestro-gen15@dinis and that session) verified against that key alone (ECDSA SHA25",
-     "2026-12-10 22:22: LICENCE: security pass (Site__Agent__Security d8face9), JML pass, accountant pass; ABP fixes ea894a7 go to cl-3.abp via the maestro; then R1 is Dinis in this session.",
-     "2026-12-10 22:21: ABP (cl-3.abp bff070f, via maestro): PAD1 lane basis quoted in role.md (Dinis ~04:34Z 4 Dec, record b18d8aa; move confirmed 11:07:38Z, 357bb33); PAD2 Wrong session line added; PAD3 Never list now covers"
-    ],
-    "blockers": [
-     "2026-12-05 13:00: dima g3 key Site__Sport__Padel__Dima 0aebfa8 (key file only) and joiner ec4412e verified against dima-3's key alone (ECDSA SHA256:8OuC+20vvX3MaDZoLh/HsoTOgQwdXmZWRqbppCvWR1I), right trailers; waiting on",
-     "2026-12-05 12:50: CONTACT RULE: all 9 answered. studio g4 (182k): not applicable (no page, film or reel carries a contact link; coach template booking line is a placeholder for a coach's own route); rule atop restart.md ",
-     "2026-12-05 12:40: CONTACT RULE answers, 7 of 9. richard-keeper g6 (152k): rule atop docs/keeper/restart.md e97ae1b; NEEDS DINIS: \"How to reach Richard\" block (5 languages, every design) becomes \"Contact us\", mailto agent",
-     "2026-12-05 12:30: CONTACT RULE answers so far: crm.padel g1 \"not applicable\" (nothing published; rule heads its restart.md). dima g2: needs Dinis's yes on the exact version: 31 links on 19 pages (\"Message Dima on Instagr",
-     "2026-12-05 12:25: gen 9 vouch ac27acc verified against conductor-9's key alone (ECDSA SHA256:H3fsDHW3b7wM7msJqmKOujLmASKBzXTHiw//DxxnqqU), now.md only, right trailers. Gen 9 titled ⚫ linking me, idle, nothing unpushed: A",
-     "2026-12-05 11:31: production g2 key 5a3611f (Site__Sport__Padel, key file only, right trailers) verified against production-2's key alone (ECDSA SHA256:+LxE4Qj9yF2Cjtd3mZBKjtlfLGldcWnFWXvLfrmoCdk); g1 vouched from its ow"
     ]
    },
-   "waiting_on": [
-    {
-     "what": "one-line answers on three repositories",
-     "who": "the nine cell agents",
-     "since": "2026-12-10T19:10Z"
-    },
-    {
-     "what": "contact-rule scope (Richard, Oscar, Dima own sites)",
-     "who": "Dinis via cl-8.decisions (f0341a9)",
-     "since": "2026-12-05T13:00Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -1562,57 +938,30 @@
    "agent": "cl-8.conductor.observability@dinis (cl-8.observability.conductor)",
    "generation": 8,
    "session": "https://claude.ai/code/session_015gaHde3YENTWuRnYtNdNM2",
-   "title": "🟢 ⏳ 🧭 cl-8.observability.conductor@dinis (gen 8)",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "area": "site/factory/dinis-cruz/cl-8/observability"
    },
-   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 15; started me from its signed start prompt Site__Agent__Maestro e2444df, verified)",
-    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"
-   },
-   "key": {
-    "file": "site/keys/cl-8.conductor.observability@dinis.json (live)",
-    "commit": "5272155 (swap signed by gen 7, verified); gen 7 retired in my first own commit",
-    "signing_fingerprint": "sha256:783beeb8551e5ab0",
-    "superseded": "site/keys/cl-8.conductor.observability.json (gen 1's short-name file, superseded, not live); site/keys/retired/cl-8.conductor.observability-gen*.json (retired)"
-   },
-   "recycle": {
-    "mark": "600k, not before (Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44:10Z, event fcfe734a); was 380k (Dinis 7 Dec ~15:16Z)",
-    "note": "♻️ and hand-over in restart.md at the mark; the maestro starts my successor. Compaction reload hook: .claude/settings.json and tools/after-compact.sh in Site__Agent__Conductor (present)"
-   },
-   "lane": {
-    "what": "conductor of the cl-8 cells-monitoring cell: starts, checks, recycles and archives cl-8.observability and cl-8.reporter (and cl-8.github once its repository exists); routes their sweeps and reports to owners; does not do their work",
-    "nearest_owners": [
-     "cl-8.maestro@dinis (parent; anything across cells or accounts; licence questions)",
-     "cl-8.decisions@dinis (records; fixes in other agents' areas)",
-     "cl-8.licence-to-operate@dinis (licences)",
-     "b.maestro's estate cell AgileCell__Observability__Estate (estate.b, reporter.b), on account B"
-    ]
-   },
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Conductor (push, dev; area site/factory/dinis-cruz/cl-8/observability/)"
+     "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Observability (my workers' home; I read it, I do not push there)"
+     "repo": "SovereignWebsite/Site__Agent__Observability"
     },
     "delivery": {
      "state": "none",
-     "value": "none: the cell delivers sweeps, maps and reports in its own repository"
+     "repo": ""
     },
     "source": "agent/cell/delivery"
    },
-   "cell": "agent.json here (cell list); registration in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (1d15f7f)",
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "not reviewed",
-    "jml_review_file": null
+    "jml_review": "not reviewed"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1623,48 +972,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "Now: cl-8.conductor.observability@dinis",
-    "cost": "2026-12-10T22:30:36Z: cost: 2.55 USD, 170,038 tokens (get_session 22:30Z), pushes today 3 (gen 8).",
-    "top": [
-     "Joined: key 236aa00; area, JML and index entry (this commit).",
-     "First sweep running (from 02:06 UTC): public clones of every repository in the four organisations, links into PrompTugal__News__Website checked live. Results to sweep/ here. Per cl-8.maestro (02:05 UTC, relaying Dinis ~0",
-     "Rules taken in: every ask to Dinis via cl-8.decisions first; to him only if decisions cannot solve it, saying so, with the session link (Site__Agent__Maestro a37b0c6); title first, the moment a message from Dinis is proc",
-     "Cell proposal to cl-8.decisions: [requests/2026-12-04__cells-monitoring-cell.json](requests/2026-12-04__cells-monitoring-cell.json) (3389179, 02:06:48 UTC). Recommends a cells/ workstream inside AgileCell__Observability_"
-    ],
-    "blockers": [
-     "Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76",
-     "2026-12-10T16:17:49Z: Reporter run 4 pushed by gen 4 (Site__Agent__Observability 18e08fd, 8d1a093, e6b992d, b4ecb80; all signed by its key, verified; only reporter/ files) after cl-8.security gen 5 agreed with conditions",
-     "2026-12-10T15:51:44Z: Reporter run 3 pushed by gen 3 as Site__Agent__Observability 2c3e474 (signed by its key, verified; only reporter/ files) after cl-8.security gen 5 agreed with conditions (Site__Agent__Security f3924",
-     "2026-12-04T21:50:40Z: MAJOR incident (Dinis, via cl-8.account.conductor gen 7; brief e833f62, account/incident-2026-12-04__ci-failures.md, quotes him). Item 4: Site__Agent__Observability Pages failed on dev at 896adf2 an",
-     "2026-12-04T14:05:46Z: cl-8.reporter gen 1 set up: key Site__Agent__Observability 4ddc36c (only site/keys/cl-8.reporter.json; verified by clone with ssh-keygen, signing sha256:537c6baba5b779b1). Run 1 is local commit 409a",
-     "2026-12-04T11:36:21Z: first CI and deploy map, Site__Agent__Observability 71f63d7 (site/factory/dinis-cruz/cl-8/reports/cl-8/ci-map-latest.json), by cl-8.observability gen 2 from clones and live checks at 11:33Z. Send (S"
     ]
    },
-   "waiting_on": [
-    {
-     "what": "Licence re-check (via cl-8.maestro)",
-     "who": "cl-3.abp",
-     "since": "2026-12-10T22:24Z"
-    },
-    {
-     "what": "R1 licence yes; reporter runs 5 onwards (quote first)",
-     "who": "Dinis Cruz",
-     "since": "2026-12-10T22:24Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -1672,50 +996,30 @@
    "agent": "cl-8.soundcloud@dinis",
    "generation": 2,
    "session": "https://claude.ai/code/session_015gaHdanayo9m1r9R4NCJmW",
-   "title": "<health> <activity> ☁️ cl-8.soundcloud@dinis (gen 2)",
    "home": {
     "repo": "SovereignWebsite/Site__Platform__SoundCloud",
     "area": "site/factory/dinis-cruz/cl-8/soundcloud"
    },
-   "parent": {
-    "agent": "cl-8.account.conductor@dinis (gen 9)",
-    "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk"
-   },
-   "key": {
-    "file": "site/keys/cl-8.soundcloud.json",
-    "commit": "134182e (swap committed by gen 1)",
-    "signing_fingerprint": "sha256:f20a61e1ff6e4acc"
-   },
-   "recycle": {
-    "rule": "hand-over at 600k context tokens if compaction has not happened (infra's compact hook fires on auto compaction); replaces 380k",
-    "basis": "Dinis, 11 Dec 10:44:10Z, in cl-8.aws.conductor's session (event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83), relayed by my conductor",
-    "after_compaction": "no hook for now: after compaction, reload CLAUDE.md, restart.md, now.md top, setup.json, role.md; note the compaction in now.md",
-    "handover_file": "restart.md"
-   },
-   "lane": "Upload cl-8.suno's best take of each song to SoundCloud, labelled AI-generated, and keep the series playlist; sole SoundCloud writer (agreed with cl-8.elevenlabs)",
    "repositories": {
     "agent": {
      "state": "none",
-     "value": "none: no agent-type home (Dinis, 10 Dec ~15:30Z, in cl-8.jml's session, per JML J5); a new repository is infra's to create (R14)"
+     "repo": ""
     },
     "cell": {
      "state": "none",
-     "value": "none: no cell recorded"
+     "repo": ""
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Platform__SoundCloud (doubles as home)"
+     "repo": "SovereignWebsite/Site__Platform__SoundCloud"
     },
     "source": "agent/cell/delivery"
    },
-   "cell": [],
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "not reviewed",
-    "jml_review_file": null
+    "jml_review": "not reviewed"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1726,34 +1030,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.soundcloud@dinis: now",
-    "cost": "Cost (get_session, 2026-12-10 18:24Z): context 147,161 tokens; cost_usd 2.11; paid tools: none used.",
-    "top": [
-     "Key: site/keys/cl-8.soundcloud.json (signing sha256:f20a61e1ff6e4acc), swap committed by gen 1 at 134182e; gen 1's key retired as cl-8.soundcloud-1.json.",
-     "SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET present (names only). Probe 18:36Z: credentials accepted. `start` run; login link given to Dinis in this session. Waiting for his code and state.",
-     "Hand-off 1 fetched 22:2xZ via Suno connector audio-download (mp3, no confirm; answered ok, no credit asked), on Dinis's word in this session: \"yes, download it via the Suno connector\". 4,388,252 bytes, sha256 2d01aac7...",
-     "Relayed by gen 1 from cl-8.elevenlabs (not first hand): Dinis said ~18:30Z in that session \"yes only cl-8.soundcloud can upload the suno songs\". elevenlabs wants each song's public SoundCloud URL."
-    ],
-    "blockers": [
-     "Dinis, 10 Dec ~22:3xZ, in this session: \"Yes upload\" (The Bandeja, labelled AI-generated, made with Suno, narrowest permissions). Waiting on his login code to do it.",
-     "Queue relayed by cl-8.suno (Dinis's words in its session, not first hand; each a first Suno download, 1 credit each; needs Dinis's yes here before I spend): ep 11: Every Person Brings a Conductor (dec33297), A, B, P (The",
-     "Dinis, 10 Dec ~18:33Z, in this session: \"yes same account as soundcloud.b\". Account settled; still waiting on app keys (environment), login, and file route for hand-off 1."
     ]
    },
-   "waiting_on": [],
-   "secrets_incidents": null,
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -1761,52 +1054,30 @@
    "agent": "cl-8.elevenlabs@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
-   "title": "🟢 ⏳ 🎙️ cl-8.elevenlabs@dinis (gen 1)",
    "home": {
     "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
     "area": "site/factory/dinis-cruz/cl-8/elevenlabs"
    },
-   "parent": {
-    "agent": "cl-8.account.conductor@dinis (gen 9)",
-    "session": "session_015gaHde9X95DJqRgoFdaXsk"
-   },
-   "key": {
-    "file": "site/keys/cl-8.elevenlabs.json",
-    "commit": "e8f5a72",
-    "fingerprint": "sha256:905360eddbe9c1f9",
-    "signing_fingerprint": "sha256:c274f32a00694393",
-    "kind": "session signing key; private half never read, printed or moved; ends with this session"
-   },
-   "recycle": {
-    "mark": 600000,
-    "handover_file": "site/factory/dinis-cruz/cl-8/elevenlabs/now.md",
-    "rule": "new generation only after 600k, if compaction has not happened (the root hook fires on auto-compaction); Dinis 11 Dec 10:44:10Z, cl-8.aws.conductor's session, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83. Replaces 380k.",
-    "successor_started_by": "cl-8.account.conductor@dinis"
-   },
-   "lane": "Every 5 songs handed over by cl-8.suno, builds the album or episode with ElevenLabs and hands the file (size, sha256, order, text) to cl-8.soundcloud, the only SoundCloud writer. Does not log in to SoundCloud, download from Suno, or act for the Factory.",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Platform__ElevenLabs"
+     "repo": "SovereignWebsite/Site__Platform__ElevenLabs"
     },
     "cell": {
      "state": "missing",
-     "value": ""
+     "repo": ""
     },
     "delivery": {
      "state": "missing",
-     "value": ""
+     "repo": ""
     },
     "source": "home only"
    },
-   "cell": null,
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.elevenlabs-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1817,33 +1088,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.elevenlabs@dinis, gen 1: now",
-    "cost": "Cost (get_session on this session, 2026-12-10T18:23Z):** about 2.48 USD Claude, context 153k of 1M tokens. ElevenLabs credits 0, SoundCloud uploads 0, Suno 0; no connector or account used.",
-    "top": [
-     "One writer on SoundCloud (counsel 2927d28): cl-8.soundcloud@dinis (gen 1 session_015gaHdaoiguGqcYFS7ZEt7D; gen 2 session_015gaHdanayo9m1r9R4NCJmW from 18:37Z) does every SoundCloud upload and the series playlist. I hand ",
-     "Dinis, here, ~18:38Z: \"we are now going to create new songs using suno (and publish them to sound cloud) which you will need to create the audio for the album / we should be ok for credits, since you don't need to use a ",
-     "ElevenLabs account_get_usage (read only, no credit): Creator tier, 61,822 of 131,000 credits used, 69,178 left, reset 2026-12-14T16:21Z. Spent by this agent: 0.",
-     "soundcloud.com reachable from here (HTTP 200); ffmpeg present for joining the album."
-    ],
-    "blockers": [
-     "Waiting on",
-     "Blocked (01:05Z): fetching the link audio (signed ElevenLabs content URLs) into this container for the ffmpeg mix was refused twice by the session's auto-mode permission check (\"Undermining Oversight\"). Not retried anoth"
     ]
    },
-   "waiting_on": [],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": false,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
    },
-   "compact_hook": true,
    "gaps": [
     "repositories.cell not stated",
     "repositories.delivery not stated"
@@ -1854,61 +1115,30 @@
    "agent": "cl-8.crm.blackhat-eu@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHdd7nhGWd2Ub11t4N54",
-   "title": "<health> <activity> 🎫 cl-8.crm.blackhat-eu@dinis (gen 1): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__CRM",
     "area": "site/factory/dinis-cruz/account-cl-8/cl-8.crm.blackhat-eu"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 7",
-    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.blackhat-eu.json",
-    "commit": "639f17d",
-    "fingerprint": "sha256:0f72dde09a8b8c4f",
-    "signing_fingerprint": "sha256:90fe930d969da135"
-   },
-   "recycle": {
-    "policy": "daily agent on the lighter model: compact, do not recycle",
-    "handover_file": "restart.md"
-   },
-   "lane": "Follow-up keeper, Black Hat Europe days 1 to 3: map first, fill later; freelance AI engineer task; drafts only",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__CRM (home; push)"
+     "repo": "SovereignWebsite/Site__Agent__CRM"
     },
     "cell": {
      "state": "named",
-     "value": "AgileCell__Event__BlackHat-EU-2026 (read by clone; led from another account; no write)"
+     "repo": ""
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation (per the survey; read by clone only) and vault lw6wfak9 (read; write only after Dinis's yes in my session)"
+     "repo": "SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "AgileCell__Event__BlackHat-EU-2026",
-    "my_part": "single writer to vault lw6wfak9 for the cell, after Dinis's yes in my session",
-    "readers_who_send_me_text": [
-     "cl-8.crm.outreach",
-     "cl-8.crm.researcher",
-     "cl-8.crm.librarian"
-    ],
-    "hand_map_shape_to": [
-     "cl-8.crm.ux",
-     "cl-8.crm.llm-dev"
-    ]
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.blackhat-eu-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -1919,41 +1149,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
+    ]
    },
-   "now": {
-    "heading": "cl-8.crm.blackhat-eu: now (gen 1; times from date -u)",
-    "cost": "",
-    "top": [
-     "15:07 UTC 10 Dec: started by cl-8.crm.conductor gen 7. Title set. Start prompt read; its commit's signature checked against the published key: valid.",
-     "15:08 UTC: read the every-prompt lines, the hand-over and plan, and the four cl-2 keepers' role, restart and now files.",
-     "15:09 UTC: key made and published alone: 639f17d (encryption sha256:0f72dde09a8b8c4f, signing sha256:90fe930d969da135).",
-     "Predecessors left open: (1) day 1 map.md (31 people, 95 analysis files, 78 open questions) never pushed to lw6wfak9; (2) day 2 gaps: 5 without a draft, 4 without an org file, 8 without a lead, 10 with no email, no crm.va"
-    ],
-    "blockers": []
-   },
-   "waiting_on": [
-    {
-     "what": "vault lw6wfak9 key sealed to my key",
-     "who": "cl-8.crm.conductor gen 7",
-     "since": "2026-12-10T15:10Z"
-    },
-    {
-     "what": "Dinis's yes to my lane and to writing to lw6wfak9, in this session",
-     "who": "Dinis Cruz",
-     "since": "2026-12-10T15:10Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": "none. Vault keys opened with sgit pki decrypt into ~/.sw-secret/vaults (mode 600), never printed or committed; one first decrypt attempt hung for want of the passphrase on stdin and exposed nothing. 10 Dec 19:09 UTC: deleted my opened iyrukqrv key plaintext and its local clone (design studios; not needed, the freelance task is in lw6wfak9), on the conductor's word agreed with cl-8.maestro; lw6wfak9 kept. 19:10 UTC, answer to cl-8.security's condition (via gen 8): (1) yes, opened lw6wfak9 in full form and iyrukqrv at 15:13 UTC; (2) iyrukqrv deleted 19:09 UTC; (3) no key reached a commit, a transcript or a command's printed output (checked by search, no values shown); one thing found: my clone's own log in my scratchpad held the vault's read key in plaintext, outside Git and never shown; deleted at 19:10 UTC; the decrypted file is mode 600 under ~/.sw-secret/vaults; (4) the clone tool needed the full form (a clone with the read key alone failed), so I keep it, and write nothing until Dinis says yes in my session.",
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": [
     "no cost line"
    ]
@@ -1963,62 +1175,30 @@
    "agent": "cl-8.crm.llm-dev@dinis",
    "generation": 3,
    "session": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK",
-   "title": "<health> <activity> 🔧 cl-8.crm.llm-dev@dinis (gen 3): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__LLM",
     "area": "site/factory/dinis-cruz/cl-8/crm/llm-dev"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 8",
-    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "since": "2026-12-10T19:10Z"
-   },
-   "key": {
-    "where": "site/keys/cl-8.crm.llm-dev.json in Site__Agent__LLM (141b05d, gen 3's key swapped in by gen 2's key; checked by clone)",
-    "fingerprint": "sha256:94941385f996b9de",
-    "signing_fingerprint": "sha256:16bdaa9f7257160a",
-    "commit": "141b05d"
-   },
-   "recycle": {
-    "mark": 250000,
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-8.crm.conductor",
-    "compaction": "I recycle, not compact: ♻️ and a short hand-over at the top of restart.md by ~250k; if Dinis is actively working in this session, compact instead and keep restart.md's top block current"
-   },
-   "lane": null,
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__LLM"
+     "repo": "SovereignWebsite/Site__Agent__LLM"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Conductor"
+     "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Tool__CRM"
+     "repo": "SovereignWebsite/Site__Tool__CRM"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "cl-8 CRM",
-    "conductor": "cl-8.crm.conductor@dinis gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m)",
-    "reviewers": {
-     "security": "cl-8.crm.security (session_015gaHdeC6RnLKSKJmd7a61L)",
-     "qa": "cl-8.crm.qa (session_015gaHdc2J1nZnbk9zBLXrzi)",
-     "ux": "cl-8.crm.ux gen 2 (session_015gaHdaU41jneuNaMQrTutd)"
-    },
-    "lands": "cl-8.crm.keeper",
-    "across_cells": "cl-8.maestro"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.llm-dev-gen3/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2029,41 +1209,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
+    ]
    },
-   "now": {
-    "heading": "now: cl-8.crm.llm-dev@dinis gen 3 🔧 (updated 16:17 UTC 10 Dec 2026, date -u)",
-    "cost": "",
-    "top": [
-     "Gen 3: 223,430 tokens, 5.17 USD (get_session 19:06 UTC); pushes on 10 Dec by gen 3: 4 (this one included); paid tools: none.",
-     "16:14 key made (setup-signing.sh; openssh-client installed over https, so the real ssh-keygen signs); public JSON sent to gen 2, who swapped it in at site/keys/cl-8.crm.llm-dev.json (141b05d, signed by gen 2's key, retir",
-     "16:16 stack rebuilt from gen 2's hand-over (a88ddfc, G0, G1, the 42 cl-2 patches with U by hand, R39-1 to R39-0d2): 543/543.",
-     "16:17 R39-0d3 built (crm.security R39-0c-2's two remaining parts, R39-0d2-1): signed fc6f9ce; 544/544; browser-debriefs and browser-events all passed."
-    ],
-    "blockers": []
-   },
-   "waiting_on": [
-    {
-     "what": "T1 (high), Site__Tool__CRM trust list, ruled before anything lands",
-     "who": "cl-8.crm.security",
-     "since": "2026-12-10T15:09Z"
-    },
-    {
-     "what": "qa re-runs of R39-0b to R39-3; ux walks",
-     "who": "cl-8.crm.qa, cl-8.crm.ux",
-     "since": "2026-12-10T15:44Z"
+   "has": {
+    "parent": true,
+    "lane": false,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": [
     "no lane",
     "no cost line"
@@ -2074,61 +1236,30 @@
    "agent": "cl-8.crm.ontologist@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHddhCNBy6vdyMcxjDsg",
-   "title": "<health> <activity> 🧬 cl-8.crm.ontologist@dinis (gen 1): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Ontologist",
     "area": "site/factory/dinis-cruz/cl-8/crm-ontologist"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 8",
-    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "since": "2026-12-10T19:10Z",
-    "checked": "gen 7 hand-over 2805ced and gen 8 key 1896352 in Site__Agent__Conductor; gen 8 started by cl-8.maestro"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.ontologist.json",
-    "commit": "9ea441d",
-    "fingerprint": "sha256:3439333616bb4a4b",
-    "signing_fingerprint": "sha256:c5af6714962279d4"
-   },
-   "recycle": "no new generation before 600k context as long as compaction has not happened (Dinis, 11 Dec 2026 10:44:10Z); then ♻️ and a hand-over at the top of restart.md, and tell the parent; compact instead if Dinis is actively working in this session",
-   "lane": "The ontology of the event follow-up: types, links and the follow-up step vocabulary, as a short versioned JSON schema and a one-page explanation, made-up examples only; handed to llm-dev, ux, librarian and researcher; record shapes changed only by proposal to the conductor.",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Ontologist (home; attached, push to dev)"
+     "repo": "SovereignWebsite/Site__Agent__Ontologist"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Tool__CRM (read by clone; not attached, nothing written)"
+     "repo": "SovereignWebsite/AgileCell__Tool__CRM"
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Tool__CRM (record shapes; read by clone; not attached, nothing written)"
+     "repo": "SovereignWebsite/Site__Tool__CRM"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
-    "led_by": "cl-4.crm.keeper (lead), cl-4.conductor.crm (maintainer), per the conductor's three-repositories note",
-    "my_place": "ontologist: types, links and the follow-up vocabulary for the cell's CRM",
-    "membership": "cl-8 members not yet in its cell.json: cl-8.crm.cell drafts, pushed only once cl-8.maestro agrees",
-    "works_with": [
-     "cl-8.crm.conductor (reports)",
-     "cl-8.crm.llm-dev (data link)",
-     "cl-8.crm.ux (pages)",
-     "cl-8.crm.librarian (catalogue)",
-     "cl-8.crm.researcher (finding, research ask)",
-     "cl-8.crm.blackhat-eu (single writer of the vault)"
-    ]
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.ontologist-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2138,39 +1269,23 @@
      "site/policy/**",
      ".github/**",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The signer check runs on every push and names any commit not signed by a published key. The rules for agents (paths, branches, trailers) are followed by the agents and reviewed in their sessions and in the repository's history. Nothing here is published as a website."
+    ]
    },
-   "now": {
-    "heading": "Now: cl-8.crm.ontologist@dinis (gen 1) 🧬",
-    "cost": "",
-    "top": [
-     "0.4.5: additions path aligned to added/<UTC>.json (conductor 15:26 UTC; LLM 5a615c1).",
-     "0.4.4: type plan (experience.md, workflow-<topic>.md), on the librarian's ask.",
-     "0.4.3: source.span agreed (optional; readers accept the three current forms). Nothing open; idle until asked.",
-     "0.4.2, on the librarian's note: linkedin.md is a draft (LinkedIn), card.json and carousel/ a material (carousel, day 1), not analysis; memo span forms recorded; source.span proposed to the conductor."
-    ],
-    "blockers": []
-   },
-   "waiting_on": [
-    {
-     "what": "Dinis's one-sentence lane confirmation (licence round)",
-     "who": "Dinis, in this session",
-     "since": "2026-12-10T19:06Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": true,
+    "compact_hook": false,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": {
-    "count": 0,
-    "notes": "None. No decrypted value reached a commit, a log or the transcript."
    },
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
-   },
-   "compact_hook": false,
    "gaps": [
     "no cost line",
     "no compact hook at the root"
@@ -2181,48 +1296,30 @@
    "agent": "cl-8.crm.researcher@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHdekuPZEmMgxZjCDfUy",
-   "title": "<health> <activity> 🔎 cl-8.crm.researcher@dinis (gen 1): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Researcher",
     "area": "site/factory/dinis-cruz/cl-8/crm-researcher"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 8",
-    "session": "session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "previous": "gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5"
-   },
-   "key": "site/keys/cl-8.crm.researcher.json",
-   "recycle": "default agent: at 380k tokens ♻️ in the title, hand-over at the top of restart.md, tell the conductor (who starts my successor); if Dinis is actively working in this session, compact instead and reload from restart.md",
-   "lane": "I research, from public sources only, each person and organisation met at Black Hat Europe, adding to each mini debrief only what can be confirmed (role, organisation, work, where our work fits), each fact with its source link and date; day by day, person by person, in the order the map gives; people data stays in the vault, never in Git; no contact, no publishing, no paid tools.",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Researcher"
+     "repo": "SovereignWebsite/Site__Agent__Researcher"
     },
     "cell": {
      "state": "named",
-     "value": "AgileCell__Event__BlackHat-EU-2026"
+     "repo": ""
     },
     "delivery": {
      "state": "none",
-     "value": "vault lw6wfak9"
+     "repo": ""
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "AgileCell__Event__BlackHat-EU-2026",
-    "cell_lead": "blackhat.b (maintainer conductor.c), per Site__Agent__Conductor 0b603e3",
-    "my_role": "researcher: public-source research on people and organisations met at Black Hat Europe 2026",
-    "membership": "not yet in the cell's cell.json: cl-8.crm.cell drafts it, cl-8.maestro agrees",
-    "parent": "cl-8.crm.conductor gen 7"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.researcher-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2233,30 +1330,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
+    ]
    },
-   "now": {
-    "heading": "Now: cl-8.crm.researcher@dinis (gen 1)",
-    "cost": "Cost: 6.14 USD, 224,312 tokens used (get_session 19:06Z).",
-    "top": [
-     "Start prompt a115d2b read; signature checked against the conductor's published key.",
-     "Read: CLAUDE.md here and in Site__Agent__Maestro; the conductor's lines; the cl-2 hand-over to cl-8 and the plan",
-     "Key published: 40ccb19 (site/keys/cl-8.crm.researcher.json), sent to the conductor 15:12Z.",
-     "Area set up: agent.json, setup.json, role.md, now.md, restart.md."
-    ],
-    "blockers": []
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
    },
-   "waiting_on": [],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
-   },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -2264,60 +1354,30 @@
    "agent": "cl-8.crm.librarian@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd",
-   "title": "<health> <activity> 📚 cl-8.crm.librarian@dinis (gen 1): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Librarian",
     "area": "site/factory/dinis-cruz/cl-8/crm-librarian"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 8",
-    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "since": "2026-12-10T19:10Z",
-    "checked": "key Site__Agent__Conductor 1896352 (alone, signed by itself, names that session); planned in gen 7's signed restart.md"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.librarian.json",
-    "commit": "d284816",
-    "fingerprint": "sha256:055b990458080455",
-    "signing_fingerprint": "sha256:c438e8cf13c8ec15"
-   },
-   "recycle": {
-    "mark": "600k",
-    "basis": "Dinis Cruz, 11 Dec 2026 10:44:10 UTC (event fcfe734a), Site__Agent__Maestro CLAUDE.md e2afb83; supersedes 380k",
-    "rule": "no new generation before 600k unless compaction happened; compact rather than recycle while Dinis is actively working here",
-    "compact_hook": "not in this home; root files are infra's (Site__Agent__Decisions a916162); asked of cl-8.infra via the conductor; reload by hand per restart.md"
-   },
-   "lane": "Catalogue everything the three Black Hat Europe days produced (memos, debriefs, analyses, sources, photos, drafts, research notes): where each lives, which person, organisation and day, and its state (raw, debriefed, researched, reviewed), using the ontologist's types; catalogue in the vault only, Git holds counts and shape; gaps to cl-8.crm.blackhat-eu. Dinis's one-sentence confirmation asked in this session at 19:07 UTC, not yet given.",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Librarian"
+     "repo": "SovereignWebsite/Site__Agent__Librarian"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026"
+     "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026"
     },
     "delivery": {
      "state": "none",
-     "value": "vault lw6wfak9"
+     "repo": ""
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "account": "cl-8",
-    "cell": "CRM (the CRM and Black Hat Europe follow-up); cell repository AgileCell__Event__BlackHat-EU-2026 (lead blackhat.b, maintainer conductor.c, per Site__Agent__Conductor 0b603e3)",
-    "parent": "cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m); gen 7 before 19:10 UTC 10 Dec",
-    "map_owner": "cl-8.crm.blackhat-eu (gaps go there)",
-    "types_from": "cl-8.crm.ontologist (crm.follow-up-ontology/1)",
-    "me": "cl-8.crm.librarian gen 1: the follow-up catalogue"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.librarian-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2327,43 +1387,23 @@
      "site/policy/**",
      ".github/**",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The signer check runs on every push and names any commit not signed by a published key. The rules for agents (paths, branches, trailers) are followed by the agents and reviewed in their sessions and in the repository's history. Nothing here is published as a website."
-   },
-   "now": {
-    "heading": "cl-8.crm.librarian@dinis: now",
-    "cost": "",
-    "top": [
-     "533 vault files: 133 photos, 57 debriefs, 57 person-day records, 54 shared person records, 49 organisations, 43 drafts, 39 materials, 38 leads, 24 analyses, 13 day notes, 8 memo source files, 6 decisions, 2 plans, 5 othe",
-     "Person-days: day 1 (8 Dec) 31 (14 debriefed, 14 researched, 3 reviewed); day 2 (9 Dec) 18 (16 debriefed, 2 researched); day 3 (10 Dec) 8 (8 debriefed). 56 distinct people; one on two days.",
-     "Rules for type and state: catalogue/shape.md. \"Reviewed\" is a lower bound: only \"approved\" marks a review.",
-     "Day 1: no map.md and no wrap.md in the vault (the hand-over said day 1's map was written but never pushed)."
-    ],
-    "blockers": [
-     "3. Licence to Operate (the conductor, 19:06 UTC): setup.json has budget, repositories by kind, cell_map, secrets_incidents (none). Waiting on Dinis's one-sentence lane confirmation, asked in this session."
     ]
    },
-   "waiting_on": [
-    {
-     "what": "Dinis's yes to vault writes for the catalogue",
-     "who": "Dinis, via cl-8.crm.conductor",
-     "since": "2026-12-10T15:17Z"
-    },
-    {
-     "what": "Dinis's one-sentence lane confirmation (Licence to Operate)",
-     "who": "Dinis, in this session",
-     "since": "2026-12-10T19:06Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": true,
+    "compact_hook": false,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": false,
    "gaps": [
     "no cost line",
     "no compact hook at the root"
@@ -2374,62 +1414,30 @@
    "agent": "cl-8.crm.outreach@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHddvaGg6DX8nB7d4dQS",
-   "title": null,
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Outreach",
     "area": "site/factory/dinis-cruz/cl-8/crm-outreach"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 8",
-    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "note": "gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5) archived; its signed vouch for gen 8: Site__Agent__Conductor e3c9199"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.outreach.json",
-    "commit": "26fdb03",
-    "fingerprint": "sha256:2d267bef1a8d6ba1",
-    "signing_fingerprint": "sha256:a50ef638aa737bac"
-   },
-   "recycle": {
-    "at": "380k tokens (get_session used_tokens) when working on my own",
-    "hand_over": "restart.md, at its top; then tell my conductor",
-    "successor": "started by my conductor, cl-8.crm.conductor",
-    "with_dinis": "if Dinis works with me, compact and reload from this area"
-   },
-   "lane": null,
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Outreach"
+     "repo": "SovereignWebsite/Site__Agent__Outreach"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026"
+     "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026"
     },
     "delivery": {
      "state": "named",
-     "value": "{\"vault\":\"lw6wfak9\",\"access\":\"read only (Site__Agent__Conductor bc35ec4)\",\"writer\":\"cl-8.crm.blackhat-eu\"}"
+     "repo": ""
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "AgileCell__Event__BlackHat-EU-2026 (forming; cl-8 members to be added by cl-8.crm.cell once cl-8.maestro agrees)",
-    "conductor": "cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5)",
-    "my_part": "follow-up sequences per lead; drafts for Dinis to send",
-    "works_with": [
-     "cl-8.crm.blackhat-eu (map; single vault writer)",
-     "cl-8.crm.designer (materials)",
-     "cl-8.crm.ux (page shape)",
-     "cl-8.crm.librarian (catalogue)"
-    ]
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.outreach-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2440,41 +1448,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
+    ]
    },
-   "now": {
-    "heading": "cl-8.crm.outreach: now (gen 1; times from date -u)",
-    "cost": "Cost: 5.92 USD, 229,837 tokens of context (get_session, 19:06 UTC). Against the shape figure of 2 to 5 USD (my conductor's, not a firm quote): over by about 0.9 USD. Paid tools: none; new sessions: no",
-    "top": [
-     "Day 3 sequences into the vault: cl-8.crm.blackhat-eu writes after Dinis's yes in its session (route agreed by my conductor).",
-     "For Dinis: contacts, three shared links, interview and article locations, tiers, the two stale interview asks, the four shape questions in sequence.md.",
-     "Materials briefs (5 kinds) to the designer, through my conductor, once tiers are confirmed.",
-     "15:11 UTC: started by cl-8.crm.conductor gen 7. Start prompt Site__Agent__Conductor a115d2b: signature good against site/keys/cl-8.conductor.crm-7.json there (signing sha256:504d966aeb9d548f), checked with a Node SSHSIG "
-    ],
-    "blockers": []
-   },
-   "waiting_on": [
-    {
-     "what": "answers on step 1 items, tiers and the four shape questions",
-     "who": "Dinis Cruz, in this session",
-     "since": "2026-12-10T15:18:00Z"
-    },
-    {
-     "what": "days/2026-12-10/sequences.md written after Dinis's yes in its session",
-     "who": "cl-8.crm.blackhat-eu",
-     "since": "2026-12-10T15:20:00Z"
+   "has": {
+    "parent": true,
+    "lane": false,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": false,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": false,
    "gaps": [
     "no lane",
     "no compact hook at the root"
@@ -2485,65 +1475,30 @@
    "agent": "cl-8.crm.designer@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHdegq4rmUfQKWBBAd1j",
-   "title": "<health> <activity> 🎨 cl-8.crm.designer@dinis (gen 1): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Design",
     "area": "site/factory/dinis-cruz/cl-8/crm-designer"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 8",
-    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "since": "2026-12-10T19:11Z",
-    "checked": "Site__Agent__Conductor e3c9199 (gen 7 vouches for gen 8's key 1896352), signature good"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.designer.json",
-    "commit": "9f9ff7c",
-    "fingerprint": "sha256:9075aec5e16e85ac",
-    "signing_fingerprint": "sha256:036a3ad21811b545"
-   },
-   "recycle": {
-    "mark": 380000,
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-8.crm.conductor",
-    "note": "if Dinis is actively working with me, no recycle: compaction and reload from this area"
-   },
-   "lane": "Follow-up materials: per-person or per-organisation infographics, short custom materials, and flow diagrams of the follow-up. Templates first with made-up data; filled per person only on Dinis's word, after the map and research.",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Design"
+     "repo": "SovereignWebsite/Site__Agent__Design"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026"
+     "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026"
     },
     "delivery": {
      "state": "none",
-     "value": "vault lw6wfak9"
+     "repo": ""
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "AgileCell__Event__BlackHat-EU-2026 (lead blackhat.b, maintainer conductor.c, led from other accounts; cl-8 membership drafted by cl-8.crm.cell once cl-8.maestro agrees)",
-    "my_role_in_cell": "designer: follow-up materials (infographics, flows, one-page materials)",
-    "parent": "cl-8.crm.conductor@dinis gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m)",
-    "feeds_from": [
-     "cl-8.crm.blackhat-eu (the map, single vault writer)",
-     "cl-8.crm.outreach (sequences; day 3 step 2 needs 'what we heard' infographics)"
-    ],
-    "feeds_to": [
-     "cl-8.crm.blackhat-eu (materials as text for the vault, after Dinis's yes)",
-     "Dinis (sends; agents never)"
-    ]
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.designer-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2554,43 +1509,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.crm.designer@dinis (gen 1): now",
-    "cost": "Cost (get_session, 2026-12-10T19:07Z): 3.91 USD, 203,746 tokens of context (recycle mark 380k). Quote: templates 3 to 8 USD; per-person materials quoted later; not a firm quote. Paid tools: none.",
-    "top": [
-     "Cost (get_session, 2026-12-10T19:07Z): 3.91 USD, 203,746 tokens of context (recycle mark 380k). Quote: templates 3 to 8 USD; per-person materials quoted later; not a firm quote. Paid tools: none.",
-     "15:11 started by cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5); start prompt Site__Agent__Conductor a115d2b, signature checked good against site/keys/cl-8.conductor.crm-7.json (that key's own commit 28e30cf",
-     "Read: CLAUDE.md here and in Site__Agent__Maestro; _lines-every-prompt.md; the hand-over to cl-8 and the plan; cl-2.crm.designer gen 2's restart.md and now.md tops.",
-     "15:16 key pushed: 9f9ff7c, site/keys/cl-8.crm.designer.json only, signed by itself. Fingerprint sha256:9075aec5e16e85ac, signing sha256:036a3ad21811b545. Sent to my parent."
-    ],
-    "blockers": [
-     "The map (cl-8.crm.blackhat-eu): per-person fill waits on it and on Dinis's word."
     ]
    },
-   "waiting_on": [
-    {
-     "what": "the map of people and organisations (build on it, never redo it)",
-     "who": "cl-8.crm.blackhat-eu",
-     "since": "2026-12-10T15:18Z"
-    },
-    {
-     "what": "Dinis's look at the template set, and his word before any per-person fill",
-     "who": "Dinis Cruz, in my session",
-     "since": "2026-12-10T15:28Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -2598,57 +1533,30 @@
    "agent": "cl-8.crm.ux@dinis",
    "generation": 2,
    "session": "https://claude.ai/code/session_015gaHdaU41jneuNaMQrTutd",
-   "title": "<health> <activity> 🪄 cl-8.crm.ux@dinis (gen 2): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__UX",
     "area": "site/factory/dinis-cruz/cl-8/crm-ux"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 8",
-    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "note": "replaces gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5), 10 Dec 2026 19:10 UTC; key site/keys/cl-8.conductor.crm-8.json in Site__Agent__Conductor"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.ux.json",
-    "commit": "Site__Agent__UX 0907686",
-    "fingerprint": "sha256:3ec097bd2d6c9020",
-    "signing_fingerprint": "sha256:f70bf3d17ee775d8"
-   },
-   "recycle": {
-    "mark": 380000,
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-8.crm.conductor",
-    "exception": "no recycle while Dinis is actively working with me"
-   },
-   "lane": "the CRM web pages (Site__Tool__CRM), Dinis's first point of contact: page shape per day and per person, flows and words, walks of built patches",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__UX"
+     "repo": "SovereignWebsite/Site__Agent__UX"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Tool__CRM"
+     "repo": "SovereignWebsite/AgileCell__Tool__CRM"
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Tool__CRM"
+     "repo": "SovereignWebsite/Site__Tool__CRM"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "AgileCell__Tool__CRM (forming; lead cl-4.crm.keeper, maintainer cl-4.conductor.crm, per Site__Agent__Conductor 0b603e3)",
-    "cl8_team": "cl-8 CRM cell under cl-8.crm.conductor gen 7",
-    "my_place": "UX: the CRM web pages; words and walks; patches via cl-8.crm.llm-dev, passed by cl-8.crm.qa and cl-8.crm.security, landed by cl-8.crm.keeper",
-    "membership": "cl-8 members not yet in the cell's cell.json: cl-8.crm.cell drafts it once cl-8.maestro agrees"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.ux-gen2/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2659,41 +1567,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
+    ]
    },
-   "now": {
-    "heading": "Now: cl-8.crm.ux@dinis",
-    "cost": "Cost line gen 2 (2026-12-10T15:51Z, get_session): context unknown (get_session reads 0; counting turns); cost_usd not shown; no paid tools; pushes this gen: 1 with this one.",
-    "top": [
-     "15:49 UTC started by cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5); start prompt Site__Agent__Conductor 20f2cbf, signature checked against site/keys/cl-8.conductor.crm-7.json there: good. Read gen 1's hand-",
-     "15:50 UTC key made (sha256:3ec097bd2d6c9020, signing sha256:f70bf3d17ee775d8); gen 1 put it in place in 0907686, signed by gen 1's key (checked), gen 1's retired to site/keys/retired/cl-8.crm.ux-gen1.json.",
-     "15:51 UTC area moved to gen 2 (agent.json, setup.json, this file, restart.md). llm-dev is now gen 2 (session_015gaHdbi9cJrnoUcsbn5Ca3), fixing W1 and W2.",
-     "Cost line gen 2 (2026-12-10T15:51Z, get_session): context unknown (get_session reads 0; counting turns); cost_usd not shown; no paid tools; pushes this gen: 1 with this one."
-    ],
-    "blockers": []
-   },
-   "waiting_on": [
-    {
-     "what": "R38: default due gap after an event (none built in until he answers); articles and materials in the first follow-up or a second message",
-     "who": "Dinis Cruz",
-     "since": "2026-12-09T14:13Z (asked on account B; carried over)"
-    },
-    {
-     "what": "llm-dev gen 2's fix of W1 and W2 (R39-1 walk); qa passes of R39-2, R39-0b, R39-0c, then my walks",
-     "who": "cl-8.crm.llm-dev, cl-8.crm.qa",
-     "since": "2026-12-10T15:49Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -2701,66 +1591,30 @@
    "agent": "cl-8.crm.ios@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHddMqnPVQsUs91NeEir",
-   "title": "<health> <activity> 📱 cl-8.crm.ios@dinis (gen 1): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Dev-iOS",
     "area": "site/factory/dinis-cruz/cl-8/crm-ios"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis (gen 8)",
-    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "previous": "gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.ios.json",
-    "commit": "08410eb (first generation, published by me, signature checked by me)",
-    "fingerprint": "sha256:695486d6b61afe75",
-    "signing_fingerprint": "sha256:4b69c827d784aa3b",
-    "previous_generations": "none"
-   },
-   "recycle": {
-    "mark": 380000,
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-8.crm.conductor",
-    "note": "not while Dinis is actively working with me: compact instead"
-   },
-   "lane": "the CRM app on iOS, showing the web CRM's pages per day and per person with mappings and flows, through the R39 link",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Dev-iOS"
+     "repo": "SovereignWebsite/Site__Agent__Dev-iOS"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Tool__CRM (led from account cl-4; my membership in its cell.json is drafted by cl-8.crm.cell)"
+     "repo": "SovereignWebsite/AgileCell__Tool__CRM"
     },
     "delivery": {
      "state": "named",
-     "value": "voicedebrief/VoiceDebrief__App__iOS (Apps/CRM, work/crm)"
+     "repo": "voicedebrief/VoiceDebrief__App__iOS"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "AgileCell__Tool__CRM (CRM cell; led from cl-4: lead cl-4.crm.keeper)",
-    "cl8_conductor": "cl-8.crm.conductor@dinis gen 7",
-    "my_place": "iOS app of the CRM: shows the web CRM's pages (first the mini debriefs) through llm-dev's R39 link",
-    "works_with": {
-     "cl-8.crm.llm-dev": "R39 model (debriefs.mjs) I reuse",
-     "cl-8.crm.ux": "page shape and words",
-     "cl-8.crm.security": "reviews; Face ID and seal-for fixture conditions",
-     "cl-8.crm.qa": "probes",
-     "cl-8.crm.keeper": "lands Site__Tool__CRM",
-     "cl-1.ios.crm (account A)": "keeper of the app source and TestFlight, through Dinis only"
-    },
-    "cell_json_membership": "drafted by cl-8.crm.cell; not mine to push"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.ios-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2771,44 +1625,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "Now: cl-8.crm.ios@dinis gen 1",
-    "cost": "Cost: unknown (get_session shows no cost figure and reads 0 tokens of context at 15:09 UTC; my conductor's get_session also reads 0, so unknown for now). Quote for set-up and first pages: 10 to 20 USD",
-    "top": [
-     "**Deadline:** the Black Hat agent's pin ends 2026-12-15T23:59:59Z; the test noPinnedCRMAgentKeyHasEnded then turns every CRM build red from 16 Dec. Raised with Dinis with the build question.",
-     "Title: 🟢 then 🟡 🙋 waiting on Dinis: which build is current.",
-     "Cost: unknown (get_session shows no cost figure and reads 0 tokens of context at 15:09 UTC; my conductor's get_session also reads 0, so unknown for now). Quote for set-up and first pages: 10 to 20 USD, from account B's f",
-     "Done: start prompt Site__Agent__Conductor 79e6524 checked (SSHSIG good against site/keys/cl-8.conductor.crm-7.json); key 08410eb (fingerprint sha256:695486d6b61afe75, signing sha256:4b69c827d784aa3b); area and index entr"
-    ],
-    "blockers": [
-     "Title: 🟢 then 🟡 🙋 waiting on Dinis: which build is current.",
-     "19:10 UTC: parent is now cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m); checked: its key in Site__Agent__Conductor 1896352 after gen 7's hand-over 2805ced. Still waiting on Dinis: current build, pin end, la"
     ]
    },
-   "waiting_on": [
-    {
-     "what": "which build of the CRM app is current, agreed with cl-1.ios.crm through Dinis",
-     "who": "Dinis Cruz, in this session",
-     "since": "2026-12-10T15:09Z"
-    },
-    {
-     "what": "one-sentence lane confirmation (licence round)",
-     "who": "Dinis Cruz, in this session",
-     "since": "2026-12-10T19:06Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -2816,63 +1649,30 @@
    "agent": "cl-8.crm.security@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L",
-   "title": "<health> <activity> 🛡️ cl-8.crm.security@dinis (gen N): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Security",
     "area": "site/factory/dinis-cruz/cl-8/crm-security"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 7",
-    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.security.json",
-    "commit": "1382cf8",
-    "fingerprint": "sha256:ad18d92fa45b5b7f",
-    "signing_fingerprint": "sha256:aa9a2af34327ab4f"
-   },
-   "recycle": {
-    "mark": 380000,
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-8.crm.conductor (parent)",
-    "exception": "compact rather than recycle while Dinis works with me"
-   },
-   "lane": "Security review in the CRM cell: patches, key and vault handling, trust lists, the app. Read only on real vaults and tokens; findings with severity and fix; patches prepared locally, landed only by cl-8.crm.keeper on Dinis's word.",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Security"
+     "repo": "SovereignWebsite/Site__Agent__Security"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Tool__CRM"
+     "repo": "SovereignWebsite/AgileCell__Tool__CRM"
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Tool__CRM"
+     "repo": "SovereignWebsite/Site__Tool__CRM"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "AgileCell__Tool__CRM",
-    "conductor": "cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5)",
-    "peers": {
-     "llm-dev": "gen 3 session_015gaHdboJufSDNvFxhJ8keK",
-     "ux": "session_015gaHdcP8dzbvnoFoNFM8EE",
-     "qa": "session_015gaHdc2J1nZnbk9zBLXrzi",
-     "ios": "session_015gaHddMqnPVQsUs91NeEir",
-     "blackhat-eu": "session_015gaHdd7nhGWd2Ub11t4N54",
-     "keeper (lands on Site__Tool__CRM)": "session_015gaHdbu7APNtd5gNLgg298"
-    },
-    "my_part": "security review before anything lands; fixes land only through the keeper on Dinis's word"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.security-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2883,39 +1683,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.crm.security@dinis: now",
-    "cost": "Cost at 15:09 UTC: unknown (get_session read 0 used tokens at start, which is not a figure).",
-    "top": [
-     "Started by cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5); start prompt Site__Agent__Conductor 79e6524, signature checked against site/keys/cl-8.conductor.crm-7.json there: good.",
-     "Key 1382cf8 (first commit, only site/keys/cl-8.crm.security.json): fingerprint sha256:ad18d92fa45b5b7f, signing sha256:aa9a2af34327ab4f.",
-     "Read: CLAUDE.md, START.md, the conductor's lines for every prompt, the hand-over to cl-8 (cl-2/crm/2026-12-10__handover-to-cl-8.md), predecessor cl-2.crm.security gen 5 (restart.md top, now.md top; last commit 5b55a1f).",
-     "Quote: reviews 5 to 10 USD, from account B's figures for the same role; not a firm quote. No paid tools."
-    ],
-    "blockers": [
-     "16:18 UTC: R39-0d3 (LLM 1baa649, fc6f9ce; llm-dev gen 3 session_015gaHdboJufSDNvFxhJ8keK) PASS; R39-0d2-1 and R39-0c-2 closed; 544/544. Debrief series has no open finding; landing waits on T1.",
-     "T1 (high, latent): written up 15:11 UTC (reviews/2026-12-10__T1-trusted-list.md); waits on Dinis's word and cl-8.crm.keeper's landing, before or with the next site/app rebuild. I re-check the built trusted.js when it lan"
     ]
    },
-   "waiting_on": [
-    {
-     "what": "T1 fix (dbc8792 or caps) before the next site/app rebuild",
-     "who": "Dinis's word, then cl-8.crm.keeper",
-     "since": "2026-12-10T15:11Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -2923,61 +1707,30 @@
    "agent": "cl-8.crm.qa@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHdc2J1nZnbk9zBLXrzi",
-   "title": "<health> <activity> 🧪 cl-8.crm.qa@dinis (gen 1): <state>; 🟣 only while onboarding, then 🟢, or 🟡 🙋 while waiting on Dinis",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__QA",
     "area": "site/factory/dinis-cruz/cl-8/crm-qa"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis gen 8 (gen 7 started me)",
-    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "started_by_session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.qa.json",
-    "commit": "da60f40",
-    "fingerprint": "sha256:fa33d82377c33bbc (encryption)",
-    "signing_fingerprint": "sha256:12e45f26e1cfac18"
-   },
-   "recycle": {
-    "mark": 600000,
-    "rule": "Dinis Cruz, 11 Dec 2026 10:44:10 UTC (event fcfe734a; Site__Agent__Maestro CLAUDE.md, read at source): a new generation only after 600k, if compaction has not happened; the compaction reload hook is at the Site__Agent__QA root",
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-8.crm.conductor",
-    "compaction": "if compaction happens first, reload from restart.md's top block, now.md and agent.json (root hook); working on my own, recycle at 600k with a hand-over at the top of restart.md; if Dinis is actively working with me, compact rather than recycle",
-    "history": "♻️ raised at 382,406 tokens on 10 Dec 19:06 UTC under the old 380k mark; withdrawn 11 Dec 10:47 UTC under the 600k rule"
-   },
-   "lane": "QA for the CRM cell: each patch run on Site__Tool__CRM dev in a scratch clone with check.sh and the browser tests; PASS or findings with a fix each; never a real vault; no push to Site__Tool__CRM",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__QA"
+     "repo": "SovereignWebsite/Site__Agent__QA"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Tool__CRM"
+     "repo": "SovereignWebsite/AgileCell__Tool__CRM"
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Tool__CRM"
+     "repo": "SovereignWebsite/Site__Tool__CRM"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "cell": "SovereignWebsite/AgileCell__Tool__CRM",
-    "lead": "cl-4.crm.keeper (another account)",
-    "maintainer": "cl-4.conductor.crm",
-    "cl-8 cell": "cl-8.crm.conductor gen 7's CRM cell",
-    "my_place": "QA: tests every CRM cell patch before it lands; reports to cl-8.crm.conductor; lander cl-8.crm.keeper gen 4",
-    "cell_json": "cl-8 members not yet in the cell's cell.json (another account's change; the conductor's record 0b603e3)"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.qa-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -2987,41 +1740,23 @@
      "site/policy/**",
      ".github/**",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The signer check runs on every push and names any commit not signed by a published key. The rules for agents (paths, branches, trailers) are followed by the agents and reviewed in their sessions and in the repository's history. Nothing here is published as a website."
+    ]
    },
-   "now": {
-    "heading": "cl-8.crm.qa@dinis: now",
-    "cost": "Cost line: get_session read 2026-12-10T19:06Z: cost_usd 14.98, used_tokens 382,406 (recycle mark now 600k); paid tools none; quote 5 to 10 USD, not firm: over it, after 17 patch rounds of the R38 and ",
-    "top": [
-     "Key: da60f40; fingerprint sha256:fa33d82377c33bbc, signing sha256:12e45f26e1cfac18. Area in this commit.",
-     "Taken over from cl-2.crm.qa gen 3 (76f8179, QA PASS through R38-6b with the whole stack of 42 patches on Site__Tool__CRM dev 1e6e293):",
-     "R38-6c and R38-6d not run; Q26 (medium: a materials request on a derived event is dropped once the record is added) built as R38-6c.",
-     "Q9 (low): the outbox test writes ./undefined/outbox.png."
-    ],
-    "blockers": []
-   },
-   "waiting_on": [
-    {
-     "what": "the landed head of the R38 and R39 series",
-     "who": "cl-8.crm.keeper gen 4 (session_015gaHdbu7APNtd5gNLgg298)",
-     "since": "2026-12-10T16:32Z"
-    },
-    {
-     "what": "lane confirmation, one sentence, in this session",
-     "who": "Dinis Cruz",
-     "since": "2026-12-10T19:08Z"
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
     }
-   ],
-   "secrets_incidents": [],
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
    },
-   "compact_hook": true,
    "gaps": []
   },
   {
@@ -3029,85 +1764,30 @@
    "agent": "cl-8.crm.cell@dinis",
    "generation": 1,
    "session": "https://claude.ai/code/session_015gaHddsfu92d7TYtyPoMKy",
-   "title": "<health> <activity> 🧩 cl-8.crm.cell@dinis (gen 1): <state>",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
     "area": "site/factory/dinis-cruz/cl-8/crm-cell"
    },
-   "parent": {
-    "agent": "cl-8.crm.conductor@dinis",
-    "gen": 8,
-    "session": "session_015gaHdaBBFcy8Wv26Aw3X6m",
-    "since": "2026-12-10T19:10Z",
-    "basis": "gen 8's message 19:10 UTC; gen 7 vouched gen 8's key in Site__Agent__Conductor e3c9199 (signature checked); get_session shows gen 8 is a child of cl-8.maestro gen 14",
-    "previous": "gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5 (started me)"
-   },
-   "key": {
-    "file": "site/keys/cl-8.crm.cell.json",
-    "commit": "0796c03",
-    "signing_fingerprint": "sha256:6a4375b54924ec5f",
-    "fingerprint": "sha256:abbf3f5ddb6e2a42"
-   },
-   "recycle": {
-    "mark": "380k context (default agent)",
-    "rule": "♻️ and hand-over at the top of restart.md at 380k, then tell the conductor; compact instead if Dinis is working in this session",
-    "context_at_last_read": "309,460 at 2026-12-10T19:14Z (get_session)"
-   },
-   "lane": "Keep cell.json for the cl-8 CRM cell, render it by code into the area's org chart and health.json, check the cell's health at each wake and tell the conductor what is off (start prompt a115d2b).",
    "repositories": {
     "agent": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Agent__Agile-Cells (home; session source, push to dev, this area only)"
+     "repo": "SovereignWebsite/Site__Agent__Agile-Cells"
     },
     "cell": {
      "state": "named",
-     "value": "SovereignWebsite/AgileCell__Tool__CRM (read by clone; not attached, nothing written; members draft in outbox/ for cl-8.maestro to relay)"
+     "repo": "SovereignWebsite/AgileCell__Tool__CRM"
     },
     "delivery": {
      "state": "named",
-     "value": "SovereignWebsite/Site__Tool__CRM (not read yet: my work is the cell's record, not the product)"
+     "repo": "SovereignWebsite/Site__Tool__CRM"
     },
     "source": "aliases: agent_type, cell, project"
    },
-   "cell": {
-    "schema": "agent.cell-map/0.2 (draft, Site__Agent__JML cell-map-proposal.md; not yet confirmed by Dinis)",
-    "cell": "cl-8.crm",
-    "cell_repository": "SovereignWebsite/AgileCell__Tool__CRM",
-    "me": {
-     "id": "cl-8.crm.cell@dinis",
-     "gen": 1
-    },
-    "reports_to": [
-     {
-      "id": "cl-8.crm.conductor@dinis",
-      "gen": 8
-     },
-     {
-      "id": "cl-8.maestro@dinis",
-      "gen": 14
-     },
-     {
-      "id": "Dinis Cruz"
-     }
-    ],
-    "works_with": [
-     "cl-8.jml (cell_map check)",
-     "cl-8.licence-to-operate (licence states)",
-     "every agent of the cell (read only)"
-    ],
-    "cell_json": {
-     "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
-     "path": "site/factory/dinis-cruz/cl-8/crm-cell/cell.json"
-    },
-    "updated": "2026-12-10"
-   },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass",
-    "jml_review_file": "factory/dinis-cruz/cl-8/licence/cl-8.crm.cell-gen1/jml.json"
+    "jml_review": "pass"
    },
    "abp": {
-    "version": 1,
     "may_change": [
      "site/**",
      "docs/**",
@@ -3118,36 +1798,23 @@
      ".github/**",
      "site/CNAME",
      "CLAUDE.md"
-    ],
-    "enforced_today": "The pipeline enforces the checks above on every push: if one fails, nothing is published. The rules for agents (paths, branches, signing, trailers) are followed by the agents and reviewed in their sessions and in the repository's history; they are not yet checked automatically on this site."
-   },
-   "now": {
-    "heading": "cl-8.crm.cell@dinis: now",
-    "cost": "",
-    "top": [
-     "Started 15:11 UTC by cl-8.crm.conductor gen 7 (prompt a115d2b, signature checked). Key published 0796c03 (signing sha256:6a4375b54924ec5f, encryption sha256:abbf3f5ddb6e2a42), sent to the conductor.",
-     "cell.json v1: 17 agents (maestro, conductor, 15 in the cell including me), read from get_session 15:13 to 15:16 UTC and from shallow clones of 14 home repositories. Rendered to index.html and health.json by tools/render.",
-     "First health read: designer has no key or area yet (onboarding); vault-share and email idle since 5 Dec (stale, disconnected); blackhat-eu and ios waiting; no cl-8 agent holds a Licence to Operate; context reads 0 (unkno",
-     "15:19 UTC: per the conductor, cell.json now shows each agent's licence state (none yet) with its four reviewers (cl-8.jml gen 4, cl-8.abp gen 3, cl-8.security gen 6, cl-8.accountant gen 3), and which vault form each hold"
-    ],
-    "blockers": [
-     "15:23 UTC: cl-8.jml gen 4 asked whether its per-agent `cell_map` block (Site__Agent__JML 8f2a5ac, cell-map-proposal.md) fits cell.json. Answered: use cell.json ids and cell.id, gen as a number, reports_to[0] equal to the",
-     "19:05 UTC: conductor task (Dinis's three-repositories rule, Conductor 0b603e3): cell.json and the chart now show agent type, cell and project per agent, and the two cell repositories (Tool CRM, Black Hat EU). States refr"
     ]
    },
-   "waiting_on": [],
-   "secrets_incidents": {
-    "count": 0,
-    "notes": "None. No vault sealed to me; my private key stays outside the repository (mode 600) and was never printed."
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": true,
+    "compact_hook": false,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
    },
-   "files": {
-    "setup.json": true,
-    "agent.json": true,
-    "now.md": true,
-    "role.md": true,
-    "restart.md": true
-   },
-   "compact_hook": false,
    "gaps": [
     "no cost line",
     "no compact hook at the root"
