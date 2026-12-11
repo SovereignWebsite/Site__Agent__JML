@@ -84,5 +84,6 @@
   "checked_at": "2026-12-10T18:25Z",
   "checked_commit": "Site__Platform__SoundCloud dev ba1a3ff",
   "result": "pass: J1 to J4 met; J5 recorded, open with infra and the conductor; 2026-12-10T18:31Z: hook removed at 22021c8 (signature verified), J3 met in substance as for cl-8.elevenlabs, J3b open, review stays pass"
- }
+ },
+ "superseded": "2026-12-11T11:10Z: gen 2 (session_015gaHdanayo9m1r9R4NCJmW, since ~18:35Z 10 Dec) reviewed in licence/cl-8.soundcloud-gen2/"
 }
