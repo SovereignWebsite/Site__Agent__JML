@@ -1,19 +1,19 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-1.jml@dinis",
- "session": "https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
- "generation": 2,
+ "session": "https://claude.ai/code/session_018yvwtMfaF7Q3TT3L9hfrmr",
+ "generation": 3,
  "account": "cl-1 (account A)",
  "parent": {
   "agent": "cl-1.maestro@dinis (gen 2)",
   "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
  },
- "started_at": "2026-12-08T11:07Z",
+ "started_at": "2026-12-11T14:17Z",
  "basis": {
-  "words": "yes recycle infra and jml",
-  "where": "cl-1.maestro gen 2's session (relayed in my start prompt; not read first hand)",
-  "when": "2026-12-08",
-  "event": "not read at source: relayed in my start prompt by cl-1.maestro gen 2; time not given"
+  "words": "recycle by cl-1.maestro for the reviewer trial, option 1 (parent reviewer on the stronger model, evidence subagents inside the session, recycle at 250k), under Dinis's 'yes to a, b and d' on item 11 b",
+  "where": "Dinis's words: Site__Agent__Licence-to-Operate 41549c7, site/factory/dinis-cruz/cl-1/licence-to-operate/proposals/2026-12-11__licence-round-cost.answer.md (read at source by gen 3); option 1 and the recycle chosen by cl-1.maestro gen 2, relayed in my start prompt",
+  "when": "Dinis ~14:14 UTC 11 Dec; cl-1.maestro 14:16 UTC 11 Dec",
+  "event": "Dinis's words read at source in the commit above; cl-1.maestro's choice relayed in my start prompt, event not read"
  },
  "start_prompt": "first message of this session, from cl-1.maestro gen 2",
  "lane": "JML reviews for the Licence to Operate round on account A; account A leavers list",
@@ -44,15 +44,15 @@
  ],
  "key": {
   "file": "site/keys/cl-1.jml.json",
-  "commit": "24833ff (published in place by gen 1; gen 1 key superseded, kept at site/keys/retired/cl-1.jml-gen1.json)",
-  "signing_fingerprint": "sha256:f7d2c5510ac9ba49",
-  "previous_generations": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604, superseded)"
+  "commit": "911b1f8 (published in place by gen 2; gen 2 key retired to site/keys/retired/cl-1.jml-gen2.json)",
+  "signing_fingerprint": "sha256:e5ea6c25d4e27b97",
+  "previous_generations": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); both superseded"
  },
- "title": "🟢 ▶️ 🛂 cl-1.jml@dinis (gen 2)",
+ "title": "🟢 ▶️ 🛂 cl-1.jml@dinis (gen 3)",
  "wake": "none; woken by cl-1.maestro or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
-  "model": "opus (served claude-opus-5-5)",
+  "model": "opus (served claude-opus-5-5 per get_session); stronger model for the reviewer trial",
   "paid_tools": "none",
   "sg_send": "free for now (Dinis, 6 Dec 2026)",
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
@@ -71,7 +71,7 @@
   "commit": "",
   "state": "none issued; account A licences wait on account C ABP and security reviews (cl-1.licence-to-operate)"
  },
- "updated_at": "2026-12-11T14:17Z",
+ "updated_at": "2026-12-11T14:20Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
@@ -80,9 +80,9 @@
  },
  "role_file": "role.md next to this file",
  "predecessor": {
-  "generation": 1,
-  "session": "https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
-  "handover": "restart.md (c51662e)"
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+  "handover": "restart.md (1bca1d1)"
  },
  "repositories_policy": "all repositories public; I never make a private one (8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools); state lives in this repository"
