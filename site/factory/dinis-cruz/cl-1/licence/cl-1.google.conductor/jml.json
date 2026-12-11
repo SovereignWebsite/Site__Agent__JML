@@ -18,8 +18,12 @@
     "context_tokens": 143739,
     "cost_usd": 2.16
    },
-   "after": null,
-   "note": "parent figures are for three reviews run together (cl-1.google.conductor, cl-1.reporter.blackhat-eu, cl-1.google.tools); the split is in the after note"
+   "after": {
+    "at": "2026-12-11T14:30Z",
+    "context_tokens": 169264,
+    "cost_usd": 9.49
+   },
+   "note": "get_session cost_usd for the session went 2.16 to 9.49 USD (7.33 USD) across all three reviews; it includes the three subagents (cache reads 4.35M to 21.8M, output 15k to 91k tokens), so USD cannot be split exactly by agent. Parent context grew 143,739 to 169,264 tokens (25,525). Subagent tokens: google.conductor 166,316, reporter 167,400, google.tools 171,141. Per review about 2.44 USD against cl-1.gcp's 6.26 USD (plus its 154,785-token subagent): about 61% less, and the parent stays far below 250k."
   },
   "subagents": [
    {
