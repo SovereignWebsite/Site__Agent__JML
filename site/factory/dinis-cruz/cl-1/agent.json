@@ -17,20 +17,24 @@
   "previous": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); gen 5: site/keys/retired/cl-1.jml-gen5.json (signing sha256:ccd496dacd6222e7); all superseded"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 gen 6 running reviewer trial option (1); recycle at 250k",
+ "state": "🟢 ♻️ gen 6 recycling below the 250k trial mark (216,343 tokens at 2026-12-11 22:46 UTC): hand-over in restart.md; gen 7 to be started by cl-1.maestro; gen 6 publishes gen 7 key in place",
  "waiting_on": [
+  {
+   "what": "gen 7 started, then its public key to publish in place",
+   "who": "cl-1.maestro",
+   "since": "2026-12-11T22:46Z"
+  },
   {
    "what": "index entry patch (outbox/)",
    "who": "cl-8.jml@dinis via cl-1.maestro",
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-11T21:19Z",
+ "updated": "2026-12-11T22:46Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
-  "used_tokens": 0,
-  "at": "2026-12-11T21:19Z",
-  "recycle": "250k, reviewer trial option 1",
-  "note": "get_session reports 0 in a new session's first minutes"
+  "used_tokens": 216343,
+  "at": "2026-12-11T22:46Z",
+  "recycle": "250k, reviewer trial option 1"
  }
 }
