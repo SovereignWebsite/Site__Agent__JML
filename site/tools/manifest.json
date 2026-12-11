@@ -7,8 +7,13 @@
    "bytes": 8986
   },
   "build-cards.mjs": {
-   "sha256": "3277fb66557df089e84a4946a3d1ada2c4ba916d7d5a16244cdcf23f00ef1636",
-   "bytes": 2910
+   "sha256": "c2651251f81172e3d4e69d9ba3b46d17e25dcc77a0c91c0ea6fb749169331791",
+   "bytes": 3937
+  },
+  "verify-tools.mjs": {
+   "sha256": "026436843283636d0c0665cd989845af8806470998479b7bb040b60f0f8ef4e7",
+   "bytes": 5354
   }
- }
+ },
+ "version": 1
 }

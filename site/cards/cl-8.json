@@ -1,6 +1,6 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-11T11:00Z",
+ "built_at": "2026-12-11T11:03Z",
  "ledger_licences": 0,
  "sweep_summary": {
   "agent_repo": {
@@ -10,8 +10,8 @@
   },
   "cell_repo": {
    "named": 14,
-   "none": 9,
-   "missing": 4
+   "none": 10,
+   "missing": 3
   },
   "delivery_repo": {
    "named": 16,
@@ -24,9 +24,9 @@
    "agent": "cl-8.maestro@dinis",
    "generation": 15,
    "agent_repo": "named",
-   "cell_repo": "missing",
+   "cell_repo": "none",
    "delivery_repo": "named",
-   "stated": "aliases: home, work"
+   "stated": "aliases: home, cell, work"
   },
   {
    "agent": "cl-8.jml-4@dinis",
@@ -253,14 +253,14 @@
      "repo": "SovereignWebsite/Site__Agent__Maestro"
     },
     "cell": {
-     "state": "missing",
+     "state": "none",
      "repo": ""
     },
     "delivery": {
      "state": "named",
      "repo": "SovereignWebsite/Site__Agent__Conductor"
     },
-    "source": "aliases: home, work"
+    "source": "aliases: home, cell, work"
    },
    "licence": {
     "ledger_state": "none issued",
@@ -294,9 +294,7 @@
      "restart.md": true
     }
    },
-   "gaps": [
-    "repositories.cell not stated"
-   ]
+   "gaps": []
   },
   {
    "schema": "agent.card/0.1",

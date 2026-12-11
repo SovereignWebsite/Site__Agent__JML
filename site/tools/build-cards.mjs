@@ -23,5 +23,13 @@ const count = (k, s) => sweep.filter((x) => x[k] === s).length;
 const out = { schema: 'agent.cards/0.1', built_at: new Date().toISOString().slice(0, 16) + 'Z', ledger_licences: (ledger?.licences || []).length,
   sweep_summary: Object.fromEntries(['agent_repo', 'cell_repo', 'delivery_repo'].map((k) => [k, { named: count(k, 'named'), none: count(k, 'none'), missing: count(k, 'missing') }])),
   sweep, cards };
+// Build check (cl-8.security gen 6, 11 Dec 2026): the public output must hold no vault id and no name on a deny list.
+// Vault ids come from cl-8.maestro's key register in a local clone (--register); names from a local, uncommitted file (--deny-names, one per line).
+const text = JSON.stringify(out);
+const deny = [];
+const reg = get('--register'); if (reg) { const r = JSON.parse(readFileSync(reg, 'utf8')); JSON.stringify(r).replace(/\b(?:vault|vaults?)["\s:]*"?([a-z0-9]{8})\b/gi, (m, id) => deny.push(id)); for (const v of (r.entries || r.vaults || [])) if (v && v.id) deny.push(v.id); }
+const dn = get('--deny-names'); if (dn) deny.push(...readFileSync(dn, 'utf8').split('\n').map((x) => x.trim()).filter(Boolean));
+const hits = [...new Set(deny)].filter((w) => new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(text));
+if (!a.includes('--private') && hits.length) { console.error(`build-cards: refused: the public output holds ${hits.length} denied term(s); nothing written`); process.exit(1); }
 writeFileSync(get('--out'), JSON.stringify(out, null, 1) + '\n');
 console.log(`${cards.length} cards; sweep: ${JSON.stringify(out.sweep_summary)}`);
