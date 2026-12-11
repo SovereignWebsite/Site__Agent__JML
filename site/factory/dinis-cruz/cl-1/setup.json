@@ -65,7 +65,8 @@
   "compact_hook": "none in this repository; patch outbox/2026-12-08__compact-hook.patch for the keeper cl-8.jml",
   "handover_file": "restart.md",
   "licence_model_rule": "Site__Agent__Maestro CLAUDE.md line 25 (Dinis, ~15:27 UTC 9 Dec): licence issuer and reviewers run on the lighter model Dinis named and compact instead of recycling; a next generation starts on that model",
-  "floor_rule": "no new generation before 600k (Dinis, 11 Dec 10:44:10 UTC, Site__Agent__Maestro CLAUDE.md line 12); I compact in any case"
+  "floor_rule": "no new generation before 600k (Dinis, 11 Dec 10:44:10 UTC, Site__Agent__Maestro CLAUDE.md line 12); I compact in any case",
+  "successor_started_by": "cl-1.maestro"
  },
  "licence": {
   "file": "",

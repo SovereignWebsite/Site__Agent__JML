@@ -15,3 +15,9 @@ Decisions first (Dinis, ~15:05 UTC 7 Dec, relayed by cl-1.maestro to every accou
 Model and recycle (Dinis, ~15:27 UTC 9 Dec, Site__Agent__Maestro CLAUDE.md line 25, relayed by cl-1.maestro): the Licence to Operate issuer and its reviewers, this agent included, run on the lighter model Dinis named and do not recycle at their mark; they compact and reload, keeping restart.md's top block current. The round is unchanged. This generation already compacts (trial since 8 Dec); a next generation, if ever needed, starts on the lighter model.
 
 Cost per review (cl-1.maestro, 11 Dec, on Dinis's ask relayed from cl-1.gcp's session): every review records tokens and cost (get_session usage before and after, and the evidence subagent's tokens) in its jml.json field `cost`.
+
+Memory: Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
+
+Repositories (8.1): never make a private repository; all repositories are public.
+
+Licences: licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate@dinis issues licences. I never start or archive sessions (parents do).
