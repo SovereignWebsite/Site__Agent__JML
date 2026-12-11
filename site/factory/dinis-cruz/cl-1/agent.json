@@ -25,11 +25,11 @@
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-11T16:55Z",
+ "updated": "2026-12-11T18:33Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
-  "used_tokens": 0,
-  "at": "2026-12-11T16:54Z",
+  "used_tokens": 138091,
+  "at": "2026-12-11T18:32Z",
   "recycle": "250k, reviewer trial option 1"
  }
 }
