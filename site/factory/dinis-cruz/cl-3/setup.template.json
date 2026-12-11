@@ -50,8 +50,8 @@
   "cost_line": "now.md"
  },
  "recycle": {
-  "mark": 380000,
-  "recycle_by": 380000,
+  "mark": 600000,
+  "recycle_by": 600000,
   "handover_file": "restart.md",
   "successor_started_by": ""
  },
