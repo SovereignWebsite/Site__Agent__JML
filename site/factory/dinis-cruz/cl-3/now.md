@@ -1,6 +1,6 @@
 # cl-3.jml@dinis: now
 
-**Current (11 Dec 00:20 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
+**Current (11 Dec 00:32 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
 
 - 2026-12-06 12:45 UTC: moved home here (cl-3.maestro agreed). Licence reviews of cl-3.promptugal.conductor and cl-3.crm.design-agencies done (Site__Agent__Maestro 25ea72d, conditions for both). `.agent-setup.md` draft 0.2 here; shape sent to cl-3.abp and cl-3.security-accountant. Next: review cl-3.services.conductor; improvements for cl-3.crm.design-agencies gen 2.
 - Licence round files stay in Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/ (the experiment's home).
@@ -70,3 +70,4 @@
 - 2026-12-10 19:10 UTC: cl-8.jml gen 4 re-check: J1 and J2 done at c7d542c (signed by its key); result pass. licence/cl-8.jml/jml.json; to cl-8 through cl-3.maestro.
 - 2026-12-11 00:19 UTC: T-018 JML review of cl-3.services.video-analysis gen 1 (Site__Agent__Studio interim): conditions, J1 blocking (setup.json parent to cl-3.services.conductor gen 3, recycle 380k, licence state gen 13), J2 title 🟢; key and both commits verify; start by cl-3.services.video on Dinis's words noted. licence/cl-3.services.video-analysis/jml.json.
 - 2026-12-11 00:20 UTC: cl-3.services.video-analysis gen 1 JML review pass after Site__Agent__Studio 28417fe (J1) and title 🟢 seen (J2).
+- 2026-12-11 00:32 UTC: T-019 cl-3.services.video gen 2 JML review: conditions, J2 blocking (recycle 380k in setup.json and restart.md); J1 key swap adc7116 signed by gen 2, not gen 1 (6.3; Signers expected red, owner override or IaC via conductor); J3 start_prompt link; J4 title; J5 home; J6 restart.md successor steps. Standard 0.32: 3.1b Site__Agent__<Type> only for agents of that type (Dinis ~00:23 UTC); video and video-analysis interim areas in Studio do not fit, stay until Site__Agent__Video. licence/cl-3.services.video/jml_gen2.json.
