@@ -129,6 +129,10 @@
   [
    "SovereignWebsite/Site__Agent__Conductor",
    "site/factory/dinis-cruz/cl-8/knee-vr"
+  ],
+  [
+   "SovereignWebsite/Site__Agent__Synthetic-Users",
+   "site/factory/dinis-cruz/cl-8/programme-synthetic"
   ]
  ]
 }
