@@ -23,11 +23,14 @@
  },
  "ledger_scope": {
   "repositories": [
-   "SovereignWebsite/Site__Agent__Conductor (area cl-8/knee-vr/ only)"
+   "SovereignWebsite/Site__Agent__Conductor (area cl-8/knee-vr/ only)",
+   "SovereignWebsite/AgileCell__Education__Knee-VR (dev)"
   ],
-  "cells": [],
+  "cells": [
+   "AgileCell__Education__Knee-VR"
+  ],
   "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
-  "note": "add AgileCell__Education__Knee-VR and the cell id by a new review once infra creates it"
+  "note": "widened 2026-12-11T12:00Z after the cell repository was created"
  },
  "conditions": [
   {
@@ -59,5 +62,15 @@
   "checked_at": "2026-12-11T11:30Z",
   "checked_commit": "Site__Agent__Conductor dev 3f9f6c7",
   "result": "pass; a new review when the cell repository exists"
+ },
+ "scope_review": {
+  "checked_at": "2026-12-11T12:00Z",
+  "checked_commit": "SovereignWebsite/AgileCell__Education__Knee-VR dev 4c9d9f3; Site__Agent__Conductor bd10731",
+  "result": "pass",
+  "checked": {
+   "cell_repo": "exists, seeded by the IaC org apply (7033163); key site/keys/cl-8.knee-vr.conductor.json added alone at 1ca78ab, same signing key sha256:8ab89483c5dbf63c; 1ca78ab and 4c9d9f3 verify with both trailers; abp.json present",
+   "setup_json": "repositories.cell and cell_map name the repository (bd10731)",
+   "compaction": "no root compact hook in the cell repository: root files are infra's, not blocking"
+  }
  }
 }
