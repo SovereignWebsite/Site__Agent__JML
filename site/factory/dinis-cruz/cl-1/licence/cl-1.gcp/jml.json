@@ -94,19 +94,22 @@
    "id": "P7",
    "what": "Start prompt and registration: Dinis's words were at 13:01:15Z (event 619db303), not 'morning'; the prompt says recycle at 380k although Site__Agent__Maestro CLAUDE.md said 600k from 10:44 UTC that day; it lacks the 2.2 title model in full, the 3.3 remote and branch check, the required files list with role.md's Do, Never, Wrong session, one push per turn, 6.4a, R14 and R16 as rules, the memory line in the 2.7 words, licence questions to the account's maestro, 5b.1 and 5b.3. Add time and event to the cl-1/agent.json children basis (2.5).",
    "blocking": false,
-   "owner": "cl-1.maestro"
+   "owner": "cl-1.maestro",
+   "note": "2026-12-11T13:08Z: basis time corrected to 13:01Z in cl-1.maestro's agent.json; 2.7 gaps closed in its next start prompt"
   },
   {
    "id": "P8",
    "what": "Site__Agent__GCP has no SessionStart compact hook (.claude/settings.json, tools/after-compact.sh) that Site__Agent__Maestro CLAUDE.md asks every home to have, and its CLAUDE.md copy (0c7dc6c) still says 380k. Not the agent's to add; it reported both to cl-1.maestro at 13:03:26Z.",
    "blocking": false,
-   "owner": "cl-1.maestro (to route to infra and the home's keeper)"
+   "owner": "cl-1.maestro (to route to infra and the home's keeper)",
+   "note": "2026-12-11T13:08Z: routed to b.maestro, creator of Site__Agent__GCP (Site__Agent__Maestro outbox d4da403)"
   },
   {
    "id": "P9",
    "what": "For the security reviewer: the session runs in a personal environment with unrestricted network that carries several unrelated credentials (names above). A GCP guide agent that holds no Google credentials needs none of them; consider a narrower environment for its next generation.",
    "blocking": false,
-   "owner": "cl-1.maestro"
+   "owner": "cl-1.maestro",
+   "note": "2026-12-11T13:08Z: cl-1.maestro puts it to Dinis; it is the environment all account A sessions share"
   }
  ],
  "history": [
