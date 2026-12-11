@@ -1,22 +1,22 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-11T14:54Z",
+ "built_at": "2026-12-11T14:55Z",
  "ledger_licences": 0,
  "sweep_summary": {
   "agent_repo": {
-   "named": 30,
+   "named": 32,
    "none": 1,
    "missing": 0
   },
   "cell_repo": {
-   "named": 16,
+   "named": 17,
    "none": 11,
-   "missing": 4
+   "missing": 5
   },
   "delivery_repo": {
    "named": 18,
    "none": 11,
-   "missing": 2
+   "missing": 4
   }
  },
  "sweep": [
@@ -267,6 +267,22 @@
    "cell_repo": "missing",
    "delivery_repo": "named",
    "stated": "aliases: agent, work"
+  },
+  {
+   "agent": "cl-8.programme.ux@dinis",
+   "generation": 1,
+   "agent_repo": "named",
+   "cell_repo": "missing",
+   "delivery_repo": "missing",
+   "stated": "agent/cell/delivery"
+  },
+  {
+   "agent": "cl-8.programme.dev@dinis",
+   "generation": 1,
+   "agent_repo": "named",
+   "cell_repo": "named",
+   "delivery_repo": "missing",
+   "stated": "agent/cell/delivery"
   }
  ],
  "cards": [
@@ -2086,6 +2102,130 @@
    },
    "gaps": [
     "repositories.cell not stated",
+    "no cost line",
+    "no compact hook at the root"
+   ]
+  },
+  {
+   "schema": "agent.card/0.1",
+   "agent": "cl-8.programme.ux@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_015gaHddZxnpThoHWw3Haz3v",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__UX",
+    "area": "site/factory/dinis-cruz/cl-8/programme-ux"
+   },
+   "repositories": {
+    "agent": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Agent__UX"
+    },
+    "cell": {
+     "state": "missing",
+     "repo": ""
+    },
+    "delivery": {
+     "state": "missing",
+     "repo": ""
+    },
+    "source": "agent/cell/delivery"
+   },
+   "licence": {
+    "ledger_state": "none issued",
+    "jml_review": "conditions"
+   },
+   "abp": {
+    "may_change": [
+     "site/**",
+     "docs/**",
+     "README.md"
+    ],
+    "needs_owner_yes": [
+     "site/policy/**",
+     ".github/**",
+     "site/CNAME",
+     "CLAUDE.md"
+    ]
+   },
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": false,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
+   },
+   "gaps": [
+    "repositories.cell not stated",
+    "repositories.delivery not stated",
+    "no cost line"
+   ]
+  },
+  {
+   "schema": "agent.card/0.1",
+   "agent": "cl-8.programme.dev@dinis",
+   "generation": 1,
+   "session": "session_015gaHddYgPjLynyU1ku7kua",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Dev",
+    "area": "site/factory/dinis-cruz/cl-8/programme-dev"
+   },
+   "repositories": {
+    "agent": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Agent__Dev"
+    },
+    "cell": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Agent__Programme-Manager"
+    },
+    "delivery": {
+     "state": "missing",
+     "repo": ""
+    },
+    "source": "agent/cell/delivery"
+   },
+   "licence": {
+    "ledger_state": "none issued",
+    "jml_review": "conditions"
+   },
+   "abp": {
+    "may_change": [
+     "site/**",
+     "docs/**",
+     "README.md"
+    ],
+    "needs_owner_yes": [
+     "site/policy/**",
+     ".github/**",
+     "site/CNAME",
+     "CLAUDE.md"
+    ]
+   },
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": true,
+    "compact_hook": false,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
+   },
+   "gaps": [
+    "repositories.delivery not stated",
     "no cost line",
     "no compact hook at the root"
    ]

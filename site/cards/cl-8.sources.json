@@ -133,6 +133,14 @@
   [
    "SovereignWebsite/Site__Agent__Synthetic-Users",
    "site/factory/dinis-cruz/cl-8/programme-synthetic"
+  ],
+  [
+   "SovereignWebsite/Site__Agent__UX",
+   "site/factory/dinis-cruz/cl-8/programme-ux"
+  ],
+  [
+   "SovereignWebsite/Site__Agent__Dev",
+   "site/factory/dinis-cruz/cl-8/programme-dev"
   ]
  ]
 }
