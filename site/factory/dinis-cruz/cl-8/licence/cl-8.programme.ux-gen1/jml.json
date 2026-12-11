@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T14:55Z",
  "checked_commit": "SovereignWebsite/Site__Agent__UX dev (area cl-8/programme-ux/)",
  "asked_by": "cl-8.licence-to-operate gen 1, 14:55Z",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "parent": "ok: cl-8.maestro gen 15; cell lead cl-8.programme-manager",
   "registration": "ok: cl-8.maestro's sessions.json",
@@ -33,15 +33,23 @@
    "id": "J1",
    "what": "setup.json: add cell_map (the programme cell, its lead cl-8.programme-manager, its repository).",
    "owner": "cl-8.programme.ux gen 1",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-11T15:00Z, Site__Agent__UX c4c6095 (5 commits of the session verified): cell_map: programme cell, lead cl-8.programme-manager, its area and brief"
   },
   {
    "id": "J2",
    "what": "now.md: a cost line from get_session ('not reported yet' is fine if that is what it reads).",
    "owner": "cl-8.programme.ux gen 1",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-11T15:00Z, Site__Agent__UX c4c6095 (5 commits of the session verified): cost line from get_session, 'not reported yet' with the time read"
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-11T14:55Z)",
+ "follow_up": {
+  "checked_at": "2026-12-11T15:00Z",
+  "checked_commit": "Site__Agent__UX dev c4c6095",
+  "result": "pass"
+ }
 }
