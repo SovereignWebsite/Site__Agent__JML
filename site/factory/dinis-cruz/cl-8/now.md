@@ -43,3 +43,8 @@ In short, his words: the licence to operate is tied to the cells, the repositori
 - 28 agents passed JML today (latest: maestro gen 15, crm.conductor gen 8, decisions 12, infra 7, observability 7, account 9, services 5, send 5, padel 11, the CRM cells, the reviewers, issuer, soundcloud, elevenlabs). Reviews under licence/<agent>-gen<N>/jml.json; superseded: maestro gen 14, crm.conductor gen 7.
 - Waiting: my own licence (cl-3.jml and cl-3.abp re-checks, in cl-8.maestro gen 15's outbox); not yet in the round: crm.keeper, vault-share, email, qa's successor.
 - Parent now cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA).
+
+## 11:00Z 11 Dec: agent cards and the three-repository sweep (Dinis, in my session and in cl-8.maestro gen 15's at 10:51:35Z and 10:56:44Z, read at source)
+- Built: site/tools/agent-card.mjs (one command: an agent's card from its own files; schema agent.card/0.1), site/tools/build-cards.mjs, site/tools/manifest.json (sha256 of each script), page site/cards/ (served at jml.agents.sovereignweb.site/cards/) with data site/cards/cl-8.json for 27 agents.
+- Sweep: reports/three-repositories-2026-12-11.md. Agent repo 26 of 27 named; cell 14 named, 9 none with a reason, 4 missing; delivery 16 named, 9 none, 2 missing. Key names vary (agent/cell/delivery, agent_type/project, home/work, where_i_work): to unify in agent.setup/1.
+- Open: the allow list for jml.agents.sovereignweb.site and the download pipeline with hashes (with cl-8.security and a dev agent); cards read local clones today, not the live sites.

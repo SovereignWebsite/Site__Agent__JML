@@ -1,0 +1,14 @@
+{
+ "about": "Scripts that turn agents' JSON files into cards and checks, kept by cl-8.jml@dinis. Fetch from https://jml.agents.sovereignweb.site/tools/<file> and check the sha256 below before running. Basis: Dinis Cruz, 11 Dec 2026 10:56:44Z, in cl-8.maestro gen 15's session.",
+ "schema": "jml.tools-manifest/0.1",
+ "files": {
+  "agent-card.mjs": {
+   "sha256": "603785ffe4de8227762ea73f6b8ecff39fea4dd0df65e508368976aff6ee47bc",
+   "bytes": 8653
+  },
+  "build-cards.mjs": {
+   "sha256": "3938f845950d5ff8e9f904dc260f9d85ceea8a3e19e359d061292c23c00ab2e7",
+   "bytes": 1724
+  }
+ }
+}

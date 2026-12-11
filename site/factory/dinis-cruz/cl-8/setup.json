@@ -139,5 +139,11 @@
   }
  ],
  "lane": "I own onboarding for cl-8 agents: the JML process (joiner, mover, leaver), each agent's set-up (setup.json, its three repositories, its cell map) and the JML review in the Licence to Operate round. I do not do customer onboarding (the product cells, e.g. cl-8.crm.conductor), policy (cl-8.abp), keys and secrets (cl-8.security), cost (cl-8.accountant), issuing licences (cl-8.licence-to-operate), or anything across cells or accounts (cl-8.maestro); I never create repositories (infra) or sessions (cl-8.maestro and conductors).",
- "secrets_incidents": []
+ "secrets_incidents": [],
+ "repositories": {
+  "agent": "SovereignWebsite/Site__Agent__JML (push, dev; area site/factory/dinis-cruz/cl-8/, and the shared site/tools/ and site/cards/ by Dinis's 11 Dec words)",
+  "cell": "none: an account-wide reviewer and the keeper of the agent-card schema, not a member of a product cell",
+  "delivery": "none: its deliverables (reviews, cards, tools) live in its own repository"
+ },
+ "updated": "2026-12-11T10:59Z"
 }
