@@ -1,21 +1,21 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-11T11:03Z",
+ "built_at": "2026-12-11T11:08Z",
  "ledger_licences": 0,
  "sweep_summary": {
   "agent_repo": {
-   "named": 26,
+   "named": 27,
    "none": 1,
    "missing": 0
   },
   "cell_repo": {
    "named": 14,
-   "none": 10,
+   "none": 11,
    "missing": 3
   },
   "delivery_repo": {
    "named": 16,
-   "none": 9,
+   "none": 10,
    "missing": 2
   }
  },
@@ -27,6 +27,14 @@
    "cell_repo": "none",
    "delivery_repo": "named",
    "stated": "aliases: home, cell, work"
+  },
+  {
+   "agent": "cl-8.programme-manager@dinis",
+   "generation": 1,
+   "agent_repo": "named",
+   "cell_repo": "none",
+   "delivery_repo": "none",
+   "stated": "agent/cell/delivery"
   },
   {
    "agent": "cl-8.jml-4@dinis",
@@ -295,6 +303,66 @@
     }
    },
    "gaps": []
+  },
+  {
+   "schema": "agent.card/0.1",
+   "agent": "cl-8.programme-manager@dinis",
+   "generation": 1,
+   "session": "session_015gaHdcB4N91pkwq48XdaCc",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Maestro",
+    "area": "site/factory/dinis-cruz/cl-8/programme-manager"
+   },
+   "repositories": {
+    "agent": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Agent__Maestro"
+    },
+    "cell": {
+     "state": "none",
+     "repo": ""
+    },
+    "delivery": {
+     "state": "none",
+     "repo": ""
+    },
+    "source": "agent/cell/delivery"
+   },
+   "licence": {
+    "ledger_state": "none issued",
+    "jml_review": "conditions"
+   },
+   "abp": {
+    "may_change": [
+     "site/**",
+     "docs/**",
+     "README.md"
+    ],
+    "needs_owner_yes": [
+     "site/policy/**",
+     ".github/**",
+     "site/CNAME",
+     "CLAUDE.md"
+    ]
+   },
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
+   },
+   "gaps": [
+    "no cost line"
+   ]
   },
   {
    "schema": "agent.card/0.1",
