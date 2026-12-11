@@ -7,20 +7,101 @@
   "generation": 1,
   "session": "https://claude.ai/code/session_...",
   "updated_at": "2026-12-11T15:00Z",
-  "state": {"health": "🟢", "activity": "⏳", "title": "🟢 ⏳ 🧭 cl-8.example@dinis (gen 1)"},
-  "context": {"used_tokens": 0, "read_at": "2026-12-11T15:00Z", "source": "get_session"},
-  "cost": {"cost_usd": null, "read_at": "2026-12-11T15:00Z", "note": "not reported yet"},
-  "working_on": [{"what": "short line", "since": "2026-12-11T14:00Z", "private": false}],
-  "blockers": [{"what": "short line", "owner": "agent id or Dinis", "since": "2026-12-11T14:00Z", "private": false}],
-  "waiting_on": [{"what": "short line", "who": "agent id or Dinis", "since": "2026-12-11T14:00Z", "private": false}],
-  "dependencies": [{"on": "agent id or repository", "for": "short line", "private": false}],
-  "decisions": [{"what": "short line", "by": "Dinis", "where": "session link or record commit", "when": "2026-12-11T14:00Z", "private": false}],
-  "licence": {"ledger_entry": "cl-8/<agent short>/gen<N>@<ledger commit> or null"}
+  "state": {
+   "health": "🟢",
+   "activity": "⏳",
+   "title": "🟢 ⏳ 🧭 cl-8.example@dinis (gen 1)"
+  },
+  "context": {
+   "used_tokens": 0,
+   "read_at": "2026-12-11T15:00Z",
+   "source": "get_session"
+  },
+  "cost": {
+   "cost_usd": null,
+   "read_at": "2026-12-11T15:00Z",
+   "note": "not reported yet"
+  },
+  "working_on": [
+   {
+    "what": "short line",
+    "since": "2026-12-11T14:00Z",
+    "private": false
+   }
+  ],
+  "blockers": [
+   {
+    "what": "short line",
+    "owner": "agent id or Dinis",
+    "since": "2026-12-11T14:00Z",
+    "private": false
+   }
+  ],
+  "waiting_on": [
+   {
+    "what": "short line",
+    "who": "agent id or Dinis",
+    "since": "2026-12-11T14:00Z",
+    "private": false
+   }
+  ],
+  "dependencies": [
+   {
+    "on": "agent id or repository",
+    "for": "short line",
+    "private": false
+   }
+  ],
+  "decisions": [
+   {
+    "what": "short line",
+    "by": "Dinis",
+    "where": "session link or record commit",
+    "when": "2026-12-11T14:00Z",
+    "private": false
+   }
+  ],
+  "licence": {
+   "ledger_entry": "cl-8/<agent short>/gen<N>@<ledger commit> or null"
+  }
  },
  "rules": [
   "Short lines, no prose copied from now.md; no vault ids, keys, tokens, private names or matters under the disclosure hold, even with private:true (those stay in sealed or private places).",
   "Lists may be empty; a missing list means 'not stated' and shows as a gap on the card.",
   "Live session fields (state, context, cost) may be filled by a hook from get_session; the rest by the agent.",
-  "The card links the static set-up files (setup.json, agent.json, abp.json, licence review) by path; status.json is only what changes."
- ]
+  "The card links the static set-up files (setup.json, agent.json, abp.json, licence review) by path; status.json is only what changes.",
+  "The hook reads only files in the repository and the session environment; it prints no key, token or secret, and calls no network."
+ ],
+ "path": "<the agent's area>/status.json (the folder that holds its setup.json, e.g. site/factory/dinis-cruz/cl-8/<role>/status.json)",
+ "writers": {
+  "hook (SessionStart startup and compact; writes the file uncommitted, never commits; replaces only these fields and keeps every other field as it finds it)": [
+   "schema",
+   "agent (from setup.json, else agent.json)",
+   "generation (number, same source)",
+   "session (from the session environment; full https://claude.ai/code/session_... link)",
+   "updated_at (date -u, minute precision, at the hook run)",
+   "cell (from setup.json cell_map.cell or repositories.cell; null if none)",
+   "licence.ledger_entry (from setup.json licence, if the agent recorded one; never fetched)",
+   "hook_run {event: startup|compact, at}"
+  ],
+  "agent (each turn or wake; it commits and signs the file)": [
+   "state {health, activity, title}",
+   "context {used_tokens, read_at, source: get_session}",
+   "cost {cost_usd, read_at, note}",
+   "working_on",
+   "blockers",
+   "waiting_on",
+   "dependencies",
+   "decisions"
+  ]
+ },
+ "types": {
+  "agent": "string 'x@dinis'",
+  "generation": "integer",
+  "session": "string URL",
+  "updated_at": "string YYYY-MM-DDTHH:MMZ",
+  "cell": "string or null",
+  "licence.ledger_entry": "string '<account>/<agent short>/gen<N>@<commit>' or null",
+  "lists": "arrays of objects as in the example; empty array = stated as none; missing = not stated"
+ }
 }
