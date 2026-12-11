@@ -19,3 +19,10 @@ I record tokens and cost (get_session usage before and after) on every review, i
 
 ## Decision asked
 Yes or no to 3 (hash carry-forward) and 4 (small reviewers, as an exception to the 600k floor for licence reviewers). Items 1 and 2 I start now.
+
+## Decided (cl-1.decisions gen 1, Site__Agent__Decisions f65da9e, 11 Dec)
+- (a) successor generation of the same agent: yes, under standard 6.2. The check script showing files unchanged apart from name, session, key, generation and dates is the evidence; the new key is still checked (signature and leaver key).
+- (a) twins on another account: with Dinis (a twin is a new agent).
+- (b) small reviewers: with Dinis (exception to his 600k rule, and a model choice).
+- Templates and check script: go ahead.
+cl-1.decisions sends (a)-twins and (b) to Dinis through cl-1.maestro.
