@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T11:29Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev (area cl-8/knee-vr/, 8b98713 and later)",
  "asked_by": "cl-8.licence-to-operate gen 1, 11:29Z",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "title": "ok: 🟢 ⏳ 🧭 cl-8.knee-vr.conductor@dinis (gen 1)",
   "parent": "ok: cl-8.maestro gen 15, start prompt named (setup.json and get_session)",
@@ -34,21 +34,30 @@
    "id": "J1",
    "what": "now.md: a cost line from get_session (tokens, cost_usd or 'not reported yet', time).",
    "owner": "cl-8.knee-vr.conductor gen 1",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-11T11:30Z, Site__Agent__Conductor 3f9f6c7 (5 commits of the session verified): cost line, 'not reported' as get_session reads (stamped 11:31Z, a minute ahead of this check)"
   },
   {
    "id": "J2",
    "what": "setup.json: secrets_incidents ([] if none) and cell_map (the planned cell id, its members as drafted, its parent cl-8.maestro), or 'none yet' and why.",
    "owner": "cl-8.knee-vr.conductor gen 1",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-11T11:30Z, Site__Agent__Conductor 3f9f6c7 (5 commits of the session verified): secrets_incidents [] and cell_map (planned AgileCell__Education__Knee-VR, IaC request d52f10e, parent maestro g15)"
   },
   {
    "id": "J3",
    "what": "agent.json updated reads 11:40Z, ahead of the clock: take times from date -u.",
    "owner": "cl-8.knee-vr.conductor gen 1",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-11T11:30Z, Site__Agent__Conductor 3f9f6c7 (5 commits of the session verified): agent.json 11:30Z"
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-11T11:29Z)",
+ "follow_up": {
+  "checked_at": "2026-12-11T11:30Z",
+  "checked_commit": "Site__Agent__Conductor dev 3f9f6c7",
+  "result": "pass; a new review when the cell repository exists"
+ }
 }
