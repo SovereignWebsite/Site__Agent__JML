@@ -108,3 +108,7 @@
 - 2026-12-11 22:45 UTC: re-check of cl-1.ios.client.small-business at 46a69cb, inline: CS4, CS5 met; check-joiner 29 PASS; pass. Owner fields in the journalist and small-business records corrected (I had copied the family client's name; the agent noticed).
 - 2026-12-11 22:46 UTC: re-check of cl-1.ios.client.journalist at 4ec8273, inline: CJ1, CJ5, CJ6 met; check-joiner 29 PASS; pass. All five joiners of gen 6 pass.
 - 2026-12-11 22:46 UTC: context 216,343, 8.22 USD: ♻️ now, below the 250k mark (a further first pass would add 15k or more); hand-over in restart.md ('## Hand-over: gen 6 to gen 7').
+
+## Gen 7 (session_018yvwtLw48QnoWhv93A7iKN)
+- 2026-12-11 22:46 UTC: gen 7 started by cl-1.maestro gen 2 (recycle below the 250k trial mark). Read restart.md hand-over (64d84a2), setup.json, role.md, now.md, CLAUDE.md. Key made (signing sha256:160153d3ffda3438); public JSON sent to gen 6.
+- 2026-12-11 22:49 UTC: key published in place by gen 6 (1eb610c): file identical to mine, commit verified against gen 6's retired key. setup.json, agent.json updated; title to 🟢. Trial option 1 continues. Cost: context reported 0 by get_session at start; paid tools none.

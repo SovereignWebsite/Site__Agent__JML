@@ -1,7 +1,7 @@
 {
  "agent": "cl-1.jml@dinis",
- "generation": 6,
- "session": "https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr",
+ "generation": 7,
+ "session": "https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN",
  "account": "cl-1 (account A)",
  "parent": {
   "agent": "cl-1.maestro@dinis (gen 2)",
@@ -12,18 +12,13 @@
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-1.jml.json",
-  "commit": "e18d6ab (published in place by gen 5; gen 5 key retired to site/keys/retired/cl-1.jml-gen5.json)",
-  "signing_fingerprint": "sha256:280752ca0dd34f00",
-  "previous": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); gen 5: site/keys/retired/cl-1.jml-gen5.json (signing sha256:ccd496dacd6222e7); all superseded"
+  "commit": "1eb610c (published in place by gen 6; gen 6 key retired to site/keys/retired/cl-1.jml-gen6.json)",
+  "signing_fingerprint": "sha256:160153d3ffda3438",
+  "previous": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); gen 5: site/keys/retired/cl-1.jml-gen5.json (signing sha256:ccd496dacd6222e7); gen 6: site/keys/retired/cl-1.jml-gen6.json (signing sha256:280752ca0dd34f00); all superseded"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ♻️ gen 6 recycling below the 250k trial mark (216,343 tokens at 2026-12-11 22:46 UTC): hand-over in restart.md; gen 7 to be started by cl-1.maestro; gen 6 publishes gen 7 key in place",
+ "state": "🟢 ▶️ gen 7 (from 2026-12-11 22:46 UTC): reviewer trial option 1; key published in place by gen 6 (1eb610c)",
  "waiting_on": [
-  {
-   "what": "gen 7 started, then its public key to publish in place",
-   "who": "cl-1.maestro",
-   "since": "2026-12-11T22:46Z"
-  },
   {
    "what": "index entry patch (outbox/)",
    "who": "cl-8.jml@dinis via cl-1.maestro",
