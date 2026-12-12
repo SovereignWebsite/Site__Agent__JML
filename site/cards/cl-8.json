@@ -1,20 +1,20 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-12T03:14Z",
+ "built_at": "2026-12-12T03:15Z",
  "ledger_licences": 0,
  "sweep_summary": {
   "agent_repo": {
-   "named": 36,
+   "named": 37,
    "none": 1,
    "missing": 0
   },
   "cell_repo": {
    "named": 18,
    "none": 12,
-   "missing": 7
+   "missing": 8
   },
   "delivery_repo": {
-   "named": 21,
+   "named": 22,
    "none": 11,
    "missing": 5
   }
@@ -315,6 +315,14 @@
    "cell_repo": "missing",
    "delivery_repo": "named",
    "stated": "aliases: agent, work"
+  },
+  {
+   "agent": "cl-8.cloudflare.geo@dinis",
+   "generation": 1,
+   "agent_repo": "named",
+   "cell_repo": "missing",
+   "delivery_repo": "named",
+   "stated": "agent/cell/delivery"
   }
  ],
  "cards": [
@@ -2498,6 +2506,67 @@
    },
    "gaps": [
     "repositories.cell not stated"
+   ]
+  },
+  {
+   "schema": "agent.card/0.1",
+   "agent": "cl-8.cloudflare.geo@dinis",
+   "generation": 1,
+   "session": "session_015gaHdaM2aXxeED3U3wJvJs",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+    "area": "site/factory/dinis-cruz/cl-8/geo"
+   },
+   "repositories": {
+    "agent": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Agent__Cloudflare"
+    },
+    "cell": {
+     "state": "missing",
+     "repo": ""
+    },
+    "delivery": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Platform__Cloudflare"
+    },
+    "source": "agent/cell/delivery"
+   },
+   "licence": {
+    "ledger_state": "none issued",
+    "jml_review": "pass"
+   },
+   "abp": {
+    "may_change": [
+     "site/**",
+     "docs/**",
+     "README.md"
+    ],
+    "needs_owner_yes": [
+     "site/policy/**",
+     ".github/**",
+     "site/CNAME",
+     "CLAUDE.md"
+    ]
+   },
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": false,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
+   },
+   "gaps": [
+    "repositories.cell not stated",
+    "no cost line"
    ]
   }
  ]

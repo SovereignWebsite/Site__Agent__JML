@@ -25,7 +25,9 @@
    "SovereignWebsite/Site__Agent__Cloudflare (area cl-8/fetch/ only)",
    "SovereignWebsite/Site__Platform__Cloudflare (docs/workers/fetch/ only, plus its own key file)"
   ],
-  "cells": ["the Cloudflare cell (cl-8.cloudflare.conductor), no cell repository yet"],
+  "cells": [
+   "the Cloudflare cell (cl-8.cloudflare.conductor), no cell repository yet"
+  ],
   "environment": "env_01NNwmQkdALSgCXgxeCQFrpf (Cloudflare agent, limited network)",
   "note": "code only: no deploy, DNS, route or account change, no spend, no Cloudflare token, per its setup.json never list and its start prompt"
  },
@@ -34,12 +36,18 @@
    "id": "J1",
    "what": "setup.json: add a key field (file, commit, signing fingerprint), as the conductor's has.",
    "owner": "cl-8.cloudflare.fetch gen 1",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-12T03:15Z, Site__Agent__Cloudflare dev d03196a: setup.json key field (file, commits 4bd5f44 and ad9f93f, sha256:f2380c42389c321a)"
   }
  ],
  "notes": [
   "Three repositories: agent and delivery are named; the cell has no repository yet. Same as the other cells; the conductor or Dinis decides whether one is made (R14: not by an agent of this cell)."
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "follow_up": {
+  "checked_at": "2026-12-12T03:15Z",
+  "checked_commit": "Site__Agent__Cloudflare dev d03196a: setup.json key field (file, commits 4bd5f44 and ad9f93f, sha256:f2380c42389c321a)",
+  "result": "pass, all items done"
+ }
 }

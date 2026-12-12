@@ -160,5 +160,10 @@
    "SovereignWebsite/Site__Agent__Cloudflare",
    "site/factory/dinis-cruz/cl-8/broker"
   ]
+,
+  [
+   "SovereignWebsite/Site__Agent__Cloudflare",
+   "site/factory/dinis-cruz/cl-8/geo"
+  ]
  ]
 }
