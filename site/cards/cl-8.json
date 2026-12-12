@@ -1,20 +1,20 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-12T03:13Z",
+ "built_at": "2026-12-12T03:14Z",
  "ledger_licences": 0,
  "sweep_summary": {
   "agent_repo": {
-   "named": 35,
+   "named": 36,
    "none": 1,
    "missing": 0
   },
   "cell_repo": {
    "named": 18,
    "none": 12,
-   "missing": 6
+   "missing": 7
   },
   "delivery_repo": {
-   "named": 20,
+   "named": 21,
    "none": 11,
    "missing": 5
   }
@@ -307,6 +307,14 @@
    "cell_repo": "missing",
    "delivery_repo": "named",
    "stated": "agent/cell/delivery"
+  },
+  {
+   "agent": "cl-8.cloudflare.broker@dinis",
+   "generation": 1,
+   "agent_repo": "named",
+   "cell_repo": "missing",
+   "delivery_repo": "named",
+   "stated": "aliases: agent, work"
   }
  ],
  "cards": [
@@ -2395,6 +2403,66 @@
      "repo": "SovereignWebsite/Site__Platform__Cloudflare"
     },
     "source": "agent/cell/delivery"
+   },
+   "licence": {
+    "ledger_state": "none issued",
+    "jml_review": "pass"
+   },
+   "abp": {
+    "may_change": [
+     "site/**",
+     "docs/**",
+     "README.md"
+    ],
+    "needs_owner_yes": [
+     "site/policy/**",
+     ".github/**",
+     "site/CNAME",
+     "CLAUDE.md"
+    ]
+   },
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": true,
+    "cost_line": true,
+    "cell_map": true,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
+   },
+   "gaps": [
+    "repositories.cell not stated"
+   ]
+  },
+  {
+   "schema": "agent.card/0.1",
+   "agent": "cl-8.cloudflare.broker@dinis",
+   "generation": 1,
+   "session": "session_015gaHddQ8wnMjuwww4uznk1",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Cloudflare",
+    "area": "site/factory/dinis-cruz/cl-8/broker"
+   },
+   "repositories": {
+    "agent": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Agent__Cloudflare"
+    },
+    "cell": {
+     "state": "missing",
+     "repo": ""
+    },
+    "delivery": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Platform__Cloudflare"
+    },
+    "source": "aliases: agent, work"
    },
    "licence": {
     "ledger_state": "none issued",

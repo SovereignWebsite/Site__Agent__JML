@@ -28,7 +28,9 @@
    "SovereignWebsite/Site__Platform__Cloudflare (dev)",
    "SovereignWebsite/Site__Agent__Maestro (area cl-8/cloudflare/ only, until it is retired there)"
   ],
-  "cells": ["the Cloudflare cell, as its conductor"],
+  "cells": [
+   "the Cloudflare cell, as its conductor"
+  ],
   "environment": "env_01SXbi2s3vpJYxREyCxBU5em (this session); its agents run on env_01NNwmQkdALSgCXgxeCQFrpf",
   "note": "read-only on Cloudflare itself: no deploy, DNS, route or account change, no spend, no token, without the gates in its setup.json and Dinis's yes"
  },
@@ -47,5 +49,6 @@
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "role_confirmed": "Dinis's word at source per cl-8.licence-to-operate (event 71c470c4, 03:05:51Z, in the conductor's session) and cl-8.maestro sessions.json d93b01c; recorded 03:14Z 12 Dec"
 }
