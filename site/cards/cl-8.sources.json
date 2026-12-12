@@ -23,8 +23,8 @@
    "site/factory/dinis-cruz/cl-8/personal-assistant"
   ],
   [
-   "SovereignWebsite/Site__Agent__Maestro",
-   "site/factory/dinis-cruz/cl-8/cloudflare"
+   "SovereignWebsite/Site__Agent__Cloudflare",
+   "site/factory/dinis-cruz/cl-8"
   ],
   [
    "SovereignWebsite/Site__Agent__JML",
@@ -149,6 +149,11 @@
   [
    "SovereignWebsite/Site__Agent__Design",
    "site/factory/dinis-cruz/cl-8/programme-designer"
+  ]
+,
+  [
+   "SovereignWebsite/Site__Agent__Cloudflare",
+   "site/factory/dinis-cruz/cl-8/fetch"
   ]
  ]
 }

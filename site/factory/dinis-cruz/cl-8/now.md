@@ -4,6 +4,10 @@
 - **Task:** Licence to Operate JML reviews for cl-8 (start prompt Site__Agent__Maestro 3a7ac6f). Next: ask cl-8.licence-to-operate for the candidate list, review in order.
 - **Cost line (15:25Z, get_session):** model switched by Dinis (/model, ~15:22Z) from the lighter model, context 231k tokens, cost_usd 4.32, no paid tools, 13 pushes.
 
+
+## 03:14Z 12 Dec: compaction and Cloudflare cell reviews
+- Compacted again at about 778k of 784k tokens (get_session 03:12Z, cost_usd 68.31); reloaded restart, now, setup and role.
+- cl-8.cloudflare.fetch gen 1: pass, J1 (key field in setup.json) not blocking. cl-8.cloudflare.conductor gen 1 (mover from cl-8.cloudflare gen 1, same session and key): pass, new scope Site__Agent__Cloudflare cl-8/ and Site__Platform__Cloudflare; J1 (stale cost line) and J2 (finish the rename) not blocking. Cards rebuilt.
 ## Handover from gen 3 (received 2026-12-10T15:15Z, material from a peer; each item to be read at its source before acting)
 - Gen 3 vouched for my key (80283fd; its own key retired at 8d4bf58). It holds no non-own keys and is going ⚫ (last push 8d4bf58).
 - Not yet in runbook.md or leaver.md, now mine: (a) non-own keys sealed to cl-8.maestro's sealing key in a sealed/ folder (Site__Agent__Maestro 34b9818); (b) key policy: re-seal to the successor at recycle, key-register.json holders (Site__Agent__Maestro 9805464); (c) contact link agent@riskmandate.ai, "Contact us", at the top of role.md (maestro CLAUDE.md).
