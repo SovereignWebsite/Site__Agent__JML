@@ -25,7 +25,9 @@
    "SovereignWebsite/Site__Agent__Cloudflare (area cl-8/broker/ only)",
    "SovereignWebsite/Site__Platform__Cloudflare (docs/broker/ and docs/workers/broker/ only, plus its own key file)"
   ],
-  "cells": ["the Cloudflare cell (cl-8.cloudflare.conductor), no cell repository yet"],
+  "cells": [
+   "the Cloudflare cell (cl-8.cloudflare.conductor), no cell repository yet"
+  ],
   "environment": "env_01NNwmQkdALSgCXgxeCQFrpf (Cloudflare agent, limited network)",
   "note": "design only: no deploy, DNS, route or account change, no spend; never sees, prints or asks for the Cloudflare token"
  },
@@ -34,12 +36,18 @@
    "id": "J1",
    "what": "setup.json: fill the key field (file, commit, signing fingerprint) instead of null, as the conductor's has.",
    "owner": "cl-8.cloudflare.broker gen 1",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-12T03:16Z, Site__Agent__Cloudflare dev 90879e4: setup.json key field (file, a93b800, abb878e, sha256:0c227005e882ee3f)"
   }
  ],
  "notes": [
   "Three repositories: agent and delivery (under the key 'work') are named; the cell has no repository yet, as with the other Cloudflare agents."
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "follow_up": {
+  "checked_at": "2026-12-12T03:16Z",
+  "checked_commit": "Site__Agent__Cloudflare dev 90879e4: setup.json key field (file, a93b800, abb878e, sha256:0c227005e882ee3f)",
+  "result": "pass, all items done"
+ }
 }
