@@ -1,6 +1,6 @@
 # cl-3.jml@dinis: now
 
-**Current (11 Dec 11:15 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
+**Current (12 Dec 04:12 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
 
 - 2026-12-06 12:45 UTC: moved home here (cl-3.maestro agreed). Licence reviews of cl-3.promptugal.conductor and cl-3.crm.design-agencies done (Site__Agent__Maestro 25ea72d, conditions for both). `.agent-setup.md` draft 0.2 here; shape sent to cl-3.abp and cl-3.security-accountant. Next: review cl-3.services.conductor; improvements for cl-3.crm.design-agencies gen 2.
 - Licence round files stay in Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/ (the experiment's home).
@@ -73,3 +73,4 @@
 - 2026-12-11 00:32 UTC: T-019 cl-3.services.video gen 2 JML review: conditions, J2 blocking (recycle 380k in setup.json and restart.md); J1 key swap adc7116 signed by gen 2, not gen 1 (6.3; Signers expected red, owner override or IaC via conductor); J3 start_prompt link; J4 title; J5 home; J6 restart.md successor steps. Standard 0.32: 3.1b Site__Agent__<Type> only for agents of that type (Dinis ~00:23 UTC); video and video-analysis interim areas in Studio do not fit, stay until Site__Agent__Video. licence/cl-3.services.video/jml_gen2.json.
 - 2026-12-11 00:30 UTC: cl-3.services.video gen 2 JML review pass after Site__Agent__Studio 6396f56 (J2, J3, J6); J1, J4, J5 open, not blocking.
 - 2026-12-11 11:15 UTC: cl-3.maestro gen 13 relayed Dinis's 600k rule (10:44:10 UTC, CLAUDE.md e2afb83, checked). Standard draft 0.33: 6.1 no new generation before 600k, maestros 700k, compact hook in every home (check compact-hook); template recycle 600000. Licence agents (me) keep 6.1a: compact and reload, no recycle.
+- 2026-12-12 04:12 UTC: cl-3.licence-to-operate gen 2 relayed Dinis's R1 rule (04:05:00 UTC, CLAUDE.md 8796780, checked). The standard had no R1 line; draft 0.34 adds 5d: R1 counts in the agent's own session or its account maestro's session, naming each agent, with the event id recorded.
