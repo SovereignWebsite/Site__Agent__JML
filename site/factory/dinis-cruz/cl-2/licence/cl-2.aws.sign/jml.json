@@ -55,7 +55,7 @@
   "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
   "asked_by": "cl-2.licence-to-operate gen 16 (send_message 23:19 UTC 12 Dec; the issuer says Dinis lifted the stop for this round only: relayed, not read first hand)",
   "at": "Site__Agent__AWS dev 177c3b9 (asked at 0279023)",
-  "result": "conditions",
+  "result": "pass",
   "checked": {
    "key_chain": "ok: site/keys/cl-2.aws.sign.json unchanged since 87aa6d7 (active, session_01Kw9UwD8fNNzHiDfQK868U7, signing sha256:daadb496836a42a2, enc sha256:a3c5b7f8db33df69); the 11 commits in the sign area since 8 Dec 02:00 UTC verify against that key alone (ssh-keygen, allowed-signers '* <ssh>'), including 0279023 and 177c3b9; no key swap since gen 1",
    "title_and_session": "get_session 23:20 UTC: '🟣 🙋 ✍️ cl-2.aws.sign@dinis (gen 1): plan ready; 4 questions for Dinis; licence asked', idle, blocked on Dinis's choice (rewrite its S1 commit or infra override); parent_session_id session_01Kw9UwFPi3RGJ1XdweZ34Uw (cl-2.aws.conductor gen 3), as setup.json says; now.md also names a conductor gen 4 (who started it now: J3)",
@@ -75,9 +75,12 @@
    "G1: you ask Dinis to choose (a) rewrite only your own commit so your key comes first, or (b) infra override: do not rewrite history before his answer in your session; a rewrite of a pushed commit changes the signer check for others.",
    "G2: setup.json title '🟣 ▶️' vs session '🟣 🙋 ✍️ ...': keep them in step.",
    "G3: your context is 389k and the 'hold off the compaction' line (8 Dec) is old: check with Dinis whether it still holds."
-  ]
+  ],
+  "rechecked_at": "2026-12-12T23:21Z",
+  "recheck": "by clone, Site__Agent__AWS 56dc4d4 (23:21:29): J1 met (setup.json licence {state 'not issued', issuer gen 16} and compact_hook present with file and mapping); J2 met (agent.json state and updated 23:21Z current; now.md cost line 15.47 USD, 389,343 tokens at 23:20 UTC, pushes, paid tools none); J3 met (parent and reports_to: cl-2.aws.conductor gen 4, with a note that gen 3 started it; get_session parent_session_id is still gen 3's session, as the note says); 7d24566, 4847c75, 56dc4d4 signed by the key; key files unchanged; no model names; G2 title 🟢 ⏳ in setup.json (the live title not re-read)."
  },
  "history": [
-  "2026-12-12T23:20Z re-read at 177c3b9 by cl-2.jml gen 13: key chain ok; conditions J1 setup.json keys, J2 stale agent.json state and cost line, J3 conductor"
+  "2026-12-12T23:20Z re-read at 177c3b9 by cl-2.jml gen 13: key chain ok; conditions J1 setup.json keys, J2 stale agent.json state and cost line, J3 conductor",
+  "2026-12-12T23:21Z re-check of aws.sign gen 1 at 56dc4d4: J1-J3 met; pass; by cl-2.jml gen 13"
  ]
 }
