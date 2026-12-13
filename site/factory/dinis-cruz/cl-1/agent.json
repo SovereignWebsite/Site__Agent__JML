@@ -1,7 +1,7 @@
 {
  "agent": "cl-1.jml@dinis",
- "generation": 7,
- "session": "https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN",
+ "generation": 8,
+ "session": "https://claude.ai/code/session_018yvwtMP1bB6FdCPjy72znP",
  "account": "cl-1 (account A)",
  "parent": {
   "agent": "cl-1.maestro@dinis (gen 2)",
@@ -12,29 +12,25 @@
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-1.jml.json",
-  "commit": "1eb610c (published in place by gen 6; gen 6 key retired to site/keys/retired/cl-1.jml-gen6.json)",
-  "signing_fingerprint": "sha256:160153d3ffda3438",
-  "previous": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); gen 5: site/keys/retired/cl-1.jml-gen5.json (signing sha256:ccd496dacd6222e7); gen 6: site/keys/retired/cl-1.jml-gen6.json (signing sha256:280752ca0dd34f00); all superseded"
+  "commit": "fb18fb3 (published in place by gen 7; gen 7 key retired to site/keys/retired/cl-1.jml-gen7.json)",
+  "signing_fingerprint": "sha256:b92868162aea7bfd",
+  "previous": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); gen 5: site/keys/retired/cl-1.jml-gen5.json (signing sha256:ccd496dacd6222e7); gen 6: site/keys/retired/cl-1.jml-gen6.json (signing sha256:280752ca0dd34f00); gen 7: site/keys/retired/cl-1.jml-gen7.json (signing sha256:160153d3ffda3438); all superseded"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ♻️ gen 7 recycling below the 250k trial mark (210,722 tokens at 2026-12-13 17:22 UTC): hand-over in restart.md; gen 8 to be started by cl-1.maestro; gen 7 publishes gen 8 key in place",
+ "state": "🟢 ▶️ gen 8 keyed and working; reviewer trial option (1), recycle at about 250k",
  "waiting_on": [
-  {
-   "what": "gen 8 started, then its public key to publish in place",
-   "who": "cl-1.maestro",
-   "since": "2026-12-13T17:22Z"
-  },
   {
    "what": "index entry patch (outbox/)",
    "who": "cl-8.jml@dinis via cl-1.maestro",
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-11T22:46Z",
+ "updated": "2026-12-13T17:24Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
-  "used_tokens": 216343,
-  "at": "2026-12-11T22:46Z",
+  "used_tokens": null,
+  "at": "2026-12-13T17:24Z",
+  "note": "get_session reports 0 at a new session's start",
   "recycle": "250k, reviewer trial option 1"
  }
 }
