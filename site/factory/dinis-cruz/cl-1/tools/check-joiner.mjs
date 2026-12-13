@@ -195,6 +195,9 @@ if (role !== null) {
   rc(df, 'role decisions-first', `decision requests to ${decisionsAgent}`, `no line sending decision requests to ${decisionsAgent} (checks-account-a decisions-first)`);
   if (df && !/session link/i.test(flat)) out('WARN', 'role decisions-first', 'not in full: no "full session link" when it reaches Dinis');
   rc(has(/private repositor/i, l => /never|8\.1|\bno\b/i.test(l)), 'role 8.1', 'no private repository line', 'no "never a private repository" line (8.1)');
+  // Blocked status (Dinis, 13 Dec 2026 ~00:44Z, relayed by cl-1.maestro, Maestro__Claude__1 7fd948b): WARN until adopted in the standard.
+  if (!(/🔴/.test(role) && /blocked/i.test(role) && /waiting_on/.test(role))) out('WARN', 'role blocked-status', 'no "when blocked: 🔴 in the title, tell the parent, record waiting_on" line (Dinis, 13 Dec)');
+  else out('PASS', 'role blocked-status', 'when blocked: 🔴, tell the parent, waiting_on');
   rc(has(/start(s|ing)? or archiv/i), 'role start-or-archive', 'never starts or archives sessions', 'no "start or archive" sessions line (2.6)');
   rc(has(/wrong session/i, l => new RegExp(`${account}\\.[a-z]`).test(l)), 'role wrong-session', 'Wrong session line names owners', 'no Wrong session line naming an owner (2.6)');
   rc(has(/licen[cs]e/i, l => /question/i.test(l) && l.includes(`${account}.maestro`)), 'role licence-questions', `licence questions to ${account}.maestro`, `no line sending licence questions to ${account}.maestro (5b.2)`);

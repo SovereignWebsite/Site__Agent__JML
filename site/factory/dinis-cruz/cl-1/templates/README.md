@@ -18,6 +18,7 @@ Condition ids are those in this area's licence/<agent>/jml.json: C cl-1.ios.crm,
 | Item | File | Source |
 |---|---|---|
 | Do, Never, Wrong session lines, labelled | role.md | .agent-setup.md 2.6 (cl-3.jml); conditions E1, C1, M2, I2, and S2 of cl-1.services.conductor |
+| When blocked: 🔴 in the title at once, tell the parent or conductor what blocks, why and who can clear it, record it in agent.json `waiting_on` | role.md | Dinis in cl-1.infra's session, 13 Dec 2026 ~00:44Z ("if you were blocked like you were , then that should had triggered a red emoji of status, and making your parent agent or conductor aware"), relayed by cl-1.maestro; Site__Agent__Maestro__Claude__1 7fd948b |
 | Never start or archive sessions (parents do) | role.md | .agent-setup.md 2.6 and 6.3; conditions E1, K1, IS4 |
 | Wrong session names an owner for each kind of work, the maestro for anything across cells or accounts | role.md | .agent-setup.md 2.6; Site__Agent__Maestro CLAUDE.md "Wrong session: say so, do not act" |
 | Licence questions to the account's maestro | role.md | .agent-setup.md 5b.2 and 2.6; conditions P1, K1, C1 |
