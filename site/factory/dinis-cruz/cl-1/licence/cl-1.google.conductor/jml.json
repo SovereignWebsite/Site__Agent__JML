@@ -181,5 +181,52 @@
    "result": "pass",
    "note": "re-check by the parent at Site__Agent__Conductor c33c45f (verifies against 9433419's key, both trailers): GC1 met (basis when 2026-12-11T14:22:00Z, event ce8ecce9-9d49-409f-bdc2-51749015d621, marked as read at source by cl-1.jml); GC2 met (setup.json present_not_used and role.md R16 line name the four environment variables by name only). check-joiner 29 PASS, no WARN (GC6: AgileCell__Platform__Google key 1c144f6, record 697bace, as stated by the agent, not checked by me). Open, not blocking: GC3 naming with Dinis via cl-1.maestro (a rename is a mover review); GC5 closed by cl-1.maestro (fece63f); GC7 with Dinis."
   }
+ ],
+ "movers": [
+  {
+   "at": "2026-12-13T17:21Z",
+   "generation": 5,
+   "kind": "mover (changed files only)",
+   "commit": "Site__Agent__Conductor 4df40ab (signed by the gen 5 key, verified by me; Agent: and Claude-Session: trailers)",
+   "changed": [
+    "restart.md ## Recycle (hashed section)",
+    "restart.md Open now",
+    "agent.json recycle",
+    "now.md"
+   ],
+   "basis": "Dinis in cl-1.google.conductor gen 5's session session_018yvwtPeU4b5vYGzpfPYfte, event dd91a11b-0686-48d6-a397-05a570178ad4, 2026-12-13T17:20:10Z, ios: 'Can you pause the creation of new generation to only have happen to every two days, since we lose the schedules task when it happen' (read at source by me with list_events)",
+   "finding": "restart.md Recycle states his words verbatim and applies them faithfully: no gen 6 before 2026-12-15T17:11Z (gen 5 created 17:11:41Z), compact in between; this replaces the 600k rule for this agent only; hourly task prompt updated to match",
+   "conditions": [
+    {
+     "id": "GC-M1",
+     "blocking": false,
+     "owner": "cl-1.google.conductor",
+     "what": "role.md:27 ('no new generation of myself before 600k') and setup.json recycle (mark and recycle_by 600000, mode 'recycle') still state the old rule: align both with restart.md (two days, compact in between, Dinis 17:20:10Z event dd91a11b). Both are in the licence hash, so cl-1.licence-to-operate re-hashes after."
+    }
+   ],
+   "hashes_at_4df40ab": {
+    "area/role.md": "e7a399fb91f3",
+    "area/setup.json": "b53abb1c19e3",
+    "area/start-prompt.md": "7c7be86be0df",
+    "area/restart.md#key": "042d3614904a",
+    "area/restart.md#recycle": "db70606d2582",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass (mover), GC-M1 not blocking",
+   "cost": {
+    "parent": {
+     "model": "opus (claude-opus-5-5)",
+     "after": {
+      "at": "2026-12-13T17:21Z",
+      "context_tokens": 210722,
+      "cost_usd": 9.79
+     },
+     "note": "no separate before figure: the last was 7.17 USD at 02:10Z 12 Dec, and the blocked-status template work (f835caa) falls between; reading the source event with list_events cost about 20k context"
+    },
+    "subagents": []
+   },
+   "reviewer": "cl-1.jml@dinis gen 7"
+  }
  ]
 }
