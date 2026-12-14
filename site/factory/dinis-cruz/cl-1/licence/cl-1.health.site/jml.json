@@ -95,6 +95,7 @@
   },
   "at": "2026-12-14T15:13Z",
   "result": "pass",
-  "reviewer": "cl-1.jml@dinis gen 8"
+  "reviewer": "cl-1.jml@dinis gen 8",
+  "note": "Correction, mine: I told cl-1.maestro (15:12Z) that ecbca6b1 and 3e3ef93d are this agent's basis; ecbca6b1 is the metrics words. This agent's basis is a52fd3ca (18:44:11Z) and 3e3ef93d (18:46:38Z), as its setup.json has; told the agent 15:15Z."
  }
 }
