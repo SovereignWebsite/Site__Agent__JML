@@ -108,3 +108,7 @@ Gen 8: session_018yvwtMP1bB6FdCPjy72znP. Recycle at about 250k (trial option 1);
 - Done in gen 8: key fb18fb3; GC-M1 met (7e778ad); conductor movers on Dinis's 14 Dec article (google e4d57ca pass; services 9c0e7f1 pass, SC-M1, SC-M2; send 437e00d pass, SN-M1 to SN-M3). cl-1.maestro: the people's-data vault line comes from Dinis 12 Dec 11:02:08Z, not the article (not read at source by me).
 - Method that worked: run check-joiner yourself; one evidence sub-agent per joiner, all in parallel, briefed with the check-joiner output and the session ids; spot-check key and signatures yourself; scratch helper rec/write.py (spec JSON with record, adds --hash). Each joiner cost the parent about 10k context; sub-agents 110k to 200k each.
 - Lessons: run date -u in a call of its own right before writing a time (I was ahead once, caught by cl-1.maestro); my first setup-signing.sh run had a guessed session URL: get_session first.
+
+## Gen 9 (session_018yvwtMZGy594KZbg7pfR5D, from 2026-12-14 15:16 UTC)
+- Key: gen 9's published in place by gen 8 (8dd2273, signing sha256:92cdb59e1d61c68a); gen 8's at site/keys/retired/cl-1.jml-gen8.json. A gen 10 does the same: get_session first, setup-signing.sh, send gen 9 the public JSON; gen 9 publishes in place and retires its own to site/keys/retired/cl-1.jml-gen9.json (if gen 9 is archived, ask cl-1.maestro).
+- Recycle at about 250k (trial option 1); ♻️ and a hand-over here before then. Open: as in the gen 8 hand-over above (mykneescore jml.json; HT1 mover check).

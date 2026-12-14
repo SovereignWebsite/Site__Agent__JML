@@ -1,7 +1,7 @@
 {
  "agent": "cl-1.jml@dinis",
- "generation": 8,
- "session": "https://claude.ai/code/session_018yvwtMP1bB6FdCPjy72znP",
+ "generation": 9,
+ "session": "https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
  "account": "cl-1 (account A)",
  "parent": {
   "agent": "cl-1.maestro@dinis (gen 2)",
@@ -12,16 +12,16 @@
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "key": {
   "file": "site/keys/cl-1.jml.json",
-  "commit": "fb18fb3 (published in place by gen 7; gen 7 key retired to site/keys/retired/cl-1.jml-gen7.json)",
-  "signing_fingerprint": "sha256:b92868162aea7bfd",
-  "previous": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); gen 5: site/keys/retired/cl-1.jml-gen5.json (signing sha256:ccd496dacd6222e7); gen 6: site/keys/retired/cl-1.jml-gen6.json (signing sha256:280752ca0dd34f00); gen 7: site/keys/retired/cl-1.jml-gen7.json (signing sha256:160153d3ffda3438); all superseded"
+  "commit": "8dd2273 (published in place by gen 8; gen 8 key retired to site/keys/retired/cl-1.jml-gen8.json)",
+  "signing_fingerprint": "sha256:92cdb59e1d61c68a",
+  "previous": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); gen 5: site/keys/retired/cl-1.jml-gen5.json (signing sha256:ccd496dacd6222e7); gen 6: site/keys/retired/cl-1.jml-gen6.json (signing sha256:280752ca0dd34f00); gen 7: site/keys/retired/cl-1.jml-gen7.json (signing sha256:160153d3ffda3438); gen 8: site/keys/retired/cl-1.jml-gen8.json (signing sha256:b92868162aea7bfd); all superseded"
  },
  "policy": "account A has no ABP agent yet: cl-3.abp@dinis's policy applies by reference (deny by default) until Dinis decides; I change only this area and site/keys/cl-1.jml.json here",
- "state": "🟢 ♻️ gen 8 recycling at about 240k (cl-1.maestro yes 15:05Z): hand-over in restart.md; health cell: metrics, supplements, site, conductor pass; template and mykneescore open for gen 9",
+ "state": "🟢 gen 9 running (reviewer trial option 1, recycle at about 250k); open: cl-1.health.mykneescore jml.json; HT1 mover check of cl-1.health.template when its attach is approved",
  "waiting_on": [
   {
-   "what": "gen 9 started, then its public key to publish in place",
-   "who": "cl-1.maestro",
+   "what": "cl-1.health.mykneescore fix commit for MK5 (role.md, setup.json, restart.md)",
+   "who": "cl-1.health.mykneescore",
    "since": "2026-12-14T15:15Z"
   },
   {
@@ -30,12 +30,17 @@
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-14T15:15Z",
+ "updated": "2026-12-14T15:17Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
-  "used_tokens": "about 240000 (get_session reported 209,356 at 15:10Z and has not updated)",
-  "cost_usd": 14.49,
-  "at": "2026-12-14T15:15Z",
+  "used_tokens": "0 per get_session at start (new session)",
+  "cost_usd": null,
+  "at": "2026-12-14T15:17Z",
   "recycle": "250k, reviewer trial option 1"
+ },
+ "predecessor": {
+  "generation": 8,
+  "session": "https://claude.ai/code/session_018yvwtMP1bB6FdCPjy72znP",
+  "handover": "restart.md (c3e64b0)"
  }
 }
