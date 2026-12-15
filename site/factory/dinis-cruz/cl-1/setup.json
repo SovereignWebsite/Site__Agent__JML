@@ -59,19 +59,21 @@
   "cost_line": "now.md"
  },
  "recycle": {
-  "mark": 250000,
-  "recycle_by": 250000,
-  "mode": "reviewer trial option (1): parent on the stronger model, evidence in subagents, parent reissued at 250k",
-  "basis": "Dinis, ~14:14 UTC 11 Dec, item 11 b ('yes to a, b and d'; b 'kinda, what about running this sub agents inside the parent reviewer session (which should run on a more expensive model ...) ... or maybe having separate sessions (who are running on a lower model) who can then be reissued more often'), verbatim in Site__Agent__Licence-to-Operate 41549c7; cl-1.maestro gen 2 chose option 1 and the 250k mark at 14:16 UTC 11 Dec as covered by that yes (exception to the 11 Dec 600k floor)",
-  "handover_file": "restart.md",
-  "successor_started_by": "cl-1.maestro"
+  "mark": null,
+  "recycle_by": null,
+  "mode": "compact",
+  "rule": "none: compact and reload, no recycle at a mark; Site__Agent__Maestro CLAUDE.md line 27 (Dinis, 9 Dec 2026 ~15:27 UTC, b.maestro gen 14's session session_01Kw9UwFF68a65ZgYuy11P3x): 'the Licence to Operate issuer and its reviewers ... do not recycle at their mark: they compact and reload (hook or by hand), keeping restart.md's top block current' (read at source by gen 9, 17:32Z 15 Dec); applied by cl-1.maestro 2026-12-15T17:33Z, replacing the 250k reviewer-trial mark (11 Dec)",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh (kept by infra); it finds this area by the session in setup.json",
+  "after_compaction": "date -u; reread restart.md top block, now.md tail, setup.json, role.md; record the compaction in now.md with tokens",
+  "handover_file": "restart.md (top block kept current)",
+  "successor_started_by": "cl-1.maestro, only for a broken session or on Dinis's word"
  },
  "licence": {
   "file": "",
   "commit": "",
   "state": "none issued; account A licences wait on account C ABP and security reviews (cl-1.licence-to-operate)"
  },
- "updated_at": "2026-12-14T15:17Z",
+ "updated_at": "2026-12-15T17:32Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
