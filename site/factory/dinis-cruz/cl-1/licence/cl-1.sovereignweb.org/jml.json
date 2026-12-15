@@ -60,7 +60,8 @@
    "id": "SO6",
    "blocking": false,
    "owner": "cl-1.maestro",
-   "what": "Confirm the type home (interim docs/keeper/ in the site repository); a later move is a mover review."
+   "what": "Confirm the type home (interim docs/keeper/ in the site repository); a later move is a mover review.",
+   "met": "cl-1.maestro 2026-12-15T17:40:06Z: interim home docs/keeper/cl-1.sovereignweb.org/ in Site__SovereignWeb__Org confirmed; a role home for site keepers is with Dinis"
   }
  ],
  "result": "conditions (SO1, SO2 blocking)",
