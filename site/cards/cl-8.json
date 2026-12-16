@@ -1,7 +1,7 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-12T19:28Z",
- "ledger_licences": 0,
+ "built_at": "2026-12-16T15:51Z",
+ "ledger_licences": 1,
  "sweep_summary": {
   "agent_repo": {
    "named": 37,
@@ -286,7 +286,7 @@
   },
   {
    "agent": "cl-8.programme.dev@dinis",
-   "generation": 1,
+   "generation": 2,
    "agent_repo": "named",
    "cell_repo": "named",
    "delivery_repo": "missing",
@@ -2268,8 +2268,8 @@
   {
    "schema": "agent.card/0.1",
    "agent": "cl-8.programme.dev@dinis",
-   "generation": 1,
-   "session": "session_015gaHddYgPjLynyU1ku7kua",
+   "generation": 2,
+   "session": "session_015gaHddHUbfHu4KVvq89kfC",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Dev",
     "area": "site/factory/dinis-cruz/cl-8/programme-dev"
@@ -2291,7 +2291,7 @@
    },
    "licence": {
     "ledger_state": "none issued",
-    "jml_review": "pass"
+    "jml_review": "conditions"
    },
    "abp": {
     "may_change": [
@@ -2312,7 +2312,7 @@
     "recycle": true,
     "cost_line": true,
     "cell_map": true,
-    "compact_hook": false,
+    "compact_hook": true,
     "files": {
      "setup.json": true,
      "agent.json": true,
@@ -2322,8 +2322,7 @@
     }
    },
    "gaps": [
-    "repositories.delivery not stated",
-    "no compact hook at the root"
+    "repositories.delivery not stated"
    ]
   },
   {
