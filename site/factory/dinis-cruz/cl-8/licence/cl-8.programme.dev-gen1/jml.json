@@ -88,6 +88,33 @@
     "The issuer also wants cl-8.security's view on this lane; that is not a JML condition."
    ],
    "conditions": []
+  },
+  {
+   "kind": "mover: review lane widened to all health sites",
+   "checked_at": "2026-12-16T02:48Z",
+   "checked_commit": "SovereignWebsite/Site__Agent__Dev dev a4bd9f2 (setup.json repositories.review, review_lane basis_all_health and conductors, role.md); verifies against site/keys/cl-8.programme.dev.json",
+   "basis_read_at_source": "Dinis Cruz, 2026-12-16T02:46:00Z, cl-8.health.conductor's session session_015gaHdaLJvJANmZJqrkDf5m, event 6afa560c-f7ed-4048-9cd9-34e026942254 (web client): \"yes, use programme.dev and security as reviewers for all health sites\"",
+   "result": "pass",
+   "ledger_scope_add": {
+    "repositories": [
+     "SovereignWebsite/Site__Health* (every health site) and SovereignWebsite/Site__Template__Health-Check, read by clone only; no push, merge or signing"
+    ],
+    "cells": [
+     "the health cell (cl-8.health.conductor), as code reviewer, beside the My Knee Score cell"
+    ]
+   },
+   "conditions": [
+    {
+     "id": "J1",
+     "what": "setup.json repositories.review: list the health repositories by name as well as the pattern, so the ledger scope and a CI check can match them exactly.",
+     "owner": "cl-8.programme.dev gen 1",
+     "blocks_licence": false
+    }
+   ],
+   "notes": [
+    "Dinis's word was given in cl-8.health.conductor's session, not the agent's own or the account maestro's (the 12 Dec rule, event 0c683d0a, names the maestro's session). Read at source and plainly his; whether it counts as R1 is the issuer's call.",
+    "setup.json budget now reads 'no cap'; the cost view is cl-8.accountant's."
+   ]
   }
  ]
 }
