@@ -59,5 +59,36 @@
   "checked_at": "2026-12-10T19:02Z",
   "checked_commit": "Site__Agent__Security dev b59cd4e",
   "result": "pass"
- }
+ },
+ "amendments": [
+  {
+   "kind": "mover: lane widened (Semgrep scan and signed attestation for Site__Health__MyKneeScore, in place of cl-1.security.semgrep)",
+   "checked_at": "2026-12-16T02:18Z",
+   "checked_commit": "SovereignWebsite/Site__Agent__Security dev 5a81e89 (setup.json lane_additions: lane, basis, tools, repository and access, attestations kept, signing key, licence); signature verifies against site/keys/cl-8.security-6.json",
+   "basis_read_at_source": "Dinis Cruz, 2026-12-16T02:12:43Z, cl-8.maestro gen 15's session, event 6bd4a846-f566-4602-a5e2-5db266a6474c: \"yes, use programme.dev and security as reviewers for My Knee Score\" (R1 in the maestro's session allowed by Dinis's rule of 12 Dec, event 0c683d0a)",
+   "result": "pass",
+   "ledger_scope_add": {
+    "repositories": [
+     "SovereignWebsite/Site__Health__MyKneeScore (read by clone only; no push, merge or commit signing)",
+     "SovereignWebsite/Site__Platform__Semgrep (read by clone only)"
+    ],
+    "cells": [
+     "the My Knee Score cell (cl-8.omkneehealth.conductor; keeper cl-8.omkneehealth.mykneescore), as Semgrep reviewer"
+    ],
+    "signing": "attestations only, with its own key cl-8.security-6 (sha256:a9760ab23cf24167), namespace semgrep-attestation; records in its home area attestations/Site__Health__MyKneeScore/",
+    "tools": "Semgrep open source, metrics off, no login; source only, never runs the keeper's code; no paid tool, no credential"
+   },
+   "conditions": [
+    {
+     "id": "J1",
+     "what": "lane_additions 'added' reads 02:20Z, after the commit (02:18:17Z): take times from date -u.",
+     "owner": "cl-8.security gen 6",
+     "blocks_licence": false
+    }
+   ],
+   "notes": [
+    "Its own rule: no attestation is signed until this re-check is recorded (it is, at this commit) and the issuer amends the licence."
+   ]
+  }
+ ]
 }
