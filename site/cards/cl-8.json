@@ -1,20 +1,20 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-16T15:53Z",
+ "built_at": "2026-12-16T15:55Z",
  "ledger_licences": 1,
  "sweep_summary": {
   "agent_repo": {
-   "named": 37,
+   "named": 38,
    "none": 1,
    "missing": 0
   },
   "cell_repo": {
    "named": 18,
    "none": 12,
-   "missing": 8
+   "missing": 9
   },
   "delivery_repo": {
-   "named": 22,
+   "named": 23,
    "none": 11,
    "missing": 5
   }
@@ -323,6 +323,14 @@
    "cell_repo": "missing",
    "delivery_repo": "named",
    "stated": "agent/cell/delivery"
+  },
+  {
+   "agent": "cl-8.services.regions@dinis",
+   "generation": 1,
+   "agent_repo": "named",
+   "cell_repo": "missing",
+   "delivery_repo": "named",
+   "stated": "aliases: agent_type, where_i_work"
   }
  ],
  "cards": [
@@ -2565,6 +2573,68 @@
    },
    "gaps": [
     "repositories.cell not stated",
+    "no cost line"
+   ]
+  },
+  {
+   "schema": "agent.card/0.1",
+   "agent": "cl-8.services.regions@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_015gaHdduM7aTVGjRMYP8rNw",
+   "home": {
+    "repo": "SovereignWebsite/Site__Agent__Regions",
+    "area": "site/factory/dinis-cruz/cl-8/services/regions"
+   },
+   "repositories": {
+    "agent": {
+     "state": "named",
+     "repo": "SovereignWebsite/Site__Agent__Regions"
+    },
+    "cell": {
+     "state": "missing",
+     "repo": ""
+    },
+    "delivery": {
+     "state": "named",
+     "repo": "SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region"
+    },
+    "source": "aliases: agent_type, where_i_work"
+   },
+   "licence": {
+    "ledger_state": "none issued",
+    "jml_review": "conditions"
+   },
+   "abp": {
+    "may_change": [
+     "site/**",
+     "docs/**",
+     "README.md"
+    ],
+    "needs_owner_yes": [
+     "site/policy/**",
+     ".github/**",
+     "site/CNAME",
+     "CLAUDE.md"
+    ]
+   },
+   "has": {
+    "parent": true,
+    "lane": true,
+    "recycle": false,
+    "cost_line": false,
+    "cell_map": false,
+    "compact_hook": true,
+    "files": {
+     "setup.json": true,
+     "agent.json": true,
+     "now.md": true,
+     "role.md": true,
+     "restart.md": true
+    }
+   },
+   "gaps": [
+    "repositories.cell not stated",
+    "no recycle rule",
     "no cost line"
    ]
   }
