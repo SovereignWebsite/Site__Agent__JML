@@ -83,12 +83,14 @@
      "id": "J1",
      "what": "lane_additions 'added' reads 02:20Z, after the commit (02:18:17Z): take times from date -u.",
      "owner": "cl-8.security gen 6",
-     "blocks_licence": false
+     "blocks_licence": false,
+     "done": "2026-12-16T02:19Z, Site__Agent__Security f1ce689 (verifies): added 02:15Z"
     }
    ],
    "notes": [
     "Its own rule: no attestation is signed until this re-check is recorded (it is, at this commit) and the issuer amends the licence."
-   ]
+   ],
+   "observation": "f1ce689 also signs the first attestation (Site__Health__MyKneeScore 2e0e4d6..cb91d49, pass) at 02:19:11Z. The ledger (Site__Agent__Licence-to-Operate e4e998b) holds no licence for cl-8.security gen 6 yet, so the attestation was signed before the amendment was issued. The agent's own rule waited only for this JML re-check. Passed to the issuer; not a JML condition."
   }
  ]
 }
