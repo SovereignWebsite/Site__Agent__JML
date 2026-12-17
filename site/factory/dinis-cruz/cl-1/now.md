@@ -154,3 +154,4 @@
 - 2026-12-17 11:36 UTC: re-checks pass: cl-1.services.riskmandate.outreach at f4b71d6 (RO1 to RO3 met) and cl-1.services.riskmandate.editor at 64a2213 (RE1 to RE3 met; RE4 open until the workplace exists). All signatures verified; hashes in each jml.json follow_up.
 - 2026-12-17 11:37 UTC: cl-1.services.riskmandate.journalist gen 1 joiner at 7bc9777 (narrow, inline): pass at first pass; RJ1 basis.seen, RJ2 title 🟡🙋 while waiting on Dinis, not blocking. Key f55edf5 and four area commits verified.
 - 2026-12-17 11:38 UTC: cl-1.services.riskmandate.dev re-check at 01547e7: pass (RD1 to RD4 met; RD5 open until the workplace exists; signatures verified). Its 8808509 had emptied agent.json and now.md (script bug), restored in 48eb42c.
+- 2026-12-17 11:47 UTC: cl-1.services.riskmandate.editor RE4 met: F-0044 workplace exists (21ed4d5); key copy a108c82 identical and signed; 60d0dd2 signed; area 5941dae 30 PASS. New hashes in its jml.json.
