@@ -1,6 +1,6 @@
 {
  "schema": "agent.cards/0.1",
- "built_at": "2026-12-16T19:58Z",
+ "built_at": "2026-12-19T15:40Z",
  "ledger_licences": 1,
  "sweep_summary": {
   "agent_repo": {
@@ -286,7 +286,7 @@
   },
   {
    "agent": "cl-8.programme.dev@dinis",
-   "generation": 3,
+   "generation": 4,
    "agent_repo": "named",
    "cell_repo": "named",
    "delivery_repo": "missing",
@@ -2276,8 +2276,8 @@
   {
    "schema": "agent.card/0.1",
    "agent": "cl-8.programme.dev@dinis",
-   "generation": 3,
-   "session": "session_015gaHdargXrjD9amgzZ3nkr",
+   "generation": 4,
+   "session": "session_015gaHddHsukBVPeUJ7zoBQx",
    "home": {
     "repo": "SovereignWebsite/Site__Agent__Dev",
     "area": "site/factory/dinis-cruz/cl-8/programme-dev"
