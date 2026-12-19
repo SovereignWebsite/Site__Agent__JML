@@ -77,3 +77,4 @@
 - 2026-12-19 11:58 UTC: T-059 JML reviews: cl-3.send.conductor gen 1 conditions (J1 blocking: role.md Wrong session and R16 lines; J2 title 🟢); 9 commits verify. cl-3.send.pm gen 1 conditions (J1 area not pushed yet; J2 its licence follows its parent's); key 32f9b64 verifies. Records in my area, not the agents' homes (I commit only here). Context about 520k; compacting, not recycling.
 - 2026-12-19 12:00 UTC: cl-3.send.conductor gen 1 JML review pass after Site__Agent__Conductor 0f44721 (J1). J2 title held: cl-3.licence-to-operate gen 2 told it to keep 🟣 until licensed, against CLAUDE.md and 2.3; raised with it and cl-3.maestro.
 - 2026-12-19 12:01 UTC: cl-3.licence-to-operate gen 2 confirmed the CLAUDE.md 🟣 rule to cl-3.send.conductor and cl-3.send.pm (its error); conflict closed.
+- 2026-12-19 12:03 UTC: cl-3.maestro gen 13: 🟡 🙋 while R1 waits on Dinis; CLAUDE.md over license-to-operate.md's 'stays 🟣'. Standard 0.35, 2.3 says so; send.conductor J2 wording updated.
