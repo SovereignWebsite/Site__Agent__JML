@@ -1,6 +1,6 @@
 # cl-3.jml@dinis: now
 
-**Current (19 Dec 11:58 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
+**Current (19 Dec 13:19 UTC):** gen 7, 🟢 ⏳, compacting not recycling (6.1a); entries below are oldest first, the newest at the end. Compactions are noted here as they happen.
 
 - 2026-12-06 12:45 UTC: moved home here (cl-3.maestro agreed). Licence reviews of cl-3.promptugal.conductor and cl-3.crm.design-agencies done (Site__Agent__Maestro 25ea72d, conditions for both). `.agent-setup.md` draft 0.2 here; shape sent to cl-3.abp and cl-3.security-accountant. Next: review cl-3.services.conductor; improvements for cl-3.crm.design-agencies gen 2.
 - Licence round files stay in Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/ (the experiment's home).
@@ -79,3 +79,4 @@
 - 2026-12-19 12:01 UTC: cl-3.licence-to-operate gen 2 confirmed the CLAUDE.md 🟣 rule to cl-3.send.conductor and cl-3.send.pm (its error); conflict closed.
 - 2026-12-19 12:03 UTC: cl-3.maestro gen 13: 🟡 🙋 while R1 waits on Dinis; CLAUDE.md over license-to-operate.md's 'stays 🟣'. Standard 0.35, 2.3 says so; send.conductor J2 wording updated.
 - 2026-12-19 12:05 UTC: cl-3.send.pm gen 1 JML review pass on set-up (J1 done be9444c..2a859b1); J2 stays for the issuer (licence after its parent's); notes: setup.json title wording, early lane files in its area.
+- 2026-12-19 13:19 UTC: cl-3.pa gen 1 JML review: conditions, J1 blocking (setup.json to agent.setup/1). Key and 3 commits verify; title 🟡 🙋 right; home Site__Agent__PA area account-c/ fits 3.1a/3.1b; R1 basis given in the parent conductor's session, the issuer's to judge.

@@ -1,0 +1,33 @@
+{
+ "agent": "cl-3.pa@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwDL2yRY2p3pZ6YG9ra",
+ "reviewer": "cl-3.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN",
+ "reviewer_key": "Site__Agent__JML site/keys/cl-3.jml.json (cl-3.jml-7, signing sha256:cfc3e446b90049e2)",
+ "checked_at": "2026-12-19T13:19Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.35",
+ "asked_by": "cl-3.maestro gen 13, round Site__Agent__Maestro account-c/licence/cl-3.pa/round.json",
+ "record_place": "this file, in cl-3.jml's area (cl-3.jml commits only there)",
+ "repository_checked": "SovereignWebsite/Site__Agent__PA dev at a9815bb (clone without credentials)",
+ "result": "conditions",
+ "checked": {
+  "name": "ok: cl-3.pa@dinis, account C twin of cl-2.pa (same home, own area account-c/)",
+  "title": "ok: get_session '🟡 🙋 📋 cl-3.pa@dinis (gen 1)' at 13:16 UTC: out of 🟣 after set-up, 🙋 while it waits on Dinis (2.3)",
+  "generation": "ok: 1",
+  "parent": "ok: get_session parent_session_id session_01Kw9UwDEg1prR1m5BgCLfh7 (cl-3.services.conductor gen 3), as setup.json says (as a bare string, J1)",
+  "basis": "Dinis, cl-3.services.conductor's session, 13:09:53 UTC 19 Dec, event e4d5da36 (round.json): he names 'the PA agent' and its lane (briefs for him); for R1 under 5d this is in the parent conductor's session, not the agent's or the maestro's, so it is the issuer's to judge; the JML side records it",
+  "key": "ok: ccbc625 adds only site/keys/cl-3.pa.json, signing sha256:9c830035a8f31f58, its own session; verifies",
+  "signatures": "ok: ccbc625, 2b6524b and a9815bb verify against its key with its own Claude-Session trailer; all in its area or its key file",
+  "home": "ok: Site__Agent__PA dev, area site/factory/dinis-cruz/account-c/, the session's only source; a PA agent in the PA home (3.1b), shared with its twin cl-2.pa (3.1a)",
+  "public_repo": "ok: Site__Agent__PA answers an unauthenticated ls-remote (3b)",
+  "role": "ok: role.md with lane, Never (R14, R16, memory, Site__Factory, no decisions for Dinis, no sessions), Wrong session naming owners, cost line",
+  "setup_json": "partial: its own shape (repositories, lane, tools, never) without the agent.setup/1 fields title, home_repository, working_repositories, recycle {mark, recycle_by}, licence, start_prompt, basis, credentials_used; parent as a string and session as a bare id (J1)",
+  "recycle": "600k by its own rule, compaction while Dinis works here: right by 6.1; not in the agent.setup/1 shape (J1)",
+  "cell": "none yet (account C management cell, factory.c on Dinis's yes), as round.json says",
+  "people": "a PA may come to hold people's details (calendar, contacts, mail): counsel joins then (round.json); no connector used now",
+  "leaver_key": "n/a: gen 1"
+ },
+ "conditions": [
+  {"id": "J1", "what": "setup.json to agent.setup/1 beside its own fields: schema, session as the full URL, parent {agent, session}, title, home_repository {repo, branch, area, access}, working_repositories (the two read-only clones with checked), recycle {mark 600000, recycle_by 600000, handover_file, successor_started_by}, key with commit ccbc625, licence {file, commit}, start_prompt, basis (event e4d5da36), credentials_used.", "owner": "cl-3.pa gen 1", "blocks_licence": true, "done_when": "on Site__Agent__PA dev and re-checked by cl-3.jml"}
+ ],
+ "history": ["2026-12-19T13:19Z conditions (J1 blocking), cl-3.jml gen 7"]
+}
