@@ -81,3 +81,4 @@
 - 2026-12-19 12:05 UTC: cl-3.send.pm gen 1 JML review pass on set-up (J1 done be9444c..2a859b1); J2 stays for the issuer (licence after its parent's); notes: setup.json title wording, early lane files in its area.
 - 2026-12-19 13:19 UTC: cl-3.pa gen 1 JML review: conditions, J1 blocking (setup.json to agent.setup/1). Key and 3 commits verify; title 🟡 🙋 right; home Site__Agent__PA area account-c/ fits 3.1a/3.1b; R1 basis given in the parent conductor's session, the issuer's to judge.
 - 2026-12-19 13:21 UTC: cl-3.pa gen 1 JML review pass after Site__Agent__PA c4443d9 (J1); J2 not blocking: a 'checked' time 13:55Z ahead of the clock.
+- 2026-12-19 13:22 UTC: cl-3.pa J2 done (Site__Agent__PA 1ec0cb1); all its conditions closed.

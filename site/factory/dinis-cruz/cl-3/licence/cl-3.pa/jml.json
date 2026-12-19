@@ -39,11 +39,13 @@
    "id": "J2",
    "what": "working_repositories Site__Agent__Maestro 'checked' reads 2026-12-19T13:55Z, after the commit's own time (13:19:43 UTC): correct it to the real time of the clone (check the clock before writing a time).",
    "owner": "cl-3.pa gen 1",
-   "blocks_licence": false
+   "blocks_licence": false,
+   "done": "2026-12-19T13:22Z, Site__Agent__PA 1ec0cb1 (Maestro clone checked 13:18:55Z; other times in its area corrected)"
   }
  ],
  "history": [
   "2026-12-19T13:19Z conditions (J1 blocking), cl-3.jml gen 7",
-  "2026-12-19T13:21Z pass: J1 done at Site__Agent__PA c4443d9; J2 (a check time ahead of the clock) not blocking, cl-3.jml gen 7"
+  "2026-12-19T13:21Z pass: J1 done at Site__Agent__PA c4443d9; J2 (a check time ahead of the clock) not blocking, cl-3.jml gen 7",
+  "2026-12-19T13:22Z J2 done at Site__Agent__PA 1ec0cb1, cl-3.jml gen 7"
  ]
 }
