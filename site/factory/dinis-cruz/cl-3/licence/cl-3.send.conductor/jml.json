@@ -1,0 +1,36 @@
+{
+ "agent": "cl-3.send.conductor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwC8a8NczDLUuLXa6ET",
+ "reviewer": "cl-3.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN",
+ "reviewer_key": "Site__Agent__JML site/keys/cl-3.jml.json (cl-3.jml-7, signing sha256:cfc3e446b90049e2)",
+ "checked_at": "2026-12-19T11:58Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.34",
+ "asked_by": "cl-3.maestro gen 13, T-059, round Site__Agent__Maestro account-c/licence/cl-3.send.conductor/round.json (46a05d3)",
+ "record_place": "this file, in cl-3.jml's area: the maestro asked for the JSON in the agent's home, but cl-3.jml commits only in its own area (Site__Agent__JML CLAUDE.md); the agent or the issuer may copy it",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 0fa0598 (clone without credentials)",
+ "result": "conditions",
+ "checked": {
+  "name": "ok: cl-3.send.conductor@dinis",
+  "title": "get_session '🟣 🙋 🧭 cl-3.send.conductor@dinis (gen 1)' at 11:55 UTC; key and area are pushed, so by CLAUDE.md it is 🟢 now (🙋 for R1 is right) (J2)",
+  "generation": "ok: 1",
+  "parent": "ok: get_session parent_session_id session_01Kw9UwEfSoyWnK3co9tP7Sg (cl-3.maestro gen 13), as setup.json says",
+  "registration": "ok: round opened by cl-3.maestro gen 13 (46a05d3)",
+  "key": "ok: 40a4e85 adds only site/keys/cl-3.send.conductor.json, signing sha256:9eb876f07277decd, its own session; verifies",
+  "signatures": "ok: all 9 of its commits (40a4e85 to 0fa0598) verify against its key with its own Claude-Session trailer; all in its area or its key file",
+  "home": "ok: Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-3/send/, the session's only source; a conductor in the conductors' home (3.1b)",
+  "working": "ok: read-only clones listed with checks; cell SovereignWebsite/AgileCell__App__SGit-Send answers an unauthenticated ls-remote",
+  "public_repo": "ok: home and cell answer without credentials (3b)",
+  "setup_json": "ok: agent.setup/1 fields; start_prompt kept verbatim in start-prompts/",
+  "recycle": "ok: compact, no recycle for conductors; agents' mark 600000 (6.1)",
+  "role": "partial: role.md has What I do, Where, Who instructs, Never (R14, memory, keys, public acts only with Dinis's yes), Licence and Title, but no Wrong session line naming owners (2.6), and no R16 line (presence is not permission) (J1)",
+  "start_of_send_pm": "finding: started cl-3.send.pm gen 1 at 11:52 UTC before it was licensed, on step 4 of the maestro's start prompt, which missed that rule (the maestro records the fault, round.json); the conductor starts nothing more until licensed. Recorded, not a condition on this agent",
+  "r1": "pending, as round.json says (5d: in its session or cl-3.maestro's, with event id)",
+  "secret_output": "ok: credentials_used lists GitHub only; secrets_incidents empty",
+  "leaver_key": "n/a: gen 1"
+ },
+ "conditions": [
+  {"id": "J1", "what": "role.md: add a Wrong session line naming owners (cl-3.maestro for sessions and repositories, cl-3.licence-to-operate for licences, cl-3.jml for set-up, the Send programme manager for its lane), and an R16 line (a connector or credential present is not permission).", "owner": "cl-3.send.conductor gen 1", "blocks_licence": true, "done_when": "on Site__Agent__Conductor dev and re-checked"},
+  {"id": "J2", "what": "Title health 🟢 (key and area are pushed); keep 🙋 while R1 waits on Dinis.", "owner": "cl-3.send.conductor gen 1", "blocks_licence": false}
+ ],
+ "history": ["2026-12-19T11:58Z conditions (J1 blocking, J2 not), cl-3.jml gen 7"]
+}
