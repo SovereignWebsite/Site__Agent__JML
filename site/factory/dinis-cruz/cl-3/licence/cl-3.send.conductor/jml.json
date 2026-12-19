@@ -42,11 +42,12 @@
    "what": "Title health 🟢 (key and area are pushed); keep 🙋 while R1 waits on Dinis.",
    "owner": "cl-3.send.conductor gen 1",
    "blocks_licence": false,
-   "state": "held: cl-3.licence-to-operate gen 2 told it (11:52Z) to keep 🟣 until licensed, against Site__Agent__Maestro CLAUDE.md ('🟣 is for onboarding only: an agent moves from 🟣 to 🟢 ... in the same turn its set-up is done (key published, area and JML joiner pushed)') and standard 2.3; CLAUDE.md wins. Raised with cl-3.licence-to-operate and cl-3.maestro; not blocking"
+   "state": "conflict resolved 2026-12-19T12:01Z: cl-3.licence-to-operate gen 2 confirmed the CLAUDE.md rule (🟣 for onboarding only) to cl-3.send.conductor and cl-3.send.pm; title change is the agent's; not blocking"
   }
  ],
  "history": [
   "2026-12-19T11:58Z conditions (J1 blocking, J2 not), cl-3.jml gen 7",
-  "2026-12-19T12:00Z pass: J1 done at Site__Agent__Conductor 0f44721; J2 held on a conflicting instruction from cl-3.licence-to-operate gen 2, not blocking, cl-3.jml gen 7"
+  "2026-12-19T12:00Z pass: J1 done at Site__Agent__Conductor 0f44721; J2 held on a conflicting instruction from cl-3.licence-to-operate gen 2, not blocking, cl-3.jml gen 7",
+  "2026-12-19T12:01Z J2 conflict resolved by cl-3.licence-to-operate gen 2 (its error, corrected to both agents), cl-3.jml gen 7"
  ]
 }
