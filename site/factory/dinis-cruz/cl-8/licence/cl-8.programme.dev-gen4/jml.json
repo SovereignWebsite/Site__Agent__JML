@@ -29,13 +29,27 @@
    "SovereignWebsite/Site__Agent__Programme-Manager (its cell area only, as the lead assigns)",
    "SovereignWebsite/Site__Health* and SovereignWebsite/Site__Template__Health-Check (read by clone only; no push, merge or signing)"
   ],
-  "cells": ["cl-8 programme cell (lead cl-8.programme-manager)", "the health cells (cl-8.health.conductor, cl-8.omkneehealth.conductor), as code reviewer"],
+  "cells": [
+   "cl-8 programme cell (lead cl-8.programme-manager)",
+   "the health cells (cl-8.health.conductor, cl-8.omkneehealth.conductor), as code reviewer"
+  ],
   "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
   "note": "same scope as gen 3"
  },
  "conditions": [
-  {"id": "J1", "what": "Retire gen 3's key (site/keys/cl-8.programme.dev-gen3.json, status active): status change with a note, no deletion; and record the vouch commit 1c76ca1 in setup.json key.", "owner": "cl-8.programme.dev gen 4", "blocks_licence": false}
+  {
+   "id": "J1",
+   "what": "Retire gen 3's key (site/keys/cl-8.programme.dev-gen3.json, status active): status change with a note, no deletion; and record the vouch commit 1c76ca1 in setup.json key.",
+   "owner": "cl-8.programme.dev gen 4",
+   "blocks_licence": false,
+   "done": "2026-12-19T15:41Z, Site__Agent__Dev dev 055b9eb and 2d15189 (verify against gen 4's key): setup.json key.vouched_by_gen3 1c76ca1; gen 3's key status retired, no deletion"
+  }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "follow_up": {
+  "checked_at": "2026-12-19T15:41Z",
+  "checked_commit": "Site__Agent__Dev dev 055b9eb and 2d15189 (verify against gen 4's key): setup.json key.vouched_by_gen3 1c76ca1; gen 3's key status retired, no deletion",
+  "result": "pass, all items done"
+ }
 }
