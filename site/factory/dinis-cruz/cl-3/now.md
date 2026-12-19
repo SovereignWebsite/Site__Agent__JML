@@ -78,3 +78,4 @@
 - 2026-12-19 12:00 UTC: cl-3.send.conductor gen 1 JML review pass after Site__Agent__Conductor 0f44721 (J1). J2 title held: cl-3.licence-to-operate gen 2 told it to keep 🟣 until licensed, against CLAUDE.md and 2.3; raised with it and cl-3.maestro.
 - 2026-12-19 12:01 UTC: cl-3.licence-to-operate gen 2 confirmed the CLAUDE.md 🟣 rule to cl-3.send.conductor and cl-3.send.pm (its error); conflict closed.
 - 2026-12-19 12:03 UTC: cl-3.maestro gen 13: 🟡 🙋 while R1 waits on Dinis; CLAUDE.md over license-to-operate.md's 'stays 🟣'. Standard 0.35, 2.3 says so; send.conductor J2 wording updated.
+- 2026-12-19 12:05 UTC: cl-3.send.pm gen 1 JML review pass on set-up (J1 done be9444c..2a859b1); J2 stays for the issuer (licence after its parent's); notes: setup.json title wording, early lane files in its area.

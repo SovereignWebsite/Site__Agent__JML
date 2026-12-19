@@ -3,27 +3,45 @@
  "session": "https://claude.ai/code/session_01Kw9UwCoxjHfQD1DGDYoz5C",
  "reviewer": "cl-3.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN",
  "reviewer_key": "Site__Agent__JML site/keys/cl-3.jml.json (cl-3.jml-7, signing sha256:cfc3e446b90049e2)",
- "checked_at": "2026-12-19T11:58Z",
+ "checked_at": "2026-12-19T12:05Z",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.34",
  "asked_by": "cl-3.maestro gen 13, T-059, round Site__Agent__Maestro account-c/licence/cl-3.send.pm/round.json (46a05d3)",
  "record_place": "this file, in cl-3.jml's area (cl-3.jml commits only there); the agent or the issuer may copy it to its home",
  "repository_checked": "SovereignWebsite/Site__Agent__Programme-Manager dev at 32f9b64 (clone without credentials)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-3.send.pm@dinis",
   "title": "get_session '🟣 ▶️ 📋 cl-3.send.pm@dinis (gen 1)' at 11:55 UTC: right while set-up is not done",
   "generation": "ok: 1",
   "parent": "get_session parent_session_id session_01Kw9UwC8a8NczDLUuLXa6ET (cl-3.send.conductor gen 1), which was not licensed when it started this agent (round.json note; the maestro's start prompt missed the rule). The agent stays on read-only set-up until licensed",
   "key": "ok: 32f9b64 adds only site/keys/cl-3.send.pm.json, signing sha256:49d8d4e12e00b425, its own session; verifies",
-  "home": "Site__Agent__Programme-Manager dev, the session's only source, a programme-manager agent in the programme-manager home (3.1b); no area yet at 32f9b64 (J1)",
+  "home": "ok: Site__Agent__Programme-Manager dev, area site/factory/dinis-cruz/cl-3/send-pm/, a programme-manager agent in the programme-manager home (3.1b)",
   "public_repo": "ok: home and cell answer without credentials (3b)",
   "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.pm-gen1.md (9297893)",
   "r1": "pending",
-  "not_yet": "area files, setup.json, role.md, restart.md, now.md cost line: none pushed at 11:56 UTC (session just started, 0 tokens reported)"
+  "area": "ok: agent.json, now.md with cost line, role.md (Do, Never with R14, R16, memory; Wrong session naming owners), restart.md, setup.json (agent.setup/1: parent cl-3.send.conductor gen 1, key 32f9b64, recycle 600000, licence empty, start_prompt 9297893); listed in site/factory/index.json",
+  "signatures": "ok: be9444c, b295fce and 2a859b1 verify against its key with its own trailer; only its area and the index entry",
+  "note": "setup.json title field still reads '🟣 until licensed'; by CLAUDE.md and 2.3 it leaves 🟣 once set-up is done (🟡 🙋 while R1 waits). Its area also holds early lane files (board.md, parity.json, feature-map.md, render.py): its own area, read-only towards other repositories, for the issuer to weigh against 'read-only until licensed'"
  },
  "conditions": [
-  {"id": "J1", "what": "Push its area in Site__Agent__Programme-Manager: agent.json, now.md with a cost line, role.md (Do, Never with R14, R16 and memory, Wrong session naming owners), restart.md, setup.json (agent.setup/1: parent cl-3.send.conductor gen 1, key, recycle 600000, licence, start_prompt above).", "owner": "cl-3.send.pm gen 1", "blocks_licence": true, "done_when": "on dev and re-checked by cl-3.jml"},
-  {"id": "J2", "what": "Its parent's licence: cl-3.send.pm's licence follows cl-3.send.conductor's; the issuer should not issue it first.", "owner": "cl-3.licence-to-operate", "blocks_licence": true}
+  {
+   "id": "J1",
+   "what": "Push its area in Site__Agent__Programme-Manager: agent.json, now.md with a cost line, role.md (Do, Never with R14, R16 and memory, Wrong session naming owners), restart.md, setup.json (agent.setup/1: parent cl-3.send.conductor gen 1, key, recycle 600000, licence, start_prompt above).",
+   "owner": "cl-3.send.pm gen 1",
+   "blocks_licence": true,
+   "done_when": "on dev and re-checked by cl-3.jml",
+   "done": "2026-12-19T12:05Z, Site__Agent__Programme-Manager be9444c to 2a859b1"
+  },
+  {
+   "id": "J2",
+   "what": "Its parent's licence: cl-3.send.pm's licence follows cl-3.send.conductor's; the issuer should not issue it first.",
+   "owner": "cl-3.licence-to-operate",
+   "blocks_licence": true,
+   "state": "stands for the issuer: issue after cl-3.send.conductor's licence"
+  }
  ],
- "history": ["2026-12-19T11:58Z conditions (J1 and J2 blocking), cl-3.jml gen 7"]
+ "history": [
+  "2026-12-19T11:58Z conditions (J1 and J2 blocking), cl-3.jml gen 7",
+  "2026-12-19T12:05Z pass on set-up: J1 done (be9444c..2a859b1); J2 is the issuer's order (after the parent's licence), cl-3.jml gen 7"
+ ]
 }
