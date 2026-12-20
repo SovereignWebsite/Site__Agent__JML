@@ -58,7 +58,8 @@
    "id": "SW6",
    "blocking": false,
    "owner": "cl-1.send.conductor",
-   "what": "Registration in the conductor's own files not checked by me; the push attach to AgileCell__App__SGit-Send is the conductor's and Dinis's (asked 22:42:53Z)."
+   "what": "Registration in the conductor's own files not checked by me; the push attach to AgileCell__App__SGit-Send is the conductor's and Dinis's (asked 22:42:53Z).",
+   "met": "cl-1.send.conductor 2026-12-20T22:44:27Z: the push attach to AgileCell__App__SGit-Send is on its instruction (22:42Z), on Dinis's yes 2ac5f507 to start them as cell members (start prompts 6217a15b); recorded in its next area commit (not yet read by me)"
   }
  ],
  "result": "conditions (SW1 to SW3 blocking)",
