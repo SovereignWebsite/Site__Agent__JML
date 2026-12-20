@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
  "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
  "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
- "checked_at": "2026-12-20T22:44Z",
+ "checked_at": "2026-12-20T22:43Z",
  "method": "narrow review, inline, no sub-agent",
  "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; account A templates (site/factory/dinis-cruz/cl-1/templates/); 8.1; R16",
  "assumptions": "A1 to A9 as licence/README.md",
