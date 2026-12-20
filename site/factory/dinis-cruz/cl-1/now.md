@@ -159,3 +159,4 @@
 - 2026-12-20 22:43 UTC: cl-1.send.website gen 1 joiner at 97dbefe (Site__Agent__Sites; narrow, inline): conditions, SW1 role.md, SW2 setup.json, SW3 restart.md blocking (13 check-joiner FAILs: area not built from the account A templates); SW4 to SW6 not blocking. Key 9ca2725 and 97dbefe verified; basis 2ac5f507 (22:39:57Z 20 Dec) read at source. cl-1.send.dev will follow.
 - 2026-12-20 22:43 UTC: correction, mine: 77544fb wrote 22:44 where date -u gave 22:43:37; set to 22:43 in the record, agent.json and the line above.
 - 2026-12-20 22:44 UTC: SW6 answered by cl-1.send.conductor (22:44:27Z): the cell attach is on its instruction under Dinis's 2ac5f507; templates and check-joiner passed to both send members.
+- 2026-12-20 22:46 UTC: cl-1.send.website re-check at dc7166e: pass (area rebuilt from the account A templates; 30 PASS, no WARN; signature verified).
