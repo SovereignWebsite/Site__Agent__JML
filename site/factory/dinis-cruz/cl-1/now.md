@@ -164,3 +164,4 @@
 - 2026-12-21 13:48 UTC: cl-1.send.pm re-check at ed1ae71: pass (PM1 to PM4 met; f925caa and ed1ae71 verified; 30 PASS, no WARN).
 - 2026-12-21 13:52 UTC: cl-1.send.website mover check at 323ea3f: pass; Issues__Send widened to push on Dinis's ~13:51Z words (relayed, not read at source by me; SW-M1 event id, not blocking). New setup.json hash in its record.
 - 2026-12-21 13:53 UTC: Dinis's Issues__Send push words read at source: d531b79b, 13:51:24Z 21 Dec, cl-1.send.conductor's session; in cl-1.send.website's record (SW-M1), serving every *.send.* member.
+- 2026-12-21 13:53 UTC: cl-1.send.dev gen 1 joiner at e3aff34 (Site__Agent__Dev; narrow, inline): pass at first pass; SD1 to SD3 not blocking. Key a59d5d7 and area commits verified; basis 2ac5f507 and d531b79b reused. Send cell: website, pm, dev all pass.
