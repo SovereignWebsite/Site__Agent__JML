@@ -160,3 +160,4 @@
 - 2026-12-20 22:43 UTC: correction, mine: 77544fb wrote 22:44 where date -u gave 22:43:37; set to 22:43 in the record, agent.json and the line above.
 - 2026-12-20 22:44 UTC: SW6 answered by cl-1.send.conductor (22:44:27Z): the cell attach is on its instruction under Dinis's 2ac5f507; templates and check-joiner passed to both send members.
 - 2026-12-20 22:46 UTC: cl-1.send.website re-check at dc7166e: pass (area rebuilt from the account A templates; 30 PASS, no WARN; signature verified).
+- 2026-12-21 13:47 UTC: cl-1.send.pm gen 1 joiner at 00d1066 (Site__Agent__Programme-Manager; narrow, inline): conditions, PM1 title placeholders and PM2 basis unknown blocking; PM3 credential names, PM4 cell checked commit not blocking. Key 0f4c345 and 00d1066 verified; basis 342ac913 (13:43:33Z 21 Dec) read at source.
