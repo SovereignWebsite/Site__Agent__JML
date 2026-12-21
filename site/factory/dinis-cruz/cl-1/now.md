@@ -162,3 +162,4 @@
 - 2026-12-20 22:46 UTC: cl-1.send.website re-check at dc7166e: pass (area rebuilt from the account A templates; 30 PASS, no WARN; signature verified).
 - 2026-12-21 13:47 UTC: cl-1.send.pm gen 1 joiner at 00d1066 (Site__Agent__Programme-Manager; narrow, inline): conditions, PM1 title placeholders and PM2 basis unknown blocking; PM3 credential names, PM4 cell checked commit not blocking. Key 0f4c345 and 00d1066 verified; basis 342ac913 (13:43:33Z 21 Dec) read at source.
 - 2026-12-21 13:48 UTC: cl-1.send.pm re-check at ed1ae71: pass (PM1 to PM4 met; f925caa and ed1ae71 verified; 30 PASS, no WARN).
+- 2026-12-21 13:52 UTC: cl-1.send.website mover check at 323ea3f: pass; Issues__Send widened to push on Dinis's ~13:51Z words (relayed, not read at source by me; SW-M1 event id, not blocking). New setup.json hash in its record.
