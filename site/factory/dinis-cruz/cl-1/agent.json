@@ -35,7 +35,7 @@
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-22T19:03Z",
+ "updated": "2026-12-22T19:04Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
   "used_tokens": 261830,
