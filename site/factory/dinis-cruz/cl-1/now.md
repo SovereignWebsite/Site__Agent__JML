@@ -173,3 +173,4 @@
 - 2026-12-22 19:12 UTC: cl-1.send.ambassador gen 1 joiner at 56eb2f2 (Site__Agent__Outreach; narrow, inline): conditions, SA1 title placeholders and SA2 basis without event blocking; SA3, SA4 not blocking. Key 67f9dfc and 56eb2f2 verified; outreach limits checked. Basis uuid asked of cl-1.send.conductor.
 - 2026-12-22 19:16 UTC: cl-1.send.ambassador basis read at source: 6f3a338a, 18:58:04Z 22 Dec (Dinis by voice: start it; first step is the website pages; outreach points to them). SA2 now names it.
 - 2026-12-22 19:21 UTC: cl-1.send.ambassador re-check at d9e208d: pass (SA1 to SA4 met; 82ff044 and d9e208d verified; 30 PASS, no WARN).
+- 2026-12-23 14:21 UTC: cl-1.send.ambassador light re-check at 8c34360 (account C conditions): pass; tighter Never lines and Issues__Send push (under d531b79b); SA-M1 basis id not blocking. New hashes in its record.
