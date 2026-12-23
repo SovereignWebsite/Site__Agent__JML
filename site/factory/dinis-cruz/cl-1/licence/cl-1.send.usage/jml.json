@@ -53,7 +53,7 @@
    "id": "US5",
    "blocking": false,
    "owner": "cl-1.licence-to-operate and the security review",
-   "what": "The control key for admin.send.sgraph.ai can do more than the lane needs (role.md says so). It is asked through the form, onto a separate environment, which keeps it off the shared account A environment: good. Record which environment holds it and who else runs there."
+   "what": "The control key for admin.send.sgraph.ai can do more than the lane needs (role.md says so). It is asked through the form, onto a separate environment, which keeps it off the shared account A environment: good. Record which environment holds it and who else runs there. At e3015d9 its setup.json lists AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and CLOUDSDK_AUTH_ACCESS_TOKEN as present in that environment too, so it is separate but not least-access."
   },
   {
    "id": "US6",
@@ -62,7 +62,7 @@
    "what": "Dinis's words leave open whether the usage control sits in a new session or in the outreach or ambassador session ('maybe it's the outreach session or the ambassador session'); a separate agent is the conductor's reading. Record that reading in the conductor's decisions, and keep the control key with one agent only."
   }
  ],
- "result": "conditions (US1 to US4 blocking)",
+ "result": "pass at re-check (e3015d9); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -76,5 +76,25 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "712c64b"
+ "hashed_at": "712c64b",
+ "follow_up": {
+  "commit": "Site__Agent__Conductor e3015d9 (2026-12-23T15:26:12Z; signed by its key, verified by me)",
+  "check_joiner": "30 PASS, no FAIL, no WARN",
+  "met": "US1 role.md, US2 setup.json, US3 restart.md '## Key' and '## Recycle' from the account A templates; US4 basis 4105abfc at 15:10:26Z",
+  "open_not_blocking": [
+   "US5 control key and environment (security review)",
+   "US6 the conductor's reading of a separate agent"
+  ],
+  "hashes_at_e3015d9": {
+   "area/role.md": "a2d2b5f332dd",
+   "area/setup.json": "c3ed56cf38be",
+   "area/restart.md#key": "c9d96f193dbd",
+   "area/restart.md#recycle": "556908597a7c",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-23T15:26Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9"
+ }
 }
