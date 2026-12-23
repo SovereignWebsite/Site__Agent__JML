@@ -5,6 +5,8 @@
 - Session: gen 9, session_018yvwtMZGy594KZbg7pfR5D; key site/keys/cl-1.jml.json (8dd2273, signing sha256:92cdb59e1d61c68a). Scratch clones in the scratchpad may be gone after a compaction: re-clone.
 - Now: cl-1.sovereignweb.org gen 1 joiner (session_018yvwtM1NpuLPys2LXqPjx5; home Site__SovereignWeb__Org; key 926d0b0 verified) once its area exists; HT1 mover check of cl-1.health.template; mover checks for the Site__Agent__Health moves. Records go to cl-1.licence-to-operate gen 4 (session_018yvwtMuk2hgB66c4ojiTc6) directly. Detail: the gen 9 to gen 10 hand-over below (kept as restart notes).
 - Per review, in order: (1) `node site/factory/dinis-cruz/cl-1/tools/check-joiner.mjs --repo <clone> --agent <name> --area <area> --key-commit <sha> --session <url>` (and --hash); (2) one evidence subagent for basis, parent, lane, registration and flagged items; (3) spot-check key commit, signatures and blocking lines yourself; (4) licence/<agent>[/gen<N>]/jml.json with cost, assumptions A1 to A9 and hashed_files; (5) send findings to the agent, the record to cl-1.licence-to-operate, items to cl-1.maestro. Mover checks: changed files only, inline.
+- Credentials by name: a name present is not a credential. Test without printing: [ "$VAR" = proxy-injected ] && echo placeholder (cl-1.maestro, 23 Dec). In this environment AWS_*, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN are placeholders; OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN hold values (lengths only checked, 23 Dec).
+- Verify a commit against the key of the generation in its Claude-Session trailer (MA-M1 error, 22 Dec).
 - Times: run date -u in a call of its own right before writing; a time in a file never later than its commit.
 
 ## Read first

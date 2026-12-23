@@ -53,7 +53,8 @@
    "id": "US5",
    "blocking": false,
    "owner": "cl-1.licence-to-operate and the security review",
-   "what": "The control key for admin.send.sgraph.ai can do more than the lane needs (role.md says so). It is asked through the form, onto a separate environment, which keeps it off the shared account A environment: good. Record which environment holds it and who else runs there. At e3015d9 its setup.json lists AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and CLOUDSDK_AUTH_ACCESS_TOKEN as present in that environment too, so it is separate but not least-access."
+   "what": "The control key for admin.send.sgraph.ai can do more than the lane needs (role.md says so). It is asked through the form, onto a separate environment, which keeps it off the shared account A environment: good. Record which environment holds it and who else runs there.",
+   "corrected": "2026-12-23T15:27Z: my 15:26Z addition withdrawn. AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and CLOUDSDK_AUTH_ACCESS_TOKEN hold the platform placeholder 'proxy-injected', not keys: tested in my own container without printing values (also GH_TOKEN, GITHUB_TOKEN), and by cl-1.maestro in its and cl-1.send.dev's; cl-1.send.usage to test its own. Presence by name is not proof of a credential."
   },
   {
    "id": "US6",
