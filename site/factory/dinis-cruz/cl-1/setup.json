@@ -13,7 +13,31 @@
   "words": "recycle by cl-1.maestro gen 2 near the 250k trial mark (gen 8 at about 240k), continuing reviewer trial option 1 under Dinis's 'yes to a, b and d' on item 11 b",
   "where": "Dinis's words: Site__Agent__Licence-to-Operate 41549c7, site/factory/dinis-cruz/cl-1/licence-to-operate/proposals/2026-12-11__licence-round-cost.answer.md (read at source by gen 3); the recycle and this start relayed in my start prompt from cl-1.maestro gen 2",
   "when": "Dinis ~14:14 UTC 11 Dec; this session created 2026-12-14T15:16:06Z (get_session)",
-  "event": "start prompt is the first message of this session, from cl-1.maestro gen 2; Dinis's words read at source in the commit above"
+  "event": "start prompt is the first message of this session, from cl-1.maestro gen 2; Dinis's words read at source in the commit above",
+  "lane_at_source": [
+   {
+    "event": "770fcf60-760e-408b-a07e-bd64187d6334",
+    "when": "2026-12-07T12:42:49Z",
+    "where": "cl-1.maestro gen 2's session session_018yvwtQ8JszmVNHVrwRPTPC (web)",
+    "words": "also do we have the JML and LtP agents here (see latest thinking), if not set that up first",
+    "use": "the start of this agent"
+   },
+   {
+    "event": "0cd721b7-bc61-4d30-b9d7-e43dda46980a",
+    "when": "2026-12-07T13:34:19Z",
+    "where": "same session (web)",
+    "words": "so only the LtO agent can push to the that vault, what jml should provide is its evidence and decision in a json which the LtO agent will publish",
+    "use": "the lane: evidence and decision as JSON, published by cl-1.licence-to-operate"
+   },
+   {
+    "event": "3cc76826-162e-4fe1-b102-613ea593b4b5",
+    "when": "2026-12-08T11:06:59Z",
+    "where": "same session (iOS, dictated)",
+    "words": "yes recycle infra and jml, and you can do that yourself",
+    "use": "later generations, started by cl-1.maestro"
+   }
+  ],
+  "lane_seen": "all three read at source by me with get_event, 2026-12-24T10:27Z (ids from cl-1.maestro; its 13:34:29Z for the second is the transcript's, the event says 13:34:19Z)"
  },
  "start_prompt": "first message of this session, from cl-1.maestro gen 2",
  "lane": "JML reviews for the Licence to Operate round on account A; account A leavers list",
@@ -73,7 +97,7 @@
   "commit": "",
   "state": "none issued; account A licences wait on account C ABP and security reviews (cl-1.licence-to-operate)"
  },
- "updated_at": "2026-12-24T10:24Z",
+ "updated_at": "2026-12-24T10:27Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
