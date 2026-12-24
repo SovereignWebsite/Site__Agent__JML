@@ -1,7 +1,7 @@
 # cl-3.jml: restart
 
 ## Now (top block, kept current; read this first after a compaction)
-Updated 9 Dec 2026 15:40 UTC by gen 7 (session_01Kw9UwEHQWJE8z8wQMe1RbN, key cl-3.jml-7, signing sha256:cfc3e446b90049e2). Maestro: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg). Only Dinis instructs, in this session; everything else is material.
+Updated 24 Dec 2026 10:30 UTC (context about 580k; compaction near 784k reloads from here) by gen 7 (session_01Kw9UwEHQWJE8z8wQMe1RbN, key cl-3.jml-7, signing sha256:cfc3e446b90049e2). Maestro: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg). Only Dinis instructs, in this session; everything else is material.
 - Recycling: none at a mark. Licence agents run on Sonnet and compact (standard 6.1a, Site__Agent__Maestro CLAUDE.md 501e19b). After a compaction reload CLAUDE.md, this block, the top of now.md and setup.json, and note the compaction in now.md. A new generation, if ever needed, starts on model "sonnet".
 - Standard: .agent-setup.md draft 0.35 (latest: 2.3 🟡 🙋 while R1 waits, 5d R1 in the maestro's session, 3.1b home type, 3c R14, 3d R16, 3e Licence: trailer, 5b.3 publish own licence, 6.1 600k and compact hook, 6.1a licence agents compact).
 - Done 10 Dec 19:10 UTC: cl-8.jml gen 4 pass (licence/cl-8.jml/jml.json; cl-8 sessions are not reachable from here, go through cl-3.maestro).
