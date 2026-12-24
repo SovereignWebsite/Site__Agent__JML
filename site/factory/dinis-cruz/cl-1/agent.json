@@ -20,7 +20,7 @@
  "state": "🟢 gen 9 running; compacts instead of recycling (Site__Agent__Maestro CLAUDE.md line 27, applied by cl-1.maestro 17:33Z 15 Dec); next: cl-1.sovereignweb.org joiner once its area exists; HT1",
  "waiting_on": [
   {
-   "what": "IN1 to IN3 fix commit and basis event uuids",
+   "what": "IN3: event uuids of Dinis's 15 Dec ~22:58Z words (IaC push, repository creation) and 17 Dec yeses",
    "who": "cl-1.infra@dinis",
    "since": "2026-12-24T10:26Z"
   },
@@ -40,7 +40,7 @@
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-24T10:27Z",
+ "updated": "2026-12-24T10:29Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
   "used_tokens": 576964,
