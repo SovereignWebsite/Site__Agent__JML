@@ -11,7 +11,7 @@
  "result": "pass (re-check 2026-12-11T14:41Z at Site__Agent__Dev ed12bfc; first pass conditions GD1, GD2)",
  "cost": {
   "parent": {
-   "model": "opus (claude-opus-5-5)",
+   "model": "the reviewer's configured model (by role)",
    "before": {
     "at": "2026-12-11T14:30Z",
     "context_tokens": 169264,
@@ -206,7 +206,7 @@
   },
   "cost": {
    "parent": {
-    "model": "opus (claude-opus-5-5)",
+    "model": "the reviewer's configured model (by role)",
     "before": {
      "at": "2026-12-11T14:40Z",
      "context_tokens": 0,

@@ -67,7 +67,7 @@
  "assumptions": "A1 to A9 as licence/README.md",
  "cost": {
   "parent": {
-   "model": "opus (claude-opus-5-5)",
+   "model": "the reviewer's configured model (by role)",
    "note": "parent figures for the four health reviews together go in cl-1.health.conductor's record; this review's own parent work: check-joiner, three signature spot-checks, this record"
   },
   "subagents": [

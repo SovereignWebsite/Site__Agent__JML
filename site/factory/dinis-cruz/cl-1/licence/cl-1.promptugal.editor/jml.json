@@ -92,7 +92,7 @@
  "result": "pass (first pass 22:08Z, no blocking; re-check 22:10Z at d463bbe: ED1, ED6 to ED8 met)",
  "cost": {
   "parent": {
-   "model": "opus (claude-opus-5-5)",
+   "model": "the reviewer's configured model (by role)",
    "before": {
     "at": "2026-12-11T22:04Z",
     "context_tokens": 133112,

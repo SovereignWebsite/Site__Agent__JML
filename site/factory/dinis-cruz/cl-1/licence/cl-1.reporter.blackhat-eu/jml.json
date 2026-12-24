@@ -169,7 +169,7 @@
  ],
  "cost": {
   "parent": {
-   "model": "opus (claude-opus-5-5)",
+   "model": "the reviewer's configured model (by role)",
    "before": {
     "at": "2026-12-11T14:25Z",
     "context_tokens": 143739,

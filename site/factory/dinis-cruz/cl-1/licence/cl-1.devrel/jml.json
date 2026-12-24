@@ -115,7 +115,7 @@
  "result": "pass (first pass 18:33Z, no blocking; re-check 2026-12-11T18:34Z at 0d8381d: DR1 to DR6 and DR9 met)",
  "cost": {
   "parent": {
-   "model": "opus (claude-opus-5-5)",
+   "model": "the reviewer's configured model (by role)",
    "before": {
     "at": "2026-12-11T18:30Z",
     "context_tokens": 124277,

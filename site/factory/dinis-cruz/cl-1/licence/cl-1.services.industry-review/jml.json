@@ -329,7 +329,7 @@
  "hashed_files_at": "Site__Agent__Conductor 0e8e405 (area has no start-prompt.md; restart.md lacks the fixed headings, so not hashed: IR4)",
  "cost": {
   "parent": {
-   "model": "opus (claude-opus-5-5)",
+   "model": "the reviewer's configured model (by role)",
    "before": {
     "at": "2026-12-11T16:34Z",
     "context_tokens": 150098,

@@ -130,7 +130,7 @@
    "result": "pass (mover); SC-M1, SC-M2 not blocking",
    "cost": {
     "parent": {
-     "model": "opus (claude-opus-5-5)",
+     "model": "the reviewer's configured model (by role)",
      "before": {
       "at": "2026-12-13T17:25Z",
       "context_tokens": null,

@@ -149,7 +149,7 @@
    "result": "pass (mover); SN-M1 to SN-M3 not blocking",
    "cost": {
     "parent": {
-     "model": "opus (claude-opus-5-5)",
+     "model": "the reviewer's configured model (by role)",
      "before": {
       "at": "2026-12-13T17:25Z",
       "context_tokens": null,

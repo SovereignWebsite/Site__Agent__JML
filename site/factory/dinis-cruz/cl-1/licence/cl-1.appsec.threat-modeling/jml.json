@@ -85,7 +85,7 @@
  "result": "pass (first pass conditions, TM4 blocking; re-check 2026-12-11T21:16Z at ad4586d: TM1 to TM6 met)",
  "cost": {
   "parent": {
-   "model": "opus (claude-opus-5-5)",
+   "model": "the reviewer's configured model (by role)",
    "before": {
     "at": "2026-12-11T21:13Z",
     "context_tokens": 168951,
