@@ -196,3 +196,4 @@
 - 2026-12-26 12:59 UTC: cost line with figures put at the top (accountant A1, account C carry-forward 5b3f395): 720,207 tokens, 83.10 USD (get_session 12:59Z).
 - 2026-12-26 13:03 UTC: Licence: https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-1/licence/licence.json (licensed with conditions; signed by cl-1.maestro at Site__Agent__Maestro__Claude__1 3bc3dd4, verified by me; copied byte for byte, sha256 149de81c...; open: least access, with Dinis). Title 🪪.
 - 2026-12-26 13:06 UTC: cl-1.decisions light re-check at 277bb4e: pass; 43 area commits since 95201b0 verified; key edit metadata only; DE-M1 template lines and DA1 (basis ids, with cl-1.maestro) not blocking.
+- 2026-12-26 13:08 UTC: cl-1.decisions DE-M1 met at 5def74b (signed; 28 PASS); basis words, where and when left for DA1.
