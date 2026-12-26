@@ -198,3 +198,4 @@
 - 2026-12-26 13:06 UTC: cl-1.decisions light re-check at 277bb4e: pass; 43 area commits since 95201b0 verified; key edit metadata only; DE-M1 template lines and DA1 (basis ids, with cl-1.maestro) not blocking.
 - 2026-12-26 13:08 UTC: cl-1.decisions DE-M1 met at 5def74b (signed; 28 PASS); basis words, where and when left for DA1.
 - 2026-12-26 14:16 UTC: cl-1.send.pm mover check at 171169a started (issue curator with push to Issues__Send issues/, daily wake 06:13 UTC): 4 area commits since b8762e6 verified, 30 PASS; waiting on the full uuids of Dinis's 14:10:39Z and 14:11:09Z words to read at source. Context about 745k, autocompact at 784k.
+- 2026-12-26 14:17 UTC: cl-1.send.pm mover check at c75ce4e: pass. Dinis e72cf9d2 (14:10:39Z) and 7a9751da (14:11:09Z) read at source; scope bounded to issues/; daily wake 06:13 UTC. Hashes in its record.
