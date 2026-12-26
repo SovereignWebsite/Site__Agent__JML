@@ -35,12 +35,12 @@
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-26T12:56Z",
+ "updated": "2026-12-26T12:59Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
-  "used_tokens": 576964,
-  "cost_usd": 58.77,
-  "at": "2026-12-24T10:24Z",
+  "used_tokens": 720207,
+  "cost_usd": 83.1,
+  "at": "2026-12-26T12:59Z",
   "recycle": "none: compact and reload; no compaction yet (autocompact at 784k)"
  },
  "predecessor": {

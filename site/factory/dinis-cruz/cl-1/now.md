@@ -1,5 +1,6 @@
 # cl-1.jml@dinis: now
 
+- Cost now (gen 9, updated at each state change, newest entries at the bottom of this file): used_tokens 720,207, cost_usd 83.10, get_session 2026-12-26T12:59Z; no compaction yet (autocompact at 784k); paid tools none.
 - 2026-12-07 12:44 UTC: gen 1 started by cl-1.maestro gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC) on Dinis's word in its session. Key published (e326c87, signing sha256:b4b7ac8791b1a604). Area and setup.json in this commit.
 - Policy: no ABP on account A yet; cl-3.abp's policy applies by reference (deny by default). I change only this area and my key file here.
 - Open: (1) where account A keeps licence records: proposed Site__Agent__Maestro site/factory/dinis-cruz/account-a/licence/ (does not exist yet), to agree with cl-1.maestro and cl-1.licence-to-operate; I have read access only there, so jml.json reaches it as a patch unless cl-1.maestro grants push. (2) site/factory/index.json entry: outside my area, patch for cl-8.jml (outbox/). (3) First review cl-1.licence-to-operate: at 12:47 UTC its home has only its key (6832238), no area or setup.json yet. Then cl-1.maestro gen 2.
@@ -192,3 +193,4 @@
 - 2026-12-24 10:40 UTC: cl-1.maestro: the semgrep 380k was the 9 Dec rule, replaced by 600000 from 11 Dec (fcfe734a); its gen 2 will say 600000, hand-over from ~570000, possibly under a new name cl-1.sdlc.semgrep (asked of Dinis). A new name means a joiner review and a key under that name.
 - 2026-12-26 12:54 UTC: cl-1.send.crm gen 1 joiner at 60d2b56: conditions, CR1 role.md template lines and setup.json memory blocking; CR2 vault record and split with cl-2.crm.conductor not blocking. Personal-data lines (role.md:13-16, 22-23) read closely: good. Key 42f66ad verified; basis 0b57f472 (12:48:07Z) read at source.
 - 2026-12-26 12:56 UTC: cl-1.send.crm re-check at 1ee1858: pass (signed; 29 PASS). CR3 wording for 8.1 and CR4 not blocking: its start prompt's 'first three questions straight to Dinis' cannot override decisions first; a yes naming a use going to Dinis is right (R16).
+- 2026-12-26 12:59 UTC: cost line with figures put at the top (accountant A1, account C carry-forward 5b3f395): 720,207 tokens, 83.10 USD (get_session 12:59Z).
