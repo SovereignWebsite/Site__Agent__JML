@@ -20,6 +20,11 @@
  "state": "🟢 gen 9 running; compacts instead of recycling (Site__Agent__Maestro CLAUDE.md line 27, applied by cl-1.maestro 17:33Z 15 Dec); next: cl-1.sovereignweb.org joiner once its area exists; HT1",
  "waiting_on": [
   {
+   "what": "DO1 basis at source (server uuid or Dinis's yes in its session) and DO2 title and wake fix",
+   "who": "cl-1.send.conductor@dinis and cl-1.send.dev-ops@dinis",
+   "since": "2026-12-26T16:33Z"
+  },
+  {
    "what": "PD1 fix commit (setup.json title)",
    "who": "cl-1.services.past-dev@dinis",
    "since": "2026-12-17T11:31Z"
@@ -35,13 +40,13 @@
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-26T13:06Z",
+ "updated": "2026-12-26T16:33Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
-  "used_tokens": 720207,
-  "cost_usd": 83.1,
-  "at": "2026-12-26T12:59Z",
-  "recycle": "none: compact and reload; no compaction yet (autocompact at 784k)"
+  "used_tokens": 783082,
+  "cost_usd": 96.41,
+  "at": "2026-12-26T16:33Z",
+  "recycle": "none: compact and reload; first compaction about 16:31Z 26 Dec (783k before, figure after not yet reported by get_session)"
  },
  "predecessor": {
   "generation": 8,
