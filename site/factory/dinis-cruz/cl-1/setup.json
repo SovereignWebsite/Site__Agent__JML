@@ -72,7 +72,7 @@
   "signing_fingerprint": "sha256:92cdb59e1d61c68a",
   "previous_generations": "gen 1: site/keys/retired/cl-1.jml-gen1.json (signing sha256:b4b7ac8791b1a604); gen 2: site/keys/retired/cl-1.jml-gen2.json (signing sha256:f7d2c5510ac9ba49); gen 3: site/keys/retired/cl-1.jml-gen3.json (signing sha256:e5ea6c25d4e27b97); gen 4: site/keys/retired/cl-1.jml-gen4.json (signing sha256:069eaac5ba57cf40); gen 5: site/keys/retired/cl-1.jml-gen5.json (signing sha256:ccd496dacd6222e7); gen 6: site/keys/retired/cl-1.jml-gen6.json (signing sha256:280752ca0dd34f00); gen 7: site/keys/retired/cl-1.jml-gen7.json (signing sha256:160153d3ffda3438); gen 8: site/keys/retired/cl-1.jml-gen8.json (signing sha256:b92868162aea7bfd); all superseded"
  },
- "title": "🟢 ▶️ 🛂 cl-1.jml@dinis (gen 9)",
+ "title": "🟢 ▶️ 🛂 🪪 cl-1.jml@dinis (gen 9)",
  "wake": "none; woken by cl-1.maestro or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -93,11 +93,12 @@
   "successor_started_by": "cl-1.maestro, only for a broken session or on Dinis's word"
  },
  "licence": {
-  "file": "",
-  "commit": "",
-  "state": "none issued; account A licences wait on account C ABP and security reviews (cl-1.licence-to-operate)"
+  "file": "licence/licence.json",
+  "commit": "Site__Agent__Maestro__Claude__1 3bc3dd4 (signed by cl-1.maestro; sha256 149de81ca9e660f4d4e8a4fb609b38c42620f848a13ac9022d69b9bbd4f3d3b1)",
+  "state": "licensed with conditions, issued 2026-12-26T13:02Z; open: least access (Dinis)",
+  "link": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-1/licence/licence.json"
  },
- "updated_at": "2026-12-24T10:27Z",
+ "updated_at": "2026-12-26T13:03Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"
