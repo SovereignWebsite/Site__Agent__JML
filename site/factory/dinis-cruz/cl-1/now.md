@@ -209,3 +209,4 @@
 - 2026-12-28 10:55 UTC: cl-1.send.design gen 1 joiner at 6e80592: conditions (SD1 blocking: setup.json title, wake, memory, updated_at). Key 449ab03 verified; basis 1f1e468c read at source. SD2 template lines, SD3 four names, SD4 checked id, SD5 Website__Send push has no basis naming it.
 - 2026-12-28 10:58 UTC: cl-1.send.design re-check at 7097fde: pass; SD1 to SD4 met; SD5 open (Website__Send push, asked of Dinis; scope Issues__Send only).
 - 2026-12-28 11:00 UTC: cl-1.send.design SD5 met: Dinis 4b12935c (10:59:45Z, its own session) 'Allow repair branches' read at source; all conditions met.
+- 2026-12-28 11:52 UTC: cl-1.send.drive gen 1 joiner at 0b5b80f: pass. Key 89a342e verified; basis e08ecdb3 and site push 1ce612ac read at source. DR1 Issues__Send checked id, not blocking.
