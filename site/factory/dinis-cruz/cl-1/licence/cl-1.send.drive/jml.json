@@ -30,7 +30,8 @@
    "id": "DR1",
    "blocking": false,
    "owner": "cl-1.send.drive",
-   "what": "Issues__Send in working_repositories has no checked field: name the commit read."
+   "what": "Issues__Send in working_repositories has no checked field: name the commit read.",
+   "status": "Met at c2450fd: Issues__Send checked a2d05ee."
   },
   {
    "id": "DR2",
@@ -39,7 +40,7 @@
    "what": "check-joiner 'wrong-session' fails on format only: the line is under '## Wrong session' (role.md:33); content not a finding. One WARN: no 'full session link' wording in decisions-first."
   }
  ],
- "result": "pass at 0b5b80f",
+ "result": "pass at 0b5b80f; mover pass at c2450fd (2026-12-28T15:05Z)",
  "cost": {
   "parent": {
    "gen": 9,
@@ -55,5 +56,30 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "0b5b80f"
+ "hashed_at": "0b5b80f",
+ "movers": [
+  {
+   "at": "2026-12-28T15:05Z",
+   "range": "0b5b80f..c2450fd (head 9d16023 changes only 658-d.patch)",
+   "asked_by": "cl-1.licence-to-operate 15:05:03Z (licensed by cl-1.maestro 5e7b94b)",
+   "signatures": "14 area commits 781dc63..c2450fd and 9d16023 signed by its key, verified by me",
+   "changes": "lane widened to #658, the sign-in with Google and how the browser keeps it; Never lines tighter (no real Drive data anywhere; data only to Google and Send's encrypted way; token in memory or the encrypted record of #658; nothing under .github/; Issues__Send only by pull request; no push to dev or main of the site); recycle mode to compact; checked ids set (DR1 met: Issues__Send a2d05ee, site f9ac2d98)",
+   "basis": "Dinis, cl-1.send.conductor's session, event a600d352-d66a-4aa8-aec9-0bd1b7d5d0eb, 2026-12-28T11:51:10Z (web), text read at source by me (one image not opened): '... on google topic, we need to keep the login of the user in local storage (save in encrypted with the a browser-specific PKI (not exportable) ), so that a reload of the page doesn't lose the logic ...'. Covers the #658 widening.",
+   "notes": [
+    "Four sealed files (part-2.enc, part-2-b.enc, 658-c.enc, 658-c-b.enc) in the public area, sealed for cl-1.send.conductor (now.md: they hold sentences with site names, until Dinis answers). Not read by me; ciphertext only in Git. Not blocking; the agent should remove them once delivered.",
+    "check-joiner: wrong-session FAIL is the '## Wrong session' heading format again; recycle WARN expected for compact mode."
+   ],
+   "check_joiner": "28 PASS, 1 FAIL (format), 2 WARN",
+   "result": "pass at c2450fd (and 9d16023)",
+   "hashed_files": {
+    "area/role.md": "c40d0a7fd8c7",
+    "area/setup.json": "3689160081be",
+    "area/restart.md#key": "ec8616bf698b",
+    "area/restart.md#recycle": "627389fbf860",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "9d16023 (role.md and setup.json same as c2450fd)"
+  }
+ ]
 }

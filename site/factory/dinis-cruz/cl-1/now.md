@@ -214,3 +214,4 @@
 - 2026-12-28 14:36 UTC: cl-1.send.skill gen 1 joiner at Site__Agent__Dev a9682bc: conditions (SK1 blocking: placeholder title). Key fcb69d5 verified; Dinis b2b525fb and c0a0a55f read at source. SK2 four names, SK3 basis c0a0a55f, SK4 workplace not yet created (cl-1.infra).
 - 2026-12-28 14:37 UTC: cl-1.send.skill re-check at ba87209: pass; SK1 to SK3 met; SK4 open (repository not yet created; Dinis creates it by hand, record corrected).
 - 2026-12-28 14:39 UTC: cl-1.infra gen 4 to gen 5 mover at d7628b6: pass. Swap 3f7eb5e signed by gen 4; gen 5 commits signed; setup.json narrower than gen 4 (no IaC push). Secrets flag on drafts/sgit-ios-root.patch is code, no key. IN5-M1: its basis 'Not settled' to update.
+- 2026-12-28 15:05 UTC: cl-1.send.drive mover 0b5b80f..c2450fd: pass. #658 widening on Dinis a600d352 (text read at source, image not opened); Never lines tighter; compact mode. Four sealed .enc files in its public area noted.
