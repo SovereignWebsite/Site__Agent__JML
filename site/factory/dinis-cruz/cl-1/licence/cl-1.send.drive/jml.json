@@ -81,5 +81,6 @@
    },
    "hashed_at": "9d16023 (role.md and setup.json same as c2450fd)"
   }
- ]
+ ],
+ "id_note": "DR1 here is the JML condition (Issues__Send checked id). Account C's DR1 (Dinis naming the lane) is a different condition, kept open by cl-1.licence-to-operate (15:06Z, 653b75d); this record does not speak to it."
 }
