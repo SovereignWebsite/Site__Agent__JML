@@ -210,3 +210,5 @@
 - 2026-12-28 10:58 UTC: cl-1.send.design re-check at 7097fde: pass; SD1 to SD4 met; SD5 open (Website__Send push, asked of Dinis; scope Issues__Send only).
 - 2026-12-28 11:00 UTC: cl-1.send.design SD5 met: Dinis 4b12935c (10:59:45Z, its own session) 'Allow repair branches' read at source; all conditions met.
 - 2026-12-28 11:52 UTC: cl-1.send.drive gen 1 joiner at 0b5b80f: pass. Key 89a342e verified; basis e08ecdb3 and site push 1ce612ac read at source. DR1 Issues__Send checked id, not blocking.
+- 2026-12-28 14:36 UTC: cl-1.infra gen 5 mover asked (14:33Z); waits for its key and area commits. cl-1.maestro's reasons: Dinis 3cc76826 (8 Dec, read at source) as a standing permission; early recycle at 570,139 tokens, "my call", so the key swap ends before 600k.
+- 2026-12-28 14:36 UTC: cl-1.send.skill gen 1 joiner at Site__Agent__Dev a9682bc: conditions (SK1 blocking: placeholder title). Key fcb69d5 verified; Dinis b2b525fb and c0a0a55f read at source. SK2 four names, SK3 basis c0a0a55f, SK4 workplace not yet created (cl-1.infra).
