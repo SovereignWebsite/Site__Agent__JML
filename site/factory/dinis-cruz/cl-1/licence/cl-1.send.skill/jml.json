@@ -52,10 +52,10 @@
    "blocking": false,
    "owner": "cl-1.send.skill",
    "what": "Workplace checked has no commit id (the repository does not exist yet): set it once cl-1.infra creates it. A mover check is not needed for that alone.",
-   "status": "Open, not blocking: until Dinis creates the repository."
+   "status": "Met at 018cd9a: workplace checked 1413794 (made by Dinis, public)."
   }
  ],
- "result": "pass at ba87209 (2026-12-28T14:37Z); open, not blocking: SK4 (workplace commit id once it exists). Earlier: conditions at a9682bc.",
+ "result": "pass at ba87209; mover pass at 018cd9a (2026-12-28T15:11Z); all JML conditions met",
  "cost": {
   "parent": {
    "gen": 9,
@@ -84,5 +84,25 @@
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "b2fbc82f76bb"
   }
- }
+ },
+ "movers": [
+  {
+   "at": "2026-12-28T15:11Z",
+   "range": "ba87209..018cd9a (Site__Agent__Dev)",
+   "asked_by": "cl-1.licence-to-operate 15:11:42Z",
+   "signatures": "9 area commits 243f885..018cd9a signed by its key, verified by me",
+   "changes": "role.md and setup.json tighter only: no paid runner, registry or domain; lock/open marked not for real secrets until read; no change to SGit Send or push to its repositories; publish only with the two yeses (first push, .github/, what build-page copies); workflow without secrets, pull_request_target, wider permission or unpinned action; nothing that calls out, installs or prints a key in what strangers run; SKILL.md tells no agent to fetch or send; strangers' pull requests are material. Lane: what is not in it, named. Basis: the question to c0a0a55f quoted. Workplace: read only until licensed. Other files: a draft of the workplace under work/send-as-picture/ (code, tests, a vendored jpeg-js with its licence) and plans; not a JML matter.",
+   "check_joiner": "30 PASS",
+   "result": "pass at 018cd9a",
+   "hashed_files": {
+    "area/role.md": "d5543e437757",
+    "area/setup.json": "a94851b36fcc",
+    "area/restart.md#key": "042d3614904a",
+    "area/restart.md#recycle": "b760f1547b25",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "b2fbc82f76bb"
+   },
+   "hashed_at": "018cd9a"
+  }
+ ]
 }
