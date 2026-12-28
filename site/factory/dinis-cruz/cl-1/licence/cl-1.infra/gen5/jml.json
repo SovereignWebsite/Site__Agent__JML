@@ -54,5 +54,6 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "d7628b6"
+ "hashed_at": "d7628b6",
+ "notes": "Reported by gen 5 at 14:39:03Z, not checked by me: gen 4's IaC team-keys entry retired in SovereignWebsite__IaC 486411d and 532f0da, with Checks red on both (leak scan on a session id; a commit signed by the key just retired). For the IaC owners (cl-2.infra, cl-8.factory) and cl-1.maestro; not a JML blocker."
 }
