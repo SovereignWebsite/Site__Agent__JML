@@ -225,3 +225,4 @@
 - 2026-12-29 22:56 UTC: cl-1.rm.conductor re-check at 8e66187: pass; RM1 to RM4 met; open: licence 'commit' key, and 'plan to Dinis directly' (decisions-first) for cl-1.maestro.
 - 2026-12-29 22:57 UTC: cl-1.rm.conductor at 789280c (after d2a4ffe): pass; role.md tighter (picture work bounds, nothing outside without Dinis); licence.commit added.
 - 2026-12-29 22:58 UTC: cl-1.rm.conductor decisions-first point closed by cl-1.maestro (one-time exception for the plan, its call); start-prompt template fixed at Maestro 0232aac.
+- 2026-12-29 23:56 UTC: cl-1.skills.conductor gen 1 joiner at 831b4e0: pass. Key 139ff45 verified; Dinis 304bef7b read at source. Not blocking: SK1 role.md 8.1 line, SK2 AWS/gcloud names are placeholders.
