@@ -217,3 +217,4 @@
 - 2026-12-28 15:05 UTC: cl-1.send.drive mover 0b5b80f..c2450fd: pass. #658 widening on Dinis a600d352 (text read at source, image not opened); Never lines tighter; compact mode. Four sealed .enc files in its public area noted.
 - 2026-12-28 15:11 UTC: cl-1.send.skill mover ba87209..018cd9a: pass; rules tighter only; SK4 met (workplace 1413794).
 - 2026-12-29 13:33 UTC: cl-1.send.tools gen 1 joiner at c4ceef7: conditions (JML-ST1 blocking: no title). Key 9413ba8 verified; Dinis 3d4dfbf5 read at source. ST2 template lines, ST3 checked id, ST4 site push not named, ST5 template to the conductor.
+- 2026-12-29 13:38 UTC: cl-1.send.tools re-check at ebb4aaa: pass; ST1 to ST3 and ST5 met; ST4 open (site push, Dinis asked by the conductor).
