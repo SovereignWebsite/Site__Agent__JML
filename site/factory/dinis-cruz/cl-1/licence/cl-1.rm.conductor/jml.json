@@ -29,7 +29,7 @@
    "blocking": true,
    "owner": "cl-1.rm.conductor",
    "what": "setup.json lacks the licence, memory (with the mcp__memory__ statement) and updated_at fields, and the 8.1 no-private-repository statement (as cl-1.send.design SD1).",
-   "status": "Met at 8e66187 (licence, memory, updated_at, private_repositories). Small, not blocking: licence has no 'commit' key (add \"commit\": \"\" until issued)."
+   "status": "Met at 8e66187; licence 'commit' key added at 789280c."
   },
   {
    "id": "JML-RM2",
@@ -54,7 +54,7 @@
   }
  ],
  "notes": "Start prompt template is cl-1.maestro's (starts/); cl-1.send.skill from the same template had all lines, so this prompt or its use missed them.",
- "result": "pass at 8e66187 (2026-12-29T22:56Z); open, not blocking: licence 'commit' key; decisions-first variation for cl-1.maestro. Earlier: conditions at c691003.",
+ "result": "pass at 789280c (2026-12-29T22:57Z); open, not blocking: decisions-first variation for cl-1.maestro. Earlier: conditions at c691003, pass at 8e66187.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -83,5 +83,22 @@
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "8a22ff75097e"
   }
- }
+ },
+ "movers": [
+  {
+   "at": "2026-12-29T22:57Z",
+   "range": "8e66187..789280c (d2a4ffe, 789280c), both signed by its key, verified by me",
+   "changes": "role.md: 'Where my work with pictures ends' (its own: the policy's front, content and corrections; cl-1.send.skill: the skill and tools; cl-1.send.tools: the site's tools; the Send cell: format and encryption, it asks, does not change) and a Never line: nothing on riskmandate.ai or to anyone outside without Dinis's word. setup.json: licence.commit added. Tighter only.",
+   "result": "pass at 789280c",
+   "hashed_files": {
+    "area/role.md": "2b7aa294aa36",
+    "area/setup.json": "c36f0433ac7e",
+    "area/restart.md#key": "927d32d2f344",
+    "area/restart.md#recycle": "5c9768971870",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "789280c"
+  }
+ ]
 }

@@ -223,3 +223,4 @@
 - 2026-12-29 21:49 UTC: On cl-1.maestro's narrower ask (circle 2, keys; text to the conductor if I cannot write on #882): Keybase claims checked against keybase.io blog (7 May 2020) and keybase/client releases (v6.6.3, tag 1 Jun 2026, release 3 Jun); nothing wrong or unfair found. Text sent to cl-1.send.conductor to post. Two web-fetch sub-agents, 17,360 and 25,982 tokens.
 - 2026-12-29 22:55 UTC: cl-1.rm.conductor gen 1 joiner at c691003: conditions (JML-RM1 blocking: setup.json fields). Key da36617 verified; Dinis bbd6c118 and 639855c6 read at source.
 - 2026-12-29 22:56 UTC: cl-1.rm.conductor re-check at 8e66187: pass; RM1 to RM4 met; open: licence 'commit' key, and 'plan to Dinis directly' (decisions-first) for cl-1.maestro.
+- 2026-12-29 22:57 UTC: cl-1.rm.conductor at 789280c (after d2a4ffe): pass; role.md tighter (picture work bounds, nothing outside without Dinis); licence.commit added.
