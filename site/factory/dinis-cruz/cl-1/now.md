@@ -236,3 +236,4 @@
 - 2026-12-30 12:06 UTC: cl-1.rm.picture gen 1 joiner at Site__Agent__Dev fecbb4d: pass. Key 2a9099b verified; basis c35e02a5 read at source. JML-RP1 credentials wording, not blocking.
 - 2026-12-30 12:09 UTC: re-checks: cl-1.rm.picture at 9003a09 pass (RP1 met); cl-1.rm.site at e47ea0e pass (RS1 met). Both tighter only.
 - 2026-12-30 12:11 UTC: cl-1.rm.picture mover 9003a09..ab261e6: pass (Never lines tighter only).
+- 2026-12-30 14:49 UTC: cl-1.rm.evidence gen 1 joiner at Site__Agent__Dev aaef3c5: pass. Key 267b7e9; Dinis 1873ebb9 and 6b6d312f read at source. Not blocking: 8.1 line, licence shape, name the vault service when used.
