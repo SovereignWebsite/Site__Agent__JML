@@ -20,7 +20,7 @@
  "evidence": {
   "basis": "Dinis in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R, event a36ca0d9-43df-4407-b75f-1ca8003e9045, 2026-12-30T11:26:57Z (web), read at source by me: 'also I think we need a cl-1.send.llm@dinis dedicated agent , just to focus on the llm workflows and UIs'.",
   "model_use": "role.md: no paid model call without a quote and Dinis's yes in its session, and whose key and bill is his to decide; no key or credential used because present; tests against a made-up server. Fits R16 and the least-access rule.",
-  "credentials": "Present credentials asked by message on 2026-12-30 (account A rule of 30 Dec: names only what is used).",
+  "credentials": "Present credentials asked by message on 2026-12-30; the agent declined to test or list which hold values without Dinis's word in its session, and has used none. Accepted: not blocking (presence is not permission; it uses none).",
   "signatures": "c96087b and fd879d5 signed by its key, verified by me"
  },
  "conditions": [
@@ -28,7 +28,8 @@
    "id": "JML-LL1",
    "blocking": false,
    "owner": "cl-1.send.llm",
-   "what": "credentials_used: from 30 Dec name only what is used, and of the rest the one sentence of the template (sent by message)."
+   "what": "credentials_used: from 30 Dec name only what is used, and of the rest the one sentence of the template (sent by message).",
+   "status": "Met at c1d0984 (signed, verified by me): the one sentence; role.md adds its borders with cl-1.send.tools and cl-1.send.dev only."
   }
  ],
  "result": "pass at fd879d5",

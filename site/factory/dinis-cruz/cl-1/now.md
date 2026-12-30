@@ -231,3 +231,4 @@
 - 2026-12-30 07:54 UTC: Credentials rule for account A (cl-1.maestro): setup.json names only what is used, the rest in one sentence without names; reviews ask by message. Template, restart.md and my setup.json changed.
 - 2026-12-30 11:08 UTC: leaver: cl-1.decisions gen 1 archived (get_session: archived, nothing unpushed); key retired 26a08a7; Dinis's word relayed, not read by me.
 - 2026-12-30 11:32 UTC: cl-1.send.llm gen 1 joiner at fd879d5: pass. Key c96087b verified; Dinis a36ca0d9 read at source; no paid model call without quote and yes.
+- 2026-12-30 11:41 UTC: cl-1.send.llm JML-LL1 met at c1d0984; it declines to list credentials without Dinis's word (uses none): accepted.
