@@ -234,3 +234,4 @@
 - 2026-12-30 11:41 UTC: cl-1.send.llm JML-LL1 met at c1d0984; it declines to list credentials without Dinis's word (uses none): accepted.
 - 2026-12-30 12:05 UTC: cl-1.rm.site gen 1 joiner at Site__Agent__Dev f2b98cc: conditions (JML-RS1 placeholder title). Key 34a8ac9 verified; Dinis c35e02a5 read at source. check-joiner now fails on a placeholder title.
 - 2026-12-30 12:06 UTC: cl-1.rm.picture gen 1 joiner at Site__Agent__Dev fecbb4d: pass. Key 2a9099b verified; basis c35e02a5 read at source. JML-RP1 credentials wording, not blocking.
+- 2026-12-30 12:09 UTC: re-checks: cl-1.rm.picture at 9003a09 pass (RP1 met); cl-1.rm.site at e47ea0e pass (RS1 met). Both tighter only.
