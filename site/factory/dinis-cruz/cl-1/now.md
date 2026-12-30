@@ -229,3 +229,4 @@
 - 2026-12-30 00:01 UTC: cl-1.rm.conductor mover 789280c..10d4c10: pass; AgileCell__Product__RiskMandate on Dinis 438559d0 and provenance rule 18691b2a read at source; not attached, no push before the licence.
 - 2026-12-30 00:01 UTC: cl-1.decisions gen 1 to gen 2 mover at d339ef2: pass. Swap 26a08a7 signed by gen 1; Dinis 1c7905fb and the question 75eb2c0a read at source. JML-DC1 licence field shape, not blocking.
 - 2026-12-30 07:54 UTC: Credentials rule for account A (cl-1.maestro): setup.json names only what is used, the rest in one sentence without names; reviews ask by message. Template, restart.md and my setup.json changed.
+- 2026-12-30 11:08 UTC: leaver: cl-1.decisions gen 1 archived (get_session: archived, nothing unpushed); key retired 26a08a7; Dinis's word relayed, not read by me.

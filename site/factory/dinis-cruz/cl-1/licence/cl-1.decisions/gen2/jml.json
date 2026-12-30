@@ -46,5 +46,13 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "d339ef2"
+ "hashed_at": "d339ef2",
+ "leaver": {
+  "who": "cl-1.decisions gen 1, session_018yvwtQPtWTNPrj9BFyDqMJ",
+  "checked_at": "2026-12-30T11:08Z",
+  "state": "archived (get_session, by me: SESSION_STATUS_ARCHIVED, updated 11:07:42Z, unpushed_work false, title '... archived at Dinis's word')",
+  "key": "retired in 26a08a7 (site/keys/retired/cl-1.decisions-gen1.json)",
+  "basis": "Dinis's word in its own session, as it reports (relayed by cl-1.maestro 11:08:28Z); event not read by me",
+  "result": "leaver clean"
+ }
 }
