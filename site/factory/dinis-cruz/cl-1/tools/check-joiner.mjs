@@ -214,6 +214,7 @@ if (setup) {
     'recycle.handover_file', 'recycle.successor_started_by', 'licence', 'credentials_used', 'memory', 'updated_at'];
   const missing = required.filter(p => get(p) === undefined || get(p) === '');
   missing.length ? out('FAIL', 'setup fields', `missing or empty: ${missing.join(', ')}`) : out('PASS', 'setup fields', `${required.length} required fields present`);
+  if (typeof setup.title === 'string' && /<[a-z ]+>/i.test(setup.title)) out('FAIL', 'setup title', `title still holds template placeholders: ${setup.title}`);
   if (setup.agent && setup.agent !== agent) out('FAIL', 'setup agent', `setup.json agent "${setup.agent}" is not ${agent}`);
   const r = setup.recycle || {};
   const floor = isMaestro ? 700000 : 600000;
