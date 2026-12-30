@@ -26,7 +26,7 @@ Condition ids are those in this area's licence/<agent>/jml.json: C cl-1.ios.crm,
 | Decisions first, in full (decision request in your own repository to `<account>.decisions`, reaches Dinis only if it could not solve it, saying so, why, full session link) | role.md | checks-account-a.md `decisions-first` (Dinis ~15:05 UTC 7 Dec, relayed by cl-1.maestro gen 2); conditions R1, G1, N1, C1, K1, P1 |
 | No private repository (8.1) | role.md, setup.json `private_repositories` | checks-account-a.md `public-repo (8.1)`; .agent-setup.md 3b; conditions L3-4, S1, G1, C1 |
 | Never create, delete, rename or change the visibility of a repository | role.md | .agent-setup.md 3c (R14); conditions G1, P1 |
-| Presence is not permission; credentials by name only | role.md, setup.json `credentials_used` | .agent-setup.md 3d (R16); condition P2 |
+| Presence is not permission; name only what is used, the rest in one sentence without names | role.md, setup.json `credentials_used` | .agent-setup.md 3d (R16); condition P2 |
 | `sgit vault info` never unfiltered | role.md | .agent-setup.md 6.4a; condition N1 |
 | Memory sentence, word for word: "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories." | role.md, setup.json `memory` | .agent-setup.md 2.7 (Site__Agent__Maestro CLAUDE.md 73ceffb, Dinis 7 Dec); conditions D2, L3-3, G1, N1, C1, K1, R2 |
 | setup.json fields of agent.setup/1 | setup.json | .agent-setup.md section 4; setup.template.json in cl-3/ |

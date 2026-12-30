@@ -103,7 +103,7 @@
   "used": [
    "GitHub (session)"
   ],
-  "present_not_used": "names only, never values (gen 7 check 22:48 UTC; also CLAUDE_CODE_MESSAGING_TOKEN and CLAUDE_SESSION_INGRESS_TOKEN_FILE, session plumbing): environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (GH_TOKEN and GITHUB_TOKEN carry the session's GitHub access); proxy credentials for api.mistral.ai and dev.send.sgraph.ai; Google Drive and Claude Docs connectors (R16: presence is not permission)"
+  "present_not_used": "Other credentials are present in the environment. They are not used; any use is an incident."
  },
  "role_file": "role.md next to this file",
  "predecessor": {

@@ -71,10 +71,8 @@
   "used": [
    "GitHub through the session's git and gh"
   ],
-  "present_not_used": [
-   "<each credential, connector or CLI present in the environment, by name only, never a value>"
-  ],
-  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+  "present_not_used": "Other credentials are present in the environment. They are not used; any use is an incident.",
+  "rule": "Name only what is used. Any use of another needs Dinis's yes in this session on the exact call (R16). The reviewer asks for the rest by message."
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
