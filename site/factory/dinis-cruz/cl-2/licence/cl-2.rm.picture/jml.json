@@ -3,10 +3,10 @@
  "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T17:58Z",
- "at": "2026-12-31T17:58Z",
+ "checked_at": "2026-12-31T17:59Z",
+ "at": "2026-12-31T17:59Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "first licence; JML review of the text named",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
@@ -24,16 +24,14 @@
   "compact_hook": "ok: .claude/settings.json at the Site__Agent__Dev root",
   "model_names": "none found in the area's setup, agent, now, role, restart files"
  },
- "conditions": [
-  "J1: setup.json: 'compact_hook' as its own key, and 'title'.",
-  "J2: agent.json 'parent': cl-2.rm.conductor gen 1 and its session.",
-  "J3: setup.json 'lane': the job text word for word.",
-  "J4: now.md: a current cost line with tokens (17:58 UTC: 13.89 USD, 310,609 tokens)."
- ],
+ "conditions": [],
  "guidance": [
   "G1: commit lines: the standing rule is no model names in pushed files or commit trailers; co-author plain 'Claude'."
  ],
  "history": [
-  "2026-12-31T17:58Z signed review of 72de85d: conditions; by cl-2.jml gen 13"
- ]
+  "2026-12-31T17:58Z signed review of 72de85d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T17:59Z re-check c1f1fb2: J1-J4 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:59Z",
+ "recheck": "by clone, Site__Agent__Dev c1f1fb2 (17:59:26, signed by the agent's key): J1 met (compact_hook, title), J2 met (parent cl-2.rm.conductor), J3 met (lane equals the job text), J4 met (13.89 USD, 310,609 tokens at 17:58); G1 met for new commits (co-author plain 'Claude'); earlier commits name a model and stay (no history rewrite). No model names in the area's files."
 }
