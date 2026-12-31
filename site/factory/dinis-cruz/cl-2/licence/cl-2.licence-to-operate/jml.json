@@ -6,7 +6,7 @@
  "checked_at": "2026-12-31T19:41Z",
  "at": "2026-12-31T19:41Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
   "commit": "7495ef6",
@@ -21,9 +21,7 @@
   "setup": "parent, generation, role_file, started_at, compact hook ok",
   "cost_line": "ok: 19:12 entry"
  },
- "conditions": [
-  "J2: agent.json's state and updated, and setup.json's state and updated_at, to today."
- ],
+ "conditions": [],
  "guidance": [
   "G1: role.md's Wrong session line still names b.maestro gen 12's session.",
   "G2: b.maestro, who signs this, is itself under review in the same round; that is Dinis's point 4 'Who signs'."
@@ -39,8 +37,9 @@
   "2026-12-09T15:40Z gen 16 re-check: J1 and G2 met (00fdde7, 66d4a93); pass; G4 updated_at ahead; by cl-2.jml gen 13",
   "before this: 2026-12-09T15:39Z pass (file at 3e93047)",
   "2026-12-31T19:41Z draft c9b9a279: conditions; by cl-2.jml gen 13",
-  "2026-12-31T19:43Z re-check a252fbe: J1 met, J2 in part; by cl-2.jml gen 13"
+  "2026-12-31T19:43Z re-check a252fbe: J1 met, J2 in part; by cl-2.jml gen 13",
+  "2026-12-31T19:44Z re-check 693aed3: PASS; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T19:43Z",
- "recheck": "Area a252fbe (verifies against its key; draft unchanged, c9b9a279...): J1 met (role.md 'by any route'); the licence blocks in agent.json and setup.json are current. J2 not yet: agent.json's top-level state still says 'R1 open' with its date of 9 December, and setup.json's state and updated_at are 9 December too."
+ "rechecked_at": "2026-12-31T19:44Z",
+ "recheck": "Area 693aed3 (verifies against its key): J2 met (state and dates in agent.json and setup.json, 19:43Z); J1 met at a252fbe. Draft unchanged, sha256 c9b9a279... checked."
 }

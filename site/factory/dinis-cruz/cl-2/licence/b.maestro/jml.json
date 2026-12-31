@@ -21,10 +21,8 @@
   "setup": "session, generation, parent, role_file, started_at ok"
  },
  "conditions": [
-  "J1: Dinis's yes to the lane sentence (R1), with its event id in the draft: the four points he answered do not include it; its session asks him now. The text then changes and I sign again.",
-  "J2: setup.json compact_hook is null, though the root .claude/settings.json and tools/after-compact.sh are there: name them.",
-  "J3: role.md's line on repositories to say 'by any route'.",
-  "J4: agent.json (8 Dec) and setup.json's licence block (names cl-3 as signer) to today; a cost line in now.md dated today with get_session figures."
+  "J1: Dinis's yes to the lane sentence, with its event id in the draft; I sign the new text.",
+  "J4 rest: setup.json's licence line to say who signs now (cl-2.licence-to-operate, point 4)."
  ],
  "guidance": [
   "G1: the draft replaces 'recycle at its point' with compaction, as role.md's newest line says; older hand-over lines in now.md are superseded."
@@ -33,6 +31,9 @@
   "2026-12-07T14:02Z conditions (J1, J2 blocking)",
   "2026-12-07T14:05Z pass after a17dcc6 and ca405e8 (J3, J4 open, not blocking)",
   "before this: 2026-12-07T14:05Z pass (file at 3e93047)",
-  "2026-12-31T19:41Z draft 496a42e8: conditions; by cl-2.jml gen 13"
- ]
+  "2026-12-31T19:41Z draft 496a42e8: conditions; by cl-2.jml gen 13",
+  "2026-12-31T19:44Z re-check a7329d4: J2, J3 met, J4 all but one line, J1 open; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T19:44Z",
+ "recheck": "Site__Agent__Maestro a7329d4 (verifies against its key; draft unchanged, 496a42e8...): J2 met (compact_hook filled), J3 met ('by any route' in setup.json and role.md), J4 met except setup.json's licence line, which still names cl-3.licence-to-operate as the signer. J1 (Dinis's yes to the lane) open."
 }
