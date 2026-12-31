@@ -1,0 +1,36 @@
+{
+ "agent": "cl-2.send.dev@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T19:44Z",
+ "at": "2026-12-31T19:44Z",
+ "signed": true,
+ "result": "conditions",
+ "kind": "mover review: first licence on account B",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "a252fbe",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.dev/gen1/licence.draft.json",
+  "sha256": "8b43fa52346a39f637fbb9854d8e40ef1c89cee591ac9bb41c6925406c0ec008"
+ },
+ "dinis_yes": "event d9330e20-2faf-8503-a59d-07056a48bb14, 19:37:37Z, b.maestro's session, read at source; point 2 names the Send page at 2f7602d6 (sha256 49341da2... checked), whose row gives this lane and these repositories",
+ "checked": {
+  "key": "ok: active, this session, sha256:18e8c12d40b3c0e0; last 4 area and key commits verify",
+  "session": "ok: get_session 19:43: title as R15, parent cl-2.send.conductor gen 1; 11.98 USD, 349,635 tokens",
+  "setup": "session, generation, parent (also agent.json), role_file, started_at ok",
+  "role": "ok: Never (with 'by any route') and Wrong session",
+  "hook": "root .claude/settings.json and tools/after-compact.sh present"
+ },
+ "conditions": [
+  "J1: setup.json's lane to the draft's words (its own, narrower, may follow as a note); title and compact_hook filled.",
+  "J2: a cost line in now.md with get_session figures and the day's pushes."
+ ],
+ "guidance": [
+  "G1: account-b/sessions.json still says 'key to come' for it (b.maestro's file).",
+  "G2: its session compacts at 367,000 tokens, not the account's 784,000; nothing in the licence turns on it."
+ ],
+ "history": [
+  "2026-12-31T19:44Z draft 8b43fa52: conditions; by cl-2.jml gen 13"
+ ]
+}

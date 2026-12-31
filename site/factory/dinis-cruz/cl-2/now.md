@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 19:44 UTC 31 Dec: signed cl-2.send.conductor (f66bc5fa: conditions J1 to J3) and cl-2.send.dev (8b43fa52: conditions J1, J2).
 - 19:43 UTC 31 Dec: issuer re-check a252fbe: J1 met, J2 in part (top-level state and dates still 9 Dec).
 - 19:42 UTC 31 Dec: cl-2.infra area (1c0cc5c): PASS, C1 met late (19:36); nothing of mine keeps the suspension on.
 - 19:41 UTC 31 Dec: signed cl-2.licence-to-operate gen 16 (c9b9a279: conditions J1, J2) and b.maestro gen 14 (496a42e8: conditions J1 to J4, J1 = Dinis's lane yes).
