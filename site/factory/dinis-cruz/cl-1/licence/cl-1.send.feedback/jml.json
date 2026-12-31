@@ -25,9 +25,10 @@
  "conditions": [
   {
    "id": "JML-FB1",
-   "blocking": true,
+   "blocking": false,
    "owner": "cl-1.send.conductor",
-   "what": "A yes of Dinis that names cl-1.send.feedback and its lane, read at source (asked of the conductor at 11:39Z)."
+   "what": "A yes of Dinis that names cl-1.send.feedback and its lane, read at source (asked of the conductor at 11:39Z).",
+   "status": "Met 2026-12-31T11:53Z: Dinis in cl-1.maestro's session, event 65469283-bfdf-4f89-861d-192aea6b3403, 11:50:02Z (web), read at source by me: 'yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX'. The agent was started at 11:37Z, before this. setup.json should quote it. 'manage all code ... for that UX' widens the lane beyond patches; its site-push line still says a push needs a yes naming it: for cl-1.licence-to-operate to read with b3102796 ('the agents here' may push)."
   },
   {
    "id": "JML-FB2",
@@ -44,7 +45,7 @@
    "status": "Met at eef9b28 (branch and checked per repository; ## Key with retired step; credentials_used names only what is used, with cl-1.licence-to-operate's least-access sentence, accepted as equivalent)."
   }
  ],
- "result": "conditions (JML-FB1 blocking: no yes of Dinis naming it); FB2 and FB3 met at eef9b28.",
+ "result": "pass at eef9b28 (2026-12-31T11:53Z, JML-FB1 met); setup.json to quote 65469283.",
  "cost": {
   "parent": {
    "gen": 9,

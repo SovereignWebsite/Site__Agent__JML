@@ -243,3 +243,4 @@
 - 2026-12-31 11:44 UTC: cl-1.send.feedback gen 1 joiner at 4c9eb10: conditions (JML-FB1 blocking: basis is a question, no yes naming it). Key 087ec3f verified.
 - 2026-12-31 11:45 UTC: cl-1.send.qa re-check at ddb6243: pass; QA1 to QA4 met.
 - 2026-12-31 11:47 UTC: cl-1.send.feedback FB2, FB3 met at eef9b28; FB1 open. check-joiner accepts the one-sentence credentials rule.
+- 2026-12-31 11:53 UTC: cl-1.send.feedback JML-FB1 met: Dinis 65469283 (maestro's session, 11:50:02Z) read at source; pass at eef9b28.
