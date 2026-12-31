@@ -10,9 +10,9 @@
  "kind": "first licence, with amendments A1, A2, A3, A5, A6; JML review of the text named",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "45abc8c",
+  "commit": "6c9057f",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
-  "sha256": "1522d9b9b83d9a532dec074f2a319bdccf74cc8d85a4d78dca5db4cfd505203d"
+  "sha256": "0d6485c09b4d1eeb10952b3a326b5394c2a2fab60764b766cf5b6ec1f0116fc5"
  },
  "dinis_words": {
   "amendments": "'Yes to' the page account-b/decisions/2026-12-31__what-cl-2.infra-may-do-next.md (Site__Agent__Maestro b445816), b.maestro gen 14 session, event 84973477-3d5b-8a7c-86e1-c945744235d2, 2026-12-31T17:39:52Z (read by me at source; the page read)"
@@ -36,10 +36,11 @@
  "history": [
   "2026-12-31T17:42Z signed review of ff7e02b: conditions J1-J4; by cl-2.jml gen 13",
   "2026-12-31T17:43Z signed again on text 27bc213: conditions J1-J4 unchanged; by cl-2.jml gen 13",
-  "2026-12-31T17:44Z signed on text 45abc8c: PASS with C1-C3 after issue; by cl-2.jml gen 13"
+  "2026-12-31T17:44Z signed on text 45abc8c: PASS with C1-C3 after issue; by cl-2.jml gen 13",
+  "2026-12-31T17:44Z signed on text 6c9057f: PASS (C1-C3 after issue); by cl-2.jml gen 13"
  ],
  "rechecked_at": "2026-12-31T17:44Z",
- "recheck": "text 45abc8c (checked): my J1 to J4 became conditions after issue (b.maestro's request, my call). Accepted: the area and a compaction reload are due within the hour after issue and nothing under A1 to A6 is done before; neither the policy entry nor the factory.b entry is relied on and nothing under policy/ is changed until Dinis answers. The cl-2.infra key entry itself is accepted as published under the standing rule that an agent publishes its own key (the chain verifies); Dinis has not spoken of it.",
+ "recheck": "text 45abc8c (checked): my J1 to J4 became conditions after issue (b.maestro's request, my call). Accepted: the area and a compaction reload are due within the hour after issue and nothing under A1 to A6 is done before; neither the policy entry nor the factory.b entry is relied on and nothing under policy/ is changed until Dinis answers. The cl-2.infra key entry itself is accepted as published under the standing rule that an agent publishes its own key (the chain verifies); Dinis has not spoken of it. Text 6c9057f (sha256 checked): two security conditions added, both narrowing (a listed range before any IaC push; one named change at a time until Dinis answers the sealed proposal); PASS stands on it.",
  "conditions_after_issue": [
   "C1: the area (key file first: the same public key as in IaC team/keys.json), setup.json, agent.json, role.md, now.md, restart.md and a compaction reload published within the hour after issue; the issuer checks then.",
   "C2: Dinis's answer on the policy entry and on the factory.b entry (retired, or kept on his words), with event ids; two active keys for this role until then.",
