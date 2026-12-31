@@ -3,10 +3,10 @@
  "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T17:49Z",
- "at": "2026-12-31T17:49Z",
+ "checked_at": "2026-12-31T17:51Z",
+ "at": "2026-12-31T17:51Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "first licence; JML review of the text named",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
@@ -24,18 +24,14 @@
   "session": "ok: get_session 17:48: '⏳ 🧭 cl-2.skills.conductor@dinis (gen 1): ...', parent_session_id b.maestro gen 14; 51.10 USD, 200,349 tokens",
   "area": "setup.json lacks role_file; agent.json parent null; setup lane adds 'In force when...' words; role.md repository line lacks 'by any route'; role.md still says the rounds are held"
  },
- "conditions": [
-  "J1: setup.json: 'role_file'.",
-  "J2: agent.json 'parent': b.maestro gen 14 and its session.",
-  "J3: setup.json 'lane': the job text word for word (put the 'until then' words elsewhere).",
-  "J4: role.md repository line: 'by any route', 'ask cl-2.infra with their words; never offer it as an option'."
- ],
+ "conditions": [],
  "guidance": [
-  "G1: title has no health mark and setup.json's title is a placeholder.",
-  "G2: role.md still says the rounds are held under the stop of 9 December: lifted (event 057cbe42).",
-  "G3: cost line at 15:13 (46.00 USD); now 51.10 USD, 200,349 tokens."
+  "G1: the 30 December exposure is for cl-2.abp and cl-2.security to judge; JML notes it is recorded."
  ],
  "history": [
-  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13"
- ]
+  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T17:51Z re-check 06a0280: J1-J4 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:51Z",
+ "recheck": "by clone, Site__Agent__Conductor 06a0280 (17:51:27, signed by the agent's key): J1 met (role_file), J2 met (agent.json parent b.maestro gen 14), J3 met (lane equals the job text, the until-then words moved), J4 met (repository line by any route); G1-G3 done (title, lifted hold, cost 51.10 USD, 200,349 tokens at 17:49). setup.json secrets_incidents records one of 30 December (environment values printed into the session transcript, none in files or commits, reported to b.maestro and Dinis); security and ABP matter, not judged here."
 }
