@@ -266,3 +266,4 @@
 - 2026-12-31 13:36 UTC: template role.md and check-joiner: repository line now covers any route and Dinis's yes, and never offering it as an option (cl-1.maestro, 31 Dec).
 - 2026-12-31 13:38 UTC: template role.md: a yes covers only what the question and its button say (cl-1.maestro).
 - 2026-12-31 13:40 UTC: licence amended (Repositories condition) at Site__Agent__Maestro__Claude__1 cc30af6, signed by cl-1.maestro (verified); copied byte for byte, sha256 9930d85a...; role.md gains the repository and yes lines.
+- 2026-12-31 17:31 UTC: Paused at cl-1.maestro's word (Dinis 6d0c4972, 17:25:53Z, read at source): debrief handover-cl-2.md for cl-2.jml; no new reviews. Cost now 651,771 tokens, 178.10 USD (get_session estimate). No scheduled tasks of mine to switch off.
