@@ -26,7 +26,9 @@
  "history": [
   "2026-12-31T19:57Z draft 82cb14fb: conditions; by cl-2.jml gen 13",
   "2026-12-31T20:00Z new text bdbec42 (bffc20b3), the commit-trailer line only: conditions stands; by cl-2.jml gen 13",
-  "2026-12-31T20:02Z new text 52f1d78 (84a85e83): narrowing only; by cl-2.jml gen 13"
+  "2026-12-31T20:02Z new text 52f1d78 (84a85e83): narrowing only; by cl-2.jml gen 13",
+  "2026-12-31T20:02Z re-check ad869e8: conditions; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T20:00Z"
+ "rechecked_at": "2026-12-31T20:02Z",
+ "recheck": "Area ad869e8; draft sha256 84a85e836ac6 unchanged; open: setup lacks title,role_file,compact_hook; agent.json no parent"
 }
