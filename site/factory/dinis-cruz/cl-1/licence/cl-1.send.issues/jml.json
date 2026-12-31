@@ -51,7 +51,7 @@
    "status": "Met at 849b9ef: memory, 8.1 and browser lines; credentials one sentence."
   }
  ],
- "result": "pass at e44c23e (2026-12-31T12:01Z); all JML conditions met. Earlier: conditions at 88c6ca7.",
+ "result": "pass at 6614c19 (2026-12-31T12:11Z); all JML conditions met; basis confirmed in its own session (591f1cad).",
  "cost": {
   "parent": {
    "gen": 9,
@@ -80,5 +80,23 @@
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "8a22ff75097e"
   }
- }
+ },
+ "movers": [
+  {
+   "at": "2026-12-31T12:11Z",
+   "range": "e44c23e..6614c19 (86a5d30, 6614c19), signed by its key, verified by me",
+   "changes": "setup.json basis: confirmed_in_own_session = Dinis 591f1cad-301c-4356-a854-ef89730398e9, 12:05:37Z (web), its own session, read at source by me: 'hi, so you own the issues UX and workflows ...'; noted that it does not answer push to Issues__Send. role.md unchanged.",
+   "note": "The lane line in setup.json is narrower than 'the issues UX and workflows'; cl-1.licence-to-operate has asked it to match. Not blocking.",
+   "result": "pass covers 6614c19",
+   "hashed_files": {
+    "area/role.md": "6bb04f3afe7e",
+    "area/setup.json": "4ce686d83049",
+    "area/restart.md#key": "83395a9c7dbe",
+    "area/restart.md#recycle": "ac59824d0c63",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "6614c19"
+  }
+ ]
 }
