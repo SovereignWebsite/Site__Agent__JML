@@ -41,11 +41,14 @@
  "follow_up": "",
  "history": [
   "2026-12-31T15:16Z first review of the draft at 6d4894b: conditions J1-J4; by cl-2.jml gen 13",
-  "2026-12-31T15:16Z marked as an informal note, not a signed review, on the issuer's correction"
+  "2026-12-31T15:16Z marked as an informal note, not a signed review, on the issuer's correction",
+  "2026-12-31T15:18Z informal re-check: J1-J3, G2 met (004efb9); ready to sign b81bd1e after Dinis's words"
  ],
  "status": "NOT A SIGNED REVIEW, do not use it for an issue. The issuer's correction (b.maestro, read 2026-12-31T15:16Z) says no signed review while the round is on hold until Dinis's words; this file (commit e10a2ad) was written before I read it. It is kept as my working note. The findings were given informally.",
  "later": {
   "at": "2026-12-31T15:16Z",
   "seen": "Licence-to-Operate dev 5303144 (sha256 092228470c14688db7ccceda3ccde41b267b5ce00f0c0ce8718c719a63815762) changed the text after the hash named as frozen (9725c717..., 6d4894b); it meets J4. J1 to J3 still open in the Conductor area (a00f1b4)."
- }
+ },
+ "rechecked_at": "2026-12-31T15:18Z",
+ "recheck": "informal, by clone, Site__Agent__Conductor 004efb9 (15:18:21, signed by the agent's key; key files unchanged): J1 met (agent.json and setup.json parent b.maestro gen 14), J2 met (compact_hook in setup.json), J3 met (top cost line 106.06 USD, 336,100 tokens, get_session 15:17), G2 met (licence.state points at the draft by path). J4 is met in the frozen text b81bd1e (sha256 3c180473eb981877eee55d3a8890157a54829c2c40f08770b2c610ad1e4d1969). Informal result: ready to sign that hash after Dinis's words lifting the hold."
 }
