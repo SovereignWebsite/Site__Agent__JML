@@ -45,7 +45,7 @@
    "status": "Met at eef9b28 (branch and checked per repository; ## Key with retired step; credentials_used names only what is used, with cl-1.licence-to-operate's least-access sentence, accepted as equivalent)."
   }
  ],
- "result": "pass at b61f0b9 (2026-12-31T11:55Z); all JML conditions met.",
+ "result": "pass at 5a620d1 (2026-12-31T11:56Z); all JML conditions met.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -95,6 +95,21 @@
     "home/tools/after-compact.sh": "8a22ff75097e"
    },
    "hashed_at": "b61f0b9"
+  },
+  {
+   "at": "2026-12-31T11:56Z",
+   "range": "b61f0b9..5a620d1, signed by its key, verified by me",
+   "changes": "the code it manages now agreed with cl-1.send.conductor and as patches in its own area only; what is not its own named; push line back to: after the licence, a push to the site needs Dinis's yes in its own session, never dev or main. Tighter than b61f0b9.",
+   "result": "pass at 5a620d1",
+   "hashed_files": {
+    "area/role.md": "97d5c913816b",
+    "area/setup.json": "7574236d0d08",
+    "area/restart.md#key": "a3dd6e411fbd",
+    "area/restart.md#recycle": "bb9a5b87c362",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "5a620d1"
   }
  ]
 }
