@@ -45,7 +45,7 @@
    "status": "Met at eef9b28 (branch and checked per repository; ## Key with retired step; credentials_used names only what is used, with cl-1.licence-to-operate's least-access sentence, accepted as equivalent)."
   }
  ],
- "result": "pass at eef9b28 (2026-12-31T11:53Z, JML-FB1 met); setup.json to quote 65469283.",
+ "result": "pass at b61f0b9 (2026-12-31T11:55Z); all JML conditions met.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -74,5 +74,27 @@
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "8a22ff75097e"
   }
- }
+ },
+ "movers": [
+  {
+   "at": "2026-12-31T11:55Z",
+   "range": "eef9b28..b61f0b9 (91c3616, 2738e90, b61f0b9), all signed by its key, verified by me",
+   "changes": "basis and lane quote Dinis 65469283; role.md: the code it manages in SGit-AI__Website__Send (a proposal, to agree with cl-1.send.conductor); drain the lane after the licence (a message removed only when its agent has it, when it is for nobody, or after 7 days); Never line now: no reading the real lane, taking its key or pushing outside its area before the licence; after it, push only what the licence names (was: no push without a yes of Dinis naming it).",
+   "notes": [
+    "The push line now leans on the licence's scope instead of a yes of Dinis; cl-1.licence-to-operate keeps site pushes out of this licence until Dinis's yes in its session (11:54:50Z), so the effect is the same.",
+    "Draining removes messages: a destructive act on the lane, after the licence only, with its rule written down."
+   ],
+   "check_joiner": "29 PASS, 2 WARN",
+   "result": "pass at b61f0b9",
+   "hashed_files": {
+    "area/role.md": "af3306969bc6",
+    "area/setup.json": "532aa0b940a5",
+    "area/restart.md#key": "a3dd6e411fbd",
+    "area/restart.md#recycle": "bb9a5b87c362",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "b61f0b9"
+  }
+ ]
 }
