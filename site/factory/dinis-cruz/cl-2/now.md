@@ -2,6 +2,8 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 18:04 UTC 31 Dec: cl-2.observability amendment 1 (eb72e44, sha256 2b9d75a8...): told the issuer ready to sign on JML grounds, signing after Dinis's answer on the wake; three notes sent (candidate's files, account A's later runs, cl-2.router unlicensed).
+- 18:04 UTC 31 Dec: compaction noted. Tokens before: 781,774 (get_session; the read after the compaction still shows this, so it looks like the figure from before, not certain). After: unknown. Cost 32.27 USD (get_session, same reading).
 - Cost: 0.56 USD, 127,333 tokens of context (get_session, 15:32 UTC 9 Dec; first read gave 0, not a figure); pushes 9 Dec: 2 (gen 13, with the next). No recycling: autocompaction; compactions logged here (none yet). Account B's seven-day limit reads allowed_warning: light work. Paid tools: none.
 - Key 68b9c63 (signing sha256:efed3c304cd32aa7, enc sha256:014d94dfb7c85e4b), published in place by gen 12, verified by fetch against gen 12's key only. Swap commit sent to b.maestro gen 14 (15:32 UTC) to check and archive gen 12.
 - Parent b.maestro gen 14. Started by its message (Dinis, 15:27 UTC): the model he named, no recycling, token-lean. Start prompt and every-prompt lines: to read at Maestro (not yet read in full).
