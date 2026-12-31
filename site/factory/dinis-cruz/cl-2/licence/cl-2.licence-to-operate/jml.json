@@ -22,8 +22,7 @@
   "cost_line": "ok: 19:12 entry"
  },
  "conditions": [
-  "J1: role.md's Never line on repositories to say 'by any route'.",
-  "J2: agent.json (state and updated, 9 Dec, 'R1 open') and setup.json's licence block and updated_at to today."
+  "J2: agent.json's state and updated, and setup.json's state and updated_at, to today."
  ],
  "guidance": [
   "G1: role.md's Wrong session line still names b.maestro gen 12's session.",
@@ -39,6 +38,9 @@
   "2026-12-09T15:39Z gen 16 (mover, the new issuer): conditions J1 model names; G1 round, G2 title, G3 key-file line; by cl-2.jml gen 13",
   "2026-12-09T15:40Z gen 16 re-check: J1 and G2 met (00fdde7, 66d4a93); pass; G4 updated_at ahead; by cl-2.jml gen 13",
   "before this: 2026-12-09T15:39Z pass (file at 3e93047)",
-  "2026-12-31T19:41Z draft c9b9a279: conditions; by cl-2.jml gen 13"
- ]
+  "2026-12-31T19:41Z draft c9b9a279: conditions; by cl-2.jml gen 13",
+  "2026-12-31T19:43Z re-check a252fbe: J1 met, J2 in part; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T19:43Z",
+ "recheck": "Area a252fbe (verifies against its key; draft unchanged, c9b9a279...): J1 met (role.md 'by any route'); the licence blocks in agent.json and setup.json are current. J2 not yet: agent.json's top-level state still says 'R1 open' with its date of 9 December, and setup.json's state and updated_at are 9 December too."
 }
