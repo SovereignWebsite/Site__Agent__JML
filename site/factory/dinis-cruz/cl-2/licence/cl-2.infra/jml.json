@@ -37,13 +37,30 @@
   "2026-12-31T17:42Z signed review of ff7e02b: conditions J1-J4; by cl-2.jml gen 13",
   "2026-12-31T17:43Z signed again on text 27bc213: conditions J1-J4 unchanged; by cl-2.jml gen 13",
   "2026-12-31T17:44Z signed on text 45abc8c: PASS with C1-C3 after issue; by cl-2.jml gen 13",
-  "2026-12-31T17:44Z signed on text 6c9057f: PASS (C1-C3 after issue); by cl-2.jml gen 13"
+  "2026-12-31T17:44Z signed on text 6c9057f: PASS (C1-C3 after issue); by cl-2.jml gen 13",
+  "2026-12-31T19:42Z area 1c0cc5c: pass, C1 met late; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T17:44Z",
+ "rechecked_at": "2026-12-31T19:42Z",
  "recheck": "text 45abc8c (checked): my J1 to J4 became conditions after issue (b.maestro's request, my call). Accepted: the area and a compaction reload are due within the hour after issue and nothing under A1 to A6 is done before; neither the policy entry nor the factory.b entry is relied on and nothing under policy/ is changed until Dinis answers. The cl-2.infra key entry itself is accepted as published under the standing rule that an agent publishes its own key (the chain verifies); Dinis has not spoken of it. Text 6c9057f (sha256 checked): two security conditions added, both narrowing (a listed range before any IaC push; one named change at a time until Dinis answers the sealed proposal); PASS stands on it.",
  "conditions_after_issue": [
   "C1: the area (key file first: the same public key as in IaC team/keys.json), setup.json, agent.json, role.md, now.md, restart.md and a compaction reload published within the hour after issue; the issuer checks then.",
   "C2: Dinis's answer on the policy entry and on the factory.b entry (retired, or kept on his words), with event ids; two active keys for this role until then.",
   "C3: for this generation the reload may be restart.md with b.maestro pointing to it after a compaction; the next generation starts in Site__Agent__Infra, where the hook runs."
- ]
+ ],
+ "area_check": {
+  "at": "2026-12-31T19:42Z",
+  "result": "pass",
+  "repository": "SovereignWebsite/Site__Agent__Infra",
+  "commit": "1c0cc5c",
+  "area": "site/factory/dinis-cruz/cl-2/",
+  "C1": "met, late: published 19:36, the hour ended 18:47; SovereignWebsite__IaC dev has no commit since 16:07, so nothing was done under A1 there",
+  "checked": "key file first (44913d0), signing sha256:a519076ced252b5e as in the IaC entry; 44913d0 and 1c0cc5c verify against it; setup.json, agent.json, role.md, now.md, restart.md, index entry; setup lane equals the issued licence's; the licence copy equals the issued file (5de7b3be...); get_session 19:41: title as R15, 242.17 USD, 565,979 tokens",
+  "suspension": "nothing from a JML check keeps it on",
+  "follow_up": [
+   "setup.json: add title, role_file and compact_hook (own key; say it does not run in this session).",
+   "setup.json compaction rule says 'recycle at 380000 unless Dinis works with this session'; bring it to the account's rule or name Dinis's words for it.",
+   "C2 (the policy entry and factory.b entry) stays open with Dinis."
+  ],
+  "not_checked": "that the hook runs (the issuer's check); A2 to A6 outside the IaC repository"
+ }
 }

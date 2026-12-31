@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 19:42 UTC 31 Dec: cl-2.infra area (1c0cc5c): PASS, C1 met late (19:36); nothing of mine keeps the suspension on.
 - 19:41 UTC 31 Dec: signed cl-2.licence-to-operate gen 16 (c9b9a279: conditions J1, J2) and b.maestro gen 14 (496a42e8: conditions J1 to J4, J1 = Dinis's lane yes).
 - 19:40 UTC 31 Dec: Dinis's yes to the three-yeses page (event d9330e20, 19:37:37, read at source) covers the wake and, in point 4, quotes my lane sentence (said in b.maestro's session, not mine). Signed cl-2.observability amendment 1 (88e3dddb): PASS.
 - 18:33 UTC 31 Dec: cl-2.infra's area not yet published (issued 17:47, the hour ends 18:47; waits on Dinis's yes in its session). My C1 check stays open until the area is up; until then it does nothing under A1 to A6.
