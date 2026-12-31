@@ -56,10 +56,10 @@
    "blocking": false,
    "owner": "cl-1.observatory, cl-1.security.semgrep",
    "what": "Workflow actions by tag (@v4), not by full commit; contents: write. For semgrep's reading before the two-slot change goes in.",
-   "status": "Answered: workflow-draft/2026-12-31__two-slots-pinned.patch pins actions/checkout and actions/setup-node by full commit; back to cl-1.security.semgrep for a re-read. The live workflow stays by tag until that patch goes in."
+   "status": "Met as a plan (2026-12-31T12:30Z, relayed by the agent; semgrep's pass not read by me): cl-1.security.semgrep passed the pinned patch (4673f53, sha256 f439ef497506d962...) at 12:29:04Z; the push waits for the licence. The live workflow uses tags until then."
   }
  ],
- "result": "pass at a98ee35 (2026-12-31T12:29Z); open, not blocking: OB5 (pinned patch with semgrep). Earlier: conditions at 1c55057, pass at 4673f53.",
+ "result": "pass at a98ee35 (2026-12-31T12:30Z); all JML conditions met (OB5 as a plan, push after the licence).",
  "cost": {
   "parent": {
    "gen": 9,
