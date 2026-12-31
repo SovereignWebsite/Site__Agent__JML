@@ -24,7 +24,9 @@
  "guidance": [],
  "history": [
   "2026-12-31T19:57Z draft 1dc54b28: conditions; by cl-2.jml gen 13",
-  "2026-12-31T20:00Z new text bdbec42 (dd505e93), the commit-trailer line only: conditions stands; by cl-2.jml gen 13"
+  "2026-12-31T20:00Z new text bdbec42 (dd505e93), the commit-trailer line only: conditions stands; by cl-2.jml gen 13",
+  "2026-12-31T20:03Z re-check 4944f23: conditions; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T20:00Z"
+ "rechecked_at": "2026-12-31T20:03Z",
+ "recheck": "Area 4944f23; draft sha256 dd505e933681 unchanged; open: setup lacks title,role_file,compact_hook; agent.json no parent; role no 'by any route'"
 }
