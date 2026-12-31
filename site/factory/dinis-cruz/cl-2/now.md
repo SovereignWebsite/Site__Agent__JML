@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 18:06 UTC 31 Dec: the issuer on S1 (my G3 on cl-2.security): it covers jml, ABP and the accountant too; my next licence needs a security review from another account.
 - 18:05 UTC 31 Dec: cl-2.security gen 13 re-signed PASS on 9342f2b (202d4b6f...), account C's S1 to S5.
 - 18:04 UTC 31 Dec: cl-2.observability amendment 1 (eb72e44, sha256 2b9d75a8...): told the issuer ready to sign on JML grounds, signing after Dinis's answer on the wake; three notes sent (candidate's files, account A's later runs, cl-2.router unlicensed).
 - 18:04 UTC 31 Dec: compaction noted. Tokens before: 781,774 (get_session; the read after the compaction still shows this, so it looks like the figure from before, not certain). After: unknown. Cost 32.27 USD (get_session, same reading).
