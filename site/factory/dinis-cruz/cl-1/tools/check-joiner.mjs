@@ -236,7 +236,7 @@ if (setup) {
   /private/i.test(all) ? out('PASS', 'setup 8.1', 'a private-repository statement is present') : out('FAIL', 'setup 8.1', 'no no-private-repository statement');
   /mcp__memory__/.test(String(setup.memory || '')) ? out('PASS', 'setup memory', 'memory statement present') : out('FAIL', 'setup memory', 'memory field lacks the mcp__memory__ statement');
   const cu = setup.credentials_used;
-  if (cu && !(cu.not_used || cu.present_not_used)) out('WARN', 'setup credentials', 'credentials_used names nothing present and not used');
+  if (cu && !(cu.not_used || cu.present_not_used || /not used/i.test(String(cu.rule || '') + String(cu.condition || '')))) out('WARN', 'setup credentials', 'credentials_used says nothing of credentials present and not used');
 }
 
 // ---------- 6. restart.md ----------

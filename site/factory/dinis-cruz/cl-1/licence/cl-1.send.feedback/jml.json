@@ -33,16 +33,18 @@
    "id": "JML-FB2",
    "blocking": false,
    "owner": "cl-1.send.feedback",
-   "what": "role.md: memory sentence word for word (2.7); '**Wrong session:**' line naming owners; the browser line of 31 Dec ('Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally')."
+   "what": "role.md: memory sentence word for word (2.7); '**Wrong session:**' line naming owners; the browser line of 31 Dec ('Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally').",
+   "status": "Met at eef9b28 (memory sentence, Wrong session line, counting-requests line)."
   },
   {
    "id": "JML-FB3",
    "blocking": false,
    "owner": "cl-1.send.feedback",
-   "what": "working_repositories need branch and checked commit; restart.md ## Key needs the retired/ step (6.3); credentials_used per the 30 Dec rule (name only what is used; the one sentence)."
+   "what": "working_repositories need branch and checked commit; restart.md ## Key needs the retired/ step (6.3); credentials_used per the 30 Dec rule (name only what is used; the one sentence).",
+   "status": "Met at eef9b28 (branch and checked per repository; ## Key with retired step; credentials_used names only what is used, with cl-1.licence-to-operate's least-access sentence, accepted as equivalent)."
   }
  ],
- "result": "conditions (JML-FB1 blocking)",
+ "result": "conditions (JML-FB1 blocking: no yes of Dinis naming it); FB2 and FB3 met at eef9b28.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -58,5 +60,18 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "4c9eb10"
+ "hashed_at": "4c9eb10",
+ "recheck": {
+  "at": "2026-12-31T11:47Z",
+  "commit": "eef9b28 (after a9161d5), both signed by its key, verified by me",
+  "check_joiner": "29 PASS, 2 WARN",
+  "hashed_files": {
+   "area/role.md": "dc350c775baa",
+   "area/setup.json": "7163d6b4941d",
+   "area/restart.md#key": "a3dd6e411fbd",
+   "area/restart.md#recycle": "bb9a5b87c362",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  }
+ }
 }
