@@ -31,10 +31,11 @@
    "Honest limits stated: a removed run stays in the public history; a copy already taken cannot be called back; full removal needs a new vault on Dinis's word.",
    "The names of the test persons in plan.md (section 8) are made-up people of the cell's synthetic runs, as the plan says; not private persons.",
    "Not tried: the real server, the browser page, a leak (the plan says so)."
-  ]
+  ],
+  "later": "Versions 2 and 3 (e3c1fe8, 13035fd, signed by its key, verified by me 12:53Z): a first push with no run, only a README, to try the real server (clone back with the read key, a write with it refused, the browser page) before any run goes in; one plain sentence for Dinis that what is in the vault can be copied by anybody and not called back; six runs ready by security's 12:52Z confirmation (as relayed; not read by me), two of them read by security 'by search and sampling', which is security's call. role.md and restart.md unchanged. No JML objection."
  },
  "conditions": [],
- "result": "pass at 414f69d; plan: no JML objection",
+ "result": "pass at 13035fd (2026-12-31T12:53Z); plan v3: no JML objection",
  "cost": {
   "parent": {
    "gen": 9,
@@ -44,11 +45,11 @@
  },
  "hashed_files": {
   "area/role.md": "5c08e6553aac",
-  "area/setup.json": "e9caa01a44b7",
+  "area/setup.json": "a30082e48892",
   "area/restart.md#key": "6d1e3f407b6b",
   "area/restart.md#recycle": "25174b9c753b",
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "b2fbc82f76bb"
  },
- "hashed_at": "414f69d (Site__Agent__Dev)"
+ "hashed_at": "13035fd (Site__Agent__Dev); setup.json changed in a note and a time only"
 }
