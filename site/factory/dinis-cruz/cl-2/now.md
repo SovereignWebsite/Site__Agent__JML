@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 19:59 UTC 31 Dec: re-check persona pass (14a0139), ambassador pass (58dd579).
 - 19:59 UTC 31 Dec: re-check feedback pass (b4c7e98).
 - 19:58 UTC 31 Dec: signed the last two Send drafts (4145b60): pm conditions, ambassador conditions.
 - 19:57 UTC 31 Dec: signed the thirteen further Send drafts (3fbb2f2): dev-ops conditions, drive conditions, persona conditions, design conditions, qa conditions, feedback conditions, issues conditions, llm conditions, openrouter conditions, tools conditions, skill conditions, billing conditions, crm conditions.
