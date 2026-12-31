@@ -6,7 +6,7 @@
  "checked_at": "2026-12-31T19:52Z",
  "at": "2026-12-31T19:52Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "mover review: first licence on account B",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
@@ -21,10 +21,7 @@
   "hook": "root .claude/settings.json and tools/after-compact.sh present",
   "registration": "in account-b/sessions.json with its key"
  },
- "conditions": [
-  "J1 rest: role.md's repository line to say 'by any route'.",
-  "J2: setup.json title, role_file and compact_hook; agent.json parent."
- ],
+ "conditions": [],
  "guidance": [
   "G1: the status and r1 lines still say 'Pending'; the issued text names the event.",
   "G2: the vaults are not in the row of the page Dinis said yes to; they rest on fe38cd10, said in a video editor's session before this agent existed, which names no vault (for cl-2.security).",
@@ -33,8 +30,9 @@
  "history": [
   "2026-12-31T19:44Z draft f66bc5fa: conditions; by cl-2.jml gen 13",
   "2026-12-31T19:51Z new text d748ea4 (208e7fba): conditions J1 rest, J2; by cl-2.jml gen 13",
-  "2026-12-31T19:52Z new text 009d91a (e6419580): conditions J1 rest, J2; by cl-2.jml gen 13"
+  "2026-12-31T19:52Z new text 009d91a (e6419580): conditions J1 rest, J2; by cl-2.jml gen 13",
+  "2026-12-31T19:53Z re-check 3c34246d: PASS on 009d91a; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T19:52Z",
- "recheck": "New text d748ea4 (wake and three vaults added). Events read at source by me: dfc49e3a (23 Dec, every two hours), d3117947 (30 Dec, hourly in quiet periods), fe38cd10 (16 Dec, a yes to using the upload tokens, 'okay for everybody here'); the quotations match. Area 802daa5 and 84082f0 verify against its key: role.md rewritten to the new lane with its Wrong session line (J1 all but 'by any route'); J2 open (setup.json has no title, role_file or compact_hook; agent.json no parent); J3 met (cost at 19:44 UTC). New text 009d91a: only the wake condition changed (the hourly pace struck: narrower); area unchanged since 802daa5, so J1 rest and J2 stand."
+ "rechecked_at": "2026-12-31T19:53Z",
+ "recheck": "New text d748ea4 (wake and three vaults added). Events read at source by me: dfc49e3a (23 Dec, every two hours), d3117947 (30 Dec, hourly in quiet periods), fe38cd10 (16 Dec, a yes to using the upload tokens, 'okay for everybody here'); the quotations match. Area 802daa5 and 84082f0 verify against its key: role.md rewritten to the new lane with its Wrong session line (J1 all but 'by any route'); J2 open (setup.json has no title, role_file or compact_hook; agent.json no parent); J3 met (cost at 19:44 UTC). New text 009d91a: only the wake condition changed (the hourly pace struck: narrower); area unchanged since 802daa5, so J1 rest and J2 stand. Site__Agent__Conductor 3c34246d (verifies against its key): J1 met ('by any route'), J2 met (title, role_file, compact_hook, agent.json parent). Draft e6419580... unchanged: PASS."
 }
