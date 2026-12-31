@@ -1,0 +1,29 @@
+{
+ "agent": "cl-2.infra@dinis, gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T21:27Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 2: two releases of the Skills gate (scope only; same key and session)",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "b762c3d",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-2.draft.json",
+  "sha256": "440add421af7c47a312a04768ef366be6cd8b4a0c5f92234a7cee026e04cb8f1"
+ },
+ "checked": {
+  "amends": "the issued licence, sha256 734e5ea8c840...",
+  "patches": "both sources give the hashes named (63e43e8d... at Infra 0f9fab1; 60103237... at Conductor a3a147ac), and each changes exactly the files listed",
+  "session": "unchanged, generation 2",
+  "dinis_yes": "not given",
+  "not_checked": "files_after hashes (patches not applied by me), the scripts' contents, sk-29"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: Site__Skills is not attached to its session; the text asks for it in the same question.",
+  "G2: before the first push, confirm that the gate and signer check of Site__Skills accept cl-2.infra's key (sha256:a519076ced252b5e).",
+  "G3: after issue, its setup.json names Site__Skills as a working repository until the second release, then not."
+ ]
+}
