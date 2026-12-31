@@ -26,28 +26,32 @@
    "id": "JML-IS1",
    "blocking": true,
    "owner": "cl-1.send.issues",
-   "what": "setup.json has no title."
+   "what": "setup.json has no title.",
+   "status": "Met at 849b9ef: title '🟢 ⏳ 🗂️ cl-1.send.issues@dinis (gen 1)'."
   },
   {
    "id": "JML-IS2",
    "blocking": false,
    "owner": "cl-1.send.issues",
-   "what": "Times in agent.json, now.md, restart.md and setup.json (11:59) are later than their commit (11:58:50Z): a time in a file is never later than its commit. Run date -u just before writing."
+   "what": "Times in agent.json, now.md, restart.md and setup.json (11:59) are later than their commit (11:58:50Z): a time in a file is never later than its commit. Run date -u just before writing.",
+   "status": "Met at 849b9ef: times read from the clock."
   },
   {
    "id": "JML-IS3",
    "blocking": false,
    "owner": "cl-1.send.issues",
-   "what": "working_repositories: branch, role and checked commit for each of the five."
+   "what": "working_repositories: branch, role and checked commit for each of the five.",
+   "status": "Met at 849b9ef."
   },
   {
    "id": "JML-IS4",
    "blocking": false,
    "owner": "cl-1.send.issues",
-   "what": "role.md: memory sentence word for word (2.7); 'create a private repository, or make one private' (8.1); the browser line if it drives one. credentials_used per the 30 Dec rule (name only what is used; the one sentence)."
+   "what": "role.md: memory sentence word for word (2.7); 'create a private repository, or make one private' (8.1); the browser line if it drives one. credentials_used per the 30 Dec rule (name only what is used; the one sentence).",
+   "status": "Met at 849b9ef: memory, 8.1 and browser lines; credentials one sentence."
   }
  ],
- "result": "conditions (JML-IS1 blocking)",
+ "result": "pass at e44c23e (2026-12-31T12:01Z); all JML conditions met. Earlier: conditions at 88c6ca7.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -63,5 +67,18 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "88c6ca7"
+ "hashed_at": "88c6ca7",
+ "recheck": {
+  "at": "2026-12-31T12:01Z",
+  "commit": "e44c23e (after 9dbd54f, c6978a9, 849b9ef), all signed by its key, verified by me; e44c23e changes two lines of setup.json",
+  "check_joiner": "29 PASS, 2 WARN",
+  "hashed_files": {
+   "area/role.md": "6bb04f3afe7e",
+   "area/setup.json": "d5abf7ff3cd9",
+   "area/restart.md#key": "83395a9c7dbe",
+   "area/restart.md#recycle": "ac59824d0c63",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  }
+ }
 }

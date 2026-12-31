@@ -248,3 +248,4 @@
 - 2026-12-31 11:56 UTC: cl-1.send.feedback at 5a620d1: pass (patches only; site push needs Dinis's yes).
 - 2026-12-31 11:57 UTC: cl-1.send.openrouter gen 1 joiner at d41bbfa: pass. Key 41776ba; Dinis d441a12b read at source; no key used, quote and yes before cost. Not blocking: checked ids, credentials wording, browser line.
 - 2026-12-31 11:59 UTC: cl-1.send.issues gen 1 joiner at 88c6ca7: conditions (JML-IS1 blocking: no title). Key de87432; Dinis d441a12b read at source.
+- 2026-12-31 12:01 UTC: cl-1.send.issues re-check at e44c23e: pass; IS1 to IS4 met.
