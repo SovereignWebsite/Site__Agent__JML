@@ -239,3 +239,4 @@
 - 2026-12-30 14:49 UTC: cl-1.rm.evidence gen 1 joiner at Site__Agent__Dev aaef3c5: pass. Key 267b7e9; Dinis 1873ebb9 and 6b6d312f read at source. Not blocking: 8.1 line, licence shape, name the vault service when used.
 - 2026-12-31 11:37 UTC: cl-1.send.qa gen 1 joiner at 690ffb8: conditions (JML-QA1 blocking: basis does not name it). Key d1facd5 verified; 8ca3a5d9 read at source. QA2: a test request reached dev.send.sgraph.ai (proxy-signed host) at ~11:22Z, disclosed by the agent; to semgrep and maestro.
 - 2026-12-31 11:39 UTC: cl-1.send.qa JML-QA1 met: Dinis f8ad78ee ('I confirm all eight', maestro's session) and 7d3b0dd9 read at source; agent started before the confirmation by name. cl-1.send.feedback announced; its basis 0dc38883 is a question, not a yes.
+- 2026-12-31 11:41 UTC: common record for browser counting requests (rm.conductor, send.qa, maestro's viewer); template role.md Never line added; credentials line in template now the one sentence.
