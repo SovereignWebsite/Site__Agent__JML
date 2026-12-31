@@ -1,0 +1,44 @@
+{
+ "agent": "cl-1.send.billing@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-31T12:16Z",
+ "method": "narrow review, inline, no sub-agent; money lines read first, as cl-1.maestro asked (12:09:08Z)",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-31T12:15:59Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.billing/",
+  "working": "Issues__Send (7598489), SGit-AI__Website__Send (b9685f7), SGit-AI__Website__Newsroom: all read"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.billing.json",
+  "commit": "Site__Agent__Conductor f62cbcd (2026-12-31T12:10:47Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:f32afc935e08340c"
+ },
+ "check_joiner": "30 PASS at 484559d",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor's session, event 1796243e-e6c8-4f99-a78f-04a68f96416a, 2026-12-31T12:03:32Z (web), read at source by me: 'can you also create an agent that is focused on billing? (i.e. our custom billing)'. Names the agent.",
+  "money": "role.md Never lines: set or change a price, or a word promising something about money (proposes; Dinis says it); contact Stripe, change anything there, or see or ask for a key or password (only public payment-link addresses); a card number, payment id or person's payment in any file, issue, message, log or the counting; test with real money (Stripe test mode only when Dinis names it); law, tax or Stripe rules from memory. Border with cl-1.send.usage proposed. All that cl-1.maestro asked is there.",
+  "other": "browser counting line present; credentials one sentence; all repositories read only",
+  "signatures": "f62cbcd, bc63999 and 484559d signed by its key, verified by me"
+ },
+ "conditions": [],
+ "result": "pass at 484559d",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 6k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "2256b2ce39a2",
+  "area/setup.json": "10722250566f",
+  "area/restart.md#key": "ec8616bf698b",
+  "area/restart.md#recycle": "425cdf05eda8",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "484559d"
+}
