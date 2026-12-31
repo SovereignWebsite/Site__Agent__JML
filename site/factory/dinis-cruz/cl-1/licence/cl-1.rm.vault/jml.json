@@ -1,0 +1,54 @@
+{
+ "agent": "cl-1.rm.vault@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-31T12:52Z",
+ "method": "narrow review, inline, no sub-agent; plan.md read in full, as its start prompt asks",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-31T12:52:08Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.vault/",
+  "working": "Issues__RiskMandate, Issues__Send, Site__Agent__Conductor and others: all read, no push"
+ },
+ "key": {
+  "file": "site/keys/cl-1.rm.vault.json",
+  "commit": "Site__Agent__Dev 17f339e, only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:141d733b12376e14"
+ },
+ "check_joiner": "30 PASS at 414f69d",
+ "evidence": {
+  "basis": "Dinis in cl-1.maestro's session, event 04fc7814-6f43-452b-8697-3551a8b0c397, 2026-12-31T12:41:17Z (web), read at source by me: 'yes start cl-1.rm.vault'. Further events in setup.json basis.more (fe56535d and others) not read by me.",
+  "safeguards": "role.md: sole holder of the write key, never printed, sent or committed; one sealed spare for cl-1.maestro only; copies only folders cl-1.security.semgrep has read, at that hash; no vault and nothing live before the licence; never holds the private lane's key or any other vault's key; browser counting line; credentials one sentence.",
+  "signatures": "17f339e and 414f69d signed by its key, verified by me"
+ },
+ "plan_review": {
+  "file": "plan.md at 414f69d (version 1, 2026-12-31T12:51Z)",
+  "result": "no JML objection; the plan keeps to its role.md",
+  "notes": [
+   "Making the vault uses the access key that the environment adds for the vault server: a present credential. The plan uses it once, for this vault, only if the licence names that use. For R16 the licence should cite Dinis's words that name making this vault (04fc7814 names the agent; 1873ebb9 of 30 Dec, 'create a vault', was said for the evidence vault in cl-1.rm.conductor's session).",
+   "sgit init prints the write key: the plan sends the output to a file only the agent can read and deletes it at once. It must never reach the session's own output either (a transcript exposure is logged, not an incident, but is avoidable).",
+   "Honest limits stated: a removed run stays in the public history; a copy already taken cannot be called back; full removal needs a new vault on Dinis's word.",
+   "The names of the test persons in plan.md (section 8) are made-up people of the cell's synthetic runs, as the plan says; not private persons.",
+   "Not tried: the real server, the browser page, a leak (the plan says so)."
+  ]
+ },
+ "conditions": [],
+ "result": "pass at 414f69d; plan: no JML objection",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 10k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "5c08e6553aac",
+  "area/setup.json": "e9caa01a44b7",
+  "area/restart.md#key": "6d1e3f407b6b",
+  "area/restart.md#recycle": "25174b9c753b",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "b2fbc82f76bb"
+ },
+ "hashed_at": "414f69d (Site__Agent__Dev)"
+}
