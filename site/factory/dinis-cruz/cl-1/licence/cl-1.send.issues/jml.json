@@ -96,7 +96,8 @@
     "home/.claude/settings.json": "adf32eda2493",
     "home/tools/after-compact.sh": "8a22ff75097e"
    },
-   "hashed_at": "6614c19"
+   "hashed_at": "6614c19",
+   "later": "76c54fe (signed, verified by me 12:12Z): setup.json lane now 'Owns the issues UX and workflows (Dinis, 31 December 2026) ... Workflows means the way of working, not CI files.' role.md unchanged. Lane note closed; pass covers 76c54fe."
   }
  ]
 }
