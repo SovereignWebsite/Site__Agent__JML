@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T17:40Z",
- "at": "2026-12-31T17:40Z",
+ "checked_at": "2026-12-31T17:43Z",
+ "at": "2026-12-31T17:43Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "first licence for a sitting reviewer (mover into gen 13; no licence issued yet); JML review of the text named",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "d7ae174",
+  "commit": "27bc213",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
-  "sha256": "73d9715a529c78b1c8f82dae2407c7803370c8934f647a042bb77fcf71b6a2e1"
+  "sha256": "fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54"
  },
  "checked": {
   "draft_bytes": "ok: sha256 of the file at d7ae174 equals the one named; unchanged on dev",
@@ -25,17 +25,9 @@
   "compact_hook": "ok: .claude/settings.json at the Site__Agent__Security root; files not run by me",
   "not_checked": "the proposed wider lane (not a JML matter beyond key and setup); ABP, accountant, a security reading of this text"
  },
- "conditions": [
-  "J1: setup.json: the lane of this text, title with gen 13, updated_at from date -u, and a licence block that says where it stands.",
-  "J2: agent.json: state and updated as of now.",
-  "J3: now.md: a current cost line (17:40 UTC: 27.79 USD, 619,968 tokens) with pushes.",
-  "J4: role.md: add 'by any route' to the repository line, with 'ask cl-2.infra with his words; never offer it as an option in a question'.",
-  "J5 (draft, for the issuer): no valid_until: tie it to the key named, as the other texts do."
- ],
+ "conditions": [],
  "guidance": [
-  "G1: your session title names a model: title it without one.",
-  "G2: the lane in this text needs Dinis's yes to that sentence in your session (not among the eight points); say so in the record until it is given.",
-  "G3: the draft's open point, who reads this licence on security grounds, is the issuer's and b.maestro's to settle."
+  "G1: the lane sentence needs Dinis's yes in your session (R1); it is not among his eight points, and this review does not give it."
  ],
  "history": [
   "2026-12-07T14:52Z conditions (J1 blocking, J2 not blocking)",
@@ -46,6 +38,9 @@
   "2026-12-09T00:30Z gen 10 re-check: J1 met (c81bfe6, 3a99588); pass after follow-up",
   "2026-12-09T15:14Z gen 12 (mover): conditions J1 setup.json licence null; G1, G2; by cl-2.jml gen 11",
   "2026-12-09T15:15Z gen 12 re-check: J1 met (e6500ce); pass after follow-up",
-  "2026-12-31T17:40Z signed review of d7ae174: conditions J1-J5; by cl-2.jml gen 13"
- ]
+  "2026-12-31T17:40Z signed review of d7ae174: conditions J1-J5; by cl-2.jml gen 13",
+  "2026-12-31T17:43Z re-check 8be2b70, text 27bc213: PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:43Z",
+ "recheck": "by clone, Site__Agent__Security 8be2b70 (signed by gen 13's key; key files unchanged): J1 met (setup.json lane equals the draft's, with a note that the part from 'Also:' waits for Dinis; title gen 13; updated_at; licence block), J2 met, J3 met (27.79 USD, 619,968 tokens at 17:40; pushes), J4 met ('by any route'), J5 met in the new text (valid_until tied to the key); session title names no model (get_session 17:43). New text read: valid_until, scope, the policy, credentials and Send-release lines; the Send-release words are not read at source by me or the issuer (security's matter)."
 }
