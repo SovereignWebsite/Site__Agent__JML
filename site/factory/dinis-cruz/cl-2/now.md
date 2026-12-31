@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 21:41 UTC 31 Dec: cl-2.infra amendment 2 signed again (285f0a32, b03a327: revert way back, stricter listing rule).
 - 21:27 UTC 31 Dec: cl-2.infra amendment 2 (440add42, two Skills gate releases): PASS; Dinis's yes still to come.
 - 21:11 UTC 31 Dec: cl-2.infra amendment 1 signed again (a15876fb, 5ed5ae7): sources match the named hashes.
 - 21:10 UTC 31 Dec: cl-2.infra amendment 1 (3a1d8d77, two single hook pushes): PASS; Dinis's yes per push still to come. My Send passes checked the hook files' presence only.

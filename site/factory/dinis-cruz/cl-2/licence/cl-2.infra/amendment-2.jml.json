@@ -9,9 +9,9 @@
  "kind": "JML review of amendment 2: two releases of the Skills gate (scope only; same key and session)",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "b762c3d",
+  "commit": "b03a327",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-2.draft.json",
-  "sha256": "440add421af7c47a312a04768ef366be6cd8b4a0c5f92234a7cee026e04cb8f1"
+  "sha256": "285f0a321d5da1d9fcf0c896da617d077cee79883852cee333d63c810a18f130"
  },
  "checked": {
   "amends": "the issued licence, sha256 734e5ea8c840...",
@@ -25,5 +25,7 @@
   "G1: Site__Skills is not attached to its session; the text asks for it in the same question.",
   "G2: before the first push, confirm that the gate and signer check of Site__Skills accept cl-2.infra's key (sha256:a519076ced252b5e).",
   "G3: after issue, its setup.json names Site__Skills as a working repository until the second release, then not."
- ]
+ ],
+ "rechecked_at": "2026-12-31T21:41Z",
+ "recheck": "New text b03a327 (diff against b762c3d): a way back by one revert on the word of cl-2.skills.conductor or b.maestro, only if Dinis's yes names it, telling him at once; a stricter listing rule; 'nothing else changes'. The patches and file hashes are unchanged. The revert is a second kind of push, bounded to restoring the state before: acceptable for JML because Dinis's own yes must name it. PASS stands."
 }
