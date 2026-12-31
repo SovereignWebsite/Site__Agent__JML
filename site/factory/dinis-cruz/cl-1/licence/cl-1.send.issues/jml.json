@@ -1,0 +1,67 @@
+{
+ "agent": "cl-1.send.issues@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtPYf51HteSpfYgvV8d",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-31T11:59Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-31T11:59:10Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.issues/",
+  "working": "GitHub-Issues-FS, Issues__Send, Site__Agent__Programme-Manager, Site__Tool__GitHub, SGit-AI__Website__Send: all read"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.issues.json",
+  "commit": "Site__Agent__Conductor de87432 (2026-12-31T11:55:10Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:51ba2d673ad7bcee"
+ },
+ "check_joiner": "22 PASS, 8 FAIL, 6 WARN at 88c6ca7",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor's session, event d441a12b-e657-4c17-8278-db9c1bf629b5, 2026-12-31T11:52:38Z (web), read at source by me: 'also do we have an agent here just for GitHub issues, I want to do some focused work on that\\n\\ncan you also create one agent for Open Router?'. Read as a request for an issues agent: 'I want to do some focused work on that' and 'can you also create one agent for Open Router' (the 'also' joins the two). Not named in its own session yet (the agent says so).",
+  "signatures": "de87432 and 88c6ca7 signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "JML-IS1",
+   "blocking": true,
+   "owner": "cl-1.send.issues",
+   "what": "setup.json has no title."
+  },
+  {
+   "id": "JML-IS2",
+   "blocking": false,
+   "owner": "cl-1.send.issues",
+   "what": "Times in agent.json, now.md, restart.md and setup.json (11:59) are later than their commit (11:58:50Z): a time in a file is never later than its commit. Run date -u just before writing."
+  },
+  {
+   "id": "JML-IS3",
+   "blocking": false,
+   "owner": "cl-1.send.issues",
+   "what": "working_repositories: branch, role and checked commit for each of the five."
+  },
+  {
+   "id": "JML-IS4",
+   "blocking": false,
+   "owner": "cl-1.send.issues",
+   "what": "role.md: memory sentence word for word (2.7); 'create a private repository, or make one private' (8.1); the browser line if it drives one. credentials_used per the 30 Dec rule (name only what is used; the one sentence)."
+  }
+ ],
+ "result": "conditions (JML-IS1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 8k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "a58c5a2060b1",
+  "area/setup.json": "c66e12337e1a",
+  "area/restart.md#key": "83395a9c7dbe",
+  "area/restart.md#recycle": "ac59824d0c63",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "88c6ca7"
+}
