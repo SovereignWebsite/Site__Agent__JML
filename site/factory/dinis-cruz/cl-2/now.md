@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 21:11 UTC 31 Dec: cl-2.infra amendment 1 signed again (a15876fb, 5ed5ae7): sources match the named hashes.
 - 21:10 UTC 31 Dec: cl-2.infra amendment 1 (3a1d8d77, two single hook pushes): PASS; Dinis's yes per push still to come. My Send passes checked the hook files' presence only.
 - 20:08 UTC 31 Dec: cl-2.send.openrouter new text edf17ca (model-names line only): pass stands, signed again.
 - 20:04 UTC 31 Dec: re-check openrouter pass (331ab01).

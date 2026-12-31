@@ -9,9 +9,9 @@
  "kind": "JML review of amendment 1: two single pushes (conditions only; same key and session)",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "69f2314",
+  "commit": "5ed5ae7",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-1.draft.json",
-  "sha256": "3a1d8d775cbafae500b245705379833cb5685eca46c3b10b5f6e3b4acb26bb8e"
+  "sha256": "a15876fbf49cc8f2b0271499c82f6a2d8adff94a9662be342ab8032e96e11845"
  },
  "checked": {
   "amends": "the issued licence, sha256 734e5ea8c840...",
@@ -22,8 +22,9 @@
  "conditions": [],
  "guidance": [
   "G1: its session has Site__Agent__Conductor attached but not Site__Agent__Programme-Manager: part 2 needs that repository attached with push.",
-  "G2: the text gives the new files' hashes but not where their bytes are (part 1 names no commit): say where, so the pushed file can be matched.",
   "G3: after issue, its setup.json names the two repositories as working repositories for one push each.",
   "G4 (own record): my passes of the Send drafts checked that each home's compaction hook files are present, not that they work; Site__Agent__Conductor's hook is shared by the Send agents whose home it is."
- ]
+ ],
+ "rechecked_at": "2026-12-31T21:11Z",
+ "recheck": "New text 5ed5ae7: only source lines and drafted_at changed (diff against 69f2314). Both named sources read by hash: e2205a1 gives 42c496ef... and fbc8764 gives f0541d64..., as the text says (G2 met). The scripts' contents are not reviewed by me. PASS stands."
 }
