@@ -94,11 +94,11 @@
  },
  "licence": {
   "file": "licence/licence.json",
-  "commit": "Site__Agent__Maestro__Claude__1 31d259c (amended for wording, signed by cl-1.maestro, verified by me; sha256 3298c747547070c23dad2ca4eb9cb20ebf49f213c234de1d7d29e710de2ba57e); first issued at 3bc3dd4",
-  "state": "licensed with conditions, issued 2026-12-26T13:02Z, wording amended 2026-12-31; open: least access (Dinis)",
+  "commit": "Site__Agent__Maestro__Claude__1 cc30af6 (Repositories amendment, signed by cl-1.maestro, verified by me; sha256 9930d85aa06dbc321bb6e255ad579969801bc1fe51f66c79d79d193f813eba34); earlier 31d259c (wording), first issued at 3bc3dd4",
+  "state": "licensed with conditions, issued 2026-12-26T13:02Z, amended 2026-12-31 (wording; Repositories); open: least access (Dinis)",
   "link": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-1/licence/licence.json"
  },
- "updated_at": "2026-12-31T12:27Z",
+ "updated_at": "2026-12-31T13:40Z",
  "credentials_used": {
   "used": [
    "GitHub (session)"

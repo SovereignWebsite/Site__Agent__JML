@@ -265,3 +265,4 @@
 - 2026-12-31 13:00 UTC: cl-1.send.persona gen 1 joiner at d90ef74: pass, no conditions. Key 7041eb2; Dinis c464880b read at source (text).
 - 2026-12-31 13:36 UTC: template role.md and check-joiner: repository line now covers any route and Dinis's yes, and never offering it as an option (cl-1.maestro, 31 Dec).
 - 2026-12-31 13:38 UTC: template role.md: a yes covers only what the question and its button say (cl-1.maestro).
+- 2026-12-31 13:40 UTC: licence amended (Repositories condition) at Site__Agent__Maestro__Claude__1 cc30af6, signed by cl-1.maestro (verified); copied byte for byte, sha256 9930d85a...; role.md gains the repository and yes lines.
