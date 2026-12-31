@@ -6,7 +6,7 @@
  "checked_at": "2026-12-31T19:57Z",
  "at": "2026-12-31T19:57Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "mover review: first licence on account B",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
@@ -16,15 +16,13 @@
  },
  "dinis_yes": "event d9330e20-2faf-8503-a59d-07056a48bb14, read at source; point 2, the Send page at 2f7602d6; lane and repositories compared with its row",
  "checked": "draft sha256; key file active, this session, fingerprint as the draft names, last area and key commits verify; session in list_sessions 19:57 with cl-2.send.conductor as parent; area files; root compact hook present",
- "conditions": [
-  "J1: setup.json: lane to the draft's words, word for word (your own text may follow as lane_note); title, role_file, compact_hook filled; agent.json: parent.",
-  "J2: role.md: the repository line says 'by any route' and a Wrong session line.",
-  "J3: now.md: a cost line dated today with get_session figures (USD, tokens) and the day's pushes."
- ],
+ "conditions": [],
  "guidance": [],
  "history": [
   "2026-12-31T19:57Z draft 640b7381: conditions; by cl-2.jml gen 13",
-  "2026-12-31T20:00Z new text bdbec42 (c88e4d1f), the commit-trailer line only: conditions stands; by cl-2.jml gen 13"
+  "2026-12-31T20:00Z new text bdbec42 (c88e4d1f), the commit-trailer line only: conditions stands; by cl-2.jml gen 13",
+  "2026-12-31T20:00Z re-check 5df4242: pass; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T20:00Z"
+ "rechecked_at": "2026-12-31T20:00Z",
+ "recheck": "Area 5df4242; draft sha256 c88e4d1f010b unchanged; all met, commits verify: PASS."
 }
