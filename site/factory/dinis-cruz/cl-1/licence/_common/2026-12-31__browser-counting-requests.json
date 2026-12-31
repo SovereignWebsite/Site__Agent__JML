@@ -12,19 +12,38 @@
    "recorded": "in its setup.json"
   },
   {
+   "agent": "cl-1.maestro@dinis",
+   "when": "before 31 Dec 11:40Z",
+   "count": "not counted",
+   "source": "cl-1.maestro 11:40:28Z: its page viewer did not stop them either"
+  },
+  {
+   "agent": "cl-1.send.llm@dinis",
+   "when": "2026-12-31",
+   "count": "about 48 page visits",
+   "source": "cl-1.send.conductor via cl-1.maestro 11:41:26Z"
+  },
+  {
+   "agent": "cl-1.send.crm@dinis",
+   "when": "2026-12-31",
+   "count": "two short runs",
+   "source": "cl-1.send.conductor via cl-1.maestro 11:41:26Z"
+  },
+  {
    "agent": "cl-1.send.qa@dinis",
    "when": "2026-12-31 about 11:22Z",
    "count": "1 request (page marked synthetic)",
    "source": "disclosed by the agent; licence/cl-1.send.qa/jml.json JML-QA2"
   },
   {
-   "agent": "cl-1.maestro@dinis",
-   "when": "before 31 Dec 11:40Z",
-   "count": "not counted",
-   "source": "cl-1.maestro 11:40:28Z: its page viewer did not stop them either"
+   "agent": "cl-1.send.conductor@dinis",
+   "when": "2026-12-31",
+   "count": "one visit",
+   "source": "cl-1.send.conductor via cl-1.maestro 11:41:26Z"
   }
  ],
- "effect": "small, by cl-1.maestro's judgement; nothing read",
- "repair": "each agent's browsers answer these requests locally; both conductors have the rule (cl-1.maestro). JML template role.md carries a Never line from 31 Dec; joiners with a browser are checked for it.",
- "owners": "cl-1.maestro@dinis; cl-1.security.semgrep@dinis for the reading"
+ "effect": "small, by cl-1.maestro's judgement; counting notes only, as far as the agents know; nothing read",
+ "repair": "each agent's browsers answer these requests locally; both conductors have the rule (cl-1.maestro). JML template role.md carries a Never line from 31 Dec; joiners with a browser are checked for it. All nine agents of the Send cell that open live pages have the rule; cl-1.observability has the list (cl-1.maestro 11:41:26Z). One record for all; no round per agent.",
+ "owners": "cl-1.maestro@dinis; cl-1.security.semgrep@dinis for the reading",
+ "updated": "2026-12-31T11:42Z"
 }
