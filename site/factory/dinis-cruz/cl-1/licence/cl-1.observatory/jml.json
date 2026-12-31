@@ -27,34 +27,39 @@
    "id": "JML-OB1",
    "blocking": true,
    "owner": "cl-1.observatory",
-   "what": "setup.json lacks title and credentials_used (name only what is used; of the rest the one sentence)."
+   "what": "setup.json lacks title and credentials_used (name only what is used; of the rest the one sentence).",
+   "status": "Met at 4673f53: title '🟢 ⏳ 🔭 cl-1.observatory@dinis (gen 1)'; credentials_used names only what is used (git and gh, remote-session tools, the workflow's own GITHUB_TOKEN inside the workflow) and the one sentence."
   },
   {
    "id": "JML-OB2",
    "blocking": false,
    "owner": "cl-1.observatory",
-   "what": "Start basis: event ids of Dinis's 13 Dec words, to read at source; basis.words/where/when shape for check-joiner."
+   "what": "Start basis: event ids of Dinis's 13 Dec words, to read at source; basis.words/where/when shape for check-joiner.",
+   "status": "Open, not blocking: event ids asked of cl-1.maestro; setup.json says so."
   },
   {
    "id": "JML-OB3",
    "blocking": false,
    "owner": "cl-1.observatory",
-   "what": "role.md template lines: memory sentence word for word (2.7); decision requests to cl-1.decisions@dinis with the full session link; when blocked (🔴, tell the parent, waiting_on); '**Wrong session:**' naming owners; licence questions to cl-1.maestro. Template: Site__Agent__JML site/factory/dinis-cruz/cl-1/templates/role.md."
+   "what": "role.md template lines: memory sentence word for word (2.7); decision requests to cl-1.decisions@dinis with the full session link; when blocked (🔴, tell the parent, waiting_on); '**Wrong session:**' naming owners; licence questions to cl-1.maestro. Template: Site__Agent__JML site/factory/dinis-cruz/cl-1/templates/role.md.",
+   "status": "Met at 4673f53."
   },
   {
    "id": "JML-OB4",
    "blocking": false,
    "owner": "cl-1.observatory",
-   "what": "setup.json: recycle mark and recycle_by as numbers (or mode compact); licence as {file, commit, state}; push_needed and checked for each working repository. restart.md: '## Key' (with the site/keys/retired/ step) and '## Recycle' headings."
+   "what": "setup.json: recycle mark and recycle_by as numbers (or mode compact); licence as {file, commit, state}; push_needed and checked for each working repository. restart.md: '## Key' (with the site/keys/retired/ step) and '## Recycle' headings.",
+   "status": "Met at 4673f53 (licence shape; push_needed and checked; ## Key with retired step and ## Recycle; mode compact on cl-1.maestro's word)."
   },
   {
    "id": "JML-OB5",
    "blocking": false,
    "owner": "cl-1.observatory, cl-1.security.semgrep",
-   "what": "Workflow actions by tag (@v4), not by full commit; contents: write. For semgrep's reading before the two-slot change goes in."
+   "what": "Workflow actions by tag (@v4), not by full commit; contents: write. For semgrep's reading before the two-slot change goes in.",
+   "status": "Answered: workflow-draft/2026-12-31__two-slots-pinned.patch pins actions/checkout and actions/setup-node by full commit; back to cl-1.security.semgrep for a re-read. The live workflow stays by tag until that patch goes in."
   }
  ],
- "result": "conditions (JML-OB1 blocking)",
+ "result": "pass at 4673f53 (2026-12-31T12:28Z); open, not blocking: OB2 (start event ids), OB5 (pinned patch with semgrep). Earlier: conditions at 1c55057.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -69,5 +74,19 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "1c55057 (restart.md has no ## Key or ## Recycle headings, so not hashed)"
+ "hashed_at": "1c55057 (restart.md has no ## Key or ## Recycle headings, so not hashed)",
+ "recheck": {
+  "at": "2026-12-31T12:28Z",
+  "commit": "4673f53 (after bcf0b8d, 54a0a8c), all signed by its key, verified by me",
+  "check_joiner": "26 PASS, 1 FAIL (basis shape, start ids pending), 5 WARN (two are schedule times)",
+  "hashed_files": {
+   "area/role.md": "cc8e082fda3c",
+   "area/setup.json": "3cd12f22303f",
+   "area/start-prompt.md": "4a4d6c3de437",
+   "area/restart.md#key": "b8ffd55b0048",
+   "area/restart.md#recycle": "a36b121b1097",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  }
+ }
 }

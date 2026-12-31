@@ -256,3 +256,4 @@
 - 2026-12-31 12:24 UTC: cl-1.send.openrouter JML-OR5 met at a078187 (role.md matches licence key condition).
 - 2026-12-31 12:25 UTC: cl-1.observatory gen 1 joiner (Site__Agent__Maestro 1c55057): conditions (JML-OB1 blocking: no title, no credentials_used). Key 5fa442a; d90019c2 read at source; workflow actions not pinned by commit (to semgrep).
 - 2026-12-31 12:27 UTC: my licence amended for wording (least access in general words) at Site__Agent__Maestro__Claude__1 31d259c, signed by cl-1.maestro (verified); copied byte for byte to licence/licence.json, sha256 3298c747...
+- 2026-12-31 12:28 UTC: cl-1.observatory re-check at 4673f53: pass; OB1, OB3, OB4 met; OB2 ids and OB5 pinned patch open.
