@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 23:46 UTC 31 Dec: cl-2.send.crm amendment 1 (eae2cbcf, one new vault): PASS.
 - 22:34 UTC 31 Dec: cl-2.send.feedback amendment 1 signed again (efcc0830, 87e7992: vaults named).
 - 22:13 UTC 31 Dec: b544a841 (20:36:49) read: b.maestro's lane sentence was put to Dinis word for word; my note that I had not found it is withdrawn.
 - 22:12 UTC 31 Dec: Dinis's yes (e0ba932a, 22:09:33, read at source): signed b.maestro's new text (7da61eac) PASS and cl-2.send.feedback amendment 1 (152d9838) PASS.

@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.send.crm@dinis, gen 1",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T23:46Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 1: one new vault with the upload token (scope only; same key and session)",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "8ecdf09",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/amendment-1.draft.json",
+  "sha256": "eae2cbcf5a86d50c1896a23c860cd562df830e8a1b930be338c5750af4662426"
+ },
+ "checked": {
+  "amends": "the issued licence, sha256 614e7365f394...",
+  "dinis_words": "event fe38cd10 read at source earlier this evening; quotation matches; Site__Agent__Maestro CLAUDE.md records it as a standing yes for every account B agent",
+  "holder_of_spare": "b.maestro's redraft names cl-2.send.crm's new vault among its spares"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: the words were typed on 16 December in a video editor's session, after a question about one push by one agent, before this agent existed; their breadth is for cl-2.security and cl-2.abp.",
+  "G2: after issue, its setup.json names the vault (no key) and the token among the credentials used."
+ ]
+}
