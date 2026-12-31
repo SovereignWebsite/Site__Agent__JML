@@ -35,7 +35,7 @@
    "blocking": false,
    "owner": "cl-1.observatory",
    "what": "Start basis: event ids of Dinis's 13 Dec words, to read at source; basis.words/where/when shape for check-joiner.",
-   "status": "Open, not blocking: event ids asked of cl-1.maestro; setup.json says so."
+   "status": "Met at a98ee35 (signed): basis.start cites Dinis, cl-1.maestro's session, 7bddc5b6-7ed8-4f2b-86dd-451bc64b38cc (13 Dec 18:57:01Z, iOS, read at source by me: '... I don't think this should be a delivery ... go by a delta and then capture the delta ... a daily view of this.') and e7e80a69-f3bc-4088-b71b-725c1a165492 (23:25:46Z, read at source by me on 26 Dec; only its observatory line is quoted). Also read now: 21cfb7e4-ee4f-4223-9623-9443bbd0809c (31 Dec 12:17:42Z): '... the info collected (a couple times a day) is available on the sgit admin pages'."
   },
   {
    "id": "JML-OB3",
@@ -59,7 +59,7 @@
    "status": "Answered: workflow-draft/2026-12-31__two-slots-pinned.patch pins actions/checkout and actions/setup-node by full commit; back to cl-1.security.semgrep for a re-read. The live workflow stays by tag until that patch goes in."
   }
  ],
- "result": "pass at 4673f53 (2026-12-31T12:28Z); open, not blocking: OB2 (start event ids), OB5 (pinned patch with semgrep). Earlier: conditions at 1c55057.",
+ "result": "pass at a98ee35 (2026-12-31T12:29Z); open, not blocking: OB5 (pinned patch with semgrep). Earlier: conditions at 1c55057, pass at 4673f53.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -87,6 +87,7 @@
    "area/restart.md#recycle": "a36b121b1097",
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "8a22ff75097e"
-  }
+  },
+  "also": "a98ee35 (setup.json basis only); hashes there: setup.json fb573c7c69ec, others as at 4673f53."
  }
 }
