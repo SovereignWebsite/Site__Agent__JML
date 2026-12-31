@@ -1,0 +1,62 @@
+{
+ "agent": "cl-1.send.openrouter@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-31T11:57Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-31T11:56:33Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/",
+  "working": "Issues__Send, Site__Tool__LLM, SGit-AI__Website__Send__Ask: all read, no push"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.openrouter.json",
+  "commit": "Site__Agent__Conductor 41776ba (2026-12-31T11:54:39Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:95dcc9d8f002226a"
+ },
+ "check_joiner": "29 PASS, 3 FAIL (checked ids), 2 WARN at d41bbfa",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor's session, event d441a12b-e657-4c17-8278-db9c1bf629b5, 2026-12-31T11:52:38Z (web), read at source by me: '... can you also create one agent for Open Router?'. Names the agent.",
+  "model_use": "role.md: no key seen, printed, written or asked for; a key present is no permission, Dinis says in its session which and for what; prices and rules only from OpenRouter's own documentation with source and date; money, a new service, a secret or an access key need Dinis's word each time. budget: no paid tools; a quote and his yes before anything that costs money.",
+  "signatures": "41776ba and d41bbfa signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "JML-OR1",
+   "blocking": false,
+   "owner": "cl-1.send.openrouter",
+   "what": "working_repositories: a checked commit for each of Issues__Send, Site__Tool__LLM and SGit-AI__Website__Send__Ask."
+  },
+  {
+   "id": "JML-OR2",
+   "blocking": false,
+   "owner": "cl-1.send.openrouter",
+   "what": "credentials_used per the 30 Dec rule: name only what is used; of the rest one sentence, no names or kinds ('any credential for OpenRouter or another provider' names a kind)."
+  },
+  {
+   "id": "JML-OR3",
+   "blocking": false,
+   "owner": "cl-1.send.openrouter",
+   "what": "If it drives a browser: the 31 Dec line ('Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally')."
+  }
+ ],
+ "result": "pass at d41bbfa",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 8k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "e232bb7a17c1",
+  "area/setup.json": "9f2d7a3d6bfd",
+  "area/restart.md#key": "ec8616bf698b",
+  "area/restart.md#recycle": "425cdf05eda8",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "d41bbfa"
+}
