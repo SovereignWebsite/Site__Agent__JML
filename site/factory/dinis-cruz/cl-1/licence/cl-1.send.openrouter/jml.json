@@ -50,6 +50,12 @@
    "owner": "cl-1.send.openrouter",
    "what": "Dinis widened its focus in its own session at 11:58:58Z (event 9466aecf, full uuid not given to me, not read by me): code for sgit.ai and the core OpenRouter API, and easy creation and sharing of OpenRouter keys. Its setup.json lane still says the narrower lane, and role.md has no lines for handling people's keys (made at OpenRouter, sealed in a picture, kept locally). Write the lane as Dinis said it, quote 9466aecf in full, and add role.md lines: no key of a person in a file, log, message or test; keys only sealed for their holder; a limit and an end on every key; security's reading before any of it is live. Send me the full uuid to read.",
    "status": "Met at 7b8e7df (signed, verified by me, 12:07Z): Dinis 9466aecf-824c-4433-b919-b8d6a5818333, 11:58:58Z (web), the agent's own session, read at source by me: '... focus on the code that will go into sgit.ai and the core/api open router code ... make it super easy to create and share open router created keys ...'. setup.json lane says it; role.md 'Keys of people': never in a file, log, message or test; handed on only sealed for its holder; a limit and an end on every key; semgrep reads design and code before anything is live."
+  },
+  {
+   "id": "JML-OR5",
+   "blocking": false,
+   "owner": "cl-1.send.openrouter",
+   "what": "Licence signed by cl-1.maestro at Site__Agent__Maestro__Claude__1 3898b41 (relayed by cl-1.licence-to-operate 12:18:45Z; not read by me) with a narrower key condition: a person's key only in the page's own sign-in, in memory, never stored, sent only to OpenRouter, never shown, gone on Disconnect or close; keeping, making or sharing keys by amendment. role.md 'Keys of people' (7b8e7df) speaks of handing keys on sealed, which the licence does not yet allow: make role.md match the licence, and tell me the commit."
   }
  ],
  "result": "pass at 7b8e7df (2026-12-31T12:07Z); all JML conditions met, the keys focus included.",
