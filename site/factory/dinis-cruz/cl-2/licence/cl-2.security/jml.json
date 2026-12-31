@@ -39,8 +39,9 @@
   "2026-12-09T15:14Z gen 12 (mover): conditions J1 setup.json licence null; G1, G2; by cl-2.jml gen 11",
   "2026-12-09T15:15Z gen 12 re-check: J1 met (e6500ce); pass after follow-up",
   "2026-12-31T17:40Z signed review of d7ae174: conditions J1-J5; by cl-2.jml gen 13",
-  "2026-12-31T17:43Z re-check 8be2b70, text 27bc213: PASS; by cl-2.jml gen 13"
+  "2026-12-31T17:43Z re-check 8be2b70, text 27bc213: PASS; by cl-2.jml gen 13",
+  "2026-12-31T17:44Z d5d38f2 looked at: pass stands"
  ],
  "rechecked_at": "2026-12-31T17:43Z",
- "recheck": "by clone, Site__Agent__Security 8be2b70 (signed by gen 13's key; key files unchanged): J1 met (setup.json lane equals the draft's, with a note that the part from 'Also:' waits for Dinis; title gen 13; updated_at; licence block), J2 met, J3 met (27.79 USD, 619,968 tokens at 17:40; pushes), J4 met ('by any route'), J5 met in the new text (valid_until tied to the key); session title names no model (get_session 17:43). New text read: valid_until, scope, the policy, credentials and Send-release lines; the Send-release words are not read at source by me or the issuer (security's matter)."
+ "recheck": "by clone, Site__Agent__Security 8be2b70 (signed by gen 13's key; key files unchanged): J1 met (setup.json lane equals the draft's, with a note that the part from 'Also:' waits for Dinis; title gen 13; updated_at; licence block), J2 met, J3 met (27.79 USD, 619,968 tokens at 17:40; pushes), J4 met ('by any route'), J5 met in the new text (valid_until tied to the key); session title names no model (get_session 17:43). New text read: valid_until, scope, the policy, credentials and Send-release lines; the Send-release words are not read at source by me or the issuer (security's matter). Looked again at d5d38f2 (17:43, signed): setup.json lane equals the draft's word for word, licence block, secrets_incidents [], role.md; PASS stands."
 }

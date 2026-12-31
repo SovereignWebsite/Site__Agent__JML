@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T17:43Z",
- "at": "2026-12-31T17:43Z",
+ "checked_at": "2026-12-31T17:44Z",
+ "at": "2026-12-31T17:44Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "first licence, with amendments A1, A2, A3, A5, A6; JML review of the text named",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "27bc213",
+  "commit": "45abc8c",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
-  "sha256": "05ed7d1bf0ba3a8b941c7e00b442f19b5d6a92e108e98053e818c9247b3d986a"
+  "sha256": "1522d9b9b83d9a532dec074f2a319bdccf74cc8d85a4d78dca5db4cfd505203d"
  },
  "dinis_words": {
   "amendments": "'Yes to' the page account-b/decisions/2026-12-31__what-cl-2.infra-may-do-next.md (Site__Agent__Maestro b445816), b.maestro gen 14 session, event 84973477-3d5b-8a7c-86e1-c945744235d2, 2026-12-31T17:39:52Z (read by me at source; the page read)"
@@ -27,12 +27,7 @@
   "compact_hook": "files present at the root of Site__Agent__Infra and SovereignWebsite__IaC (.claude/settings.json); whether this session loads one that reloads its own state is not shown, with no restart.md to reload",
   "not_checked": "the sealed security point, A1 to A6 as powers (security, ABP), accountant matters"
  },
- "conditions": [
-  "J1: Dinis's word on the key entry and on the policy entry for cl-2.infra, with event id (the draft's condition 21; open).",
-  "J2: the factory.b key entry retired, or Dinis's words keeping it (condition 21; still active).",
-  "J3: setup.json (agent.setup/1), agent.json, role.md, now.md and restart.md published in its area (condition 21; none yet).",
-  "J4: a compaction reload that reads this area (condition 21): show it once the area exists."
- ],
+ "conditions": [],
  "guidance": [
   "G1: these four are the draft's own 'before issue' items; nothing in the text itself is wrong for JML.",
   "G2: until 'taken over', cl-1.infra does this work (conditions 12 and 22); push nothing to IaC before issue.",
@@ -40,8 +35,14 @@
  ],
  "history": [
   "2026-12-31T17:42Z signed review of ff7e02b: conditions J1-J4; by cl-2.jml gen 13",
-  "2026-12-31T17:43Z signed again on text 27bc213: conditions J1-J4 unchanged; by cl-2.jml gen 13"
+  "2026-12-31T17:43Z signed again on text 27bc213: conditions J1-J4 unchanged; by cl-2.jml gen 13",
+  "2026-12-31T17:44Z signed on text 45abc8c: PASS with C1-C3 after issue; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T17:43Z",
- "recheck": "text 27bc213 read: the scope now names its three files (area, one index line, a key file in Site__Agent__Infra); Site__Agent__Infra has no cl-2 area yet (17:42), so J1 to J4 stand as before."
+ "rechecked_at": "2026-12-31T17:44Z",
+ "recheck": "text 45abc8c (checked): my J1 to J4 became conditions after issue (b.maestro's request, my call). Accepted: the area and a compaction reload are due within the hour after issue and nothing under A1 to A6 is done before; neither the policy entry nor the factory.b entry is relied on and nothing under policy/ is changed until Dinis answers. The cl-2.infra key entry itself is accepted as published under the standing rule that an agent publishes its own key (the chain verifies); Dinis has not spoken of it.",
+ "conditions_after_issue": [
+  "C1: the area (key file first: the same public key as in IaC team/keys.json), setup.json, agent.json, role.md, now.md, restart.md and a compaction reload published within the hour after issue; the issuer checks then.",
+  "C2: Dinis's answer on the policy entry and on the factory.b entry (retired, or kept on his words), with event ids; two active keys for this role until then.",
+  "C3: for this generation the reload may be restart.md with b.maestro pointing to it after a compaction; the next generation starts in Site__Agent__Infra, where the hook runs."
+ ]
 }

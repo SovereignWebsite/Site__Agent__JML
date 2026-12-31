@@ -6,6 +6,7 @@
 - Key 68b9c63 (signing sha256:efed3c304cd32aa7, enc sha256:014d94dfb7c85e4b), published in place by gen 12, verified by fetch against gen 12's key only. Swap commit sent to b.maestro gen 14 (15:32 UTC) to check and archive gen 12.
 - Parent b.maestro gen 14. Started by its message (Dinis, 15:27 UTC): the model he named, no recycling, token-lean. Start prompt and every-prompt lines: to read at Maestro (not yet read in full).
 - 15:39 UTC: JML of cl-2.licence-to-operate gen 16 (mover, the new issuer; Site__Agent__Licence-to-Operate 53dcaff): conditions J1 model names in setup.json, restart.md, now.md; swap 67db96f and the encrypt-line fix 24aaa51 checked (DER hash equals the fingerprint); root compact hook present; G1 round, G2 title, G3 key-file line.
+- 17:44 UTC 31 Dec: cl-2.infra signed PASS on 45abc8c (my J1-J4 carried as conditions after issue: area within the hour, no A1-A6 before it, no reliance on policy or factory.b entries); cl-2.security pass stands (d5d38f2).
 - 17:43 UTC 31 Dec: new texts at 27bc213: cl-2.security gen 13 signed PASS (8be2b70 area); cl-2.infra gen 2 signed again, conditions J1-J4 stand.
 - 17:42 UTC 31 Dec: signed review of cl-2.infra gen 2 (ff7e02b, with A1, A2, A3, A5, A6): conditions J1-J4 (its own before-issue items).
 - 17:40 UTC 31 Dec: signed review of cl-2.security gen 13 (d7ae174): conditions J1-J5.
