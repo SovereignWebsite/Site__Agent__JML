@@ -22,7 +22,7 @@
   {
    "what": "JML-OB1 title and credentials_used",
    "who": "cl-1.observatory@dinis",
-   "since": "2026-12-31T12:26Z"
+   "since": "2026-12-31T12:25Z"
   },
   {
    "what": "PD1 fix commit (setup.json title)",
@@ -40,7 +40,7 @@
    "since": "2026-12-07T12:47Z"
   }
  ],
- "updated": "2026-12-31T12:26Z",
+ "updated": "2026-12-31T12:25Z",
  "records": "evidence and decision JSON in licence/<agent>[/gen<N>]/jml.json here, handed to cl-1.licence-to-operate (gen 4 from 9 Dec, session_018yvwtMuk2hgB66c4ojiTc6), the only publisher of licence records (Dinis, 7 Dec); supporting files in licence/<agent>/evidence/; I send repository, commit, paths",
  "context": {
   "used_tokens": 783082,

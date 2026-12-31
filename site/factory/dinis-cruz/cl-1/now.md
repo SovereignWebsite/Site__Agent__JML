@@ -254,4 +254,4 @@
 - 2026-12-31 12:12 UTC: cl-1.send.issues 76c54fe: lane matches Dinis 591f1cad; pass covers it.
 - 2026-12-31 12:16 UTC: cl-1.send.billing gen 1 joiner at 484559d: pass, no conditions. Key f62cbcd; Dinis 1796243e read at source; money Never lines all present.
 - 2026-12-31 12:24 UTC: cl-1.send.openrouter JML-OR5 met at a078187 (role.md matches licence key condition).
-- 2026-12-31 12:26 UTC: cl-1.observatory gen 1 joiner (Site__Agent__Maestro 1c55057): conditions (JML-OB1 blocking: no title, no credentials_used). Key 5fa442a; d90019c2 read at source; workflow actions not pinned by commit (to semgrep).
+- 2026-12-31 12:25 UTC: cl-1.observatory gen 1 joiner (Site__Agent__Maestro 1c55057): conditions (JML-OB1 blocking: no title, no credentials_used). Key 5fa442a; d90019c2 read at source; workflow actions not pinned by commit (to semgrep).
