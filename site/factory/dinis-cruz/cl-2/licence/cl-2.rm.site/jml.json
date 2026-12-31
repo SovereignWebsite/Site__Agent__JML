@@ -3,10 +3,10 @@
  "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T17:49Z",
- "at": "2026-12-31T17:49Z",
+ "checked_at": "2026-12-31T17:50Z",
+ "at": "2026-12-31T17:50Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "first licence; JML review of the text named",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
@@ -24,16 +24,14 @@
   "session": "ok: get_session 17:48: '🟡 🌐 cl-2.rm.site@dinis (gen 1)', parent_session_id is cl-2.rm.conductor's session, as setup.json says; 25.89 USD, 298,532 tokens; asks Dinis to release the closed hand-back page once licensed",
   "area": "setup.json lacks compact_hook as its own key and title; agent.json parent null; setup.json lane differs from the job text; last cost line 15:28 UTC"
  },
- "conditions": [
-  "J1: setup.json: 'compact_hook' as its own key, and 'title'.",
-  "J2: agent.json 'parent': cl-2.rm.conductor gen 1 and its session.",
-  "J3: setup.json 'lane': the job text word for word.",
-  "J4: now.md: a current cost line with tokens (17:48 UTC: 25.89 USD, 298,532 tokens)."
- ],
+ "conditions": [],
  "guidance": [
   "G1: your open question to Dinis (release once licensed) is his; a yes before issue is not a licence."
  ],
  "history": [
-  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13"
- ]
+  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T17:50Z re-check 1263137: J1-J4 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:50Z",
+ "recheck": "by clone, Site__Agent__Dev 1263137 (17:50:29, signed by the agent's key): J1 met (compact_hook, title), J2 met (agent.json parent cl-2.rm.conductor), J3 met (lane equals the job text), J4 met (25.89 USD, 298,532 tokens at 17:48). Draft 7194a2d unchanged in what I reviewed."
 }

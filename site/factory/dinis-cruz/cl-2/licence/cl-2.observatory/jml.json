@@ -3,8 +3,8 @@
  "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T17:49Z",
- "at": "2026-12-31T17:49Z",
+ "checked_at": "2026-12-31T17:50Z",
+ "at": "2026-12-31T17:50Z",
  "signed": true,
  "result": "conditions",
  "kind": "first licence; JML review of the text named",
@@ -25,14 +25,15 @@
   "area": "setup.json lacks started_at, role_file, title and lane; role.md has no 'Wrong session' section; now.md cost lines say unknown or nothing paid"
  },
  "conditions": [
-  "J1: setup.json: 'lane' (the job text word for word), 'started_at', 'role_file', 'title'.",
-  "J2: role.md: a 'Wrong session' section.",
-  "J3: now.md: a current cost line with tokens (17:48 UTC: 6.90 USD, 317,194 tokens)."
+  "J1: setup.json: add 'title', 'role_file' (role.md) and 'started_at' (2026-12-31T13:44Z, get_session created_at)."
  ],
  "guidance": [
   "G1: until 'taken over' stands in b.maestro's outbox cl-1.observatory holds the job, as your role says."
  ],
  "history": [
-  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13"
- ]
+  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T17:50Z re-check 5f9fa83: J2, J3 met, J1 half; conditions J1; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:50Z",
+ "recheck": "by clone, Site__Agent__Maestro 5f9fa83 (17:50:07, signed by the agent's key): J2 met (Wrong session), J3 met (6.90 USD, 317,194 tokens at 17:49); J1 half met: lane now equals the job text, but setup.json still has no 'title', 'role_file' or 'started_at'."
 }
