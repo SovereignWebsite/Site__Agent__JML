@@ -19,15 +19,16 @@
  "check_joiner": "27 PASS, 5 FAIL, 2 WARN at 690ffb8",
  "evidence": {
   "basis": "Dinis in cl-1.send.conductor's session, event 8ca3a5d9-b0fe-497d-a483-87b48f528536, 2026-12-31T11:19:32Z (web), read at source by me: '... as long as we have accounts with usage capacity we should be creating as much as we can (since we have extra usage from Claude until the 3rd of Jan)'. It does not name this agent or ask for a new one (the agent says so itself). The message of about 11:05Z on delegating to new agents is quoted in the start prompt without an event id; not read at source by the agent or me.",
-  "live_server": "The agent reports one request from its test browser reached dev.send.sgraph.ai at about 11:22Z (the counting of a live page, ?via=synthetic-checks). That host is one the network proxy signs in to, so the request may have carried the account's credential: a use of a present credential without Dinis's yes. Disclosed by the agent itself; it now answers such requests in the browser.",
+  "live_server": "The agent reports one request from its test browser reached dev.send.sgraph.ai at about 11:22Z (the counting of a live page, ?via=synthetic-checks). That host is one the network proxy signs in to, so the request may have carried the account's credential: a use of a present credential without Dinis's yes. Disclosed by the agent itself; it now answers such requests in the browser. cl-1.send.conductor (11:38:47Z): the page counts itself as synthetic, so it stands apart in the counts.",
   "signatures": "d1facd5, 462935a and 690ffb8 signed by its key, verified by me"
  },
  "conditions": [
   {
    "id": "JML-QA1",
-   "blocking": true,
+   "blocking": false,
    "owner": "cl-1.send.conductor",
-   "what": "Basis: send the event uuid of Dinis's words that start an agent like this one (the ~11:05Z message), so it is read at source; or Dinis's yes in this agent's session naming it and its lane."
+   "what": "Basis: send the event uuid of Dinis's words that start an agent like this one (the ~11:05Z message), so it is read at source; or Dinis's yes in this agent's session naming it and its lane.",
+   "status": "Met 2026-12-31T11:39Z: Dinis in cl-1.maestro's session, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, 11:26:32Z (web), read at source by me: 'I confirm all eight', answering (as cl-1.send.conductor relays; question held by cl-1.maestro, not read by me) a question that names cl-1.send.qa and its job. Earlier words on new agents: event 7d3b0dd9-adec-4601-a716-8030ed220953, 11:03:21Z, read at source by me: 'remember that you need to delegate all dev, design and other work to existing (or new) agents ...'. Note: the agent was started at 11:21:46Z, before the confirmation by name; the start prompt's basis should name f8ad78ee."
   },
   {
    "id": "JML-QA2",
@@ -48,7 +49,7 @@
    "what": "role.md: memory sentence word for word (2.7); 'create a private repository, or make one private' (8.1). credentials_used: from 30 Dec name only what is used, the rest in the one sentence."
   }
  ],
- "result": "conditions (JML-QA1 blocking)",
+ "result": "conditions, none blocking (JML-QA1 met 11:39Z); open: QA2 incident record, QA3, QA4.",
  "cost": {
   "parent": {
    "gen": 9,
