@@ -195,6 +195,7 @@ if (role !== null) {
   rc(df, 'role decisions-first', `decision requests to ${decisionsAgent}`, `no line sending decision requests to ${decisionsAgent} (checks-account-a decisions-first)`);
   if (df && !/session link/i.test(flat)) out('WARN', 'role decisions-first', 'not in full: no "full session link" when it reaches Dinis');
   rc(has(/private repositor/i, l => /never|8\.1|\bno\b/i.test(l)), 'role 8.1', 'no private repository line', 'no "never a private repository" line (8.1)');
+  rc(has(/by any route|also on Dinis/i, l => /repositor/i.test(l)), 'role repo-any-route', 'repository line covers any route and Dinis\'s yes', 'no "never create, rename, delete or change the visibility of a repository, by any route, also on Dinis\'s yes; ask infra; never offer it as an option" line (cl-1.maestro, 31 Dec)');
   // Blocked status (Dinis, 13 Dec 2026 ~00:44Z, relayed by cl-1.maestro, Maestro__Claude__1 7fd948b): WARN until adopted in the standard.
   if (!(/🔴/.test(role) && /blocked/i.test(role) && /waiting_on/.test(role))) out('WARN', 'role blocked-status', 'no "when blocked: 🔴 in the title, tell the parent, record waiting_on" line (Dinis, 13 Dec)');
   else out('PASS', 'role blocked-status', 'when blocked: 🔴, tell the parent, waiting_on');
