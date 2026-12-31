@@ -3,10 +3,10 @@
  "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T17:36Z",
- "at": "2026-12-31T17:36Z",
+ "checked_at": "2026-12-31T17:40Z",
+ "at": "2026-12-31T17:40Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "first licence (takes over from cl-1.observability); JML review of the text named",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
@@ -31,17 +31,14 @@
   "model_names": "none found in setup.json, agent.json, now.md, role.md, restart.md",
   "not_checked": "the vaults and programs, the counting and privacy conditions (security, accountant, ABP), account A's side"
  },
- "conditions": [
-  "J1: setup.json: 'compact_hook' as its own key, and 'title'.",
-  "J2: agent.json 'parent': b.maestro gen 14 and its session.",
-  "J3: now.md: a current cost line with tokens, source and time (17:36 UTC: 7.66 USD, 362,381 tokens)."
- ],
+ "conditions": [],
  "guidance": [
-  "G1: set setup.json's lane to the job text word for word.",
-  "G2: your recycle mark reads 600000 while your session compacts at 367k: write what happens at a compaction and note the one that is near.",
-  "G3: Dinis asked in your session whether you have the vault keys and how you received them: answer there."
+  "G1: setup.json's lane says 'every four hours' (from the start prompt); the job in the licence has no schedule, and condition 11 keeps the router wake off until its cost is stated and Dinis says yes: say so there or drop the words."
  ],
  "history": [
-  "2026-12-31T17:36Z signed review of d4a8fc2: conditions J1-J3; by cl-2.jml gen 13"
- ]
+  "2026-12-31T17:36Z signed review of d4a8fc2: conditions J1-J3; by cl-2.jml gen 13",
+  "2026-12-31T17:40Z re-check 33aa856: J1-J3 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:40Z",
+ "recheck": "by clone, Site__Agent__Dev 33aa856 (17:39:29, signed by the agent's key; key files unchanged): J1 met (compact_hook its own key, title), J2 met (agent.json parent b.maestro gen 14), J3 met (cost line USD 7.66, 362,381 tokens at 17:36); G2 and G3 as the agent reports (compacted 17:36, reloaded from restart.md; answered the keys question), not read by me. Draft d4a8fc2 still the text on dev (same sha256)."
 }
