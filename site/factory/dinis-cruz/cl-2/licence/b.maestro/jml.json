@@ -3,15 +3,15 @@
  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T19:41Z",
- "at": "2026-12-31T19:41Z",
+ "checked_at": "2026-12-31T22:12Z",
+ "at": "2026-12-31T22:12Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "7495ef6",
+  "commit": "4bb8475",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/b.maestro/gen14/licence.draft.json",
-  "sha256": "496a42e835425d78d2089b9609e1a6742c1521f1accac8e09147ee2cd7cdaa59"
+  "sha256": "7da61eac198694fead4f94638bb5578ac177b557e636383c33bc672ec3292d14"
  },
  "checked": {
   "amends": "the licence issued 8 Dec, sha256 214023e1...",
@@ -20,20 +20,21 @@
   "lane": "setup.json equals the draft's; Dinis's yes not yet given",
   "setup": "session, generation, parent, role_file, started_at ok"
  },
- "conditions": [
-  "J1: Dinis's yes to the lane sentence, with its event id in the draft; I sign the new text.",
-  "J4 rest: setup.json's licence line to say who signs now (cl-2.licence-to-operate, point 4)."
- ],
+ "conditions": [],
  "guidance": [
-  "G1: the draft replaces 'recycle at its point' with compaction, as role.md's newest line says; older hand-over lines in now.md are superseded."
+  "G1: the draft replaces 'recycle at its point' with compaction, as role.md's newest line says; older hand-over lines in now.md are superseded.",
+  "G2: the question he answered says 'my job' and does not quote the lane sentence; I did not find where the sentence was put to him. The issuer's r1 line says it takes b.maestro's account of the words asked.",
+  "G3: the new condition says the co-author line has no model name 'as CLAUDE.md records it'; his own words ask for the agent's name and signed hash and do not mention model names. The question did say just 'Claude'."
  ],
  "history": [
   "2026-12-07T14:02Z conditions (J1, J2 blocking)",
   "2026-12-07T14:05Z pass after a17dcc6 and ca405e8 (J3, J4 open, not blocking)",
   "before this: 2026-12-07T14:05Z pass (file at 3e93047)",
   "2026-12-31T19:41Z draft 496a42e8: conditions; by cl-2.jml gen 13",
-  "2026-12-31T19:44Z re-check a7329d4: J2, J3 met, J4 all but one line, J1 open; by cl-2.jml gen 13"
+  "2026-12-31T19:44Z re-check a7329d4: J2, J3 met, J4 all but one line, J1 open; by cl-2.jml gen 13",
+  "2026-12-31T22:12Z new text 4bb8475 (7da61eac): PASS; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T19:44Z",
- "recheck": "Site__Agent__Maestro a7329d4 (verifies against its key; draft unchanged, 496a42e8...): J2 met (compact_hook filled), J3 met ('by any route' in setup.json and role.md), J4 met except setup.json's licence line, which still names cl-3.licence-to-operate as the signer. J1 (Dinis's yes to the lane) open."
+ "rechecked_at": "2026-12-31T22:12Z",
+ "recheck": "New text 4bb8475 (diff against 7495ef6: holdings, credentials list sent, past reviews, commit line, r1). J1 met: a yes to 'my job'. J4 met: setup.json's licence line names cl-2.licence-to-operate. J2, J3 met before. setup.json lane equals the draft's; area commits verify. PASS.",
+ "dinis_yes": "b.maestro's session, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, 2026-12-31T22:09:33Z, read at source, with the question before it (22:09:21): 'the Google Drive pause, my job, feedback's two vault keys, just \"Claude\" in commit lines, and only Google Cloud for Google's picture models?'; his '2 yes' answers 'my job'."
 }

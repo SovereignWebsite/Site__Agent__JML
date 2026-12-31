@@ -1,0 +1,24 @@
+{
+ "agent": "cl-2.send.feedback@dinis, gen 1",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T22:12Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 1: the two Messages vault keys (scope only; same key and session)",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "4bb8475",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/amendment-1.draft.json",
+  "sha256": "152d983836d5432316c641a704e174fc7eee80408b27e62b0b4b3a922b0faa2a"
+ },
+ "dinis_yes": "b.maestro's session, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, 2026-12-31T22:09:33Z, read at source, with the question before it (22:09:21): 'the Google Drive pause, my job, feedback's two vault keys, just \"Claude\" in commit lines, and only Google Cloud for Google's picture models?'; his '3 yes' answers 'feedback's two vault keys'.",
+ "checked": {
+  "amends": "the issued licence, sha256 dd45b2359670...",
+  "holder_of_spares": "b.maestro's redraft names the Messages vault keys among its spares"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: after issue, its setup.json and role.md name the two vaults' keys (no ids in public files) and that each is sealed, with b.maestro's spare."
+ ]
+}
