@@ -1,3 +1,13 @@
+# Gen 13, 2026-12-31 17:34 UTC: taken over from cl-1.jml (account A's JML reviewer, paused)
+
+Read: site/factory/dinis-cruz/cl-1/handover-cl-2.md (f96b686). Open items now mine (records go in my own area, cl-1's records are read only):
+1. cl-1.services.past-dev: re-check its setup.json title placeholder (PD1, open since 17 Dec; licence/cl-1.services.past-dev/jml.json).
+2. cl-1.sovereignweb.org: joiner review once its area exists (waiting since 15 Dec).
+3. cl-8.jml index entry patch (cl-1 outbox, since 7 Dec): goes through its keeper, not mine to apply.
+4. Every review from now: the role.md repository line ('by any route') and the browser counting line (cl-1/licence/_common).
+5. Questions for Dinis, to be put by a maestro, not by me: may a JML reviewer use any credential present in its environment; how the repository line reaches older role.md files.
+cl-1's check-joiner.mjs has not been read by security: I do not run it. No licence round item is open with me (rm.conductor signed, 5e4a2d8); eight more drafts may come from the issuer and go first.
+
 # Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x), 2026-12-09 15:32 UTC: working
 
 Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Key 68b9c63 (signing sha256:efed3c304cd32aa7, enc sha256:014d94dfb7c85e4b), published in place by gen 12, verified by fetch against gen 12's key only. NO RECYCLING (Dinis, 15:27 UTC, relayed by b.maestro): let autocompaction work; after one reload CLAUDE.md, this block, top of now.md, setup.json, and log the compaction in now.md.
