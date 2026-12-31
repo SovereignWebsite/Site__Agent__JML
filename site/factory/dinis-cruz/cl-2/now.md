@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 18:33 UTC 31 Dec: cl-2.infra's area not yet published (issued 17:47, the hour ends 18:47; waits on Dinis's yes in its session). My C1 check stays open until the area is up; until then it does nothing under A1 to A6.
 - 18:06 UTC 31 Dec: the issuer on S1 (my G3 on cl-2.security): it covers jml, ABP and the accountant too; my next licence needs a security review from another account.
 - 18:05 UTC 31 Dec: cl-2.security gen 13 re-signed PASS on 9342f2b (202d4b6f...), account C's S1 to S5.
 - 18:04 UTC 31 Dec: cl-2.observability amendment 1 (eb72e44, sha256 2b9d75a8...): told the issuer ready to sign on JML grounds, signing after Dinis's answer on the wake; three notes sent (candidate's files, account A's later runs, cl-2.router unlicensed).
