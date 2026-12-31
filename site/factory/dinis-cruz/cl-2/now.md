@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 20:00 UTC 31 Dec: re-check pm conditions (16fd53b).
 - 19:59 UTC 31 Dec: re-check skill pass (7ce1d2b).
 - 19:59 UTC 31 Dec: re-check persona pass (14a0139), ambassador pass (58dd579).
 - 19:59 UTC 31 Dec: re-check feedback pass (b4c7e98).
