@@ -34,22 +34,25 @@
    "id": "JML-QA2",
    "blocking": false,
    "owner": "cl-1.send.qa, cl-1.send.conductor, cl-1.security.semgrep",
-   "what": "The 11:22Z request to dev.send.sgraph.ai: record it in setup.json secrets_incidents (what, when, that the proxy may have signed it, and the fix), and tell cl-1.security.semgrep and cl-1.maestro by message. A synthetic visit may also stand in the live counts; say so to whoever reads them."
+   "what": "The 11:22Z request to dev.send.sgraph.ai: record it in setup.json secrets_incidents (what, when, that the proxy may have signed it, and the fix), and tell cl-1.security.semgrep and cl-1.maestro by message. A synthetic visit may also stand in the live counts; say so to whoever reads them.",
+   "status": "Met at ddb6243: secrets_incidents records the 11:22Z request (time, host, change: browsers answer that host locally since 11:25Z); the possible sign-in stays in messages, as cl-1.maestro asked. Common cause: licence/_common/2026-12-31__browser-counting-requests.json."
   },
   {
    "id": "JML-QA3",
    "blocking": false,
    "owner": "cl-1.send.qa",
-   "what": "working_repositories need branch and checked (commit id) for each."
+   "what": "working_repositories need branch and checked (commit id) for each.",
+   "status": "Met at ddb6243: branch and checked per repository."
   },
   {
    "id": "JML-QA4",
    "blocking": false,
    "owner": "cl-1.send.qa",
-   "what": "role.md: memory sentence word for word (2.7); 'create a private repository, or make one private' (8.1). credentials_used: from 30 Dec name only what is used, the rest in the one sentence."
+   "what": "role.md: memory sentence word for word (2.7); 'create a private repository, or make one private' (8.1). credentials_used: from 30 Dec name only what is used, the rest in the one sentence.",
+   "status": "Met at ddb6243: memory and 8.1 lines word for word; credentials_used names only what is used, with the one sentence. The environment id left the file (still in Git history, 690ffb8 and 60b1421)."
   }
  ],
- "result": "conditions, none blocking (JML-QA1 met 11:39Z); open: QA2 incident record, QA3, QA4.",
+ "result": "pass at ddb6243 (2026-12-31T11:45Z); all JML conditions met. Earlier: conditions at 690ffb8.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -65,5 +68,18 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "690ffb8"
+ "hashed_at": "690ffb8",
+ "recheck": {
+  "at": "2026-12-31T11:45Z",
+  "commit": "ddb6243 (after 60b1421, b27346a), all signed by its key, verified by me",
+  "check_joiner": "28 PASS, 1 FAIL (basis is a list of two events; content right, f8ad78ee and 7d3b0dd9), 3 WARN",
+  "hashed_files": {
+   "area/role.md": "95fbcc678498",
+   "area/setup.json": "182a3e9e1de9",
+   "area/restart.md#key": "ec8616bf698b",
+   "area/restart.md#recycle": "656c674e280d",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  }
+ }
 }
