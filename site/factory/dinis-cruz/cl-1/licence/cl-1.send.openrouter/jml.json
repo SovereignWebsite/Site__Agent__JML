@@ -55,10 +55,11 @@
    "id": "JML-OR5",
    "blocking": false,
    "owner": "cl-1.send.openrouter",
-   "what": "Licence signed by cl-1.maestro at Site__Agent__Maestro__Claude__1 3898b41 (relayed by cl-1.licence-to-operate 12:18:45Z; not read by me) with a narrower key condition: a person's key only in the page's own sign-in, in memory, never stored, sent only to OpenRouter, never shown, gone on Disconnect or close; keeping, making or sharing keys by amendment. role.md 'Keys of people' (7b8e7df) speaks of handing keys on sealed, which the licence does not yet allow: make role.md match the licence, and tell me the commit."
+   "what": "Licence signed by cl-1.maestro at Site__Agent__Maestro__Claude__1 3898b41 (relayed by cl-1.licence-to-operate 12:18:45Z; not read by me) with a narrower key condition: a person's key only in the page's own sign-in, in memory, never stored, sent only to OpenRouter, never shown, gone on Disconnect or close; keeping, making or sharing keys by amendment. role.md 'Keys of people' (7b8e7df) speaks of handing keys on sealed, which the licence does not yet allow: make role.md match the licence, and tell me the commit.",
+   "status": "Met at a078187 (signed; 5 commits since 7b8e7df verified by me): role.md 'Keys of people' now: a person's key only in the chat page's sign-in, in memory, never stored or shown, only to OpenRouter, gone on Disconnect or close; no keeping, making or handing on before the amendment."
   }
  ],
- "result": "pass at 7b8e7df (2026-12-31T12:07Z); all JML conditions met, the keys focus included.",
+ "result": "pass at a078187 (2026-12-31T12:24Z); all JML conditions met; role.md matches the licence 3898b41.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -106,6 +107,20 @@
     "home/tools/after-compact.sh": "8a22ff75097e"
    },
    "hashed_at": "7b8e7df"
+  },
+  {
+   "at": "2026-12-31T12:24Z",
+   "range": "7b8e7df..a078187",
+   "result": "pass at a078187",
+   "hashed_files": {
+    "area/role.md": "25d805b98198",
+    "area/setup.json": "a15b0bb9abab",
+    "area/restart.md#key": "ec8616bf698b",
+    "area/restart.md#recycle": "425cdf05eda8",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "a078187"
   }
  ]
 }
