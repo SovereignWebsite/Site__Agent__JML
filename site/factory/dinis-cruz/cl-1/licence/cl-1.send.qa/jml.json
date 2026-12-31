@@ -80,6 +80,7 @@
    "area/restart.md#recycle": "656c674e280d",
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "8a22ff75097e"
-  }
+  },
+  "also_covers": "9210157 (2026-12-31, signed, verified by me at 11:48Z): role.md unchanged; setup.json rewords the incident and live_server to 'a live service' (host names removed) and drops the duplicate credentials sentence; a work patch and README. Pass covers 9210157."
  }
 }
