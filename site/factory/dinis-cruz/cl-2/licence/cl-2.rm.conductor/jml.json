@@ -3,52 +3,43 @@
  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T15:16Z",
- "asked_by": "cl-2.licence-to-operate gen 16 (send_message 15:15 UTC 31 Dec), asked by b.maestro",
- "kind": "first licence (takes over from cl-1.rm.conductor); review of a draft, before any issue",
+ "checked_at": "2026-12-31T17:33Z",
+ "at": "2026-12-31T17:33Z",
+ "signed": true,
+ "result": "pass",
+ "conditions": [],
+ "kind": "first licence (takes over from cl-1.rm.conductor); JML review of the frozen text",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "6d4894b",
+  "commit": "bed1b39",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json",
-  "sha256": "9725c71790f07bc7210ad58e78c6810067e13f308e5b0de4aeb77e840358fd3e"
+  "sha256": "8322973ae7bc0f48acfe27a1acf1e3da6b29327cf318ea0cf7dbe5f8beaed191"
  },
- "standing": "A review only. It issues nothing and is no yes to the lane. Dinis's hold of 9 December on licence rounds is not lifted in words as told to me (relayed; not heard by me in this session). My own licence is not issued (R1 open).",
- "result": "not signed (informal note)",
+ "dinis_words": {
+  "session": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+  "at": "2026-12-31T17:32:06Z",
+  "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+  "words": "Yes to all eight license points",
+  "read": "by me with get_event at source; the points: Site__Agent__Maestro dev 12d01e6, account-b/decisions/2026-12-31__the-seven-licence-points.md (point 1 lifts the hold of 9 December, 2 confirms the jobs, 3 names the issuer)"
+ },
  "checked": {
-  "draft_bytes": "ok: sha256 of the file at 6d4894b equals the one named",
-  "key": "ok: site/keys/cl-2.rm.conductor.json (Site__Agent__Conductor) active, this session, signing sha256:11fadc006af53b85 as the draft names, enc sha256:94fbad677441bd11; the last 6 commits of the area verify against it (ssh-keygen)",
-  "session": "ok: get_session 15:15 UTC: '🟢 ▶️ 🧭 cl-2.rm.conductor@dinis (gen 1): taking over RiskMandate', running, parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), created 29 Dec 23:59Z",
-  "setup_json": "agent.setup/1; lane equals the draft's; parent, started_at, updated_at 15:13Z, budget with model read from get_session, recycle 'compacts'; no 'compact_hook' key (J2); licence.state names an older draft commit (G2)",
-  "agent_json": "updated 15:13Z, key as above; parent is null (J1)",
-  "role_md": "ok: Never list and 'Wrong session' present",
-  "now_md": "last cost line 97.23 USD at 14:16 UTC, no context figure; get_session reads 106.06 USD, 336,100 tokens at 15:15 (J3); compactions noted",
-  "compact_hook": "ok: .claude/settings.json at the Site__Agent__Conductor root; files not run by me",
-  "model_names": "none found in setup.json, agent.json, now.md, role.md, restart.md",
-  "earlier_points": "my six points on the first draft: key named, valid_until tied to the key, the start-gate for new sessions and the counting conditions are settled; the release rule is still said in three places (conditions 0, 16, 21) (G1)",
-  "not_checked": "the grant's event at source; the sites' own repositories; ABP, security and accountant matters; sessions.json row"
+  "draft_bytes": "ok: sha256 of the file at bed1b39 equals the one named",
+  "lane": "ok: the draft's lane equals the job text of cl-2.rm.conductor in the points file, word for word",
+  "key": "ok: site/keys/cl-2.rm.conductor.json (Site__Agent__Conductor) active, this session, signing sha256:11fadc006af53b85 as the draft names; the area commits of this agent sampled (22f6a96, ba7d134, 25ce601, a04c863) verify against it",
+  "session": "ok: get_session 17:33 UTC: '🟢 ▶️ 🧭 cl-2.rm.conductor@dinis (gen 1): taking over RiskMandate', parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+  "area": "ok: agent.json and setup.json parent b.maestro gen 14; compact_hook present; lane as the draft; no model names; earlier J1 to J3 met (004efb9), J4 met in the text",
+  "cost": "top line at 17:10 UTC: 117.06 USD, no token figure (G1)",
+  "not_checked": "the sites' own repositories; ABP, security and accountant matters; sessions.json row"
  },
- "conditions": [
-  "J1: agent.json 'parent' is null: write b.maestro gen 14 and its session, as setup.json has it.",
-  "J2: setup.json: add 'compact_hook' (present: root .claude/settings.json, tools/after-compact.sh).",
-  "J3: now.md: a current cost line with context tokens, source and time (at 15:15 UTC: 106.06 USD, 336,100 tokens).",
-  "J4 (draft, for the issuer): scope 'never' says 'anything under .github/' while condition 14 (RM5) says 'nothing under .github/ without Dinis's yes': make them one rule."
- ],
  "guidance": [
-  "G1: fold conditions 0, 16 and 21 into one release rule so that they cannot come to disagree.",
-  "G2: setup.json licence.state names draft 8f829be; point it at the text under review.",
-  "G3: the question open in your session (put 1.41.33 to 1.41.35 live 'as soon as my licence is issued') is Dinis's; a yes before issue is not a licence."
+  "G1: put context tokens with the cost figure (get_session 17:33: 118.18 USD, 174,424 tokens).",
+  "G2: two points of the draft's push list are marked 'RESTS ON Dinis's answer to the seventh point'; he answered yes to all eight points at 17:32, so the marks can be replaced by the event."
  ],
- "follow_up": "",
+ "follow_up": "a new generation or key takes a new round (mover review)",
  "history": [
   "2026-12-31T15:16Z first review of the draft at 6d4894b: conditions J1-J4; by cl-2.jml gen 13",
   "2026-12-31T15:16Z marked as an informal note, not a signed review, on the issuer's correction",
-  "2026-12-31T15:18Z informal re-check: J1-J3, G2 met (004efb9); ready to sign b81bd1e after Dinis's words"
- ],
- "status": "NOT A SIGNED REVIEW, do not use it for an issue. The issuer's correction (b.maestro, read 2026-12-31T15:16Z) says no signed review while the round is on hold until Dinis's words; this file (commit e10a2ad) was written before I read it. It is kept as my working note. The findings were given informally.",
- "later": {
-  "at": "2026-12-31T15:16Z",
-  "seen": "Licence-to-Operate dev 5303144 (sha256 092228470c14688db7ccceda3ccde41b267b5ce00f0c0ce8718c719a63815762) changed the text after the hash named as frozen (9725c717..., 6d4894b); it meets J4. J1 to J3 still open in the Conductor area (a00f1b4)."
- },
- "rechecked_at": "2026-12-31T15:18Z",
- "recheck": "informal, by clone, Site__Agent__Conductor 004efb9 (15:18:21, signed by the agent's key; key files unchanged): J1 met (agent.json and setup.json parent b.maestro gen 14), J2 met (compact_hook in setup.json), J3 met (top cost line 106.06 USD, 336,100 tokens, get_session 15:17), G2 met (licence.state points at the draft by path). J4 is met in the frozen text b81bd1e (sha256 3c180473eb981877eee55d3a8890157a54829c2c40f08770b2c610ad1e4d1969). Informal result: ready to sign that hash after Dinis's words lifting the hold."
+  "2026-12-31T15:18Z informal re-check: J1-J3, G2 met (004efb9); ready to sign b81bd1e after Dinis's words",
+  "2026-12-31T17:33Z signed review of bed1b39: PASS; by cl-2.jml gen 13"
+ ]
 }
