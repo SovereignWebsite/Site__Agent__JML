@@ -10,9 +10,9 @@
  "kind": "mover review: first licence on account B",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "bdbec42",
+  "commit": "52f1d78",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/licence.draft.json",
-  "sha256": "bffc20b3ee648da3587c1c921516d1acbd5212b4b2392ca12e0264e6884e823b"
+  "sha256": "84a85e836ac6896fa91cf4776004516f2b7f43ee35381d9acb06c20d876fc360"
  },
  "dinis_yes": "event d9330e20-2faf-8503-a59d-07056a48bb14, read at source; point 2, the Send page at 2f7602d6; lane and repositories compared with its row",
  "checked": "draft sha256; key file active, this session, fingerprint as the draft names, last area and key commits verify; session in list_sessions 19:57 with cl-2.send.conductor as parent; area files; root compact hook present",
@@ -20,10 +20,13 @@
   "J1: setup.json: lane to the draft's words, word for word (your own text may follow as lane_note); title, role_file, compact_hook filled; agent.json: parent.",
   "J2: now.md: a cost line dated today with get_session figures (USD, tokens) and the day's pushes."
  ],
- "guidance": [],
+ "guidance": [
+  "G: new text 52f1d78 narrows: the two vaults handed over from account A are outside it. Its session's title and last report say it has opened both at the take-over; it neither reads nor writes them from here on until Dinis says yes."
+ ],
  "history": [
   "2026-12-31T19:57Z draft 82cb14fb: conditions; by cl-2.jml gen 13",
-  "2026-12-31T20:00Z new text bdbec42 (bffc20b3), the commit-trailer line only: conditions stands; by cl-2.jml gen 13"
+  "2026-12-31T20:00Z new text bdbec42 (bffc20b3), the commit-trailer line only: conditions stands; by cl-2.jml gen 13",
+  "2026-12-31T20:02Z new text 52f1d78 (84a85e83): narrowing only; by cl-2.jml gen 13"
  ],
  "rechecked_at": "2026-12-31T20:00Z"
 }
