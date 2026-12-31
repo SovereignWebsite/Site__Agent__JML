@@ -22,9 +22,7 @@
  },
  "conditions": [],
  "guidance": [
-  "G1: the draft replaces 'recycle at its point' with compaction, as role.md's newest line says; older hand-over lines in now.md are superseded.",
-  "G2: the question he answered says 'my job' and does not quote the lane sentence; I did not find where the sentence was put to him. The issuer's r1 line says it takes b.maestro's account of the words asked.",
-  "G3: the new condition says the co-author line has no model name 'as CLAUDE.md records it'; his own words ask for the agent's name and signed hash and do not mention model names. The question did say just 'Claude'."
+  "G1: the draft replaces 'recycle at its point' with compaction, as role.md's newest line says; older hand-over lines in now.md are superseded."
  ],
  "history": [
   "2026-12-07T14:02Z conditions (J1, J2 blocking)",
@@ -32,9 +30,10 @@
   "before this: 2026-12-07T14:05Z pass (file at 3e93047)",
   "2026-12-31T19:41Z draft 496a42e8: conditions; by cl-2.jml gen 13",
   "2026-12-31T19:44Z re-check a7329d4: J2, J3 met, J4 all but one line, J1 open; by cl-2.jml gen 13",
-  "2026-12-31T22:12Z new text 4bb8475 (7da61eac): PASS; by cl-2.jml gen 13"
+  "2026-12-31T22:12Z new text 4bb8475 (7da61eac): PASS; by cl-2.jml gen 13",
+  "2026-12-31T22:13Z b544a841 read: the sentence was quoted to him; my G2 withdrawn (and G3: that question says no model name); by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T22:12Z",
+ "rechecked_at": "2026-12-31T22:13Z",
  "recheck": "New text 4bb8475 (diff against 7495ef6: holdings, credentials list sent, past reviews, commit line, r1). J1 met: a yes to 'my job'. J4 met: setup.json's licence line names cl-2.licence-to-operate. J2, J3 met before. setup.json lane equals the draft's; area commits verify. PASS.",
- "dinis_yes": "b.maestro's session, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, 2026-12-31T22:09:33Z, read at source, with the question before it (22:09:21): 'the Google Drive pause, my job, feedback's two vault keys, just \"Claude\" in commit lines, and only Google Cloud for Google's picture models?'; his '2 yes' answers 'my job'."
+ "dinis_yes": "b.maestro's session, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, 2026-12-31T22:09:33Z, read at source, with the question before it (22:09:21): 'the Google Drive pause, my job, feedback's two vault keys, just \"Claude\" in commit lines, and only Google Cloud for Google's picture models?'; his '2 yes' answers 'my job'. The lane sentence was put to him word for word as 'My job' in the same session, event b544a841-39fb-4e98-9981-08bdd3550628, 20:36:49Z (read at source; named by the issuer)."
 }
