@@ -6,7 +6,7 @@
  "checked_at": "2026-12-31T19:44Z",
  "at": "2026-12-31T19:44Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "mover review: first licence on account B",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
@@ -22,15 +22,15 @@
   "role": "ok: Never (with 'by any route') and Wrong session",
   "hook": "root .claude/settings.json and tools/after-compact.sh present"
  },
- "conditions": [
-  "J1: setup.json's lane to the draft's words (its own, narrower, may follow as a note); title and compact_hook filled.",
-  "J2: a cost line in now.md with get_session figures and the day's pushes."
- ],
+ "conditions": [],
  "guidance": [
   "G1: account-b/sessions.json still says 'key to come' for it (b.maestro's file).",
   "G2: its session compacts at 367,000 tokens, not the account's 784,000; nothing in the licence turns on it."
  ],
  "history": [
-  "2026-12-31T19:44Z draft 8b43fa52: conditions; by cl-2.jml gen 13"
- ]
+  "2026-12-31T19:44Z draft 8b43fa52: conditions; by cl-2.jml gen 13",
+  "2026-12-31T19:56Z re-check 7d067845: PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T19:56Z",
+ "recheck": "Site__Agent__Dev 7d067845 (verifies against its key): J1 met (lane equals the draft's, title, compact_hook), J2 met (cost line at 19:56 UTC). Draft unchanged, sha256 8b43fa52... checked: PASS."
 }
