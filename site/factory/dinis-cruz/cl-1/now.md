@@ -262,3 +262,4 @@
 - 2026-12-31 12:36 UTC: cl-1.send.openrouter OR6 met: 2fc46c9c and 0ff6eadd read at source; management API noted for licence part (c).
 - 2026-12-31 12:52 UTC: cl-1.rm.vault gen 1 joiner at Site__Agent__Dev 414f69d: pass; plan.md read, no JML objection (notes: vault-server access key needs Dinis's words naming this vault in the licence; sgit init output never in session output).
 - 2026-12-31 12:53 UTC: cl-1.rm.vault plan v3 at 13035fd: no JML objection (empty first push to try the real server; plain sentence to Dinis on permanence).
+- 2026-12-31 13:00 UTC: cl-1.send.persona gen 1 joiner at d90ef74: pass, no conditions. Key 7041eb2; Dinis c464880b read at source (text).

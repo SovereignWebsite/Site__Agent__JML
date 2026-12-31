@@ -1,0 +1,43 @@
+{
+ "agent": "cl-1.send.persona@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-31T13:00Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-31T13:00:12Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.persona/",
+  "working": "read-only clones; no push outside its home"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.persona.json",
+  "commit": "Site__Agent__Conductor 7041eb2 (2026-12-31T12:56:06Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:c874cb554444c072"
+ },
+ "check_joiner": "30 PASS at d90ef74",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.design's session session_018yvwtMqzZ4Jh8EJugfPAov, event c464880b-fec5-42b9-bd94-68137a51ec93, 2026-12-31T12:48:52Z (web), text read at source by me (one image not opened): '... can you ask the conductor to create a 'persona' agent here , so that we can have an agent that is focused 100% on the persona's workflows, code and ux)'. Names the agent.",
+  "safeguards": "role.md: nothing stored before the person acts; the private key never leaves the browser but in the person's own backup; no fingerprint in the counting; two personas of one person never shown or told as belonging together; old personas keep working; browser counting line; credentials one sentence.",
+  "signatures": "7041eb2 and d90ef74 signed by its key, verified by me"
+ },
+ "conditions": [],
+ "result": "pass at d90ef74",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 6k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "288095165f11",
+  "area/setup.json": "c0984bf61c34",
+  "area/restart.md#key": "97ab4ca00a09",
+  "area/restart.md#recycle": "150161e5dd21",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "d90ef74"
+}
