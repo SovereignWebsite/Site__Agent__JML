@@ -62,10 +62,11 @@
    "id": "JML-OR6",
    "blocking": false,
    "owner": "cl-1.send.openrouter, cl-1.licence-to-operate",
-   "what": "Keeper of SovereignWebsite/Site__Platform__Openrouter on Dinis 2fc46c9c (12:30:02Z, its session): full uuid not yet given, so not read at source by me. Send it and I read it."
+   "what": "Keeper of SovereignWebsite/Site__Platform__Openrouter on Dinis 2fc46c9c (12:30:02Z, its session): full uuid not yet given, so not read at source by me. Send it and I read it.",
+   "status": "Met 2026-12-31T12:36Z: Dinis 2fc46c9c-1fd6-4ab5-8761-320598030d8b, 12:30:02Z (web), its own session, read at source by me: '... openrouter.platform.sovereignweb.site (which btw is an api site / repo that you should also manage here ...' Also asks it to look at earlier OpenRouter work, including 'access to the admin section, via the management api, which is something we need to support to'. Event 0ff6eadd-d11c-426e-9d5e-2b43ecda0067 (12:30:36Z, a default model choice) read too. Note for the licence: the management API makes and ends keys; it belongs with part (c), handing keys on, and the Keys of people lines."
   }
  ],
- "result": "pass at 3ce1dcf (2026-12-31T12:34Z); open, not blocking: JML-OR6 (read 2fc46c9c at source).",
+ "result": "pass at 3ce1dcf (2026-12-31T12:36Z); all JML conditions met.",
  "cost": {
   "parent": {
    "gen": 9,
