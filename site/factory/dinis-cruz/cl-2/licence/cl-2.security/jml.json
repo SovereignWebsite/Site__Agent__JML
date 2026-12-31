@@ -3,21 +3,21 @@
  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2026-12-31T17:43Z",
- "at": "2026-12-31T17:43Z",
+ "checked_at": "2026-12-31T18:05Z",
+ "at": "2026-12-31T18:05Z",
  "signed": true,
  "result": "pass",
  "kind": "first licence for a sitting reviewer (mover into gen 13; no licence issued yet); JML review of the text named",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "27bc213",
+  "commit": "9342f2b",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
-  "sha256": "fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54"
+  "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05"
  },
  "checked": {
-  "draft_bytes": "ok: sha256 of the file at d7ae174 equals the one named; unchanged on dev",
+  "draft_bytes": "ok: sha256 of the file at 9342f2b equals the one named",
   "key": "ok: site/keys/cl-2.security.json active, this session, signing sha256:5798d1480b1c5de3 as the draft names; swap 19b599f verifies against gen 12's key only, gen 12 retired with its ssh line, two files only; the last 5 area commits verify against gen 13's key",
-  "session": "ok: get_session 17:40 UTC: '🟢 ⏳ 🔐 cl-2.security@dinis (gen 13): up on ... waiting for llm-dev review request' (the title names a model, G1), parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14); 27.79 USD, 619,968 tokens",
+  "session": "ok: get_session 17:40 UTC: '\ud83d\udfe2 \u23f3 \ud83d\udd10 cl-2.security@dinis (gen 13): up on ... waiting for llm-dev review request' (the title names a model, G1), parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14); 27.79 USD, 619,968 tokens",
   "setup_json": "parent ok, compact_hook present; lane is still the old one, title says gen 12, updated_at 9 Dec, licence block 9 Dec (J1)",
   "agent_json": "parent ok; state and updated are 9 Dec (J2)",
   "now_md": "newest entries 31 Dec; newest cost figure is 9 Dec's (J3)",
@@ -27,7 +27,9 @@
  },
  "conditions": [],
  "guidance": [
-  "G1: the lane sentence needs Dinis's yes in your session (R1); it is not among his eight points, and this review does not give it."
+  "G1: the lane sentence needs Dinis's yes in your session (R1); this review does not give it.",
+  "G2 (issuer): setup.json's licence block still names 27bc213; to the text issued, before issue (the draft's own S7).",
+  "G3 (issuer): S1 bars it from reviewing an agent that reviewed its licence in the same round and names two; cl-2.jml, abp and accountant review its licence too, so say whether they are covered."
  ],
  "history": [
   "2026-12-07T14:52Z conditions (J1 blocking, J2 not blocking)",
@@ -40,8 +42,9 @@
   "2026-12-09T15:15Z gen 12 re-check: J1 met (e6500ce); pass after follow-up",
   "2026-12-31T17:40Z signed review of d7ae174: conditions J1-J5; by cl-2.jml gen 13",
   "2026-12-31T17:43Z re-check 8be2b70, text 27bc213: PASS; by cl-2.jml gen 13",
-  "2026-12-31T17:44Z d5d38f2 looked at: pass stands"
+  "2026-12-31T17:44Z d5d38f2 looked at: pass stands",
+  "2026-12-31T18:05Z new text 9342f2b (202d4b6f): PASS, guidance G1 to G3; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T17:43Z",
- "recheck": "by clone, Site__Agent__Security 8be2b70 (signed by gen 13's key; key files unchanged): J1 met (setup.json lane equals the draft's, with a note that the part from 'Also:' waits for Dinis; title gen 13; updated_at; licence block), J2 met, J3 met (27.79 USD, 619,968 tokens at 17:40; pushes), J4 met ('by any route'), J5 met in the new text (valid_until tied to the key); session title names no model (get_session 17:43). New text read: valid_until, scope, the policy, credentials and Send-release lines; the Send-release words are not read at source by me or the issuer (security's matter). Looked again at d5d38f2 (17:43, signed): setup.json lane equals the draft's word for word, licence block, secrets_incidents [], role.md; PASS stands."
+ "rechecked_at": "2026-12-31T18:05Z",
+ "recheck": "New text 9342f2b (account C's S1 to S5 added; lane, key and scope unchanged, diff read against 27bc213). Candidate by clone: setup.json lane equals the draft's word for word; key file signing sha256:5798d1480b1c5de3 as before; its last 5 area commits verify against that key; get_session 18:05: title names no model, 35.46 USD, 778,085 tokens. Nothing in the added conditions conflicts with a JML rule. The words behind the Send line are quoted by the issuer from account A's record, not read at source by me."
 }
