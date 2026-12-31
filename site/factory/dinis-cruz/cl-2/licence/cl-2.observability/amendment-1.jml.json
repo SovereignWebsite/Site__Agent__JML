@@ -1,0 +1,28 @@
+{
+ "agent": "cl-2.observability@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T19:40Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 1 (conditions only; same key and session)",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "7495ef6",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observability/gen1/amendment-1.draft.json",
+  "sha256": "88e3dddb31caeab798abda4b07185b46d3c29785f96fb0ed8e8464207f672777"
+ },
+ "dinis_yes": "b.maestro's session session_01Kw9UwFF68a65ZgYuy11P3x, event d9330e20-2faf-8503-a59d-07056a48bb14, 2026-12-31T19:37:37Z, read at source: 'Yes to' the three-yeses page (at e7aeac2, sha256 37cd41f33a59...), whose point 3 is the four-hourly wake, about 3 USD a day. The token figures and the stop rule in part 1 are not on that page; they only narrow or describe it.",
+ "checked": {
+  "amends": "the issued licence, sha256 38ef5f7715c5...",
+  "key": "unchanged, signing sha256:2e42fd077b739b0c",
+  "session": "unchanged, generation 1"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: after issue, setup.json and role.md take the amendment's words; they still ask for the yes in the agent's own session and a first good round.",
+  "G2: the draft's status line and stands_on still say 'Pending'; the issued text should name the event.",
+  "G3: account A's later runs stop only as b.maestro's outbox point 90 says (totals agree, and the yes with its event id); point 90 as relayed by the issuer, not read by me."
+ ]
+}
