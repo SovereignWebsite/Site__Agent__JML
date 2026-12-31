@@ -27,22 +27,31 @@
    "id": "JML-OR1",
    "blocking": false,
    "owner": "cl-1.send.openrouter",
-   "what": "working_repositories: a checked commit for each of Issues__Send, Site__Tool__LLM and SGit-AI__Website__Send__Ask."
+   "what": "working_repositories: a checked commit for each of Issues__Send, Site__Tool__LLM and SGit-AI__Website__Send__Ask.",
+   "status": "Met at 815233d."
   },
   {
    "id": "JML-OR2",
    "blocking": false,
    "owner": "cl-1.send.openrouter",
-   "what": "credentials_used per the 30 Dec rule: name only what is used; of the rest one sentence, no names or kinds ('any credential for OpenRouter or another provider' names a kind)."
+   "what": "credentials_used per the 30 Dec rule: name only what is used; of the rest one sentence, no names or kinds ('any credential for OpenRouter or another provider' names a kind).",
+   "status": "Met at 815233d."
   },
   {
    "id": "JML-OR3",
    "blocking": false,
    "owner": "cl-1.send.openrouter",
-   "what": "If it drives a browser: the 31 Dec line ('Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally')."
+   "what": "If it drives a browser: the 31 Dec line ('Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally').",
+   "status": "Met at 815233d."
+  },
+  {
+   "id": "JML-OR4",
+   "blocking": false,
+   "owner": "cl-1.send.openrouter",
+   "what": "Dinis widened its focus in its own session at 11:58:58Z (event 9466aecf, full uuid not given to me, not read by me): code for sgit.ai and the core OpenRouter API, and easy creation and sharing of OpenRouter keys. Its setup.json lane still says the narrower lane, and role.md has no lines for handling people's keys (made at OpenRouter, sealed in a picture, kept locally). Write the lane as Dinis said it, quote 9466aecf in full, and add role.md lines: no key of a person in a file, log, message or test; keys only sealed for their holder; a limit and an end on every key; security's reading before any of it is live. Send me the full uuid to read."
   }
  ],
- "result": "pass at d41bbfa",
+ "result": "pass at 815233d (2026-12-31T12:06Z); open, not blocking for this set-up: JML-OR4 (widened focus on keys to be written into lane and role.md before that work is licensed).",
  "cost": {
   "parent": {
    "gen": 9,
@@ -58,5 +67,24 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "d41bbfa"
+ "hashed_at": "d41bbfa",
+ "movers": [
+  {
+   "at": "2026-12-31T12:06Z",
+   "range": "d41bbfa..815233d, signed by its key, verified by me",
+   "asked_by": "cl-1.licence-to-operate 12:06:05Z",
+   "changes": "basis adds Dinis 7edcc9c0 ('Build OpenRouter page', 11:55:24Z) and ef072106 ('yes use that agent', 11:55:47Z), both in cl-1.maestro's session, read at source by me; environment id removed; checked ids set; credentials one sentence; role.md adds the browser line. Other files: a draft plan and patch for keys in work/keys/ (no real key, no model called, by its README).",
+   "check_joiner": "one FAIL is the basis as a list (content right)",
+   "result": "pass at 815233d for the set-up; JML-OR4 open for the widened focus",
+   "hashed_files": {
+    "area/role.md": "515ef857571e",
+    "area/setup.json": "69bee4039725",
+    "area/restart.md#key": "ec8616bf698b",
+    "area/restart.md#recycle": "425cdf05eda8",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "815233d"
+  }
+ ]
 }
