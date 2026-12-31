@@ -48,10 +48,11 @@
    "id": "JML-OR4",
    "blocking": false,
    "owner": "cl-1.send.openrouter",
-   "what": "Dinis widened its focus in its own session at 11:58:58Z (event 9466aecf, full uuid not given to me, not read by me): code for sgit.ai and the core OpenRouter API, and easy creation and sharing of OpenRouter keys. Its setup.json lane still says the narrower lane, and role.md has no lines for handling people's keys (made at OpenRouter, sealed in a picture, kept locally). Write the lane as Dinis said it, quote 9466aecf in full, and add role.md lines: no key of a person in a file, log, message or test; keys only sealed for their holder; a limit and an end on every key; security's reading before any of it is live. Send me the full uuid to read."
+   "what": "Dinis widened its focus in its own session at 11:58:58Z (event 9466aecf, full uuid not given to me, not read by me): code for sgit.ai and the core OpenRouter API, and easy creation and sharing of OpenRouter keys. Its setup.json lane still says the narrower lane, and role.md has no lines for handling people's keys (made at OpenRouter, sealed in a picture, kept locally). Write the lane as Dinis said it, quote 9466aecf in full, and add role.md lines: no key of a person in a file, log, message or test; keys only sealed for their holder; a limit and an end on every key; security's reading before any of it is live. Send me the full uuid to read.",
+   "status": "Met at 7b8e7df (signed, verified by me, 12:07Z): Dinis 9466aecf-824c-4433-b919-b8d6a5818333, 11:58:58Z (web), the agent's own session, read at source by me: '... focus on the code that will go into sgit.ai and the core/api open router code ... make it super easy to create and share open router created keys ...'. setup.json lane says it; role.md 'Keys of people': never in a file, log, message or test; handed on only sealed for its holder; a limit and an end on every key; semgrep reads design and code before anything is live."
   }
  ],
- "result": "pass at 815233d (2026-12-31T12:06Z); open, not blocking for this set-up: JML-OR4 (widened focus on keys to be written into lane and role.md before that work is licensed).",
+ "result": "pass at 7b8e7df (2026-12-31T12:07Z); all JML conditions met, the keys focus included.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -85,6 +86,20 @@
     "home/tools/after-compact.sh": "8a22ff75097e"
    },
    "hashed_at": "815233d"
+  },
+  {
+   "at": "2026-12-31T12:07Z",
+   "range": "815233d..7b8e7df",
+   "result": "pass at 7b8e7df",
+   "hashed_files": {
+    "area/role.md": "a667774325ee",
+    "area/setup.json": "1a09d3a01f7a",
+    "area/restart.md#key": "ec8616bf698b",
+    "area/restart.md#recycle": "425cdf05eda8",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "7b8e7df"
   }
  ]
 }
