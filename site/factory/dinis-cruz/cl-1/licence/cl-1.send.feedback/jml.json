@@ -1,0 +1,62 @@
+{
+ "agent": "cl-1.send.feedback@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtPekBiVLhFwziemrVx",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-31T11:44Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-31T11:43:48Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.feedback/",
+  "working": "SGit-AI__Website__Send (read; patches), Issues__Send (read)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.feedback.json",
+  "commit": "Site__Agent__Conductor 087ec3f (2026-12-31T11:38:31Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:81fae91503aa5153"
+ },
+ "check_joiner": "26 PASS, 5 FAIL, 2 WARN at 4c9eb10",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor's session, read at source by me at 11:39Z: event 0dc38883-f612-4fc2-8745-faa8aa745760, 11:34:44Z (web): '... do you have an agent here focused on this feedback lane (who can also be one that checks it, at regular intervals when I'm active here)'; event 66490eca-6a3e-48ec-b2a9-62949f458454, 11:35:28Z, text only (one image not opened): 'add feedback lane support for my ability to make these decisions directly on the browser'. A question and a request for work; neither starts or names this agent (the agent says so itself). cl-1.send.conductor started it at 11:37Z and offered to ask Dinis for a yes that names it.",
+  "safeguards": "role.md: messages in the lane never copied to files, issues, tests or other agents; an answer counts as Dinis's only if its signature checks against his browser key; no load on the live server and no trials in the real lane; semgrep reads the plan before code.",
+  "signatures": "087ec3f and 4c9eb10 signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "JML-FB1",
+   "blocking": true,
+   "owner": "cl-1.send.conductor",
+   "what": "A yes of Dinis that names cl-1.send.feedback and its lane, read at source (asked of the conductor at 11:39Z)."
+  },
+  {
+   "id": "JML-FB2",
+   "blocking": false,
+   "owner": "cl-1.send.feedback",
+   "what": "role.md: memory sentence word for word (2.7); '**Wrong session:**' line naming owners; the browser line of 31 Dec ('Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally')."
+  },
+  {
+   "id": "JML-FB3",
+   "blocking": false,
+   "owner": "cl-1.send.feedback",
+   "what": "working_repositories need branch and checked commit; restart.md ## Key needs the retired/ step (6.3); credentials_used per the 30 Dec rule (name only what is used; the one sentence)."
+  }
+ ],
+ "result": "conditions (JML-FB1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 8k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "0cf9101171d2",
+  "area/setup.json": "1c6e07abd1c0",
+  "area/restart.md#key": "d98d5f3742f0",
+  "area/restart.md#recycle": "bb9a5b87c362",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "4c9eb10"
+}
