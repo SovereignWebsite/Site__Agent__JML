@@ -1,0 +1,41 @@
+{
+ "agent": "cl-2.skills.conductor@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T17:49Z",
+ "at": "2026-12-31T17:49Z",
+ "signed": true,
+ "result": "conditions",
+ "kind": "first licence; JML review of the text named",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "7194a2d",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.skills.conductor/gen1/licence.draft.json",
+  "sha256": "a4437b4d144271fc92385a7097ed13a868f0a060857a25b3312c6c9b222e7636"
+ },
+ "dinis_words": "'Yes to all eight license points', b.maestro gen 14 session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, 2026-12-31T17:32:06Z (read by me at source)",
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at 7194a2d equals the one named",
+  "lane": "ok: the draft's lane equals the job text of point 2, word for word",
+  "key": "ok: active key, this session, signing sha256:35a604706cb5b938 as the draft names; recent area commits verify against it",
+  "compact_hook": "ok: .claude/settings.json at the home repository root",
+  "model_names": "none found in the area's setup, agent, now, role, restart files",
+  "session": "ok: get_session 17:48: '⏳ 🧭 cl-2.skills.conductor@dinis (gen 1): ...', parent_session_id b.maestro gen 14; 51.10 USD, 200,349 tokens",
+  "area": "setup.json lacks role_file; agent.json parent null; setup lane adds 'In force when...' words; role.md repository line lacks 'by any route'; role.md still says the rounds are held"
+ },
+ "conditions": [
+  "J1: setup.json: 'role_file'.",
+  "J2: agent.json 'parent': b.maestro gen 14 and its session.",
+  "J3: setup.json 'lane': the job text word for word (put the 'until then' words elsewhere).",
+  "J4: role.md repository line: 'by any route', 'ask cl-2.infra with their words; never offer it as an option'."
+ ],
+ "guidance": [
+  "G1: title has no health mark and setup.json's title is a placeholder.",
+  "G2: role.md still says the rounds are held under the stop of 9 December: lifted (event 057cbe42).",
+  "G3: cost line at 15:13 (46.00 USD); now 51.10 USD, 200,349 tokens."
+ ],
+ "history": [
+  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13"
+ ]
+}
