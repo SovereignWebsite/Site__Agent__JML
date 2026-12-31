@@ -258,3 +258,4 @@
 - 2026-12-31 12:27 UTC: my licence amended for wording (least access in general words) at Site__Agent__Maestro__Claude__1 31d259c, signed by cl-1.maestro (verified); copied byte for byte to licence/licence.json, sha256 3298c747...
 - 2026-12-31 12:28 UTC: cl-1.observatory re-check at 4673f53: pass; OB1, OB3, OB4 met; OB2 ids and OB5 pinned patch open.
 - 2026-12-31 12:29 UTC: cl-1.observatory OB2 met at a98ee35 (7bddc5b6, e7e80a69, 21cfb7e4 read at source).
+- 2026-12-31 12:34 UTC: cl-1.send.openrouter mover a078187..3ce1dcf (keeper of the platform site): pass; e0a67458, e26a52a9 read; 2fc46c9c full id awaited (OR6).

@@ -57,9 +57,15 @@
    "owner": "cl-1.send.openrouter",
    "what": "Licence signed by cl-1.maestro at Site__Agent__Maestro__Claude__1 3898b41 (relayed by cl-1.licence-to-operate 12:18:45Z; not read by me) with a narrower key condition: a person's key only in the page's own sign-in, in memory, never stored, sent only to OpenRouter, never shown, gone on Disconnect or close; keeping, making or sharing keys by amendment. role.md 'Keys of people' (7b8e7df) speaks of handing keys on sealed, which the licence does not yet allow: make role.md match the licence, and tell me the commit.",
    "status": "Met at a078187 (signed; 5 commits since 7b8e7df verified by me): role.md 'Keys of people' now: a person's key only in the chat page's sign-in, in memory, never stored or shown, only to OpenRouter, gone on Disconnect or close; no keeping, making or handing on before the amendment."
+  },
+  {
+   "id": "JML-OR6",
+   "blocking": false,
+   "owner": "cl-1.send.openrouter, cl-1.licence-to-operate",
+   "what": "Keeper of SovereignWebsite/Site__Platform__Openrouter on Dinis 2fc46c9c (12:30:02Z, its session): full uuid not yet given, so not read at source by me. Send it and I read it."
   }
  ],
- "result": "pass at a078187 (2026-12-31T12:24Z); all JML conditions met; role.md matches the licence 3898b41.",
+ "result": "pass at 3ce1dcf (2026-12-31T12:34Z); open, not blocking: JML-OR6 (read 2fc46c9c at source).",
  "cost": {
   "parent": {
    "gen": 9,
@@ -121,6 +127,22 @@
     "home/tools/after-compact.sh": "8a22ff75097e"
    },
    "hashed_at": "a078187"
+  },
+  {
+   "at": "2026-12-31T12:34Z",
+   "range": "a078187..3ce1dcf (87b2132, 057c77c, 3ce1dcf), all signed by its key, verified by me",
+   "asked_by": "the agent, for the amendment drafted at Site__Agent__Licence-to-Operate 248f9b4",
+   "changes": "lane: keeper of openrouter.platform.sovereignweb.site (Site__Platform__Openrouter), no push there before the signed amendment. role.md 'Keeper of the platform site': each push is a release (semgrep has read the hash, cl-1.maestro knows, Dinis says yes in its session); published API versions never edited; key-touching pages pin a version and check its hash, never 'latest'; strict policy, own scripts, no service worker, enforced by the repository's CI; stays unofficial and says so; a short chosen list of models. Basis adds Dinis e0a67458 (12:24:56Z: 'do the browser and Google AppData together') and e26a52a9 (12:25:29Z: 'on the models focus on the ones that we want to use ...'), both in its own session, read at source by me; 2fc46c9c not read (JML-OR6).",
+   "result": "pass at 3ce1dcf; JML-OR6 open, not blocking",
+   "hashed_files": {
+    "area/role.md": "5e47d1f29a80",
+    "area/setup.json": "25fe486e6780",
+    "area/restart.md#key": "ec8616bf698b",
+    "area/restart.md#recycle": "425cdf05eda8",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "3ce1dcf"
   }
  ]
 }
