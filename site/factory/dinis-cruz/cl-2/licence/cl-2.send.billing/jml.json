@@ -10,9 +10,9 @@
  "kind": "mover review: first licence on account B",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "3fbb2f2",
+  "commit": "bdbec42",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.billing/gen1/licence.draft.json",
-  "sha256": "2c07d1fc0bfbe67bd9d120cf9d396d7096213bf73411537da947a2f61eb4432f"
+  "sha256": "3751d18a7ad1fd1cc94a5f3e3507a5daedd94f4b9ca7148559c4f8c17967c532"
  },
  "dinis_yes": "event d9330e20-2faf-8503-a59d-07056a48bb14, read at source; point 2, the Send page at 2f7602d6; lane and repositories compared with its row",
  "checked": "draft sha256; key file active, this session, fingerprint as the draft names, last area and key commits verify; session in list_sessions 19:57 with cl-2.send.conductor as parent; area files; root compact hook present",
@@ -25,6 +25,8 @@
   "G1 (for cl-2.security and the issuer): the draft says never Stripe, while the session's recorded question to Dinis asks for a Payment Link at Stripe."
  ],
  "history": [
-  "2026-12-31T19:57Z draft 2c07d1fc: conditions; by cl-2.jml gen 13"
- ]
+  "2026-12-31T19:57Z draft 2c07d1fc: conditions; by cl-2.jml gen 13",
+  "2026-12-31T20:00Z new text bdbec42 (3751d18a), the commit-trailer line only: conditions stands; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T20:00Z"
 }

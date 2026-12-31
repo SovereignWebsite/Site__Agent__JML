@@ -10,9 +10,9 @@
  "kind": "mover review: first licence on account B",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "009d91a",
+  "commit": "bdbec42",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-  "sha256": "e6419580868e84e71d7c34316a3733eae5990471ea7af3b30d7647b1d9361cef"
+  "sha256": "cfb7158854d243c5f5f4b3268c8d44c7c4a6e4898322fee65a1c42f900eace79"
  },
  "dinis_yes": "event d9330e20-2faf-8503-a59d-07056a48bb14, 19:37:37Z, b.maestro's session, read at source; point 2 names the Send page at 2f7602d6 (sha256 49341da2... checked), whose row gives this lane and these repositories",
  "checked": {
@@ -31,8 +31,9 @@
   "2026-12-31T19:44Z draft f66bc5fa: conditions; by cl-2.jml gen 13",
   "2026-12-31T19:51Z new text d748ea4 (208e7fba): conditions J1 rest, J2; by cl-2.jml gen 13",
   "2026-12-31T19:52Z new text 009d91a (e6419580): conditions J1 rest, J2; by cl-2.jml gen 13",
-  "2026-12-31T19:53Z re-check 3c34246d: PASS on 009d91a; by cl-2.jml gen 13"
+  "2026-12-31T19:53Z re-check 3c34246d: PASS on 009d91a; by cl-2.jml gen 13",
+  "2026-12-31T20:00Z new text bdbec42 (cfb71588), the commit-trailer line only: pass stands; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T19:53Z",
+ "rechecked_at": "2026-12-31T20:00Z",
  "recheck": "New text d748ea4 (wake and three vaults added). Events read at source by me: dfc49e3a (23 Dec, every two hours), d3117947 (30 Dec, hourly in quiet periods), fe38cd10 (16 Dec, a yes to using the upload tokens, 'okay for everybody here'); the quotations match. Area 802daa5 and 84082f0 verify against its key: role.md rewritten to the new lane with its Wrong session line (J1 all but 'by any route'); J2 open (setup.json has no title, role_file or compact_hook; agent.json no parent); J3 met (cost at 19:44 UTC). New text 009d91a: only the wake condition changed (the hourly pace struck: narrower); area unchanged since 802daa5, so J1 rest and J2 stand. Site__Agent__Conductor 3c34246d (verifies against its key): J1 met ('by any route'), J2 met (title, role_file, compact_hook, agent.json parent). Draft e6419580... unchanged: PASS."
 }

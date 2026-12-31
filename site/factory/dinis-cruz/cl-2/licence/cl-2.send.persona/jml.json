@@ -10,9 +10,9 @@
  "kind": "mover review: first licence on account B",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "3fbb2f2",
+  "commit": "bdbec42",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.persona/gen1/licence.draft.json",
-  "sha256": "55abd95719fec445e83e721edbbfcae836932ff0157ea20b2bf99b47933f26ce"
+  "sha256": "97d89454f9e4efacc759641b069a9064dcba415f2e57e321621c5bbc3e64f88e"
  },
  "dinis_yes": "event d9330e20-2faf-8503-a59d-07056a48bb14, read at source; point 2, the Send page at 2f7602d6; lane and repositories compared with its row",
  "checked": "draft sha256; key file active, this session, fingerprint as the draft names, last area and key commits verify; session in list_sessions 19:57 with cl-2.send.conductor as parent; area files; root compact hook present",
@@ -20,8 +20,9 @@
  "guidance": [],
  "history": [
   "2026-12-31T19:57Z draft 55abd957: conditions; by cl-2.jml gen 13",
-  "2026-12-31T19:59Z re-check 14a0139: pass; by cl-2.jml gen 13"
+  "2026-12-31T19:59Z re-check 14a0139: pass; by cl-2.jml gen 13",
+  "2026-12-31T20:00Z new text bdbec42 (97d89454), the commit-trailer line only: pass stands; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2026-12-31T19:59Z",
+ "rechecked_at": "2026-12-31T20:00Z",
  "recheck": "Area 14a0139; draft sha256 55abd95719fe unchanged; all met, commits verify: PASS."
 }

@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 20:00 UTC 31 Dec: 16 Send drafts changed in one line (commit trailers, bdbec42): read against the old texts, signed again with the same results.
 - 20:00 UTC 31 Dec: re-check pm conditions (16fd53b).
 - 19:59 UTC 31 Dec: re-check skill pass (7ce1d2b).
 - 19:59 UTC 31 Dec: re-check persona pass (14a0139), ambassador pass (58dd579).
