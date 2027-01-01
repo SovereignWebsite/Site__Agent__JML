@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.security@dinis, gen 13",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-01T16:43Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 2: who the second hand on public releases may be",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "eaeee3b",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-2.draft.json",
+  "sha256": "987a0a2ea6f4262c6f57f4bfdb5d21f3f8f574f9044c04991ef03c90128e7b86"
+ },
+ "checked": {
+  "amends": "ok: the issued licence, sha256 b97a8d1e...; amendment 1 is in the licence's folder (amendments/1)",
+  "dinis_words": "events 74b9ab5e and d763dda3 (1 January, 16:38Z, cl-2.send.conductor's session) read at source: he wants no dependency on another account for publishing; the text rightly says they are not a yes to it"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: it needs Dinis's yes naming this text, as it says.",
+  "G2 (joiner): cl-2.security.semgrep has no key or licence yet; it needs its own joiner review (session, parent, key, home, area) before it is a second hand. Until then the reader is from another account.",
+  "G3: S4's stand-in when cl-2.security is away stays a security agent of another account, so one dependency on another account remains; say so to Dinis, whose words ask for none in publishing."
+ ]
+}
