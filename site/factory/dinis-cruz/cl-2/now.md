@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 10:41 UTC 1 Jan: send.issues amendment 1 signed again (9b2af1db, one sentence): PASS.
 - 1 Jan 10:39 UTC: send.issues amendment 1 signed again (1b0f0e53, narrower): PASS.
 - 1 Jan 10:39 UTC: conductor amendment 1 as changed (0f9d0035) PASS; send.issues amendment 1 (b5223c3f) PASS; dev's dropped.
 - 1 Jan 10:37 UTC: Send amendments (c95aa78): conductor PASS; dev conditions J1 (his yes was given in the conductor's session, not dev's).

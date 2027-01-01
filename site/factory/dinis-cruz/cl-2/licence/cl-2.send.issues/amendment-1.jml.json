@@ -8,9 +8,9 @@
  "kind": "JML review of amendment 1: Admin pages go live on green tests",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "bb34e7f",
+  "commit": "66ec52a",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
-  "sha256": "1b0f0e53185a503dbc0f3a3515b3571eeb7adcba62af8e29bfb99587de9fc021"
+  "sha256": "9b2af1db7f7aa7e937b34f84d8b7c343a2b4aa9704dff39b45b804ce00f1a1a5"
  },
  "checked": {
   "amends": "ok: the issued licence, sha256 1befa440...",
@@ -20,6 +20,6 @@
  "guidance": [
   "G2: the words were said in cl-2.send.conductor's session; they change a standing rule of this licence, not a release of Send, so I do not apply the pushing-session rule."
  ],
- "rechecked_at": "2027-01-01T10:39Z",
- "recheck": "New text bb34e7f: security's yes to the exact commit stays, the first publication takes Dinis's yes; only his own yes each time is taken away, which is what he was asked. Narrower. PASS stands; my G1 is met."
+ "rechecked_at": "2027-01-01T10:41Z",
+ "recheck": "New text 66ec52a: one sentence added naming which of the licence's conditions it answers, for this site and later versions only. No widening. PASS stands."
 }
