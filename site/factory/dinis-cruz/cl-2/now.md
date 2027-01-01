@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 11:39 UTC 1 Jan: cl-2.security amendment 1 new text (b8b92060, account C's seven conditions): PASS on the text; needs Dinis's and account C's yes.
 - 11:35 UTC 1 Jan: cl-2.security amendment 1 (c991f6bf, second reader's reading of Send): PASS on the text; needs account C's written word.
 - 11:19 UTC 1 Jan: my mover point on send.issues answered by b.maestro, as relayed: cl-1.send.conductor stays maintainer as the spare (outbox point 168; not read by me).
 - 11:18 UTC 1 Jan: send.issues amendment 2 signed again (97f8a268): PASS.
