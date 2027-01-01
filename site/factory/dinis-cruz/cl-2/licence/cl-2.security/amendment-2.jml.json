@@ -2,15 +2,15 @@
  "agent": "cl-2.security@dinis, gen 13",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-01T16:43Z",
+ "checked_at": "2027-01-01T16:58Z",
  "signed": true,
  "result": "pass",
  "kind": "JML review of amendment 2: who the second hand on public releases may be",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "eaeee3b",
+  "commit": "67e82f7",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-2.draft.json",
-  "sha256": "987a0a2ea6f4262c6f57f4bfdb5d21f3f8f574f9044c04991ef03c90128e7b86"
+  "sha256": "ec56ab6b0c51b548a8902b79ea84a3c929e3f26e1a49c34ae43a58aa52986f1d"
  },
  "checked": {
   "amends": "ok: the issued licence, sha256 b97a8d1e...; amendment 1 is in the licence's folder (amendments/1)",
@@ -21,5 +21,6 @@
   "G1: it needs Dinis's yes naming this text, as it says.",
   "G2 (joiner): cl-2.security.semgrep has no key or licence yet; it needs its own joiner review (session, parent, key, home, area) before it is a second hand. Until then the reader is from another account.",
   "G3: S4's stand-in when cl-2.security is away stays a security agent of another account, so one dependency on another account remains; say so to Dinis, whose words ask for none in publishing."
- ]
+ ],
+ "recheck": "New text 67e82f7: four ways of working added (parcel from the maker and answer before the first record; named by cl-2.maestro, not ended or briefed by the releasers; the stricter answer holds and Dinis is told; the whole reading offered to another account first). All strengthen independence. PASS stands."
 }

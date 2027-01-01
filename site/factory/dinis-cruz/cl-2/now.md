@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 16:58 UTC 1 Jan: cl-2.security amendment 2 (ec56ab6b) PASS; send.conductor amendment 2 (7e212af9) conditions J1 (a wrong version number).
 - 16:55 UTC 1 Jan: cl-2.security.semgrep draft 85482fc9 signed: conditions J1 only.
 - 16:55 UTC 1 Jan: cl-2.security.semgrep re-check 73a85766: J2 to J4 met; J1 (lane yes) open; hook has no line for its area yet.
 - 16:45 UTC 1 Jan: cl-2.security.semgrep draft 4877ff55 signed, same conditions.
