@@ -1,0 +1,26 @@
+{
+ "agent": "cl-2.send.dev@dinis, gen 1",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-01T10:37Z",
+ "signed": true,
+ "result": "conditions",
+ "kind": "JML review of amendment 1: a yes ahead of time for Send v0.2.82 to v0.2.84",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "c95aa78",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.dev/gen1/amendment-1.draft.json",
+  "sha256": "bce20741f65cbd07c78e169ee497e76d0c297c538d33f81aaaa2bdc2b26dd000"
+ },
+ "checked": {
+  "amends": "ok: the issued licence's sha256",
+  "dinis_words": "events a4914d3f (00:44:40Z) and fd2ec486 (10:35:18Z), 1 January, cl-2.send.conductor's session, both read at source; the quotations match. The second is a long dictated message; 'you can release that to 84' is in it. What 'that' refers to was not read.",
+  "session_rule": "Site__Agent__Maestro CLAUDE.md (Dinis, 31 December, dabfbc66 entry): 'Dinis's yes that names the version, in the session of the agent that pushes'"
+ },
+ "conditions": [
+  "J1: the words were said to cl-2.send.conductor, in its session; the recorded rule asks for his yes in the session of the agent that pushes. Either his yes in cl-2.send.dev's session (one line naming up to v0.2.84), or this amendment is dropped and cl-2.send.conductor pushes these three versions, dev preparing them."
+ ],
+ "guidance": [
+  "G1: the 'also' line (who says whose turn) is right and needed, whatever becomes of part 1."
+ ]
+}

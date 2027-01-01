@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 1 Jan 10:37 UTC: Send amendments (c95aa78): conductor PASS; dev conditions J1 (his yes was given in the conductor's session, not dev's).
 - 1 Jan 00:10 UTC: signature pass for cl-2.maestro: 36 newest commits all right (commit-signatures-2027-01-01.md).
 - 1 Jan 00:01 UTC: cl-2.send.conductor signed again (3f14c5f9, b250274: who says whose turn): pass.
 - 23:46 UTC 31 Dec: cl-2.send.crm amendment 1 (eae2cbcf, one new vault): PASS.
