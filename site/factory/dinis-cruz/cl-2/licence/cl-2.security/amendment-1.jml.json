@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.security@dinis, gen 13",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-01T11:35Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 1: what the second reader reads of a Send release (scope of who reads what; same key and session)",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "f775648",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
+  "sha256": "c991f6bfe040c94d7053f9f681aa7af659f0199ad45826806c0db452418de131"
+ },
+ "checked": {
+  "amends": "ok: the issued licence, sha256 b97a8d1e...; it holds S2 in the words this replaces for the Send site",
+  "dinis_words": "none claimed by the text"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: it narrows a check that account C set; by its own words it counts for nothing until account C's written word is recorded in the licence. My pass is on the text, not on that.",
+  "G2 (set-up): it names no reader or account for the second hand; b.maestro or the issuer should say who reads, and who takes an author's own lines, or a release waits.",
+  "G3 (for security): the first reader chooses the files the second reads, from its own list of what changed."
+ ]
+}
