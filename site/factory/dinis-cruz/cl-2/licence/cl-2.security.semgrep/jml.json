@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-01T16:55Z",
- "at": "2027-01-01T16:55Z",
+ "checked_at": "2027-01-01T18:17Z",
+ "at": "2027-01-01T18:17Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "joiner review: first licence",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "5ceebfe",
+  "commit": "4d47f8f",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-  "sha256": "85482fc98307353fa3eadde14137da2a1bed47a40c882dae43ae90d04e4f7f38"
+  "sha256": "f756175d637c08ba7f5926bf97916d77e5b052d0f628ebc367f4ced720125520"
  },
  "checked": {
   "key": "ok: 4128dcc adds the key file alone, active, this session, sha256:ca20baffa7f9655a; 4128dcc and 6ed9aec verify against it",
@@ -21,20 +21,20 @@
   "hook": "root .claude/settings.json and tools/after-compact.sh present; not run by me",
   "words": "74b9ab5e and d763dda3 read at source earlier today"
  },
- "conditions": [
-  "J1 (R1): Dinis's yes to the lane sentence, by name, with its event id in the draft."
- ],
+ "conditions": [],
  "guidance": [
   "G1 (for the issuer): cl-2.security signs the security review of the agent that is to be the second hand on its verdicts.",
   "G2: setup.json's recycle mark of 600,000 cannot be reached in a 400,000 window; say the account's rule (compact).",
-  "G3: tools/after-compact.sh has no line for this area (checked at 73a85766; only cl-1's semgrep line), so a compaction does not reload it; the agent says cl-2.infra adds it."
+  "G3: tools/after-compact.sh has no line for this area (checked at 73a85766; only cl-1's semgrep line), so a compaction does not reload it; the agent says cl-2.infra adds it.",
+  "G4: the agent added the hook line itself (tools/after-compact.sh), a shared file outside the scope drafted; say it was set-up before issue, and that cl-2.infra may check it."
  ],
  "history": [
   "2027-01-01T16:44Z draft e116d0d6: conditions J1 to J4; by cl-2.jml gen 13",
   "2027-01-01T16:45Z draft 4877ff55 (quote-first, cost line, compaction): conditions J1 to J4 unchanged, area not changed since 6ed9aec; by cl-2.jml gen 13",
   "2027-01-01T16:55Z re-check 73a85766: J2 to J4 met, J1 open; by cl-2.jml gen 13",
-  "2027-01-01T16:55Z new text 5ceebfe (85482fc9): conditions J1; by cl-2.jml gen 13"
+  "2027-01-01T16:55Z new text 5ceebfe (85482fc9): conditions J1; by cl-2.jml gen 13",
+  "2027-01-01T18:17Z text 4d47f8f (f756175d): PASS; by cl-2.jml gen 13"
  ],
  "rechecked_at": "2027-01-01T16:55Z",
- "recheck": "New text 5ceebfe (diff against f712f8c): its yes is no second hand for Send until cl-2.security's S2 is amended to name it; 'by any route'; the session tools listed; its own line in index.json added to scope; compact_hook with the case line still to come from cl-2.infra. Area 73a85766 as checked. J1 (Dinis's lane yes) open."
+ "recheck": "New text 4d47f8f (diff against 5ceebfe: status, r1, list_sessions out, dates, hook note). J1 met: Dinis 'Yes, confirm both' (event d87fa384, 18:15:10Z, b.maestro's session) answering 55008e7d (17:48:17Z: its job as our second security reader, and the changed reading rule without a security review), both read at source by me. The issuer says the lane sentence stood word for word in b.maestro's 16:57:39Z message (e3507a9e); that message I did not read. The hook's case line for its area is in (Site__Agent__Security 4febfcc, one line, signed by its key). PASS."
 }

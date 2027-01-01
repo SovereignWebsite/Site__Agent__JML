@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 18:17 UTC 1 Jan: Dinis's yes (d87fa384) read at source; cl-2.security.semgrep f756175d: PASS.
 - 16:59 UTC 1 Jan: send.conductor amendment 2 signed again (4e9129e6, narrower): PASS.
 - 16:59 UTC 1 Jan: send.conductor amendment 2 fixed (f27049ab): PASS.
 - 16:58 UTC 1 Jan: cl-2.security amendment 2 (ec56ab6b) PASS; send.conductor amendment 2 (7e212af9) conditions J1 (a wrong version number).
