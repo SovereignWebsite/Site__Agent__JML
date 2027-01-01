@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 11:54 UTC 1 Jan: cl-2.security amendment 1 signed again (fc17c9b4, test changes read): PASS on the text.
 - 11:44 UTC 1 Jan: cl-2.security amendment 1 signed again (c5eff3fd): PASS on the text.
 - 11:42 UTC 1 Jan: cl-2.security amendment 1 signed again (c413d270, tighter): PASS on the text.
 - 11:39 UTC 1 Jan: cl-2.security amendment 1 new text (b8b92060, account C's seven conditions): PASS on the text; needs Dinis's and account C's yes.
