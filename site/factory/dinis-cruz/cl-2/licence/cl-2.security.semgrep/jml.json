@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-01T16:44Z",
- "at": "2027-01-01T16:44Z",
+ "checked_at": "2027-01-01T16:45Z",
+ "at": "2027-01-01T16:45Z",
  "signed": true,
  "result": "conditions",
  "kind": "joiner review: first licence",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "031e823",
+  "commit": "f712f8c",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-  "sha256": "e116d0d68c0692b880a33709c4d7ccd240e94dfc346288a0a120743dadff100b"
+  "sha256": "4877ff55ecf1705d34827635c13dd6b39ecd45f4c846c267e8a89dee76008ff9"
  },
  "checked": {
   "key": "ok: 4128dcc adds the key file alone, active, this session, sha256:ca20baffa7f9655a; 4128dcc and 6ed9aec verify against it",
@@ -32,6 +32,7 @@
   "G2: setup.json's recycle mark of 600,000 cannot be reached in a 400,000 window; say the account's rule (compact)."
  ],
  "history": [
-  "2027-01-01T16:44Z draft e116d0d6: conditions J1 to J4; by cl-2.jml gen 13"
+  "2027-01-01T16:44Z draft e116d0d6: conditions J1 to J4; by cl-2.jml gen 13",
+  "2027-01-01T16:45Z draft 4877ff55 (quote-first, cost line, compaction): conditions J1 to J4 unchanged, area not changed since 6ed9aec; by cl-2.jml gen 13"
  ]
 }
