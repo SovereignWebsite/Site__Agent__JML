@@ -2,15 +2,15 @@
  "agent": "cl-2.security@dinis, gen 13",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-01T11:39Z",
+ "checked_at": "2027-01-01T11:42Z",
  "signed": true,
  "result": "pass",
  "kind": "JML review of amendment 1: what the second reader reads of a Send release (scope of who reads what; same key and session)",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "8b9c0f1",
+  "commit": "b9b977d",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
-  "sha256": "b8b92060f5bdb276aba4396188f00fbd2ca621958cb454a57424989de189aba7"
+  "sha256": "c413d2709496cc319f4870d9bfed1d4797ebeede678520102a3d08cdd821c121"
  },
  "checked": {
   "amends": "ok: the issued licence, sha256 b97a8d1e...",
@@ -23,6 +23,8 @@
   "G2 (set-up): the second reader is 'from another account' and not named; b.maestro or the issuer should say who reads, and whether a third account's reader exists for the parts of (5), or a release waits."
  ],
  "history": [
-  "2027-01-01T11:35Z c991f6bf (f775648): pass on the text; withdrawn by the issuer"
- ]
+  "2027-01-01T11:35Z c991f6bf (f775648): pass on the text; withdrawn by the issuer",
+  "2027-01-01T11:39Z b8b92060 (8b9c0f1): pass on the text; replaced"
+ ],
+ "recheck": "New text b9b977d (diff against 8b9c0f1): (4) 'whichever comes first'; (5) the public yes names parts with no second hand; (7) reviewed by cl-2.maestro with account C's reader and lapses if not renewed. Each tightens. PASS stands on the text."
 }
