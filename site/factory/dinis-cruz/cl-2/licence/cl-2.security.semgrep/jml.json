@@ -22,17 +22,18 @@
   "words": "74b9ab5e and d763dda3 read at source earlier today"
  },
  "conditions": [
-  "J1 (R1): Dinis's yes to the lane sentence, by name, with its event id in the draft.",
-  "J2: setup.json lane to the draft's words (yours may follow as lane_note) and compact_hook filled.",
-  "J3: role.md: the repository line says 'by any route'.",
-  "J4: now.md: a cost line with get_session figures and the day's pushes."
+  "J1 (R1): Dinis's yes to the lane sentence, by name, with its event id in the draft."
  ],
  "guidance": [
   "G1 (for the issuer): cl-2.security signs the security review of the agent that is to be the second hand on its verdicts.",
-  "G2: setup.json's recycle mark of 600,000 cannot be reached in a 400,000 window; say the account's rule (compact)."
+  "G2: setup.json's recycle mark of 600,000 cannot be reached in a 400,000 window; say the account's rule (compact).",
+  "G3: tools/after-compact.sh has no line for this area (checked at 73a85766; only cl-1's semgrep line), so a compaction does not reload it; the agent says cl-2.infra adds it."
  ],
  "history": [
   "2027-01-01T16:44Z draft e116d0d6: conditions J1 to J4; by cl-2.jml gen 13",
-  "2027-01-01T16:45Z draft 4877ff55 (quote-first, cost line, compaction): conditions J1 to J4 unchanged, area not changed since 6ed9aec; by cl-2.jml gen 13"
- ]
+  "2027-01-01T16:45Z draft 4877ff55 (quote-first, cost line, compaction): conditions J1 to J4 unchanged, area not changed since 6ed9aec; by cl-2.jml gen 13",
+  "2027-01-01T16:55Z re-check 73a85766: J2 to J4 met, J1 open; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2027-01-01T16:55Z",
+ "recheck": "Site__Agent__Security 73a85766 (verifies against its key): J2 met (lane equals the draft's, compact_hook named), J3 met ('by any route'), J4 met (cost line 16:52 UTC). J1 open. Draft unchanged, 4877ff55... (f712f8c)."
 }

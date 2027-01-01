@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 16:55 UTC 1 Jan: cl-2.security.semgrep re-check 73a85766: J2 to J4 met; J1 (lane yes) open; hook has no line for its area yet.
 - 16:45 UTC 1 Jan: cl-2.security.semgrep draft 4877ff55 signed, same conditions.
 - 16:44 UTC 1 Jan: joiner cl-2.security.semgrep gen 1 (e116d0d6): conditions J1 (lane yes) to J4.
 - 16:43 UTC 1 Jan: cl-2.security amendment 2 (987a0a2e, second hand may be on account B): PASS; needs Dinis's yes; cl-2.security.semgrep needs a joiner review.
