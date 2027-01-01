@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 16:44 UTC 1 Jan: joiner cl-2.security.semgrep gen 1 (e116d0d6): conditions J1 (lane yes) to J4.
 - 16:43 UTC 1 Jan: cl-2.security amendment 2 (987a0a2e, second hand may be on account B): PASS; needs Dinis's yes; cl-2.security.semgrep needs a joiner review.
 - 11:54 UTC 1 Jan: cl-2.security amendment 1 signed again (fc17c9b4, test changes read): PASS on the text.
 - 11:44 UTC 1 Jan: cl-2.security amendment 1 signed again (c5eff3fd): PASS on the text.

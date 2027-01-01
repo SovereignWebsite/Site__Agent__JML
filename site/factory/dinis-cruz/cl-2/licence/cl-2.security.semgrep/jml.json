@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.security.semgrep@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-01T16:44Z",
+ "at": "2027-01-01T16:44Z",
+ "signed": true,
+ "result": "conditions",
+ "kind": "joiner review: first licence",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "031e823",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
+  "sha256": "e116d0d68c0692b880a33709c4d7ccd240e94dfc346288a0a120743dadff100b"
+ },
+ "checked": {
+  "key": "ok: 4128dcc adds the key file alone, active, this session, sha256:ca20baffa7f9655a; 4128dcc and 6ed9aec verify against it",
+  "session": "ok: get_session 16:43: title as R15, parent cl-2.maestro gen 14, 1.25 USD, 165,974 tokens",
+  "area": "setup.json, agent.json (parent), role.md (Never, Wrong session), now.md, restart.md, index entry",
+  "hook": "root .claude/settings.json and tools/after-compact.sh present; not run by me",
+  "words": "74b9ab5e and d763dda3 read at source earlier today"
+ },
+ "conditions": [
+  "J1 (R1): Dinis's yes to the lane sentence, by name, with its event id in the draft.",
+  "J2: setup.json lane to the draft's words (yours may follow as lane_note) and compact_hook filled.",
+  "J3: role.md: the repository line says 'by any route'.",
+  "J4: now.md: a cost line with get_session figures and the day's pushes."
+ ],
+ "guidance": [
+  "G1 (for the issuer): cl-2.security signs the security review of the agent that is to be the second hand on its verdicts.",
+  "G2: setup.json's recycle mark of 600,000 cannot be reached in a 400,000 window; say the account's rule (compact)."
+ ],
+ "history": [
+  "2027-01-01T16:44Z draft e116d0d6: conditions J1 to J4; by cl-2.jml gen 13"
+ ]
+}
