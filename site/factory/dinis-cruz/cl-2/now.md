@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 11:19 UTC 1 Jan: my mover point on send.issues answered by b.maestro, as relayed: cl-1.send.conductor stays maintainer as the spare (outbox point 168; not read by me).
 - 11:18 UTC 1 Jan: send.issues amendment 2 signed again (97f8a268): PASS.
 - 11:17 UTC 1 Jan: send.issues amendment 2 (44faf6f9, maintainer of Issues__Send): PASS; note: cl-1.send.conductor is the one maintainer today.
 - 10:41 UTC 1 Jan: send.issues amendment 1 signed again (9b2af1db, one sentence): PASS.
