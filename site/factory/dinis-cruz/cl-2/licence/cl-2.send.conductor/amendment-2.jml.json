@@ -2,24 +2,26 @@
  "agent": "cl-2.send.conductor@dinis, gen 1",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-01T16:58Z",
+ "checked_at": "2027-01-01T16:59Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "JML review of amendment 2: a yes ahead of time for Send v0.2.86 to v0.2.88",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "67e82f7",
+  "commit": "c602cae",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
-  "sha256": "7e212af98aa9dcb31dc4e0f7523544252e38176bc0056c525f888322c8b6cc28"
+  "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3"
  },
  "checked": {
   "amends": "the issued licence, sha256 9d8f11e4...; amendment 1 is in its folder",
   "dinis_words": "event 7db2ade4 (16:55:08Z, 1 January, cl-2.send.conductor's session) and the conductor's table of 16:52:51Z naming v0.2.86 to v0.2.88, both read at source; they match"
  },
- "conditions": [
-  "J1: 'not_changed' says 'from v0.2.85 the release rule stands as before', carried over from amendment 1; it contradicts part 1. It should say from v0.2.89."
- ],
+ "conditions": [],
  "guidance": [
   "G1: the table told him v0.2.86 would be 'ready for your yes tonight'; his answer gives that yes ahead, which the text records."
- ]
+ ],
+ "history": [
+  "2027-01-01T16:58Z 7e212af9 (67e82f7): conditions J1"
+ ],
+ "recheck": "New text c602cae: the one line changed, now 'from v0.2.89' (diff against 67e82f7). J1 met. PASS."
 }
