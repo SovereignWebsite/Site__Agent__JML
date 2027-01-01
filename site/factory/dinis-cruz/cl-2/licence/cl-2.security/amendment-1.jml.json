@@ -2,15 +2,15 @@
  "agent": "cl-2.security@dinis, gen 13",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-01T11:42Z",
+ "checked_at": "2027-01-01T11:44Z",
  "signed": true,
  "result": "pass",
  "kind": "JML review of amendment 1: what the second reader reads of a Send release (scope of who reads what; same key and session)",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "b9b977d",
+  "commit": "240fa73",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
-  "sha256": "c413d2709496cc319f4870d9bfed1d4797ebeede678520102a3d08cdd821c121"
+  "sha256": "c5eff3fddfbc6558b38df659a5d22f4f6537344a78d62f419f7e667477194e3b"
  },
  "checked": {
   "amends": "ok: the issued licence, sha256 b97a8d1e...",
@@ -24,7 +24,8 @@
  ],
  "history": [
   "2027-01-01T11:35Z c991f6bf (f775648): pass on the text; withdrawn by the issuer",
-  "2027-01-01T11:39Z b8b92060 (8b9c0f1): pass on the text; replaced"
+  "2027-01-01T11:39Z b8b92060 (8b9c0f1): pass on the text; replaced",
+  "2027-01-01T11:42Z c413d270 (b9b977d): pass on the text; replaced"
  ],
- "recheck": "New text b9b977d (diff against 8b9c0f1): (4) 'whichever comes first'; (5) the public yes names parts with no second hand; (7) reviewed by cl-2.maestro with account C's reader and lapses if not renewed. Each tightens. PASS stands on the text."
+ "recheck": "New text 240fa73 (diff against b9b977d): the start commit defined, the fixed set written out by pattern, the reader lists or checks it, three files from outside the set, no answer means no release, lapse on 31 January or ten releases unless Dinis renews in writing. PASS stands on the text; what the patterns leave out is security's and account C's."
 }
