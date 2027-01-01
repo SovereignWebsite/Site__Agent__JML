@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 22:28 UTC 1 Jan: seven Send amendments (04fa8b8: model names as product facts x5; trial builds x2): PASS; Dinis is asked.
 - 18:39 UTC 1 Jan: signed cl-2.security amendment 3 and cl-2.security.semgrep amendment 1 (run key paths before a yes): PASS; both need Dinis's yes.
 - 18:17 UTC 1 Jan: Dinis's yes (d87fa384) read at source; cl-2.security.semgrep f756175d: PASS.
 - 16:59 UTC 1 Jan: send.conductor amendment 2 signed again (4e9129e6, narrower): PASS.

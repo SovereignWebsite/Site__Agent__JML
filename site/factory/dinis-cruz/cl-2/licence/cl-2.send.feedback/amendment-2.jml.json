@@ -1,0 +1,23 @@
+{
+ "agent": "cl-2.send.feedback@dinis, gen 1",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-01T22:28Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 2: a model's name may stand in a file as a fact about what was made or what a product offers, with a source",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "04fa8b8",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/amendment-2.draft.json",
+  "sha256": "80d859f1e43f7813594fafc02c2630670996bbb8ea0a2c450de1c4f92be0ec2e"
+ },
+ "checked": {
+  "amends": "ok: the issued licence, sha256 dd45b2359670...",
+  "dinis_words": "none claimed by the text; he is asked"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: it needs Dinis's yes, as it says."
+ ]
+}
