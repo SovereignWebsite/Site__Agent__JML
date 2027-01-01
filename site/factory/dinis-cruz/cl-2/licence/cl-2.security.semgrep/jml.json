@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-01T16:45Z",
- "at": "2027-01-01T16:45Z",
+ "checked_at": "2027-01-01T16:55Z",
+ "at": "2027-01-01T16:55Z",
  "signed": true,
  "result": "conditions",
  "kind": "joiner review: first licence",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "f712f8c",
+  "commit": "5ceebfe",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-  "sha256": "4877ff55ecf1705d34827635c13dd6b39ecd45f4c846c267e8a89dee76008ff9"
+  "sha256": "85482fc98307353fa3eadde14137da2a1bed47a40c882dae43ae90d04e4f7f38"
  },
  "checked": {
   "key": "ok: 4128dcc adds the key file alone, active, this session, sha256:ca20baffa7f9655a; 4128dcc and 6ed9aec verify against it",
@@ -32,8 +32,9 @@
  "history": [
   "2027-01-01T16:44Z draft e116d0d6: conditions J1 to J4; by cl-2.jml gen 13",
   "2027-01-01T16:45Z draft 4877ff55 (quote-first, cost line, compaction): conditions J1 to J4 unchanged, area not changed since 6ed9aec; by cl-2.jml gen 13",
-  "2027-01-01T16:55Z re-check 73a85766: J2 to J4 met, J1 open; by cl-2.jml gen 13"
+  "2027-01-01T16:55Z re-check 73a85766: J2 to J4 met, J1 open; by cl-2.jml gen 13",
+  "2027-01-01T16:55Z new text 5ceebfe (85482fc9): conditions J1; by cl-2.jml gen 13"
  ],
  "rechecked_at": "2027-01-01T16:55Z",
- "recheck": "Site__Agent__Security 73a85766 (verifies against its key): J2 met (lane equals the draft's, compact_hook named), J3 met ('by any route'), J4 met (cost line 16:52 UTC). J1 open. Draft unchanged, 4877ff55... (f712f8c)."
+ "recheck": "New text 5ceebfe (diff against f712f8c): its yes is no second hand for Send until cl-2.security's S2 is amended to name it; 'by any route'; the session tools listed; its own line in index.json added to scope; compact_hook with the case line still to come from cl-2.infra. Area 73a85766 as checked. J1 (Dinis's lane yes) open."
 }

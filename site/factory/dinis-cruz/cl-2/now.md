@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 16:55 UTC 1 Jan: cl-2.security.semgrep draft 85482fc9 signed: conditions J1 only.
 - 16:55 UTC 1 Jan: cl-2.security.semgrep re-check 73a85766: J2 to J4 met; J1 (lane yes) open; hook has no line for its area yet.
 - 16:45 UTC 1 Jan: cl-2.security.semgrep draft 4877ff55 signed, same conditions.
 - 16:44 UTC 1 Jan: joiner cl-2.security.semgrep gen 1 (e116d0d6): conditions J1 (lane yes) to J4.
