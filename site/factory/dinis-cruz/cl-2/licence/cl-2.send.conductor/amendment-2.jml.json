@@ -8,9 +8,9 @@
  "kind": "JML review of amendment 2: a yes ahead of time for Send v0.2.86 to v0.2.88",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "c602cae",
+  "commit": "27ab582",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
-  "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3"
+  "sha256": "4e9129e66e2d9943fd7cba2432c5044b7b5db38bf72eb3a1a20a096b03630a9e"
  },
  "checked": {
   "amends": "the issued licence, sha256 9d8f11e4...; amendment 1 is in its folder",
@@ -21,7 +21,8 @@
   "G1: the table told him v0.2.86 would be 'ready for your yes tonight'; his answer gives that yes ahead, which the text records."
  ],
  "history": [
-  "2027-01-01T16:58Z 7e212af9 (67e82f7): conditions J1"
+  "2027-01-01T16:58Z 7e212af9 (67e82f7): conditions J1",
+  "2027-01-01T16:59Z f27049ab (c602cae): pass; replaced"
  ],
- "recheck": "New text c602cae: the one line changed, now 'from v0.2.89' (diff against 67e82f7). J1 met. PASS."
+ "recheck": "New text 27ab582 (diff against c602cae): a withdrawn security yes before the push stops the version; the stopped key is taken out, as the table shown to Dinis does not name it. Both narrow. PASS."
 }
