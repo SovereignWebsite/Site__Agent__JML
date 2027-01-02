@@ -43,8 +43,9 @@
   "2027-01-02T00:20Z new text 37d8932 (9bacd57f): conditions; by cl-2.jml gen 13",
   "2027-01-02T00:21Z new text 6af0c76 (1d5a2460): conditions; by cl-2.jml gen 13",
   "2027-01-02T00:22Z new text ea07416 (dddbcc47): conditions; by cl-2.jml gen 13",
-  "2027-01-02T00:23Z re-check c0834df: J2, J3 met, J1 open; by cl-2.jml gen 13"
+  "2027-01-02T00:23Z re-check c0834df: J2, J3 met, J1 open; by cl-2.jml gen 13",
+  "2027-01-02T00:27Z re-check 67d61d34: J1 only; by cl-2.jml gen 13"
  ],
- "recheck": "Area c0834df (verifies against its key): J2 met ('by any route'), J3 met (agent.json state and updated, 00:21Z). J1 open. Draft unchanged, dddbcc47...",
- "rechecked_at": "2027-01-02T00:23Z"
+ "recheck": "Area 67d61d34 (verifies against its key): J2 and J3 met, role and cell narrowed to the CRM, setup.json lane still equals the draft's. J1 (Dinis's yes) open. Draft unchanged, dddbcc47...",
+ "rechecked_at": "2027-01-02T00:27Z"
 }
