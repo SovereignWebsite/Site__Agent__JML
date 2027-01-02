@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 12:01 UTC 2 Jan: send.conductor amendment 4 signed again (2863492b): PASS.
 - 11:52 UTC 2 Jan: send.conductor amendment 4 (5dc86851, v0.2.89): PASS.
 - 02:19 UTC 2 Jan: cl-2.infra amendment 4 (3555f585, second CRM landing): PASS; Dinis not asked yet.
 - 00:31 UTC 2 Jan: cl-2.crm.workflow re-check e244422: J1 only. All CRM drafts now wait only for Dinis's yes on my side.
