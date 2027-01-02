@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-02T00:20Z",
- "at": "2027-01-02T00:20Z",
+ "checked_at": "2027-01-02T00:21Z",
+ "at": "2027-01-02T00:21Z",
  "signed": true,
  "result": "conditions",
  "kind": "mover review: a new lane (builds again)",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "37d8932",
+  "commit": "6af0c76",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.conductor/gen12/licence.draft.json",
-  "sha256": "9bacd57f01da27f0002080ca7da3e16377fb5718cd7ac752ea393c5e7a904141"
+  "sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13"
  },
  "checked": {
   "key": "ok: active, this session, sha256:5c8dedb3cf4f3b93; 273b6c3 and f1b5cdf verify against it",
@@ -27,8 +27,7 @@
  ],
  "guidance": [
   "G1: role.md keeps a standing yes to start cl-2.crm.design-agencies (7 December); the draft starts only builders Dinis approved by name: say which builders those are.",
-  "G2: its session has Site__Agent__Conductor and Issues__CRM attached; Site__Tool__CRM and the cell record would need attaching with push.",
-  "G (wake): the text lets cl-2.router wake it; router holds no licence and no cost per wake is stated. A timed wake is a schedule by another hand: say that it needs Dinis's yes with its cost."
+  "G2: its session has Site__Agent__Conductor and Issues__CRM attached; Site__Tool__CRM and the cell record would need attaching with push."
  ],
  "history": [
   "2026-12-07T14:03Z conditions (J1, J2 blocking)",
@@ -43,7 +42,8 @@
   "2026-12-09T16:32Z gen 12 (mover): pass; G1 updated_at ahead, G2 recycle mark; by cl-2.jml gen 13",
   "before this: 2026-12-09T16:32Z pass",
   "2027-01-02T00:19Z draft fc58d728: conditions J1 to J3; by cl-2.jml gen 13",
-  "2027-01-02T00:20Z new text 37d8932 (9bacd57f): conditions; by cl-2.jml gen 13"
+  "2027-01-02T00:20Z new text 37d8932 (9bacd57f): conditions; by cl-2.jml gen 13",
+  "2027-01-02T00:21Z new text 6af0c76 (1d5a2460): conditions; by cl-2.jml gen 13"
  ],
- "recheck": "New text 37d8932 (diff against a31fe1e): the yes-by-name line, no connector and the session tools listed, a wake by cl-2.router with no work when idle, compact_hook. Area unchanged: J1 to J3 open."
+ "recheck": "New text 6af0c76 (diff against 37d8932): never woken on a timer alone, only by a message or a task; of vault keys only the CRM vault's, any other sealed to b.maestro and unused. Narrower; my wake guidance is met. Conditions on the agent's own files and J1 as before."
 }

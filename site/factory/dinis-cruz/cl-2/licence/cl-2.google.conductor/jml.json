@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-02T00:20Z",
- "at": "2027-01-02T00:20Z",
+ "checked_at": "2027-01-02T00:21Z",
+ "at": "2027-01-02T00:21Z",
  "signed": true,
  "result": "conditions",
  "kind": "joiner review: first licence",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "37d8932",
+  "commit": "6af0c76",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.google.conductor/gen1/licence.draft.json",
-  "sha256": "18445f417cadabc72649d5e27488d439470aadb07f3b0649235ac9839747ea62"
+  "sha256": "f482d9e29c40e6041e7700a4865e75f7ae11d8c6377e7b77a07a5b3ac78fdefa"
  },
  "checked": {
   "key": "ok: 07b7145 adds the key file alone, active, this session, sha256:fc4ed7e290c6eba5; 07b7145 and a94561d96 verify against it",
@@ -25,12 +25,12 @@
   "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft."
  ],
  "guidance": [
-  "G1: its session has its home and AgileCell__Platform__Google attached; the Site__Tool__Google repositories would need attaching with push before any branch there.",
-  "G (wake): the text lets cl-2.router wake it; router holds no licence and no cost per wake is stated. A timed wake is a schedule by another hand: say that it needs Dinis's yes with its cost."
+  "G1: its session has its home and AgileCell__Platform__Google attached; the Site__Tool__Google repositories would need attaching with push before any branch there."
  ],
  "history": [
   "2027-01-02T00:18Z draft 782c8b6f: conditions J1 to J4; by cl-2.jml gen 13",
-  "2027-01-02T00:20Z new text 37d8932 (18445f41): conditions; by cl-2.jml gen 13"
+  "2027-01-02T00:20Z new text 37d8932 (18445f41): conditions; by cl-2.jml gen 13",
+  "2027-01-02T00:21Z new text 6af0c76 (f482d9e2): conditions; by cl-2.jml gen 13"
  ],
- "recheck": "New text 37d8932 (diff against a31fe1e): the yes-by-name line, no connector and the session tools listed, a wake by cl-2.router with no work when idle, compact_hook. Area dca6520 (verifies against its key): J2 met, J3 met, J4 met ('unknown' with when it tried). J1 open."
+ "recheck": "New text 6af0c76 (diff against 37d8932): never woken on a timer alone, only by a message or a task. Narrower; my wake guidance is met. Conditions on the agent's own files and J1 as before."
 }
