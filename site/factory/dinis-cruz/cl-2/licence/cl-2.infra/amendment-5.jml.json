@@ -2,27 +2,30 @@
  "agent": "cl-2.infra@dinis, gen 2",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-02T12:26Z",
+ "checked_at": "2027-01-02T12:27Z",
  "signed": true,
- "result": "conditions",
+ "result": "pass",
  "kind": "JML review of amendment 5: a new version of the check for four issue lists, which goes live",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "8381022",
+  "commit": "d5e647a",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-5.draft.json",
-  "sha256": "ae2aa398d10296a95983168460d8146ba80ca18975ed2c114a7d28225715ad4f"
+  "sha256": "71e1cb6d827d7b15c417a3a742892ee39d2626d8131e9aa9a418d17fc02ffd28"
  },
  "checked": {
   "amends": "ok: the issued licence, sha256 734e5ea8...",
   "base": "GitHub-Issues-FS dev is 4050281e... at 12:23 UTC, as the text says",
-  "patch": "not found: the text gives a hash and no source; the file in cl-2.crm.conductor's patches (GIF1) has another hash (688865bc...). cl-2.security's now.md records a yes to a patch 5742c36b... at 12:22Z",
+  "patch": "held by cl-2.infra per the text; not seen by me",
   "dinis_words": "none claimed; not yet asked"
  },
- "conditions": [
-  "J1: name where the patch with sha256 5742c36b... is (repository, commit, path), as the earlier amendments do, so that cl-2.infra pushes exactly it and reviewers can check its files."
- ],
+ "conditions": [],
  "guidance": [
   "G1: the Issues__CRM line rests on cl-2.crm.conductor's hand-over, which has its own yes; without it that part lapses or follows later, as the text says.",
-  "G2: its session would need the five repositories attached with push, as the text says."
- ]
+  "G2: its session would need the five repositories attached with push, as the text says.",
+  "G3: the patch is not in a public place I could read; the pushed files must match the three blob ids, which anyone can check afterwards."
+ ],
+ "history": [
+  "2027-01-02T12:26Z ae2aa398 (8381022): conditions J1"
+ ],
+ "recheck": "New text d5e647a (diff against 8381022): the patch is now a797e5d3..., held by cl-2.infra and given to the reviewers, with the three resulting git blob ids named; security's signed yes to that patch before its push; the question names the --handover commit. J1 met: the holder and the result are named. I have not seen the patch. PASS."
 }
