@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 02:19 UTC 2 Jan: cl-2.infra amendment 4 (3555f585, second CRM landing): PASS; Dinis not asked yet.
 - 00:31 UTC 2 Jan: cl-2.crm.workflow re-check e244422: J1 only. All CRM drafts now wait only for Dinis's yes on my side.
 - 00:30 UTC 2 Jan: cl-2.crm.dev re-check 14fd477: J1 only; cl-2.crm.workflow signed on ab6dc394 (J1 to J4).
 - 00:30 UTC 2 Jan: cl-2.crm.security re-check 648b26f: J1 only.
