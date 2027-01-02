@@ -1,0 +1,26 @@
+{
+ "agent": "cl-2.send.tools@dinis, gen 1",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-02T00:13Z",
+ "signed": true,
+ "result": "conditions",
+ "kind": "JML review of amendment 1: real calls with the account's keys, made-up data, 10 USD in all",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "4f69a9e",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.tools/gen1/amendment-1.draft.json",
+  "sha256": "073c080ad4d1fefd8217601ad2195e62394d99fde4f79fca8d125fc48f38c8a9"
+ },
+ "checked": {
+  "amends": "ok: the issued licence, sha256 919f188e0a42...",
+  "dinis_words": "event 8deb710e (00:08:40Z, 2 January, b.maestro's session) read at source: the quotation matches; he names the uses, not the agents or a limit, as the text says"
+ },
+ "conditions": [
+  "J1: the text says 'Every other condition stands', but the licence also says credentials this scope does not need are not used, and paid_tools none with each paid use quoted first and needing his yes in this session. Name both as replaced for these calls, or they still forbid them."
+ ],
+ "guidance": [
+  "G1: say who keeps the shared 10 USD count and where, so three agents do not each spend up to it.",
+  "G2: 'the trial amendment' does not exist for every one of the three (send.tools has none); word it per agent."
+ ]
+}
