@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 00:15 UTC 2 Jan: real-call amendments redone (4fbb925): J1 met, PASS; need Dinis's yes.
 - 00:13 UTC 2 Jan: three amendments for real calls (openrouter 3, llm 3, tools 1, 4f69a9e): conditions J1 (two licence conditions not named as replaced).
 - 22:28 UTC 1 Jan: seven Send amendments (04fa8b8: model names as product facts x5; trial builds x2): PASS; Dinis is asked.
 - 18:39 UTC 1 Jan: signed cl-2.security amendment 3 and cl-2.security.semgrep amendment 1 (run key paths before a yes): PASS; both need Dinis's yes.
