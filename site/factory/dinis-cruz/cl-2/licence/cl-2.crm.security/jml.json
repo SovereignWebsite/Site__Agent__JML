@@ -30,8 +30,9 @@
   "2026-12-09T16:13Z gen 5 (mover): pass; G1 cost line, G2 R1; by cl-2.jml gen 13",
   "before this: None pass",
   "2027-01-02T00:28Z draft cecc9a76: conditions; by cl-2.jml gen 13",
-  "2027-01-02T00:29Z re-check c239049: J1 only; by cl-2.jml gen 13"
+  "2027-01-02T00:29Z re-check c239049: J1 only; by cl-2.jml gen 13",
+  "2027-01-02T00:30Z re-check 648b26f: J1 only; by cl-2.jml gen 13"
  ],
- "rechecked_at": "2027-01-02T00:29Z",
- "recheck": "Area c239049 (verifies against its key): J2 met ('by any route'). J1 open. setup.json lane still equals the draft's."
+ "rechecked_at": "2027-01-02T00:30Z",
+ "recheck": "Area 648b26f (verifies against its key): J2 met; secrets_incidents is an empty list for gen 6 and the note on gen 5's lost key (retired b3f2122, not known to be exposed, per its setup.json) moved under key. J1 open."
 }
