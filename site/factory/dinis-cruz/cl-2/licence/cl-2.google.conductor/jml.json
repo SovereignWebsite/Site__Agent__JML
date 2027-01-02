@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-02T00:18Z",
- "at": "2027-01-02T00:18Z",
+ "checked_at": "2027-01-02T00:20Z",
+ "at": "2027-01-02T00:20Z",
  "signed": true,
  "result": "conditions",
  "kind": "joiner review: first licence",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "a31fe1e",
+  "commit": "37d8932",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.google.conductor/gen1/licence.draft.json",
-  "sha256": "782c8b6f95ad94b462fcbfae9592975d0899fc78987358a020f4135bd08c05ea"
+  "sha256": "18445f417cadabc72649d5e27488d439470aadb07f3b0649235ac9839747ea62"
  },
  "checked": {
   "key": "ok: 07b7145 adds the key file alone, active, this session, sha256:fc4ed7e290c6eba5; 07b7145 and a94561d96 verify against it",
@@ -22,15 +22,15 @@
   "hook": "root .claude/settings.json and tools/after-compact.sh: finds the area by this session in setup.json; not run by me"
  },
  "conditions": [
-  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft.",
-  "J2: setup.json lane to the draft's words exactly (drop '(As proposed for the licence.)').",
-  "J3: role.md: the repository line says 'by any route'.",
-  "J4: now.md: a cost line from get_session, or 'unknown' with who tried, and the day's pushes."
+  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft."
  ],
  "guidance": [
-  "G1: its session has its home and AgileCell__Platform__Google attached; the Site__Tool__Google repositories would need attaching with push before any branch there."
+  "G1: its session has its home and AgileCell__Platform__Google attached; the Site__Tool__Google repositories would need attaching with push before any branch there.",
+  "G (wake): the text lets cl-2.router wake it; router holds no licence and no cost per wake is stated. A timed wake is a schedule by another hand: say that it needs Dinis's yes with its cost."
  ],
  "history": [
-  "2027-01-02T00:18Z draft 782c8b6f: conditions J1 to J4; by cl-2.jml gen 13"
- ]
+  "2027-01-02T00:18Z draft 782c8b6f: conditions J1 to J4; by cl-2.jml gen 13",
+  "2027-01-02T00:20Z new text 37d8932 (18445f41): conditions; by cl-2.jml gen 13"
+ ],
+ "recheck": "New text 37d8932 (diff against a31fe1e): the yes-by-name line, no connector and the session tools listed, a wake by cl-2.router with no work when idle, compact_hook. Area dca6520 (verifies against its key): J2 met, J3 met, J4 met ('unknown' with when it tried). J1 open."
 }

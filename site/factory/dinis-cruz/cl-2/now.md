@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 00:20 UTC 2 Jan: both conductor drafts signed on 37d8932: google J1 only (J2 to J4 met at dca6520); crm J1 to J3.
 - 00:19 UTC 2 Jan: cl-2.crm.conductor gen 12 (fc58d728): conditions J1 (lane yes) to J3.
 - 00:18 UTC 2 Jan: joiner cl-2.google.conductor gen 1 (782c8b6f): conditions J1 (lane yes) to J4.
 - 00:15 UTC 2 Jan: real-call amendments redone (4fbb925): J1 met, PASS; need Dinis's yes.
