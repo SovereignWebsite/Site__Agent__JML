@@ -21,17 +21,16 @@
   "hook": "root .claude/settings.json and tools/after-compact.sh present; not run by me"
  },
  "conditions": [
-  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft.",
-  "J2: setup.json: role_file and compact_hook.",
-  "J3: role.md: the repository line says 'by any route'.",
-  "J4: now.md's cost line: add the day's pushes."
+  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft."
  ],
  "guidance": [
   "G1: its session has Site__Tool__CRM among its sources, which this licence does not let it push to."
  ],
  "history": [
   "2027-01-02T00:28Z draft f4b92329: conditions; by cl-2.jml gen 13",
-  "2027-01-02T00:30Z new text 550a096 (ab6dc394): conditions; by cl-2.jml gen 13"
+  "2027-01-02T00:30Z new text 550a096 (ab6dc394): conditions; by cl-2.jml gen 13",
+  "2027-01-02T00:31Z re-check e244422: J1 only; by cl-2.jml gen 13"
  ],
- "recheck": "New text 550a096 (diff against 267742b): one condition added, no vault and no SG/Send token, its two sealed vault keys sealed once to b.maestro. Narrower. Area unchanged: J1 to J4 open."
+ "recheck": "Area e244422 (verifies against its key): J2 (role_file, compact_hook), J3 ('by any route') and J4 (pushes in the cost line) met. J1 open. Draft unchanged, ab6dc394...",
+ "rechecked_at": "2027-01-02T00:31Z"
 }
