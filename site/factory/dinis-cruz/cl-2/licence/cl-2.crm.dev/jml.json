@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.crm.dev@dinis, gen4",
+ "session": "https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-02T00:28Z",
+ "at": "2027-01-02T00:28Z",
+ "signed": true,
+ "result": "conditions",
+ "kind": "mover review: a new lane",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "267742b",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.dev/gen4/licence.draft.json",
+  "sha256": "ebef1830f551912b404568c54b04f60debf03dc5bb0ec9ff470a158513a68ae3"
+ },
+ "checked": {
+  "key": "ok: active, this session, the fingerprint the draft names; the key commit named touches the key file; last three area commits verify",
+  "session": "ok: get_session 00:28: parent cl-2.crm.conductor gen 12; 62.94 USD, 614,251 tokens",
+  "area": "session, generation, parent, lane equal to the draft's, agent.json, role.md (Never, Wrong session), cost line, restart.md",
+  "hook": "root .claude/settings.json and tools/after-compact.sh present; not run by me"
+ },
+ "conditions": [
+  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft.",
+  "J2: setup.json: role_file.",
+  "J3: role.md: the repository line says 'by any route'."
+ ],
+ "guidance": [
+  "G1: its cost line names a made-up SG/Send vault under a standing yes; the draft lets it push its own area only and says nothing of that vault or token: the issuer should name it or leave it out."
+ ],
+ "history": [
+  "2027-01-02T00:28Z draft ebef1830: conditions; by cl-2.jml gen 13"
+ ]
+}

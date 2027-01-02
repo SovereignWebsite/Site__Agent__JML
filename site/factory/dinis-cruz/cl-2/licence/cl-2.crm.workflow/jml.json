@@ -1,0 +1,35 @@
+{
+ "agent": "cl-2.crm.workflow@dinis, gen2",
+ "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-02T00:28Z",
+ "at": "2027-01-02T00:28Z",
+ "signed": true,
+ "result": "conditions",
+ "kind": "mover review: a new lane",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "267742b",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.workflow/gen2/licence.draft.json",
+  "sha256": "f4b923299640c755640c82051de814eb8ba5d34caeb5ace6f1d1a2cebd0e1ab3"
+ },
+ "checked": {
+  "key": "ok: active, this session, the fingerprint the draft names; the key commit named touches the key file; last three area commits verify",
+  "session": "ok: get_session 00:28: parent cl-2.crm.conductor gen 12; 113.93 USD, 747,658 tokens",
+  "area": "session, generation, parent, lane equal to the draft's, agent.json, role.md (Never, Wrong session), cost line, restart.md",
+  "hook": "root .claude/settings.json and tools/after-compact.sh present; not run by me"
+ },
+ "conditions": [
+  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft.",
+  "J2: setup.json: role_file and compact_hook.",
+  "J3: role.md: the repository line says 'by any route'.",
+  "J4: now.md's cost line: add the day's pushes."
+ ],
+ "guidance": [
+  "G1: its session has Site__Tool__CRM among its sources, which this licence does not let it push to."
+ ],
+ "history": [
+  "2027-01-02T00:28Z draft f4b92329: conditions; by cl-2.jml gen 13"
+ ]
+}

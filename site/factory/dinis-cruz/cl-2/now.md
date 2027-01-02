@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 00:28 UTC 2 Jan: three CRM builders (workflow gen 2, dev gen 4, security gen 6; 267742b): conditions (lane yes, 'by any route', small setup fields).
 - 00:28 UTC 2 Jan: cl-2.infra amendment 3 (87d80df7, one CRM landing): PASS; Dinis's yes open.
 - 00:27 UTC 2 Jan: cl-2.crm.conductor re-check 67d61d34: J1 only.
 - 00:23 UTC 2 Jan: cl-2.crm.conductor re-check c0834df: J2, J3 met; J1 open.
