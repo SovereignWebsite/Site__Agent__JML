@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.send.conductor@dinis, gen 1",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-02T11:52Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 4: a yes ahead of time for Send v0.2.89",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "9cd4c42",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-4.draft.json",
+  "sha256": "5dc86851e6d0c0cc50be57529f2ca719bee65faca07fd634bd36b8fbc8a3fd75"
+ },
+ "checked": {
+  "amends": "ok: the issued licence, sha256 9d8f11e4...",
+  "dinis_words": "event 4940eea4 (11:50:03Z, 2 January) read at source: matches. The conductor's message of 11:42:22Z read at source: the sign-in page's name repair and the sentence on a free key are put to v0.2.89, as the text says.",
+  "record": "told-dinis file (dfa696d04) lists the thirteen points; I did not compare them with the 10:30:40Z message"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: the conductor's record says he was told the name goes 'on the sign-in page and on Messages'; the 11:42:22 message names the sign-in page only. The draft is right (Messages was not named); the record should be corrected.",
+  "G2: 'after' names amendment 2; amendment 3 is issued too."
+ ]
+}
