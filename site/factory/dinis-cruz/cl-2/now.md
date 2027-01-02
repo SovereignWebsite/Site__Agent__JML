@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 00:22 UTC 2 Jan: cl-2.crm.conductor signed on ea07416 (dddbcc47); earlier texts named a wrong key commit, missed by me, now right.
 - 00:21 UTC 2 Jan: both conductor drafts signed on 6af0c76 (wake only by message or task); open: google J1; crm J1 to J3.
 - 00:20 UTC 2 Jan: both conductor drafts signed on 37d8932: google J1 only (J2 to J4 met at dca6520); crm J1 to J3.
 - 00:19 UTC 2 Jan: cl-2.crm.conductor gen 12 (fc58d728): conditions J1 (lane yes) to J3.

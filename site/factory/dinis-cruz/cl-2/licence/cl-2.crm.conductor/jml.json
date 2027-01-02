@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-02T00:21Z",
- "at": "2027-01-02T00:21Z",
+ "checked_at": "2027-01-02T00:22Z",
+ "at": "2027-01-02T00:22Z",
  "signed": true,
  "result": "conditions",
  "kind": "mover review: a new lane (builds again)",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "6af0c76",
+  "commit": "ea07416",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.conductor/gen12/licence.draft.json",
-  "sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13"
+  "sha256": "dddbcc47555b6e31eb530de66eb90248556ded000919f597992e1f22a2eba5c9"
  },
  "checked": {
   "key": "ok: active, this session, sha256:5c8dedb3cf4f3b93; 273b6c3 and f1b5cdf verify against it",
@@ -43,7 +43,8 @@
   "before this: 2026-12-09T16:32Z pass",
   "2027-01-02T00:19Z draft fc58d728: conditions J1 to J3; by cl-2.jml gen 13",
   "2027-01-02T00:20Z new text 37d8932 (9bacd57f): conditions; by cl-2.jml gen 13",
-  "2027-01-02T00:21Z new text 6af0c76 (1d5a2460): conditions; by cl-2.jml gen 13"
+  "2027-01-02T00:21Z new text 6af0c76 (1d5a2460): conditions; by cl-2.jml gen 13",
+  "2027-01-02T00:22Z new text ea07416 (dddbcc47): conditions; by cl-2.jml gen 13"
  ],
- "recheck": "New text 6af0c76 (diff against 37d8932): never woken on a timer alone, only by a message or a task; of vault keys only the CRM vault's, any other sealed to b.maestro and unused. Narrower; my wake guidance is met. Conditions on the agent's own files and J1 as before."
+ "recheck": "New text ea07416 (diff against 6af0c76): the key commit is now 43cb1e9, the gen 12 key swap (it puts this key in place and retires gen 11's; 185e108 in earlier texts was an unrelated commit, which I missed); no vault in the job, the two held keys sealed to b.maestro once; pushes count from issue. Conditions J1 to J3 as before."
 }
