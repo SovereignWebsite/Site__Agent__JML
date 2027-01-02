@@ -1,0 +1,36 @@
+{
+ "agent": "cl-2.google.conductor@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-02T00:18Z",
+ "at": "2027-01-02T00:18Z",
+ "signed": true,
+ "result": "conditions",
+ "kind": "joiner review: first licence",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "a31fe1e",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.google.conductor/gen1/licence.draft.json",
+  "sha256": "782c8b6f95ad94b462fcbfae9592975d0899fc78987358a020f4135bd08c05ea"
+ },
+ "checked": {
+  "key": "ok: 07b7145 adds the key file alone, active, this session, sha256:fc4ed7e290c6eba5; 07b7145 and a94561d96 verify against it",
+  "session": "ok: get_session 00:18: title as R15, parent cl-2.maestro gen 14; usage reads 0 tokens, so unknown",
+  "basis": "event 8deb710e (00:08:40Z, 2 January) asks for the conductor: 'Start a CL to Google Conductor, correct, Gmail Calendar and Drive'; read at source earlier",
+  "area": "setup.json (parent, title, role_file, started_at, compact_hook), agent.json parent, role.md (Never, Wrong session), now.md, restart.md, index entry",
+  "hook": "root .claude/settings.json and tools/after-compact.sh: finds the area by this session in setup.json; not run by me"
+ },
+ "conditions": [
+  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft.",
+  "J2: setup.json lane to the draft's words exactly (drop '(As proposed for the licence.)').",
+  "J3: role.md: the repository line says 'by any route'.",
+  "J4: now.md: a cost line from get_session, or 'unknown' with who tried, and the day's pushes."
+ ],
+ "guidance": [
+  "G1: its session has its home and AgileCell__Platform__Google attached; the Site__Tool__Google repositories would need attaching with push before any branch there."
+ ],
+ "history": [
+  "2027-01-02T00:18Z draft 782c8b6f: conditions J1 to J4; by cl-2.jml gen 13"
+ ]
+}
