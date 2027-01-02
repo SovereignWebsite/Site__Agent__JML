@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 12:26 UTC 2 Jan: cl-2.infra amendment 5 (ae2aa398): conditions J1 (the patch has a hash and no source).
 - 12:17 UTC 2 Jan: send.issues amendment 3 signed again (adddd357): PASS.
 - 12:14 UTC 2 Jan: send.issues amendment 3 (9d56a76a, spare maintainer of Issues__CRM): PASS; Dinis's yes open.
 - 12:01 UTC 2 Jan: send.conductor amendment 4 signed again (2863492b): PASS.
