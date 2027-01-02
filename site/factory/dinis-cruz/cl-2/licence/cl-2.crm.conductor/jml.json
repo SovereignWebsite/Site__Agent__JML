@@ -21,9 +21,7 @@
   "hook": "root .claude/settings.json and tools/after-compact.sh present; not run by me"
  },
  "conditions": [
-  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft.",
-  "J2: role.md: the repository line says 'by any route'.",
-  "J3: agent.json's state and updated (9 December) to today."
+  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft."
  ],
  "guidance": [
   "G1: role.md keeps a standing yes to start cl-2.crm.design-agencies (7 December); the draft starts only builders Dinis approved by name: say which builders those are.",
@@ -44,7 +42,9 @@
   "2027-01-02T00:19Z draft fc58d728: conditions J1 to J3; by cl-2.jml gen 13",
   "2027-01-02T00:20Z new text 37d8932 (9bacd57f): conditions; by cl-2.jml gen 13",
   "2027-01-02T00:21Z new text 6af0c76 (1d5a2460): conditions; by cl-2.jml gen 13",
-  "2027-01-02T00:22Z new text ea07416 (dddbcc47): conditions; by cl-2.jml gen 13"
+  "2027-01-02T00:22Z new text ea07416 (dddbcc47): conditions; by cl-2.jml gen 13",
+  "2027-01-02T00:23Z re-check c0834df: J2, J3 met, J1 open; by cl-2.jml gen 13"
  ],
- "recheck": "New text ea07416 (diff against 6af0c76): the key commit is now 43cb1e9, the gen 12 key swap (it puts this key in place and retires gen 11's; 185e108 in earlier texts was an unrelated commit, which I missed); no vault in the job, the two held keys sealed to b.maestro once; pushes count from issue. Conditions J1 to J3 as before."
+ "recheck": "Area c0834df (verifies against its key): J2 met ('by any route'), J3 met (agent.json state and updated, 00:21Z). J1 open. Draft unchanged, dddbcc47...",
+ "rechecked_at": "2027-01-02T00:23Z"
 }
