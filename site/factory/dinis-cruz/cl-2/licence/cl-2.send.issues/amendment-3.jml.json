@@ -2,15 +2,15 @@
  "agent": "cl-2.send.issues@dinis, gen 1",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-02T12:14Z",
+ "checked_at": "2027-01-02T12:17Z",
  "signed": true,
  "result": "pass",
  "kind": "JML review of amendment 3: spare maintainer of Issues__CRM (cover for a lost key)",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "ceb1e90",
+  "commit": "61b3e63",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-3.draft.json",
-  "sha256": "9d56a76a270f12b1ed12755cbeccf1459fdad3d97e93509904f5054f5b63cdb3"
+  "sha256": "adddd357caed244fb65ca6f1ac27e5cbb9a164548ebfbed5b8b87639e9bccfdc"
  },
  "checked": {
   "amends": "ok: the issued licence, sha256 1befa440...",
@@ -22,5 +22,9 @@
  "guidance": [
   "G1: both maintainers' keys are on account B with no copy, as the hand-over page says; each should sign its successor in before it is archived or changes key.",
   "G2: the hand-over needs a patch to the check first; until it lands and cl-2.crm.conductor is maintainer, this amendment has nothing to act on."
- ]
+ ],
+ "history": [
+  "2027-01-02T12:14Z 9d56a76a (ceb1e90): pass; replaced"
+ ],
+ "recheck": "New text 61b3e63 (diff against ceb1e90): only on Dinis's ask, or cl-2.maestro quoting it with its event id; the old key comes out; two files named and added to push_covered. Narrower. PASS."
 }

@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 12:17 UTC 2 Jan: send.issues amendment 3 signed again (adddd357): PASS.
 - 12:14 UTC 2 Jan: send.issues amendment 3 (9d56a76a, spare maintainer of Issues__CRM): PASS; Dinis's yes open.
 - 12:01 UTC 2 Jan: send.conductor amendment 4 signed again (2863492b): PASS.
 - 11:52 UTC 2 Jan: send.conductor amendment 4 (5dc86851, v0.2.89): PASS.
