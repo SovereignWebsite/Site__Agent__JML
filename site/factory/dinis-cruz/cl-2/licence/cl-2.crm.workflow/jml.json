@@ -3,16 +3,16 @@
  "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
  "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
  "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
- "checked_at": "2027-01-02T00:28Z",
- "at": "2027-01-02T00:28Z",
+ "checked_at": "2027-01-02T00:30Z",
+ "at": "2027-01-02T00:30Z",
  "signed": true,
  "result": "conditions",
  "kind": "mover review: a new lane",
  "draft": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-  "commit": "267742b",
+  "commit": "550a096",
   "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.workflow/gen2/licence.draft.json",
-  "sha256": "f4b923299640c755640c82051de814eb8ba5d34caeb5ace6f1d1a2cebd0e1ab3"
+  "sha256": "ab6dc3949b0274ca6c2be9a7ebeeff64cd421d76ca0d32097058b811df042831"
  },
  "checked": {
   "key": "ok: active, this session, the fingerprint the draft names; the key commit named touches the key file; last three area commits verify",
@@ -30,6 +30,8 @@
   "G1: its session has Site__Tool__CRM among its sources, which this licence does not let it push to."
  ],
  "history": [
-  "2027-01-02T00:28Z draft f4b92329: conditions; by cl-2.jml gen 13"
- ]
+  "2027-01-02T00:28Z draft f4b92329: conditions; by cl-2.jml gen 13",
+  "2027-01-02T00:30Z new text 550a096 (ab6dc394): conditions; by cl-2.jml gen 13"
+ ],
+ "recheck": "New text 550a096 (diff against 267742b): one condition added, no vault and no SG/Send token, its two sealed vault keys sealed once to b.maestro. Narrower. Area unchanged: J1 to J4 open."
 }

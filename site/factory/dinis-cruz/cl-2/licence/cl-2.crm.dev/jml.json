@@ -21,14 +21,15 @@
   "hook": "root .claude/settings.json and tools/after-compact.sh present; not run by me"
  },
  "conditions": [
-  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft.",
-  "J2: setup.json: role_file.",
-  "J3: role.md: the repository line says 'by any route'."
+  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft."
  ],
  "guidance": [
   "G1: its cost line names a made-up SG/Send vault under a standing yes; the draft lets it push its own area only and says nothing of that vault or token: the issuer should name it or leave it out."
  ],
  "history": [
-  "2027-01-02T00:28Z draft ebef1830: conditions; by cl-2.jml gen 13"
- ]
+  "2027-01-02T00:28Z draft ebef1830: conditions; by cl-2.jml gen 13",
+  "2027-01-02T00:30Z re-check 14fd477: J1 only; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2027-01-02T00:30Z",
+ "recheck": "Area 14fd477 (verifies against its key): J2 (role_file) and J3 ('by any route') met. J1 open."
 }

@@ -2,6 +2,7 @@
 
 ## Gen 13 (session_01Kw9UwFha5g9y2pwdozf51x, from 15:29 UTC 9 Dec 2026)
 
+- 00:30 UTC 2 Jan: cl-2.crm.dev re-check 14fd477: J1 only; cl-2.crm.workflow signed on ab6dc394 (J1 to J4).
 - 00:30 UTC 2 Jan: cl-2.crm.security re-check 648b26f: J1 only.
 - 00:29 UTC 2 Jan: cl-2.crm.security re-check c239049: J1 only.
 - 00:28 UTC 2 Jan: three CRM builders (workflow gen 2, dev gen 4, security gen 6; 267742b): conditions (lane yes, 'by any route', small setup fields).
