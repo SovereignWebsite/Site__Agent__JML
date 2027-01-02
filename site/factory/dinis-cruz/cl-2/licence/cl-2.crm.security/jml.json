@@ -21,8 +21,7 @@
   "hook": "root .claude/settings.json and tools/after-compact.sh present; not run by me"
  },
  "conditions": [
-  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft.",
-  "J2: role.md: the repository line says 'by any route'."
+  "J1 (R1): Dinis's yes to the lane sentence, with its event id in the draft."
  ],
  "guidance": [],
  "history": [
@@ -30,6 +29,9 @@
   "2026-12-09T15:11Z gen 4 re-check: J1 met (5a92458); pass after follow-up",
   "2026-12-09T16:13Z gen 5 (mover): pass; G1 cost line, G2 R1; by cl-2.jml gen 13",
   "before this: None pass",
-  "2027-01-02T00:28Z draft cecc9a76: conditions; by cl-2.jml gen 13"
- ]
+  "2027-01-02T00:28Z draft cecc9a76: conditions; by cl-2.jml gen 13",
+  "2027-01-02T00:29Z re-check c239049: J1 only; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2027-01-02T00:29Z",
+ "recheck": "Area c239049 (verifies against its key): J2 met ('by any route'). J1 open. setup.json lane still equals the draft's."
 }
